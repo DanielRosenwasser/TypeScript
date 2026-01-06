@@ -336,34 +336,34 @@ Search string "is used before being assigned" found in diffs for 484 file(s):
  - [x] tests/baselines/reference/overloadresolutionWithConstraintCheckingDeferred.errors.txt
  - [x] tests/baselines/reference/overloadsWithProvisionalErrors.errors.txt
  - [x] tests/baselines/reference/parameterInitializersForwardReferencing1.errors.txt
- - [ ] tests/baselines/reference/parserAstSpans1.errors.txt
- - [ ] tests/baselines/reference/parserAutomaticSemicolonInsertion1.errors.txt
- - [ ] tests/baselines/reference/parserS7.2_A1.5_T2.errors.txt
- - [ ] tests/baselines/reference/parserUnicode1.errors.txt
- - [ ] tests/baselines/reference/plusOperatorWithAnyOtherType.errors.txt
- - [ ] tests/baselines/reference/plusOperatorWithBooleanType.errors.txt
- - [ ] tests/baselines/reference/plusOperatorWithNumberType.errors.txt
- - [ ] tests/baselines/reference/plusOperatorWithStringType.errors.txt
- - [ ] tests/baselines/reference/primitiveMembers.errors.txt
- - [ ] tests/baselines/reference/promisePermutations.errors.txt
- - [ ] tests/baselines/reference/promisePermutations2.errors.txt
- - [ ] tests/baselines/reference/promisePermutations3.errors.txt
- - [ ] tests/baselines/reference/promisesWithConstraints.errors.txt
- - [ ] tests/baselines/reference/propertyAccess.errors.txt
- - [ ] tests/baselines/reference/propertyAccess1.errors.txt
- - [ ] tests/baselines/reference/propertyAccess2.errors.txt
- - [ ] tests/baselines/reference/propertyAccess3.errors.txt
- - [ ] tests/baselines/reference/propertyAccessOnTypeParameterWithConstraints4.errors.txt
- - [ ] tests/baselines/reference/propertyAccessOnTypeParameterWithConstraints5.errors.txt
- - [ ] tests/baselines/reference/propertyAccessStringIndexSignature.errors.txt
- - [ ] tests/baselines/reference/propertyAccessStringIndexSignatureNoImplicitAny.errors.txt
- - [ ] tests/baselines/reference/propertyAssignment.errors.txt
- - [ ] tests/baselines/reference/propertyParameterWithQuestionMark.errors.txt
- - [ ] tests/baselines/reference/propertySignatures.errors.txt
- - [ ] tests/baselines/reference/protectedClassPropertyAccessibleWithinNestedSubclass1.errors.txt
- - [ ] tests/baselines/reference/protectedClassPropertyAccessibleWithinSubclass2.errors.txt
- - [ ] tests/baselines/reference/protectedInstanceMemberAccessibility.errors.txt
- - [ ] tests/baselines/reference/protectedMembers.errors.txt
+ - [x] tests/baselines/reference/parserAstSpans1.errors.txt
+ - [x] tests/baselines/reference/parserAutomaticSemicolonInsertion1.errors.txt
+ - [x] tests/baselines/reference/parserS7.2_A1.5_T2.errors.txt
+ - [x] tests/baselines/reference/parserUnicode1.errors.txt
+ - [x] tests/baselines/reference/plusOperatorWithAnyOtherType.errors.txt
+ - [x] tests/baselines/reference/plusOperatorWithBooleanType.errors.txt
+ - [x] tests/baselines/reference/plusOperatorWithNumberType.errors.txt
+ - [x] tests/baselines/reference/plusOperatorWithStringType.errors.txt
+ - [x] tests/baselines/reference/primitiveMembers.errors.txt
+ - [x] tests/baselines/reference/promisePermutations.errors.txt
+ - [x] tests/baselines/reference/promisePermutations2.errors.txt
+ - [x] tests/baselines/reference/promisePermutations3.errors.txt
+ - [x] tests/baselines/reference/promisesWithConstraints.errors.txt
+ - [x] tests/baselines/reference/propertyAccess.errors.txt
+ - [x] tests/baselines/reference/propertyAccess1.errors.txt
+ - [x] tests/baselines/reference/propertyAccess2.errors.txt
+ - [x] tests/baselines/reference/propertyAccess3.errors.txt
+ - [x] tests/baselines/reference/propertyAccessOnTypeParameterWithConstraints4.errors.txt
+ - [x] tests/baselines/reference/propertyAccessOnTypeParameterWithConstraints5.errors.txt
+ - [x] tests/baselines/reference/propertyAccessStringIndexSignature.errors.txt
+ - [x] tests/baselines/reference/propertyAccessStringIndexSignatureNoImplicitAny.errors.txt
+ - [x] tests/baselines/reference/propertyAssignment.errors.txt
+ - [x] tests/baselines/reference/propertyParameterWithQuestionMark.errors.txt
+ - [x] tests/baselines/reference/propertySignatures.errors.txt
+ - [x] tests/baselines/reference/protectedClassPropertyAccessibleWithinNestedSubclass1.errors.txt
+ - [x] tests/baselines/reference/protectedClassPropertyAccessibleWithinSubclass2.errors.txt
+ - [x] tests/baselines/reference/protectedInstanceMemberAccessibility.errors.txt
+ - [x] tests/baselines/reference/protectedMembers.errors.txt
  - [ ] tests/baselines/reference/prototypePropertyAssignmentMergeAcrossFiles2.errors.txt
  - [ ] tests/baselines/reference/qualify.errors.txt
  - [ ] tests/baselines/reference/readonlyMembers.errors.txt
