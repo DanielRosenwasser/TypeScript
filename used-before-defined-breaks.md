@@ -318,24 +318,24 @@ Search string "is used before being assigned" found in diffs for 484 file(s):
  - [x] tests/baselines/reference/objectTypeHidingMembersOfExtendedObject.errors.txt
  - [x] tests/baselines/reference/objectTypeHidingMembersOfObjectAssignmentCompat.errors.txt
  - [x] tests/baselines/reference/objectTypeHidingMembersOfObjectAssignmentCompat2.errors.txt
- - [ ] tests/baselines/reference/objectTypeWithCallSignatureHidingMembersOfFunctionAssignmentCompat.errors.txt
- - [ ] tests/baselines/reference/objectTypeWithConstructSignatureAppearsToBeFunctionType.errors.txt
- - [ ] tests/baselines/reference/objectTypeWithConstructSignatureHidingMembersOfFunctionAssignmentCompat.errors.txt
- - [ ] tests/baselines/reference/objectTypeWithStringIndexerHidingObjectIndexer.errors.txt
- - [ ] tests/baselines/reference/objectTypeWithStringNamedNumericProperty.errors.txt
- - [ ] tests/baselines/reference/optionalParamAssignmentCompat.errors.txt
- - [ ] tests/baselines/reference/optionalParamReferencingOtherParams2.errors.txt
- - [ ] tests/baselines/reference/optionalParamTypeComparison.errors.txt
- - [ ] tests/baselines/reference/optionalPropertiesTest.errors.txt
- - [ ] tests/baselines/reference/orderMattersForSignatureGroupIdentity.errors.txt
- - [ ] tests/baselines/reference/overloadErrorMatchesImplementationElaboaration.errors.txt
- - [ ] tests/baselines/reference/overloadOnConstNoAnyImplementation2.errors.txt
- - [ ] tests/baselines/reference/overloadOnConstNoStringImplementation2.errors.txt
- - [ ] tests/baselines/reference/overloadResolutionConstructors.errors.txt
- - [ ] tests/baselines/reference/overloadingOnConstants1.errors.txt
- - [ ] tests/baselines/reference/overloadresolutionWithConstraintCheckingDeferred.errors.txt
- - [ ] tests/baselines/reference/overloadsWithProvisionalErrors.errors.txt
- - [ ] tests/baselines/reference/parameterInitializersForwardReferencing1.errors.txt
+ - [x] tests/baselines/reference/objectTypeWithCallSignatureHidingMembersOfFunctionAssignmentCompat.errors.txt
+ - [x] tests/baselines/reference/objectTypeWithConstructSignatureAppearsToBeFunctionType.errors.txt
+ - [x] tests/baselines/reference/objectTypeWithConstructSignatureHidingMembersOfFunctionAssignmentCompat.errors.txt
+ - [x] tests/baselines/reference/objectTypeWithStringIndexerHidingObjectIndexer.errors.txt
+ - [x] tests/baselines/reference/objectTypeWithStringNamedNumericProperty.errors.txt
+ - [x] tests/baselines/reference/optionalParamAssignmentCompat.errors.txt
+ - [x] tests/baselines/reference/optionalParamReferencingOtherParams2.errors.txt
+ - [x] tests/baselines/reference/optionalParamTypeComparison.errors.txt
+ - [x] tests/baselines/reference/optionalPropertiesTest.errors.txt
+ - [x] tests/baselines/reference/orderMattersForSignatureGroupIdentity.errors.txt
+ - [x] tests/baselines/reference/overloadErrorMatchesImplementationElaboaration.errors.txt
+ - [x] tests/baselines/reference/overloadOnConstNoAnyImplementation2.errors.txt
+ - [x] tests/baselines/reference/overloadOnConstNoStringImplementation2.errors.txt
+ - [x] tests/baselines/reference/overloadResolutionConstructors.errors.txt
+ - [x] tests/baselines/reference/overloadingOnConstants1.errors.txt
+ - [x] tests/baselines/reference/overloadresolutionWithConstraintCheckingDeferred.errors.txt
+ - [x] tests/baselines/reference/overloadsWithProvisionalErrors.errors.txt
+ - [x] tests/baselines/reference/parameterInitializersForwardReferencing1.errors.txt
  - [ ] tests/baselines/reference/parserAstSpans1.errors.txt
  - [ ] tests/baselines/reference/parserAutomaticSemicolonInsertion1.errors.txt
  - [ ] tests/baselines/reference/parserS7.2_A1.5_T2.errors.txt
