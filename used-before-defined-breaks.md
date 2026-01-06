@@ -256,37 +256,37 @@ Search string "is used before being assigned" found in diffs for 484 file(s):
  - [x] tests/baselines/reference/instantiateNonGenericTypeWithTypeArguments.errors.txt
  - [x] tests/baselines/reference/intTypeCheck.errors.txt
  - [x] tests/baselines/reference/interfaceDeclaration1.errors.txt
- - [ ] tests/baselines/reference/interfaceExtendingClassWithPrivates.errors.txt
- - [ ] tests/baselines/reference/interfaceExtendingClassWithPrivates2.errors.txt
- - [ ] tests/baselines/reference/interfaceExtendingClassWithProtecteds.errors.txt
- - [ ] tests/baselines/reference/interfaceExtendingClassWithProtecteds2.errors.txt
- - [ ] tests/baselines/reference/interfaceExtendsClassWithPrivate1.errors.txt
- - [ ] tests/baselines/reference/interfaceImplementation1.errors.txt
- - [ ] tests/baselines/reference/interfaceInheritance.errors.txt
- - [ ] tests/baselines/reference/internalAliasUninitializedModuleInsideLocalModuleWithoutExportAccessError.errors.txt
- - [ ] tests/baselines/reference/intersectionTypeAssignment.errors.txt
- - [ ] tests/baselines/reference/intersectionTypeInference.errors.txt
- - [ ] tests/baselines/reference/intersectionTypeReadonly.errors.txt
- - [ ] tests/baselines/reference/invalidAssignmentsToVoid.errors.txt
- - [ ] tests/baselines/reference/invalidVoidValues.errors.txt
- - [ ] tests/baselines/reference/jsFileCompilationBindReachabilityErrors.errors.txt
- - [ ] tests/baselines/reference/jsdocCallbackAndType.errors.txt
- - [ ] tests/baselines/reference/jsxFactoryAndReactNamespace.errors.txt
- - [ ] tests/baselines/reference/jsxFactoryNotIdentifierOrQualifiedName.errors.txt
- - [ ] tests/baselines/reference/jsxFactoryNotIdentifierOrQualifiedName2.errors.txt
- - [ ] tests/baselines/reference/letDeclarations-useBeforeDefinition.errors.txt
- - [ ] tests/baselines/reference/literalsInComputedProperties1.errors.txt
- - [ ] tests/baselines/reference/logicalAndOperatorWithEveryType.errors.txt
- - [ ] tests/baselines/reference/logicalNotOperatorInvalidOperations.errors.txt
- - [ ] tests/baselines/reference/logicalNotOperatorWithAnyOtherType.errors.txt
- - [ ] tests/baselines/reference/logicalNotOperatorWithBooleanType.errors.txt
- - [ ] tests/baselines/reference/logicalNotOperatorWithNumberType.errors.txt
- - [ ] tests/baselines/reference/logicalNotOperatorWithStringType.errors.txt
- - [ ] tests/baselines/reference/logicalOrOperatorWithEveryType.errors.txt
- - [ ] tests/baselines/reference/looseThisTypeInFunctions.errors.txt
- - [ ] tests/baselines/reference/mappedTypeRecursiveInference.errors.txt
- - [ ] tests/baselines/reference/memberFunctionsWithPrivateOverloads.errors.txt
- - [ ] tests/baselines/reference/memberFunctionsWithPublicPrivateOverloads.errors.txt
+ - [x] tests/baselines/reference/interfaceExtendingClassWithPrivates.errors.txt
+ - [x] tests/baselines/reference/interfaceExtendingClassWithPrivates2.errors.txt
+ - [x] tests/baselines/reference/interfaceExtendingClassWithProtecteds.errors.txt
+ - [x] tests/baselines/reference/interfaceExtendingClassWithProtecteds2.errors.txt
+ - [x] tests/baselines/reference/interfaceExtendsClassWithPrivate1.errors.txt
+ - [x] tests/baselines/reference/interfaceImplementation1.errors.txt
+ - [x] tests/baselines/reference/interfaceInheritance.errors.txt
+ - [x] tests/baselines/reference/internalAliasUninitializedModuleInsideLocalModuleWithoutExportAccessError.errors.txt
+ - [x] tests/baselines/reference/intersectionTypeAssignment.errors.txt
+ - [x] tests/baselines/reference/intersectionTypeInference.errors.txt
+ - [x] tests/baselines/reference/intersectionTypeReadonly.errors.txt
+ - [x] tests/baselines/reference/invalidAssignmentsToVoid.errors.txt
+ - [x] tests/baselines/reference/invalidVoidValues.errors.txt
+ - [x] tests/baselines/reference/jsFileCompilationBindReachabilityErrors.errors.txt
+ - [x] tests/baselines/reference/jsdocCallbackAndType.errors.txt
+ - [x] tests/baselines/reference/jsxFactoryAndReactNamespace.errors.txt
+ - [x] tests/baselines/reference/jsxFactoryNotIdentifierOrQualifiedName.errors.txt
+ - [x] tests/baselines/reference/jsxFactoryNotIdentifierOrQualifiedName2.errors.txt
+ - [x] tests/baselines/reference/letDeclarations-useBeforeDefinition.errors.txt
+ - [x] tests/baselines/reference/literalsInComputedProperties1.errors.txt
+ - [x] tests/baselines/reference/logicalAndOperatorWithEveryType.errors.txt
+ - [x] tests/baselines/reference/logicalNotOperatorInvalidOperations.errors.txt
+ - [x] tests/baselines/reference/logicalNotOperatorWithAnyOtherType.errors.txt
+ - [x] tests/baselines/reference/logicalNotOperatorWithBooleanType.errors.txt
+ - [x] tests/baselines/reference/logicalNotOperatorWithNumberType.errors.txt
+ - [x] tests/baselines/reference/logicalNotOperatorWithStringType.errors.txt
+ - [x] tests/baselines/reference/logicalOrOperatorWithEveryType.errors.txt
+ - [x] tests/baselines/reference/looseThisTypeInFunctions.errors.txt
+ - [x] tests/baselines/reference/mappedTypeRecursiveInference.errors.txt
+ - [x] tests/baselines/reference/memberFunctionsWithPrivateOverloads.errors.txt
+ - [x] tests/baselines/reference/memberFunctionsWithPublicPrivateOverloads.errors.txt
  - [ ] tests/baselines/reference/mergedInterfacesWithInheritedPrivates.errors.txt
  - [ ] tests/baselines/reference/mergedInterfacesWithInheritedPrivates2.errors.txt
  - [ ] tests/baselines/reference/moduleAugmentationImportsAndExports2.errors.txt
