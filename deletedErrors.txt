@@ -1,0 +1,10 @@
+tests/baselines/reference/ES5For-of31.errors.txt
+tests/baselines/reference/generatorTypeCheck48.errors.txt
+tests/baselines/reference/implicitAnyFunctionReturnNullOrUndefined.errors.txt
+tests/baselines/reference/implicitAnyGenericTypeInference.errors.txt
+tests/baselines/reference/objectLiteralPropertyImplicitlyAny.errors.txt
+tests/baselines/reference/optionsStrictPropertyInitializationStrictNullChecks.errors.txt
+tests/baselines/reference/stringLiteralTypesAndLogicalOrExpressions01.errors.txt
+tests/baselines/reference/typeCheckObjectLiteralMethodBody.errors.txt
+tests/baselines/reference/typeCheckReturnExpression.errors.txt
+tests/baselines/reference/wideningTuples5.errors.txt
