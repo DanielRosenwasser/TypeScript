@@ -27,6 +27,7 @@ function other<T>(x: T) {
 
 
 //// [infiniteExpansionThroughInstantiation.js]
+"use strict";
 // instantiating a derived type can cause an infinitely expanding type reference to be generated
 var list;
 var ownerList;

@@ -175,8 +175,8 @@ class C13 {
 >    : ^^^
 
     async * f() {
->f : () => AsyncGenerator<any, void, unknown>
->  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>f : () => AsyncGenerator<undefined, void, unknown>
+>  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
         yield;
 >yield : any
@@ -221,14 +221,14 @@ class C16 {
 >    : ^^^
 
     async * f() {
->f : () => AsyncGenerator<any, void, unknown>
->  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>f : () => AsyncGenerator<never, void, unknown>
+>  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
         yield * [];
->yield * [] : any
->           : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>yield * [] : undefined
+>           : ^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
     }
 }
 === awaitWithValueIsOk.ts ===
@@ -311,8 +311,8 @@ class C22 {
 >    : ^^^
 
     async * f() {
->f : () => AsyncGenerator<any, void, unknown>
->  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>f : () => AsyncGenerator<undefined, void, unknown>
+>  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
         const x = { [yield]: 1 };
 >x : { [x: number]: number; }

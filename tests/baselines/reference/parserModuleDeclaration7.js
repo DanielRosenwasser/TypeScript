@@ -5,3 +5,4 @@ module number.a {
 }
 
 //// [parserModuleDeclaration7.js]
+"use strict";

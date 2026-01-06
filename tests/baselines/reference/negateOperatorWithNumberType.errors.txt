@@ -1,7 +1,12 @@
+negateOperatorWithNumberType.ts(8,12): error TS2564: Property 'a' has no initializer and is not definitely assigned in the constructor.
+negateOperatorWithNumberType.ts(18,24): error TS2454: Variable 'NUMBER' is used before being assigned.
+negateOperatorWithNumberType.ts(32,26): error TS2454: Variable 'NUMBER' is used before being assigned.
+negateOperatorWithNumberType.ts(32,35): error TS2454: Variable 'NUMBER' is used before being assigned.
+negateOperatorWithNumberType.ts(36,2): error TS2454: Variable 'NUMBER' is used before being assigned.
 negateOperatorWithNumberType.ts(41,1): error TS2695: Left side of comma operator is unused and has no side effects.
 
 
-==== negateOperatorWithNumberType.ts (1 errors) ====
+==== negateOperatorWithNumberType.ts (6 errors) ====
     // - operator on number type
     var NUMBER: number;
     var NUMBER1: number[] = [1, 2];
@@ -10,6 +15,8 @@ negateOperatorWithNumberType.ts(41,1): error TS2695: Left side of comma operator
     
     class A {
         public a: number;
+               ~
+!!! error TS2564: Property 'a' has no initializer and is not definitely assigned in the constructor.
         static foo() { return 1; }
     }
     module M {
@@ -20,6 +27,8 @@ negateOperatorWithNumberType.ts(41,1): error TS2695: Left side of comma operator
     
     // number type var
     var ResultIsNumber1 = -NUMBER;
+                           ~~~~~~
+!!! error TS2454: Variable 'NUMBER' is used before being assigned.
     var ResultIsNumber2 = -NUMBER1;
     
     // number type literal
@@ -34,10 +43,16 @@ negateOperatorWithNumberType.ts(41,1): error TS2695: Left side of comma operator
     var ResultIsNumber9 = -foo();
     var ResultIsNumber10 = -A.foo();
     var ResultIsNumber11 = -(NUMBER - NUMBER);
+                             ~~~~~~
+!!! error TS2454: Variable 'NUMBER' is used before being assigned.
+                                      ~~~~~~
+!!! error TS2454: Variable 'NUMBER' is used before being assigned.
     
     // miss assignment operators
     -1;
     -NUMBER;
+     ~~~~~~
+!!! error TS2454: Variable 'NUMBER' is used before being assigned.
     -NUMBER1;
     -foo();
     -objA.a;

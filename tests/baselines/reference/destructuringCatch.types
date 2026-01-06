@@ -18,8 +18,11 @@ catch ([a, b]) {
 
     a + b;
 >a + b : any
+>      : ^^^
 >a : any
+>  : ^^^
 >b : any
+>  : ^^^
 }
 
 try {
@@ -43,8 +46,11 @@ catch ({a, b}) {
 
     a + b;
 >a + b : any
+>      : ^^^
 >a : any
+>  : ^^^
 >b : any
+>  : ^^^
 }
 
 try {
@@ -74,8 +80,11 @@ catch ([{x: [y], z}]) {
 
     y + z;
 >y + z : any
+>      : ^^^
 >y : any
+>  : ^^^
 >z : any
+>  : ^^^
 }
 
 // Test of comment ranges. A fix to GH#11755 should update this.

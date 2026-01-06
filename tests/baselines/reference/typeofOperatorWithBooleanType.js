@@ -53,6 +53,7 @@ z: typeof A.foo;
 z: typeof M.n;
 
 //// [typeofOperatorWithBooleanType.js]
+"use strict";
 // typeof  operator on boolean type
 var BOOLEAN;
 function foo() { return true; }

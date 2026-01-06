@@ -1,0 +1,24 @@
+f1.d.ts(10,16): error TS7008: Member 'x' implicitly has an 'any' type.
+
+
+==== f1.d.ts (1 errors) ====
+    export {};
+    
+    declare module M.M1 {
+        export let x: number;
+    }
+    declare global {
+        interface SymbolConstructor {
+            observable: symbol;
+        }
+        class Cls {x}
+                   ~
+!!! error TS7008: Member 'x' implicitly has an 'any' type.
+        let [a, b]: number[];
+        export import X = M.M1.x;
+    }
+    
+==== main.ts (0 errors) ====
+    Symbol.observable;
+    new Cls().x
+    let c = a + b + X;

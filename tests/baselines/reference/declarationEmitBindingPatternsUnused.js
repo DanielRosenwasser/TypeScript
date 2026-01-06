@@ -124,6 +124,7 @@ interface ReferencedInSignartureInterface {
 }
 
 //// [declarationEmitBindingPatternsUnused.js]
+"use strict";
 // Resons we can't remove aliases that are not used in the function signature: 
 // 1.Causes duplicate identifier if we remove alias
 function duplicateIndetifiers({ name: alias, name: alias2 }) { }
@@ -251,7 +252,7 @@ declare class ReferencedInSignartureClass {
     });
     mReturnType({ name: alias }: Named): typeof alias;
     mRerturnTypeNested({ name: alias }: Named): NonNullable<typeof alias>;
-    mParameter({ name: alias }: Named, p: typeof alias): any;
+    mParameter({ name: alias }: Named, p: typeof alias): never;
 }
 declare let notReferencedFnType: ({ name: alias }: Named) => void;
 declare let referencedInSignartureReturnTypeFnType: ({ name: alias }: Named) => typeof alias;

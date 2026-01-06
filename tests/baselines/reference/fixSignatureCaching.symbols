@@ -802,13 +802,13 @@ define(function () {
 >Array : Symbol(Array, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))
 >isArray : Symbol(ArrayConstructor.isArray, Decl(lib.es5.d.ts, --, --))
 >value : Symbol(value, Decl(fixSignatureCaching.ts, 297, 34))
->Object.prototype.toString.call : Symbol(Function.call, Decl(lib.es5.d.ts, --, --))
+>Object.prototype.toString.call : Symbol(CallableFunction.call, Decl(lib.es5.d.ts, --, --))
 >Object.prototype.toString : Symbol(Object.toString, Decl(lib.es5.d.ts, --, --))
 >Object.prototype : Symbol(ObjectConstructor.prototype, Decl(lib.es5.d.ts, --, --))
 >Object : Symbol(Object, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))
 >prototype : Symbol(ObjectConstructor.prototype, Decl(lib.es5.d.ts, --, --))
 >toString : Symbol(Object.toString, Decl(lib.es5.d.ts, --, --))
->call : Symbol(Function.call, Decl(lib.es5.d.ts, --, --))
+>call : Symbol(CallableFunction.call, Decl(lib.es5.d.ts, --, --))
 >value : Symbol(value, Decl(fixSignatureCaching.ts, 297, 34))
 
     isArray = 'isArray' in Array
@@ -817,13 +817,13 @@ define(function () {
 
         ? function (value) { return Object.prototype.toString.call(value) === '[object Array]'; }
 >value : Symbol(value, Decl(fixSignatureCaching.ts, 299, 20))
->Object.prototype.toString.call : Symbol(Function.call, Decl(lib.es5.d.ts, --, --))
+>Object.prototype.toString.call : Symbol(CallableFunction.call, Decl(lib.es5.d.ts, --, --))
 >Object.prototype.toString : Symbol(Object.toString, Decl(lib.es5.d.ts, --, --))
 >Object.prototype : Symbol(ObjectConstructor.prototype, Decl(lib.es5.d.ts, --, --))
 >Object : Symbol(Object, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))
 >prototype : Symbol(ObjectConstructor.prototype, Decl(lib.es5.d.ts, --, --))
 >toString : Symbol(Object.toString, Decl(lib.es5.d.ts, --, --))
->call : Symbol(Function.call, Decl(lib.es5.d.ts, --, --))
+>call : Symbol(CallableFunction.call, Decl(lib.es5.d.ts, --, --))
 >value : Symbol(value, Decl(fixSignatureCaching.ts, 299, 20))
 
         : Array.isArray;
@@ -888,9 +888,9 @@ define(function () {
 >object : Symbol(object, Decl(fixSignatureCaching.ts, 320, 34))
 
             if (hasOwnProp.call(object, key)) {
->hasOwnProp.call : Symbol(Function.call, Decl(lib.es5.d.ts, --, --))
+>hasOwnProp.call : Symbol(CallableFunction.call, Decl(lib.es5.d.ts, --, --))
 >hasOwnProp : Symbol(hasOwnProp, Decl(fixSignatureCaching.ts, 289, 7))
->call : Symbol(Function.call, Decl(lib.es5.d.ts, --, --))
+>call : Symbol(CallableFunction.call, Decl(lib.es5.d.ts, --, --))
 >object : Symbol(object, Decl(fixSignatureCaching.ts, 320, 34))
 >key : Symbol(key, Decl(fixSignatureCaching.ts, 321, 16))
 
@@ -922,9 +922,9 @@ define(function () {
 >mobileDetectRules : Symbol(mobileDetectRules, Decl(fixSignatureCaching.ts, 329, 47))
 
             if (hasOwnProp.call(mobileDetectRules.props, key)) {
->hasOwnProp.call : Symbol(Function.call, Decl(lib.es5.d.ts, --, --))
+>hasOwnProp.call : Symbol(CallableFunction.call, Decl(lib.es5.d.ts, --, --))
 >hasOwnProp : Symbol(hasOwnProp, Decl(fixSignatureCaching.ts, 289, 7))
->call : Symbol(Function.call, Decl(lib.es5.d.ts, --, --))
+>call : Symbol(CallableFunction.call, Decl(lib.es5.d.ts, --, --))
 >mobileDetectRules : Symbol(mobileDetectRules, Decl(fixSignatureCaching.ts, 329, 47))
 >key : Symbol(key, Decl(fixSignatureCaching.ts, 329, 11))
 
@@ -1034,9 +1034,9 @@ define(function () {
 >rules : Symbol(rules, Decl(fixSignatureCaching.ts, 368, 30))
 
             if (hasOwnProp.call(rules, key)) {
->hasOwnProp.call : Symbol(Function.call, Decl(lib.es5.d.ts, --, --))
+>hasOwnProp.call : Symbol(CallableFunction.call, Decl(lib.es5.d.ts, --, --))
 >hasOwnProp : Symbol(hasOwnProp, Decl(fixSignatureCaching.ts, 289, 7))
->call : Symbol(Function.call, Decl(lib.es5.d.ts, --, --))
+>call : Symbol(CallableFunction.call, Decl(lib.es5.d.ts, --, --))
 >rules : Symbol(rules, Decl(fixSignatureCaching.ts, 368, 30))
 >key : Symbol(key, Decl(fixSignatureCaching.ts, 369, 16))
 
@@ -1073,9 +1073,9 @@ define(function () {
 >rules : Symbol(rules, Decl(fixSignatureCaching.ts, 386, 32))
 
             if (hasOwnProp.call(rules, key)) {
->hasOwnProp.call : Symbol(Function.call, Decl(lib.es5.d.ts, --, --))
+>hasOwnProp.call : Symbol(CallableFunction.call, Decl(lib.es5.d.ts, --, --))
 >hasOwnProp : Symbol(hasOwnProp, Decl(fixSignatureCaching.ts, 289, 7))
->call : Symbol(Function.call, Decl(lib.es5.d.ts, --, --))
+>call : Symbol(CallableFunction.call, Decl(lib.es5.d.ts, --, --))
 >rules : Symbol(rules, Decl(fixSignatureCaching.ts, 386, 32))
 >key : Symbol(key, Decl(fixSignatureCaching.ts, 388, 16))
 
@@ -1119,9 +1119,9 @@ define(function () {
 >match : Symbol(match, Decl(fixSignatureCaching.ts, 407, 67))
 
         if (hasOwnProp.call(props, propertyName)) {
->hasOwnProp.call : Symbol(Function.call, Decl(lib.es5.d.ts, --, --))
+>hasOwnProp.call : Symbol(CallableFunction.call, Decl(lib.es5.d.ts, --, --))
 >hasOwnProp : Symbol(hasOwnProp, Decl(fixSignatureCaching.ts, 289, 7))
->call : Symbol(Function.call, Decl(lib.es5.d.ts, --, --))
+>call : Symbol(CallableFunction.call, Decl(lib.es5.d.ts, --, --))
 >props : Symbol(props, Decl(fixSignatureCaching.ts, 407, 11))
 >propertyName : Symbol(propertyName, Decl(fixSignatureCaching.ts, 406, 35))
 

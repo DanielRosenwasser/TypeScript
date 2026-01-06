@@ -27,13 +27,14 @@ function compose<A, B, C>(f: (b: B) => C, g: (a:A) => B): (a:A) => C {
 >                    : ^
 >f : (b: B) => C
 >  : ^ ^^ ^^^^^ 
->g.apply(null, a) : any
->g.apply : (this: Function, thisArg: any, argArray?: any) => any
->        : ^    ^^        ^^       ^^   ^^        ^^^   ^^^^^   
+>g.apply(null, a) : B
+>                 : ^
+>g.apply : { <T, R>(this: (this: T) => R, thisArg: T): R; <T, A_1 extends any[], R>(this: (this: T, ...args: A_1) => R, thisArg: T, args: A_1): R; }
+>        : ^^^ ^^ ^^    ^^              ^^       ^^ ^^^ ^^^ ^^^^^^^^^^^^^^     ^^ ^^    ^^                            ^^       ^^ ^^    ^^   ^^^ ^^^
 >g : (a: A) => B
 >  : ^ ^^ ^^^^^ 
->apply : (this: Function, thisArg: any, argArray?: any) => any
->      : ^    ^^        ^^       ^^   ^^        ^^^   ^^^^^   
+>apply : { <T, R>(this: (this: T) => R, thisArg: T): R; <T, A_1 extends any[], R>(this: (this: T, ...args: A_1) => R, thisArg: T, args: A_1): R; }
+>      : ^^^ ^^ ^^    ^^              ^^       ^^ ^^^ ^^^ ^^^^^^^^^^^^^^     ^^ ^^    ^^                            ^^       ^^ ^^    ^^   ^^^ ^^^
 >a : A
 >  : ^
 
@@ -50,8 +51,8 @@ function forEach<A>(list: A[], f: (a: A, n?: number) => void ): void {
 >  : ^ ^^ ^^ ^^^      ^^^^^    
 >a : A
 >  : ^
->n : number
->  : ^^^^^^
+>n : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 
     for (var i = 0; i < list.length; ++i) {
 >i : number
@@ -103,8 +104,8 @@ function filter<A>(f: (a: A) => boolean, ar: A[]): A[] {
     var ret = [];
 >ret : any[]
 >    : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     forEach(ar, (el) => {
 >forEach(ar, (el) => {        if (f(el)) {            ret.push(el);        }    } ) : void

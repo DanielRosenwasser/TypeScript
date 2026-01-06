@@ -112,10 +112,10 @@ var b: Boolean = true;
 >     : ^^^^
 
 var n3 = 5 || {};
->n3 : {}
->   : ^^
->5 || {} : 5 | {}
->        : ^^^^^^
+>n3 : number
+>   : ^^^^^^
+>5 || {} : 5
+>        : ^
 >5 : 5
 >  : ^
 >{} : {}
@@ -133,8 +133,8 @@ class foo extends baz { public bar(){ return undefined}; }
 >    : ^^^
 >baz : baz
 >    : ^^^
->bar : () => any
->    : ^^^^^^^^^
+>bar : () => undefined
+>    : ^^^^^^^^^^^^^^^
 >undefined : undefined
 >          : ^^^^^^^^^
 

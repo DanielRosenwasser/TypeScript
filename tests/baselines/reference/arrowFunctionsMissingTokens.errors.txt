@@ -1,16 +1,19 @@
 arrowFunctionsMissingTokens.ts(2,16): error TS1005: '=>' expected.
 arrowFunctionsMissingTokens.ts(4,22): error TS1005: '=>' expected.
+arrowFunctionsMissingTokens.ts(6,14): error TS7006: Parameter 'x' implicitly has an 'any' type.
 arrowFunctionsMissingTokens.ts(6,17): error TS1005: '=>' expected.
 arrowFunctionsMissingTokens.ts(8,36): error TS1005: '=>' expected.
 arrowFunctionsMissingTokens.ts(10,42): error TS1005: '=>' expected.
 arrowFunctionsMissingTokens.ts(15,23): error TS1005: '{' expected.
 arrowFunctionsMissingTokens.ts(17,29): error TS1005: '{' expected.
+arrowFunctionsMissingTokens.ts(19,18): error TS7006: Parameter 'x' implicitly has an 'any' type.
 arrowFunctionsMissingTokens.ts(19,24): error TS1005: '{' expected.
 arrowFunctionsMissingTokens.ts(21,43): error TS1005: '{' expected.
 arrowFunctionsMissingTokens.ts(23,49): error TS1005: '{' expected.
 arrowFunctionsMissingTokens.ts(25,23): error TS1005: '{' expected.
 arrowFunctionsMissingTokens.ts(29,23): error TS1109: Expression expected.
 arrowFunctionsMissingTokens.ts(31,29): error TS1109: Expression expected.
+arrowFunctionsMissingTokens.ts(33,18): error TS7006: Parameter 'x' implicitly has an 'any' type.
 arrowFunctionsMissingTokens.ts(33,24): error TS1109: Expression expected.
 arrowFunctionsMissingTokens.ts(35,43): error TS1109: Expression expected.
 arrowFunctionsMissingTokens.ts(37,49): error TS1109: Expression expected.
@@ -22,9 +25,10 @@ arrowFunctionsMissingTokens.ts(46,21): error TS1005: '=>' expected.
 arrowFunctionsMissingTokens.ts(48,14): error TS2304: Cannot find name 'x'.
 arrowFunctionsMissingTokens.ts(50,35): error TS1005: '=>' expected.
 arrowFunctionsMissingTokens.ts(52,41): error TS1005: '=>' expected.
+arrowFunctionsMissingTokens.ts(60,14): error TS7006: Parameter 'x' implicitly has an 'any' type.
 
 
-==== arrowFunctionsMissingTokens.ts (24 errors) ====
+==== arrowFunctionsMissingTokens.ts (28 errors) ====
     module missingArrowsWithCurly {
         var a = () { };
                    ~
@@ -35,6 +39,8 @@ arrowFunctionsMissingTokens.ts(52,41): error TS1005: '=>' expected.
 !!! error TS1005: '=>' expected.
     
         var c = (x) { };
+                 ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
                     ~
 !!! error TS1005: '=>' expected.
     
@@ -58,6 +64,8 @@ arrowFunctionsMissingTokens.ts(52,41): error TS1005: '=>' expected.
 !!! error TS1005: '{' expected.
     
             var c = (x) => var k = 10;};
+                     ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
                            ~~~
 !!! error TS1005: '{' expected.
     
@@ -84,6 +92,8 @@ arrowFunctionsMissingTokens.ts(52,41): error TS1005: '=>' expected.
 !!! error TS1109: Expression expected.
     
             var c = (x) => };
+                     ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
                            ~
 !!! error TS1109: Expression expected.
     
@@ -133,6 +143,8 @@ arrowFunctionsMissingTokens.ts(52,41): error TS1005: '=>' expected.
         var b = (): void => { }
     
         var c = (x) => { };
+                 ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
     
         var d = (x: number, y: string) => { };
     

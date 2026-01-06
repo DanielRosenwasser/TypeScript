@@ -1,4 +1,4 @@
-bigintWithLib.ts(4,1): error TS2350: Only a void function can be called with the 'new' keyword.
+bigintWithLib.ts(4,1): error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
 bigintWithLib.ts(19,34): error TS2769: No overload matches this call.
   The last overload gave the following error.
     Type 'number' is not assignable to type 'bigint'.
@@ -41,7 +41,7 @@ bigintWithLib.ts(46,26): error TS2345: Argument of type 'number' is not assignab
     bigintVal = BigInt("456");
     new BigInt(123); // should error
     ~~~~~~~~~~~~~~~
-!!! error TS2350: Only a void function can be called with the 'new' keyword.
+!!! error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
     bigintVal = BigInt.asIntN(8, 0xFFFFn);
     bigintVal = BigInt.asUintN(8, 0xFFFFn);
     bigintVal = bigintVal.valueOf();

@@ -12,8 +12,8 @@ module M {
         var arguments = [];
 >arguments : any[]
 >          : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
     }
 }
 
@@ -29,7 +29,7 @@ module M {
         var arguments = [];
 >arguments : any[]
 >          : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
     }
 }

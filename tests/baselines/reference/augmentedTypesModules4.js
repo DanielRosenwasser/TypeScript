@@ -25,6 +25,7 @@ module m5 { export interface I { foo(): void } } // should already be reasonably
 
 
 //// [augmentedTypesModules4.js]
+"use strict";
 var m4;
 (function (m4) {
 })(m4 || (m4 = {}));

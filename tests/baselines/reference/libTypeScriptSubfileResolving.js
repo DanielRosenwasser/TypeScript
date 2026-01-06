@@ -13,6 +13,7 @@ const a: DOMIterable = { abc: "Hello" }
 window.localStorage
 
 //// [index.js]
+"use strict";
 /// <reference lib="dom.iterable" />
 var a = { abc: "Hello" };
 // This should fail because libdom has been replaced

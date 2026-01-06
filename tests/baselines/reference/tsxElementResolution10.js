@@ -23,6 +23,7 @@ var Obj2: Obj2type;
 
 
 //// [file.jsx]
+"use strict";
 var Obj1;
 <Obj1 x={10}/>; // Error, no render member
 var Obj2;

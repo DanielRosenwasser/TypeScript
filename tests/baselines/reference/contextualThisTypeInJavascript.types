@@ -39,6 +39,7 @@ const obj = {
 
         this.unknown; // ok, obj has a string indexer
 >this.unknown : any
+>             : ^^^
 >this : { prop: number; method(): void; }
 >     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >unknown : any

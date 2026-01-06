@@ -4,103 +4,112 @@
 // null is a subtype of any other types except undefined
 
 var r0 = true ? null : null;
->r0 : any
+>r0 : null
+>   : ^^^^
 >true ? null : null : null
 >                   : ^^^^
 >true : true
 >     : ^^^^
 
 var r0 = true ? null : null;
->r0 : any
+>r0 : null
+>   : ^^^^
 >true ? null : null : null
 >                   : ^^^^
 >true : true
 >     : ^^^^
 
 var u: typeof undefined;
->u : any
+>u : undefined
+>  : ^^^^^^^^^
 >undefined : undefined
 >          : ^^^^^^^^^
 
 var r0b = true ? u : null;
->r0b : any
->true ? u : null : any
+>r0b : null | undefined
+>    : ^^^^^^^^^^^^^^^^
+>true ? u : null : null | undefined
+>                : ^^^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
->u : any
+>u : undefined
+>  : ^^^^^^^^^
 
 var r0b = true ? null : u;
->r0b : any
->true ? null : u : any
+>r0b : null | undefined
+>    : ^^^^^^^^^^^^^^^^
+>true ? null : u : null | undefined
+>                : ^^^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
->u : any
+>u : undefined
+>  : ^^^^^^^^^
 
 var r1 = true ? 1 : null;
->r1 : number
->   : ^^^^^^
->true ? 1 : null : 1
->                : ^
+>r1 : number | null
+>   : ^^^^^^^^^^^^^
+>true ? 1 : null : 1 | null
+>                : ^^^^^^^^
 >true : true
 >     : ^^^^
 >1 : 1
 >  : ^
 
 var r1 = true ? null : 1;
->r1 : number
->   : ^^^^^^
->true ? null : 1 : 1
->                : ^
+>r1 : number | null
+>   : ^^^^^^^^^^^^^
+>true ? null : 1 : 1 | null
+>                : ^^^^^^^^
 >true : true
 >     : ^^^^
 >1 : 1
 >  : ^
 
 var r2 = true ? '' : null;
->r2 : string
->   : ^^^^^^
->true ? '' : null : ""
->                 : ^^
+>r2 : string | null
+>   : ^^^^^^^^^^^^^
+>true ? '' : null : "" | null
+>                 : ^^^^^^^^^
 >true : true
 >     : ^^^^
 >'' : ""
 >   : ^^
 
 var r2 = true ? null : '';
->r2 : string
->   : ^^^^^^
->true ? null : '' : ""
->                 : ^^
+>r2 : string | null
+>   : ^^^^^^^^^^^^^
+>true ? null : '' : "" | null
+>                 : ^^^^^^^^^
 >true : true
 >     : ^^^^
 >'' : ""
 >   : ^^
 
 var r3 = true ? true : null;
->r3 : boolean
->   : ^^^^^^^
->true ? true : null : true
->                   : ^^^^
+>r3 : boolean | null
+>   : ^^^^^^^^^^^^^^
+>true ? true : null : true | null
+>                   : ^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >true : true
 >     : ^^^^
 
 var r3 = true ? null : true;
->r3 : boolean
->   : ^^^^^^^
->true ? null : true : true
->                   : ^^^^
+>r3 : boolean | null
+>   : ^^^^^^^^^^^^^^
+>true ? null : true : true | null
+>                   : ^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >true : true
 >     : ^^^^
 
 var r4 = true ? new Date() : null;
->r4 : Date
->   : ^^^^
->true ? new Date() : null : Date
->                         : ^^^^
+>r4 : Date | null
+>   : ^^^^^^^^^^^
+>true ? new Date() : null : Date | null
+>                         : ^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >new Date() : Date
@@ -109,10 +118,10 @@ var r4 = true ? new Date() : null;
 >     : ^^^^^^^^^^^^^^^
 
 var r4 = true ? null : new Date();
->r4 : Date
->   : ^^^^
->true ? null : new Date() : Date
->                         : ^^^^
+>r4 : Date | null
+>   : ^^^^^^^^^^^
+>true ? null : new Date() : Date | null
+>                         : ^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >new Date() : Date
@@ -121,30 +130,30 @@ var r4 = true ? null : new Date();
 >     : ^^^^^^^^^^^^^^^
 
 var r5 = true ? /1/ : null;
->r5 : RegExp
->   : ^^^^^^
->true ? /1/ : null : RegExp
->                  : ^^^^^^
+>r5 : RegExp | null
+>   : ^^^^^^^^^^^^^
+>true ? /1/ : null : RegExp | null
+>                  : ^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >/1/ : RegExp
 >    : ^^^^^^
 
 var r5 = true ? null : /1/;
->r5 : RegExp
->   : ^^^^^^
->true ? null : /1/ : RegExp
->                  : ^^^^^^
+>r5 : RegExp | null
+>   : ^^^^^^^^^^^^^
+>true ? null : /1/ : RegExp | null
+>                  : ^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >/1/ : RegExp
 >    : ^^^^^^
 
 var r6 = true ? { foo: 1 } : null;
->r6 : { foo: number; }
->   : ^^^^^^^^^^^^^^^^
->true ? { foo: 1 } : null : { foo: number; }
->                         : ^^^^^^^^^^^^^^^^
+>r6 : { foo: number; } | null
+>   : ^^^^^^^^^^^^^^^^^^^^^^^
+>true ? { foo: 1 } : null : { foo: number; } | null
+>                         : ^^^^^^^^^^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >{ foo: 1 } : { foo: number; }
@@ -155,10 +164,10 @@ var r6 = true ? { foo: 1 } : null;
 >  : ^
 
 var r6 = true ? null : { foo: 1 };
->r6 : { foo: number; }
->   : ^^^^^^^^^^^^^^^^
->true ? null : { foo: 1 } : { foo: number; }
->                         : ^^^^^^^^^^^^^^^^
+>r6 : { foo: number; } | null
+>   : ^^^^^^^^^^^^^^^^^^^^^^^
+>true ? null : { foo: 1 } : { foo: number; } | null
+>                         : ^^^^^^^^^^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >{ foo: 1 } : { foo: number; }
@@ -169,30 +178,30 @@ var r6 = true ? null : { foo: 1 };
 >  : ^
 
 var r7 = true ? () => { } : null;
->r7 : () => void
->   : ^^^^^^^^^^
->true ? () => { } : null : () => void
->                        : ^^^^^^^^^^
+>r7 : (() => void) | null
+>   : ^^^^^^^^^^^^^^^^^^^
+>true ? () => { } : null : (() => void) | null
+>                        : ^^^^^^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >() => { } : () => void
 >          : ^^^^^^^^^^
 
 var r7 = true ? null : () => { };
->r7 : () => void
->   : ^^^^^^^^^^
->true ? null : () => { } : () => void
->                        : ^^^^^^^^^^
+>r7 : (() => void) | null
+>   : ^^^^^^^^^^^^^^^^^^^
+>true ? null : () => { } : (() => void) | null
+>                        : ^^^^^^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >() => { } : () => void
 >          : ^^^^^^^^^^
 
 var r8 = true ? <T>(x: T) => { return x } : null;
->r8 : <T>(x: T) => T
->   : ^ ^^ ^^ ^^^^^^
->true ? <T>(x: T) => { return x } : null : <T>(x: T) => T
->                                        : ^ ^^ ^^ ^^^^^^
+>r8 : (<T>(x: T) => T) | null
+>   : ^^ ^^ ^^ ^^^^^^^^^^^^^^
+>true ? <T>(x: T) => { return x } : null : (<T>(x: T) => T) | null
+>                                        : ^^ ^^ ^^ ^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 ><T>(x: T) => { return x } : <T>(x: T) => T
@@ -203,10 +212,10 @@ var r8 = true ? <T>(x: T) => { return x } : null;
 >  : ^
 
 var r8b = true ? null : <T>(x: T) => { return x }; // type parameters not identical across declarations
->r8b : <T>(x: T) => T
->    : ^ ^^ ^^ ^^^^^^
->true ? null : <T>(x: T) => { return x } : <T>(x: T) => T
->                                        : ^ ^^ ^^ ^^^^^^
+>r8b : (<T>(x: T) => T) | null
+>    : ^^ ^^ ^^ ^^^^^^^^^^^^^^
+>true ? null : <T>(x: T) => { return x } : (<T>(x: T) => T) | null
+>                                        : ^^ ^^ ^^ ^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 ><T>(x: T) => { return x } : <T>(x: T) => T
@@ -225,20 +234,20 @@ var i1: I1;
 >   : ^^
 
 var r9 = true ? i1 : null;
->r9 : I1
->   : ^^
->true ? i1 : null : I1
->                 : ^^
+>r9 : I1 | null
+>   : ^^^^^^^^^
+>true ? i1 : null : I1 | null
+>                 : ^^^^^^^^^
 >true : true
 >     : ^^^^
 >i1 : I1
 >   : ^^
 
 var r9 = true ? null : i1;
->r9 : I1
->   : ^^
->true ? null : i1 : I1
->                 : ^^
+>r9 : I1 | null
+>   : ^^^^^^^^^
+>true ? null : i1 : I1 | null
+>                 : ^^^^^^^^^
 >true : true
 >     : ^^^^
 >i1 : I1
@@ -255,20 +264,20 @@ var c1: C1;
 >   : ^^
 
 var r10 = true ? c1 : null;
->r10 : C1
->    : ^^
->true ? c1 : null : C1
->                 : ^^
+>r10 : C1 | null
+>    : ^^^^^^^^^
+>true ? c1 : null : C1 | null
+>                 : ^^^^^^^^^
 >true : true
 >     : ^^^^
 >c1 : C1
 >   : ^^
 
 var r10 = true ? null : c1;
->r10 : C1
->    : ^^
->true ? null : c1 : C1
->                 : ^^
+>r10 : C1 | null
+>    : ^^^^^^^^^
+>true ? null : c1 : C1 | null
+>                 : ^^^^^^^^^
 >true : true
 >     : ^^^^
 >c1 : C1
@@ -285,20 +294,20 @@ var c2: C2<number>;
 >   : ^^^^^^^^^^
 
 var r12 = true ? c2 : null;
->r12 : C2<number>
->    : ^^^^^^^^^^
->true ? c2 : null : C2<number>
->                 : ^^^^^^^^^^
+>r12 : C2<number> | null
+>    : ^^^^^^^^^^^^^^^^^
+>true ? c2 : null : C2<number> | null
+>                 : ^^^^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >c2 : C2<number>
 >   : ^^^^^^^^^^
 
 var r12 = true ? null : c2;
->r12 : C2<number>
->    : ^^^^^^^^^^
->true ? null : c2 : C2<number>
->                 : ^^^^^^^^^^
+>r12 : C2<number> | null
+>    : ^^^^^^^^^^^^^^^^^
+>true ? null : c2 : C2<number> | null
+>                 : ^^^^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >c2 : C2<number>
@@ -311,30 +320,30 @@ enum E { A }
 >  : ^^^
 
 var r13 = true ? E : null;
->r13 : typeof E
->    : ^^^^^^^^
->true ? E : null : typeof E
->                : ^^^^^^^^
+>r13 : typeof E | null
+>    : ^^^^^^^^^^^^^^^
+>true ? E : null : typeof E | null
+>                : ^^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >E : typeof E
 >  : ^^^^^^^^
 
 var r13 = true ? null : E;
->r13 : typeof E
->    : ^^^^^^^^
->true ? null : E : typeof E
->                : ^^^^^^^^
+>r13 : typeof E | null
+>    : ^^^^^^^^^^^^^^^
+>true ? null : E : typeof E | null
+>                : ^^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >E : typeof E
 >  : ^^^^^^^^
 
 var r14 = true ? E.A : null;
->r14 : E
->    : ^
->true ? E.A : null : E
->                  : ^
+>r14 : E | null
+>    : ^^^^^^^^
+>true ? E.A : null : E | null
+>                  : ^^^^^^^^
 >true : true
 >     : ^^^^
 >E.A : E
@@ -345,10 +354,10 @@ var r14 = true ? E.A : null;
 >  : ^
 
 var r14 = true ? null : E.A;
->r14 : E
->    : ^
->true ? null : E.A : E
->                  : ^
+>r14 : E | null
+>    : ^^^^^^^^
+>true ? null : E.A : E | null
+>                  : ^^^^^^^^
 >true : true
 >     : ^^^^
 >E.A : E
@@ -379,20 +388,20 @@ var af: typeof f;
 >  : ^^^^^^^^
 
 var r15 = true ? af : null;
->r15 : typeof f
->    : ^^^^^^^^
->true ? af : null : typeof f
->                 : ^^^^^^^^
+>r15 : typeof f | null
+>    : ^^^^^^^^^^^^^^^
+>true ? af : null : typeof f | null
+>                 : ^^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >af : typeof f
 >   : ^^^^^^^^
 
 var r15 = true ? null : af;
->r15 : typeof f
->    : ^^^^^^^^
->true ? null : af : typeof f
->                 : ^^^^^^^^
+>r15 : typeof f | null
+>    : ^^^^^^^^^^^^^^^
+>true ? null : af : typeof f | null
+>                 : ^^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >af : typeof f
@@ -421,20 +430,20 @@ var ac: typeof c;
 >  : ^^^^^^^^
 
 var r16 = true ? ac : null;
->r16 : typeof c
->    : ^^^^^^^^
->true ? ac : null : typeof c
->                 : ^^^^^^^^
+>r16 : typeof c | null
+>    : ^^^^^^^^^^^^^^^
+>true ? ac : null : typeof c | null
+>                 : ^^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >ac : typeof c
 >   : ^^^^^^^^
 
 var r16 = true ? null : ac;
->r16 : typeof c
->    : ^^^^^^^^
->true ? null : ac : typeof c
->                 : ^^^^^^^^
+>r16 : typeof c | null
+>    : ^^^^^^^^^^^^^^^
+>true ? null : ac : typeof c | null
+>                 : ^^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >ac : typeof c
@@ -447,20 +456,20 @@ function f17<T>(x: T) {
 >  : ^
 
     var r17 = true ? x : null;
->r17 : T
->    : ^
->true ? x : null : T
->                : ^
+>r17 : T | null
+>    : ^^^^^^^^
+>true ? x : null : T | null
+>                : ^^^^^^^^
 >true : true
 >     : ^^^^
 >x : T
 >  : ^
 
     var r17 = true ? null : x;
->r17 : T
->    : ^
->true ? null : x : T
->                : ^
+>r17 : T | null
+>    : ^^^^^^^^
+>true ? null : x : T | null
+>                : ^^^^^^^^
 >true : true
 >     : ^^^^
 >x : T
@@ -474,20 +483,20 @@ function f18<T, U>(x: U) {
 >  : ^
 
     var r18 = true ? x : null;
->r18 : U
->    : ^
->true ? x : null : U
->                : ^
+>r18 : U | null
+>    : ^^^^^^^^
+>true ? x : null : U | null
+>                : ^^^^^^^^
 >true : true
 >     : ^^^^
 >x : U
 >  : ^
 
     var r18 = true ? null : x;
->r18 : U
->    : ^
->true ? null : x : U
->                : ^
+>r18 : U | null
+>    : ^^^^^^^^
+>true ? null : x : U | null
+>                : ^^^^^^^^
 >true : true
 >     : ^^^^
 >x : U
@@ -499,10 +508,10 @@ function f18<T, U>(x: U) {
 //}
 
 var r19 = true ? new Object() : null;
->r19 : Object
->    : ^^^^^^
->true ? new Object() : null : Object
->                           : ^^^^^^
+>r19 : Object | null
+>    : ^^^^^^^^^^^^^
+>true ? new Object() : null : Object | null
+>                           : ^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >new Object() : Object
@@ -511,10 +520,10 @@ var r19 = true ? new Object() : null;
 >       : ^^^^^^^^^^^^^^^^^
 
 var r19 = true ? null : new Object();
->r19 : Object
->    : ^^^^^^
->true ? null : new Object() : Object
->                           : ^^^^^^
+>r19 : Object | null
+>    : ^^^^^^^^^^^^^
+>true ? null : new Object() : Object | null
+>                           : ^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >new Object() : Object
@@ -523,20 +532,20 @@ var r19 = true ? null : new Object();
 >       : ^^^^^^^^^^^^^^^^^
 
 var r20 = true ? {} : null;
->r20 : {}
->    : ^^
->true ? {} : null : {}
->                 : ^^
+>r20 : {} | null
+>    : ^^^^^^^^^
+>true ? {} : null : {} | null
+>                 : ^^^^^^^^^
 >true : true
 >     : ^^^^
 >{} : {}
 >   : ^^
 
 var r20 = true ? null : {};
->r20 : {}
->    : ^^
->true ? null : {} : {}
->                 : ^^
+>r20 : {} | null
+>    : ^^^^^^^^^
+>true ? null : {} : {} | null
+>                 : ^^^^^^^^^
 >true : true
 >     : ^^^^
 >{} : {}

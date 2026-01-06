@@ -1,7 +1,9 @@
+parserErrantSemicolonInClass1.ts(11,12): error TS7008: Member 'pv' implicitly has an 'any' type.
 parserErrantSemicolonInClass1.ts(15,16): error TS1049: A 'set' accessor must have exactly one parameter.
+parserErrantSemicolonInClass1.ts(27,13): error TS7008: Member 'pv3' implicitly has an 'any' type.
 
 
-==== parserErrantSemicolonInClass1.ts (1 errors) ====
+==== parserErrantSemicolonInClass1.ts (3 errors) ====
     class a {
         //constructor ();
         constructor (n: number);
@@ -13,6 +15,8 @@ parserErrantSemicolonInClass1.ts(15,16): error TS1049: A 'set' accessor must hav
         public pgF() { };
     
         public pv;
+               ~~
+!!! error TS7008: Member 'pv' implicitly has an 'any' type.
         public get d() {
             return 30;
         }
@@ -31,6 +35,8 @@ parserErrantSemicolonInClass1.ts(15,16): error TS1049: A 'set' accessor must hav
             return "string";
         }
         private pv3;
+                ~~~
+!!! error TS7008: Member 'pv3' implicitly has an 'any' type.
     
         private foo(n: number): string;
         private foo(s: string): string;

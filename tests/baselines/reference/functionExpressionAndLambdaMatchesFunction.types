@@ -17,8 +17,8 @@ class CDoc {
 >                             : ^^^^
 >doSomething : (a: Function) => void
 >            : ^ ^^        ^^^^^^^^^
->() => undefined : () => any
->                : ^^^^^^^^^
+>() => undefined : () => undefined
+>                : ^^^^^^^^^^^^^^^
 >undefined : undefined
 >          : ^^^^^^^^^
 

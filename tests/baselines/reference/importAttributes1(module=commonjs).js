@@ -58,6 +58,7 @@ _0_1.b;
 _0_2.a;
 _0_2.b;
 //// [3.js]
+"use strict";
 const a = Promise.resolve().then(() => require('./0'));
 const b = Promise.resolve().then(() => require('./0'));
 const c = Promise.resolve().then(() => require('./0'));

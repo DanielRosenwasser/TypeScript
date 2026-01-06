@@ -1,0 +1,19 @@
+consume.ts(4,18): error TS7010: 'fail', which lacks return-type annotation, implicitly has an 'any' return type.
+
+
+==== decl.ts (0 errors) ====
+    export function call() {
+        return "success";    
+    }
+    export var x = 1;
+==== consume.ts (1 errors) ====
+    import decl = require("./decl");
+    var str = decl.call();
+    
+    declare function fail();
+                     ~~~~
+!!! error TS7010: 'fail', which lacks return-type annotation, implicitly has an 'any' return type.
+    
+    if(str !== "success") {
+        fail();
+    }

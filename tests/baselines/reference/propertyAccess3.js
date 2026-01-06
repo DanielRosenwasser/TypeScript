@@ -5,5 +5,6 @@ var foo: boolean;
 foo.toBAZ();
 
 //// [propertyAccess3.js]
+"use strict";
 var foo;
 foo.toBAZ();

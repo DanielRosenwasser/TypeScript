@@ -1,11 +1,19 @@
 callSignaturesWithDuplicateParameters.ts(3,14): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(3,14): error TS7006: Parameter 'x' implicitly has an 'any' type.
 callSignaturesWithDuplicateParameters.ts(3,17): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(3,17): error TS7006: Parameter 'x' implicitly has an 'any' type.
 callSignaturesWithDuplicateParameters.ts(4,22): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(4,22): error TS7006: Parameter 'x' implicitly has an 'any' type.
 callSignaturesWithDuplicateParameters.ts(4,25): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(4,25): error TS7006: Parameter 'x' implicitly has an 'any' type.
 callSignaturesWithDuplicateParameters.ts(5,20): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(5,20): error TS7006: Parameter 'x' implicitly has an 'any' type.
 callSignaturesWithDuplicateParameters.ts(5,23): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(5,23): error TS7006: Parameter 'x' implicitly has an 'any' type.
 callSignaturesWithDuplicateParameters.ts(6,11): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(6,11): error TS7006: Parameter 'x' implicitly has an 'any' type.
 callSignaturesWithDuplicateParameters.ts(6,14): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(6,14): error TS7006: Parameter 'x' implicitly has an 'any' type.
 callSignaturesWithDuplicateParameters.ts(7,14): error TS2300: Duplicate identifier 'x'.
 callSignaturesWithDuplicateParameters.ts(7,20): error TS2300: Duplicate identifier 'x'.
 callSignaturesWithDuplicateParameters.ts(9,15): error TS2300: Duplicate identifier 'x'.
@@ -17,56 +25,89 @@ callSignaturesWithDuplicateParameters.ts(11,31): error TS2300: Duplicate identif
 callSignaturesWithDuplicateParameters.ts(12,11): error TS2300: Duplicate identifier 'x'.
 callSignaturesWithDuplicateParameters.ts(12,22): error TS2300: Duplicate identifier 'x'.
 callSignaturesWithDuplicateParameters.ts(16,9): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(16,9): error TS7006: Parameter 'x' implicitly has an 'any' type.
 callSignaturesWithDuplicateParameters.ts(16,12): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(16,12): error TS7006: Parameter 'x' implicitly has an 'any' type.
 callSignaturesWithDuplicateParameters.ts(17,10): error TS2300: Duplicate identifier 'x'.
 callSignaturesWithDuplicateParameters.ts(17,21): error TS2300: Duplicate identifier 'x'.
 callSignaturesWithDuplicateParameters.ts(18,13): error TS2300: Duplicate identifier 'x'.
 callSignaturesWithDuplicateParameters.ts(18,19): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(22,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
 callSignaturesWithDuplicateParameters.ts(22,6): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(22,6): error TS7006: Parameter 'x' implicitly has an 'any' type.
 callSignaturesWithDuplicateParameters.ts(22,9): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(22,9): error TS7006: Parameter 'x' implicitly has an 'any' type.
+callSignaturesWithDuplicateParameters.ts(23,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
 callSignaturesWithDuplicateParameters.ts(23,6): error TS2300: Duplicate identifier 'x'.
 callSignaturesWithDuplicateParameters.ts(23,17): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(24,5): error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
 callSignaturesWithDuplicateParameters.ts(24,9): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(24,9): error TS7006: Parameter 'x' implicitly has an 'any' type.
 callSignaturesWithDuplicateParameters.ts(24,12): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(24,12): error TS7006: Parameter 'x' implicitly has an 'any' type.
+callSignaturesWithDuplicateParameters.ts(25,5): error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
 callSignaturesWithDuplicateParameters.ts(25,9): error TS2300: Duplicate identifier 'x'.
 callSignaturesWithDuplicateParameters.ts(25,20): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(26,5): error TS7010: 'foo3', which lacks return-type annotation, implicitly has an 'any' return type.
 callSignaturesWithDuplicateParameters.ts(26,13): error TS2300: Duplicate identifier 'x'.
 callSignaturesWithDuplicateParameters.ts(26,19): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(30,5): error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
 callSignaturesWithDuplicateParameters.ts(30,9): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(30,9): error TS7006: Parameter 'x' implicitly has an 'any' type.
 callSignaturesWithDuplicateParameters.ts(30,12): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(30,12): error TS7006: Parameter 'x' implicitly has an 'any' type.
+callSignaturesWithDuplicateParameters.ts(31,5): error TS7010: 'foo2', which lacks return-type annotation, implicitly has an 'any' return type.
 callSignaturesWithDuplicateParameters.ts(31,10): error TS2300: Duplicate identifier 'x'.
 callSignaturesWithDuplicateParameters.ts(31,21): error TS2300: Duplicate identifier 'x'.
 callSignaturesWithDuplicateParameters.ts(35,9): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(35,9): error TS7006: Parameter 'x' implicitly has an 'any' type.
 callSignaturesWithDuplicateParameters.ts(35,12): error TS2300: Duplicate identifier 'x'.
+callSignaturesWithDuplicateParameters.ts(35,12): error TS7006: Parameter 'x' implicitly has an 'any' type.
 callSignaturesWithDuplicateParameters.ts(36,21): error TS2300: Duplicate identifier 'x'.
 callSignaturesWithDuplicateParameters.ts(36,32): error TS2300: Duplicate identifier 'x'.
 callSignaturesWithDuplicateParameters.ts(37,12): error TS2300: Duplicate identifier 'x'.
 callSignaturesWithDuplicateParameters.ts(37,18): error TS2300: Duplicate identifier 'x'.
 
 
-==== callSignaturesWithDuplicateParameters.ts (44 errors) ====
+==== callSignaturesWithDuplicateParameters.ts (69 errors) ====
     // Duplicate parameter names are always an error
     
     function foo(x, x) { }
                  ~
 !!! error TS2300: Duplicate identifier 'x'.
+                 ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
                     ~
 !!! error TS2300: Duplicate identifier 'x'.
+                    ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
     var f = function foo(x, x) { }
                          ~
 !!! error TS2300: Duplicate identifier 'x'.
+                         ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
                             ~
 !!! error TS2300: Duplicate identifier 'x'.
+                            ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
     var f2 = function (x, x) { }
                        ~
 !!! error TS2300: Duplicate identifier 'x'.
+                       ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
                           ~
 !!! error TS2300: Duplicate identifier 'x'.
+                          ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
     var f3 = (x, x) => { }
               ~
 !!! error TS2300: Duplicate identifier 'x'.
+              ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
                  ~
 !!! error TS2300: Duplicate identifier 'x'.
+                 ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
     var f4 = <T>(x: T, x: T) => { }
                  ~
 !!! error TS2300: Duplicate identifier 'x'.
@@ -99,8 +140,12 @@ callSignaturesWithDuplicateParameters.ts(37,18): error TS2300: Duplicate identif
         foo(x, x) { }
             ~
 !!! error TS2300: Duplicate identifier 'x'.
+            ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
                ~
 !!! error TS2300: Duplicate identifier 'x'.
+               ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         foo2(x: number, x: string) { }
              ~
 !!! error TS2300: Duplicate identifier 'x'.
@@ -115,26 +160,44 @@ callSignaturesWithDuplicateParameters.ts(37,18): error TS2300: Duplicate identif
     
     interface I {
         (x, x);
+        ~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
          ~
 !!! error TS2300: Duplicate identifier 'x'.
+         ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
             ~
 !!! error TS2300: Duplicate identifier 'x'.
+            ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         (x: string, x: number);
+        ~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
          ~
 !!! error TS2300: Duplicate identifier 'x'.
                     ~
 !!! error TS2300: Duplicate identifier 'x'.
         foo(x, x);
+        ~~~~~~~~~~
+!!! error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
             ~
 !!! error TS2300: Duplicate identifier 'x'.
+            ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
                ~
 !!! error TS2300: Duplicate identifier 'x'.
+               ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         foo(x: number, x: string);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
             ~
 !!! error TS2300: Duplicate identifier 'x'.
                        ~
 !!! error TS2300: Duplicate identifier 'x'.
         foo3<T>(x: T, x: T);
+        ~~~~~~~~~~~~~~~~~~~~
+!!! error TS7010: 'foo3', which lacks return-type annotation, implicitly has an 'any' return type.
                 ~
 !!! error TS2300: Duplicate identifier 'x'.
                       ~
@@ -143,11 +206,19 @@ callSignaturesWithDuplicateParameters.ts(37,18): error TS2300: Duplicate identif
     
     var a: {
         foo(x, x);
+        ~~~~~~~~~~
+!!! error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
             ~
 !!! error TS2300: Duplicate identifier 'x'.
+            ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
                ~
 !!! error TS2300: Duplicate identifier 'x'.
+               ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         foo2(x: number, x: string);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7010: 'foo2', which lacks return-type annotation, implicitly has an 'any' return type.
              ~
 !!! error TS2300: Duplicate identifier 'x'.
                         ~
@@ -158,8 +229,12 @@ callSignaturesWithDuplicateParameters.ts(37,18): error TS2300: Duplicate identif
         foo(x, x) { },
             ~
 !!! error TS2300: Duplicate identifier 'x'.
+            ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
                ~
 !!! error TS2300: Duplicate identifier 'x'.
+               ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         a: function foo(x: number, x: string) { },
                         ~
 !!! error TS2300: Duplicate identifier 'x'.

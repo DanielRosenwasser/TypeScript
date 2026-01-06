@@ -12,36 +12,36 @@ var a1, a2, a3 = 0;
 >  : ^
 
 if ( a1 && (a2 + a3 > 0) {
->a1 && (a2 + a3 > 0) : boolean
->                    : ^^^^^^^
->a1 : any
->   : ^^^
+>a1 && (a2 + a3 > 0) : undefined
+>                    : ^^^^^^^^^
+>a1 : undefined
+>   : ^^^^^^^^^
 >(a2 + a3 > 0) : boolean
 >              : ^^^^^^^
 >a2 + a3 > 0 : boolean
 >            : ^^^^^^^
 >a2 + a3 : any
 >        : ^^^
->a2 : any
->   : ^^^
+>a2 : undefined
+>   : ^^^^^^^^^
 >a3 : number
 >   : ^^^^^^
 >0 : 0
 >  : ^
 
     while( (a2 > 0) && a1
->(a2 > 0) && a1 : any
->               : ^^^
+>(a2 > 0) && a1 : false
+>               : ^^^^^
 >(a2 > 0) : boolean
 >         : ^^^^^^^
 >a2 > 0 : boolean
 >       : ^^^^^^^
->a2 : any
->   : ^^^
+>a2 : undefined
+>   : ^^^^^^^^^
 >0 : 0
 >  : ^
->a1 : any
->   : ^^^
+>a1 : never
+>   : ^^^^^
     {
         do {
             var i = i + 1;
@@ -55,34 +55,34 @@ if ( a1 && (a2 + a3 > 0) {
 >  : ^
 
             a1 = a1 + i;
->a1 = a1 + i : any
->            : ^^^
+>a1 = a1 + i : string
+>            : ^^^^^^
 >a1 : any
 >   : ^^^
->a1 + i : any
->       : ^^^
->a1 : any
->   : ^^^
+>a1 + i : string
+>       : ^^^^^^
+>a1 : never
+>   : ^^^^^
 >i : any
 >  : ^^^
 
             with ((a2 + a3 > 0) && a1 {
->(a2 + a3 > 0) && a1 : any
->                    : ^^^
+>(a2 + a3 > 0) && a1 : string | false
+>                    : ^^^^^^^^^^^^^^
 >(a2 + a3 > 0) : boolean
 >              : ^^^^^^^
 >a2 + a3 > 0 : boolean
 >            : ^^^^^^^
 >a2 + a3 : any
 >        : ^^^
->a2 : any
->   : ^^^
+>a2 : undefined
+>   : ^^^^^^^^^
 >a3 : number
 >   : ^^^^^^
 >0 : 0
 >  : ^
->a1 : any
->   : ^^^
+>a1 : string
+>   : ^^^^^^
 
                 console.log(x);
 >console.log(x) : any
@@ -109,8 +109,8 @@ if ( a1 && (a2 + a3 > 0) {
 >         : ^^^^^^^
 >a1 > 5 : boolean
 >       : ^^^^^^^
->a1 : any
->   : ^^^
+>a1 : string
+>   : ^^^^^^
 >5 : 5
 >  : ^
     }

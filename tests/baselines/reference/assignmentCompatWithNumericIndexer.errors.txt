@@ -1,6 +1,8 @@
+assignmentCompatWithNumericIndexer.ts(13,5): error TS2454: Variable 'b' is used before being assigned.
 assignmentCompatWithNumericIndexer.ts(14,1): error TS2322: Type 'A' is not assignable to type '{ [x: number]: Derived; }'.
   'number' index signatures are incompatible.
     Property 'bar' is missing in type 'Base' but required in type 'Derived'.
+assignmentCompatWithNumericIndexer.ts(17,5): error TS2454: Variable 'b2' is used before being assigned.
 assignmentCompatWithNumericIndexer.ts(18,1): error TS2322: Type 'A' is not assignable to type '{ [x: number]: Derived2; }'.
   'number' index signatures are incompatible.
     Type 'Base' is missing the following properties from type 'Derived2': baz, bar
@@ -8,6 +10,7 @@ assignmentCompatWithNumericIndexer.ts(32,9): error TS2322: Type '{ [x: number]: 
   'number' index signatures are incompatible.
     Type 'Derived' is not assignable to type 'T'.
       'Derived' is assignable to the constraint of type 'T', but 'T' could be instantiated with a different subtype of constraint 'Base'.
+assignmentCompatWithNumericIndexer.ts(32,13): error TS2454: Variable 'b' is used before being assigned.
 assignmentCompatWithNumericIndexer.ts(33,9): error TS2322: Type 'A<T>' is not assignable to type '{ [x: number]: Derived; }'.
   'number' index signatures are incompatible.
     Type 'T' is not assignable to type 'Derived'.
@@ -16,13 +19,15 @@ assignmentCompatWithNumericIndexer.ts(36,9): error TS2322: Type '{ [x: number]: 
   'number' index signatures are incompatible.
     Type 'Derived2' is not assignable to type 'T'.
       'Derived2' is assignable to the constraint of type 'T', but 'T' could be instantiated with a different subtype of constraint 'Base'.
+assignmentCompatWithNumericIndexer.ts(36,13): error TS2454: Variable 'b2' is used before being assigned.
 assignmentCompatWithNumericIndexer.ts(37,9): error TS2322: Type 'A<T>' is not assignable to type '{ [x: number]: Derived2; }'.
   'number' index signatures are incompatible.
     Type 'T' is not assignable to type 'Derived2'.
       Type 'Base' is missing the following properties from type 'Derived2': baz, bar
+assignmentCompatWithNumericIndexer.ts(40,13): error TS2454: Variable 'b3' is used before being assigned.
 
 
-==== assignmentCompatWithNumericIndexer.ts (6 errors) ====
+==== assignmentCompatWithNumericIndexer.ts (11 errors) ====
     // Derived type indexer must be subtype of base type indexer
     
     interface Base { foo: string; }
@@ -36,6 +41,8 @@ assignmentCompatWithNumericIndexer.ts(37,9): error TS2322: Type 'A<T>' is not as
     var a: A;
     var b: { [x: number]: Derived; }
     a = b;
+        ~
+!!! error TS2454: Variable 'b' is used before being assigned.
     b = a; // error
     ~
 !!! error TS2322: Type 'A' is not assignable to type '{ [x: number]: Derived; }'.
@@ -45,6 +52,8 @@ assignmentCompatWithNumericIndexer.ts(37,9): error TS2322: Type 'A<T>' is not as
     
     var b2: { [x: number]: Derived2; }
     a = b2;
+        ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
     b2 = a; // error
     ~~
 !!! error TS2322: Type 'A' is not assignable to type '{ [x: number]: Derived2; }'.
@@ -69,6 +78,8 @@ assignmentCompatWithNumericIndexer.ts(37,9): error TS2322: Type 'A<T>' is not as
 !!! error TS2322:   'number' index signatures are incompatible.
 !!! error TS2322:     Type 'Derived' is not assignable to type 'T'.
 !!! error TS2322:       'Derived' is assignable to the constraint of type 'T', but 'T' could be instantiated with a different subtype of constraint 'Base'.
+                ~
+!!! error TS2454: Variable 'b' is used before being assigned.
             b = a; // error
             ~
 !!! error TS2322: Type 'A<T>' is not assignable to type '{ [x: number]: Derived; }'.
@@ -84,6 +95,8 @@ assignmentCompatWithNumericIndexer.ts(37,9): error TS2322: Type 'A<T>' is not as
 !!! error TS2322:   'number' index signatures are incompatible.
 !!! error TS2322:     Type 'Derived2' is not assignable to type 'T'.
 !!! error TS2322:       'Derived2' is assignable to the constraint of type 'T', but 'T' could be instantiated with a different subtype of constraint 'Base'.
+                ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
             b2 = a; // error
             ~~
 !!! error TS2322: Type 'A<T>' is not assignable to type '{ [x: number]: Derived2; }'.
@@ -93,6 +106,8 @@ assignmentCompatWithNumericIndexer.ts(37,9): error TS2322: Type 'A<T>' is not as
     
             var b3: { [x: number]: T; }
             a = b3; // ok
+                ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
             b3 = a; // ok
         }
     }

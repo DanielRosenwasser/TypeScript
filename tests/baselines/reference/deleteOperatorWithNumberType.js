@@ -48,6 +48,7 @@ delete M.n;
 delete objA.a, M.n;
 
 //// [deleteOperatorWithNumberType.js]
+"use strict";
 // delete  operator on number type
 var NUMBER;
 var NUMBER1 = [1, 2];

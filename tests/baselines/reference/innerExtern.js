@@ -16,6 +16,7 @@ module A {
 
 
 //// [innerExtern.js]
+"use strict";
 var A;
 (function (A) {
     var B;

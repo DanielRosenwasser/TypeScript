@@ -12,6 +12,7 @@ var w: Error = new Object();
 
 
 //// [assigningFromObjectToAnythingElse.js]
+"use strict";
 var x;
 var y;
 y = x;

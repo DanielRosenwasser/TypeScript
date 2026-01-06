@@ -3,13 +3,17 @@
 === uncaughtCompilerError1.ts ===
 declare var index, lineTokens, token, tokens;
 >index : any
+>      : ^^^
 >lineTokens : any
+>           : ^^^
 >token : any
+>      : ^^^
 >tokens : any
+>       : ^^^
 
 function f() {
->f : () => { appendText: string; advanceCount: number; }
->  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>f : () => { appendText: string; advanceCount: number; } | null | undefined
+>  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     if (lineTokens[index].trim() === '=' && index > 0 && token.type === '' && tokens[index - 1].type === 'attribute.name.html') {
 >lineTokens[index].trim() === '=' && index > 0 && token.type === '' && tokens[index - 1].type === 'attribute.name.html' : boolean
@@ -21,11 +25,15 @@ function f() {
 >lineTokens[index].trim() === '=' : boolean
 >                                 : ^^^^^^^
 >lineTokens[index].trim() : any
+>                         : ^^^
 >lineTokens[index].trim : any
+>                       : ^^^
 >lineTokens[index] : any
 >                  : ^^^
 >lineTokens : any
+>           : ^^^
 >index : any
+>      : ^^^
 >trim : any
 >     : ^^^
 >'=' : "="
@@ -33,11 +41,13 @@ function f() {
 >index > 0 : boolean
 >          : ^^^^^^^
 >index : any
+>      : ^^^
 >0 : 0
 >  : ^
 >token.type === '' : boolean
 >                  : ^^^^^^^
 >token.type : any
+>           : ^^^
 >token : any
 >      : ^^^
 >type : any
@@ -47,12 +57,15 @@ function f() {
 >tokens[index - 1].type === 'attribute.name.html' : boolean
 >                                                 : ^^^^^^^
 >tokens[index - 1].type : any
+>                       : ^^^
 >tokens[index - 1] : any
 >                  : ^^^
 >tokens : any
+>       : ^^^
 >index - 1 : number
 >          : ^^^^^^
 >index : any
+>      : ^^^
 >1 : 1
 >  : ^
 >type : any
@@ -64,11 +77,13 @@ function f() {
 >index === (tokens.length - 1) : boolean
 >                              : ^^^^^^^
 >index : any
+>      : ^^^
 >(tokens.length - 1) : number
 >                    : ^^^^^^
 >tokens.length - 1 : number
 >                  : ^^^^^^
 >tokens.length : any
+>              : ^^^
 >tokens : any
 >       : ^^^
 >length : any
@@ -94,11 +109,15 @@ function f() {
 >tokens[index + 1].type !== 'attribute.value.html' : boolean
 >                                                  : ^^^^^^^
 >tokens[index + 1].type : any
+>                       : ^^^
 >tokens[index + 1] : any
 >                  : ^^^
 >tokens : any
+>       : ^^^
 >index + 1 : any
+>          : ^^^
 >index : any
+>      : ^^^
 >1 : 1
 >  : ^
 >type : any
@@ -108,11 +127,15 @@ function f() {
 >tokens[index + 1].type !== '' : boolean
 >                              : ^^^^^^^
 >tokens[index + 1].type : any
+>                       : ^^^
 >tokens[index + 1] : any
 >                  : ^^^
 >tokens : any
+>       : ^^^
 >index + 1 : any
+>          : ^^^
 >index : any
+>      : ^^^
 >1 : 1
 >  : ^
 >type : any

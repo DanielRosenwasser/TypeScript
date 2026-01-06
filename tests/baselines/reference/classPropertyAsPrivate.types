@@ -10,14 +10,14 @@ class C {
 >  : ^^^^^^
 
     private get y() { return null; }
->y : any
->  : ^^^
+>y : null
+>  : ^^^^
 
     private set y(x) { }
->y : any
->  : ^^^
->x : any
->  : ^^^
+>y : null
+>  : ^^^^
+>x : null
+>  : ^^^^
 
     private foo() { }
 >foo : () => void
@@ -28,14 +28,14 @@ class C {
 >  : ^^^^^^
 
     private static get b() { return null; }
->b : any
->  : ^^^
+>b : null
+>  : ^^^^
 
     private static set b(x) { }
->b : any
->  : ^^^
->x : any
->  : ^^^
+>b : null
+>  : ^^^^
+>x : null
+>  : ^^^^
 
     private static foo() { }
 >foo : () => void
@@ -56,22 +56,22 @@ c.x;
 >  : ^^^^^^
 
 c.y;
->c.y : any
->    : ^^^
+>c.y : null
+>    : ^^^^
 >c : C
 >  : ^
->y : any
->  : ^^^
+>y : null
+>  : ^^^^
 
 c.y = 1;
 >c.y = 1 : 1
 >        : ^
->c.y : any
->    : ^^^
+>c.y : null
+>    : ^^^^
 >c : C
 >  : ^
->y : any
->  : ^^^
+>y : null
+>  : ^^^^
 >1 : 1
 >  : ^
 
@@ -96,22 +96,22 @@ C.a;
 C.b();
 >C.b() : any
 >      : ^^^
->C.b : any
->    : ^^^
+>C.b : null
+>    : ^^^^
 >C : typeof C
 >  : ^^^^^^^^
->b : any
->  : ^^^
+>b : null
+>  : ^^^^
 
 C.b = 1;
 >C.b = 1 : 1
 >        : ^
->C.b : any
->    : ^^^
+>C.b : null
+>    : ^^^^
 >C : typeof C
 >  : ^^^^^^^^
->b : any
->  : ^^^
+>b : null
+>  : ^^^^
 >1 : 1
 >  : ^
 

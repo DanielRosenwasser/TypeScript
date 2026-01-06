@@ -6,8 +6,8 @@ class C<T extends C<T>> {
 >  : ^^^^
 
     foo<U extends C<C<T>>(x: U) {
->foo : <U extends C<C<T>>>(x: U) => any
->    : ^ ^^^^^^^^^       ^^ ^^ ^^^^^^^^
+>foo : <U extends C<C<T>>>(x: U) => null
+>    : ^ ^^^^^^^^^       ^^ ^^ ^^^^^^^^^
 >x : U
 >  : ^
 

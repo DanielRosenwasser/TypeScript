@@ -7,6 +7,7 @@ class Foo {
 
     var; // ok
 >var : any
+>    : ^^^
 
     x=1;
 >x : number
@@ -30,6 +31,7 @@ class Foo2 {
 
     var // not an error, because of ASI.
 >var : any
+>    : ^^^
 
     x=1;
 >x : number

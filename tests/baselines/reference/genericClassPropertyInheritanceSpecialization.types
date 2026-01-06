@@ -36,24 +36,24 @@ interface KnockoutObservableArray<T> extends KnockoutObservable<T[]> {
 >        : ^             ^^ ^^         ^^^      ^^^^^      
 >searchElement : T
 >              : ^
->fromIndex : number
->          : ^^^^^^
+>fromIndex : number | undefined
+>          : ^^^^^^^^^^^^^^^^^^
 
     slice(start: number, end?: number): T[];
 >slice : (start: number, end?: number) => T[]
 >      : ^     ^^      ^^   ^^^      ^^^^^   
 >start : number
 >      : ^^^^^^
->end : number
->    : ^^^^^^
+>end : number | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 
     splice(start: number, deleteCount?: number, ...items: T[]): T[];
 >splice : (start: number, deleteCount?: number, ...items: T[]) => T[]
 >       : ^     ^^      ^^           ^^^      ^^^^^     ^^   ^^^^^   
 >start : number
 >      : ^^^^^^
->deleteCount : number
->            : ^^^^^^
+>deleteCount : number | undefined
+>            : ^^^^^^^^^^^^^^^^^^
 >items : T[]
 >      : ^^^
 
@@ -84,8 +84,8 @@ interface KnockoutObservableArray<T> extends KnockoutObservable<T[]> {
     sort(compareFunction?: (a: T, b: T) => number): void;
 >sort : (compareFunction?: (a: T, b: T) => number) => void
 >     : ^               ^^^                      ^^^^^    
->compareFunction : (a: T, b: T) => number
->                : ^ ^^ ^^ ^^ ^^^^^      
+>compareFunction : ((a: T, b: T) => number) | undefined
+>                : ^^ ^^ ^^ ^^ ^^^^^      ^^^^^^^^^^^^^
 >a : T
 >  : ^
 >b : T
@@ -108,8 +108,8 @@ interface KnockoutObservableArray<T> extends KnockoutObservable<T[]> {
     removeAll(items?: T[]): T[];
 >removeAll : (items?: T[]) => T[]
 >          : ^     ^^^   ^^^^^   
->items : T[]
->      : ^^^
+>items : T[] | undefined
+>      : ^^^^^^^^^^^^^^^
 
     destroy(item: T): void;
 >destroy : (item: T) => void
@@ -120,8 +120,8 @@ interface KnockoutObservableArray<T> extends KnockoutObservable<T[]> {
     destroyAll(items?: T[]): void;
 >destroyAll : (items?: T[]) => void
 >           : ^     ^^^   ^^^^^    
->items : T[]
->      : ^^^
+>items : T[] | undefined
+>      : ^^^^^^^^^^^^^^^
 }
 
 interface KnockoutObservableArrayStatic {
@@ -130,8 +130,8 @@ interface KnockoutObservableArrayStatic {
 >   : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     <T>(value?: T[]): KnockoutObservableArray<T>;
->value : T[]
->      : ^^^
+>value : T[] | undefined
+>      : ^^^^^^^^^^^^^^^
 }
 
 declare module ko {
@@ -157,6 +157,7 @@ module Portal.Controls.Validators {
 
         private _subscription;
 >_subscription : any
+>              : ^^^
 
         public message: KnockoutObservable<string>;
 >message : KnockoutObservable<string>
@@ -171,8 +172,8 @@ module Portal.Controls.Validators {
 >         : ^^^^^^^^^^^^^^^^^^^^^^^^^^
 
         constructor(message?: string) { }
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 
         public destroy(): void { }
 >destroy : () => void
@@ -217,16 +218,16 @@ module PortalFx.ViewModels.Controls.Validators {
 >          : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
         constructor(message?: string) {
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 
             super(message);
 >super(message) : void
 >               : ^^^^
 >super : typeof Portal.Controls.Validators.Validator
 >      : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
         }
     }
 

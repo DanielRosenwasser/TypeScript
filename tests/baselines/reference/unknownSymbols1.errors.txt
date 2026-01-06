@@ -5,15 +5,17 @@ unknownSymbols1.ts(4,35): error TS2304: Cannot find name 'asdf'.
 unknownSymbols1.ts(6,12): error TS2304: Cannot find name 'asdf'.
 unknownSymbols1.ts(9,10): error TS2304: Cannot find name 'asdf'.
 unknownSymbols1.ts(12,10): error TS2304: Cannot find name 'asdf'.
+unknownSymbols1.ts(13,5): error TS2564: Property 'bar' has no initializer and is not definitely assigned in the constructor.
 unknownSymbols1.ts(13,12): error TS2304: Cannot find name 'asdf'.
 unknownSymbols1.ts(16,21): error TS2304: Cannot find name 'asdf'.
 unknownSymbols1.ts(17,21): error TS2304: Cannot find name 'adsf'.
 unknownSymbols1.ts(22,15): error TS2304: Cannot find name 'asdf'.
+unknownSymbols1.ts(26,15): error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
 unknownSymbols1.ts(30,14): error TS2339: Property 'asdf' does not exist on type 'C5'.
 unknownSymbols1.ts(30,21): error TS2304: Cannot find name 'asdf'.
 
 
-==== unknownSymbols1.ts (13 errors) ====
+==== unknownSymbols1.ts (15 errors) ====
     var x = asdf;
             ~~~~
 !!! error TS2304: Cannot find name 'asdf'.
@@ -41,6 +43,8 @@ unknownSymbols1.ts(30,21): error TS2304: Cannot find name 'asdf'.
              ~~~~
 !!! error TS2304: Cannot find name 'asdf'.
         bar: C<asdf>;
+        ~~~
+!!! error TS2564: Property 'bar' has no initializer and is not definitely assigned in the constructor.
                ~~~~
 !!! error TS2304: Cannot find name 'asdf'.
     }
@@ -62,6 +66,8 @@ unknownSymbols1.ts(30,21): error TS2304: Cannot find name 'asdf'.
     }
     
     var x2 = this.asdf; // no error, this is any
+                  ~~~~
+!!! error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
     
     class C5 {
         constructor() {

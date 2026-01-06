@@ -53,6 +53,7 @@ declare function f2<T, U>(x: { first: T; second: U; });
 
 f(x);
 >f(x) : any
+>     : ^^^
 >f : <T, U>(x: Pair<T, U>) => any
 >  : ^ ^^ ^^ ^^          ^^^^^^^^
 >x : Pair<string, number>
@@ -60,6 +61,7 @@ f(x);
 
 f(y);
 >f(y) : any
+>     : ^^^
 >f : <T, U>(x: Pair<T, U>) => any
 >  : ^ ^^ ^^ ^^          ^^^^^^^^
 >y : { first: string; second: number; }
@@ -67,6 +69,7 @@ f(y);
 
 f2(x);
 >f2(x) : any
+>      : ^^^
 >f2 : <T, U>(x: { first: T; second: U; }) => any
 >   : ^ ^^ ^^ ^^                        ^^^^^^^^
 >x : Pair<string, number>
@@ -74,6 +77,7 @@ f2(x);
 
 f2(y);
 >f2(y) : any
+>      : ^^^
 >f2 : <T, U>(x: { first: T; second: U; }) => any
 >   : ^ ^^ ^^ ^^                        ^^^^^^^^
 >y : { first: string; second: number; }

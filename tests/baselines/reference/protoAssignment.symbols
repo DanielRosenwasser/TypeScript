@@ -19,6 +19,9 @@ Number.prototype.compareTo = function (other: number) {
 >other : Symbol(other, Decl(protoAssignment.ts, 6, 39))
 
    return this.valueOf() == other;
+>this.valueOf : Symbol(Number.valueOf, Decl(lib.es5.d.ts, --, --))
+>this : Symbol(Number, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --), Decl(protoAssignment.ts, 0, 0))
+>valueOf : Symbol(Number.valueOf, Decl(lib.es5.d.ts, --, --))
 >other : Symbol(other, Decl(protoAssignment.ts, 6, 39))
 
 }

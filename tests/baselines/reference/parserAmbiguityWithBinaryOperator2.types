@@ -7,22 +7,31 @@ function f() {
 
     var a, b, c;
 >a : any
+>  : ^^^
 >b : any
+>  : ^^^
 >c : any
+>  : ^^^
 
     if (a < b && b > (c + 1)) { }
 >a < b && b > (c + 1) : boolean
 >                     : ^^^^^^^
 >a < b : boolean
 >      : ^^^^^^^
->a : any
->b : any
+>a : undefined
+>  : ^^^^^^^^^
+>b : undefined
+>  : ^^^^^^^^^
 >b > (c + 1) : boolean
 >            : ^^^^^^^
->b : any
+>b : undefined
+>  : ^^^^^^^^^
 >(c + 1) : any
+>        : ^^^
 >c + 1 : any
->c : any
+>      : ^^^
+>c : undefined
+>  : ^^^^^^^^^
 >1 : 1
 >  : ^
 }

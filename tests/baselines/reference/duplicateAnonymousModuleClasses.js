@@ -59,6 +59,7 @@ module Gar {
 
 
 //// [duplicateAnonymousModuleClasses.js]
+"use strict";
 var F;
 (function (F) {
     var Helper = /** @class */ (function () {

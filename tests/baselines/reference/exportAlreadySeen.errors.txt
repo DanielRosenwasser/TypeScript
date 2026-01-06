@@ -4,13 +4,15 @@ exportAlreadySeen.ts(5,12): error TS1030: 'export' modifier already seen.
 exportAlreadySeen.ts(6,16): error TS1030: 'export' modifier already seen.
 exportAlreadySeen.ts(7,16): error TS1030: 'export' modifier already seen.
 exportAlreadySeen.ts(12,12): error TS1030: 'export' modifier already seen.
+exportAlreadySeen.ts(12,23): error TS7005: Variable 'x' implicitly has an 'any' type.
 exportAlreadySeen.ts(13,12): error TS1030: 'export' modifier already seen.
+exportAlreadySeen.ts(13,28): error TS7010: 'f', which lacks return-type annotation, implicitly has an 'any' return type.
 exportAlreadySeen.ts(15,12): error TS1030: 'export' modifier already seen.
 exportAlreadySeen.ts(16,16): error TS1030: 'export' modifier already seen.
 exportAlreadySeen.ts(17,16): error TS1030: 'export' modifier already seen.
 
 
-==== exportAlreadySeen.ts (10 errors) ====
+==== exportAlreadySeen.ts (12 errors) ====
     module M {
         export export var x = 1;
                ~~~~~~
@@ -35,9 +37,13 @@ exportAlreadySeen.ts(17,16): error TS1030: 'export' modifier already seen.
         export export var x;
                ~~~~~~
 !!! error TS1030: 'export' modifier already seen.
+                          ~
+!!! error TS7005: Variable 'x' implicitly has an 'any' type.
         export export function f()
                ~~~~~~
 !!! error TS1030: 'export' modifier already seen.
+                               ~
+!!! error TS7010: 'f', which lacks return-type annotation, implicitly has an 'any' return type.
     
         export export module N {
                ~~~~~~

@@ -9,7 +9,9 @@ function* g() {
 >C : C
 >  : ^
 >(yield 0) : any
+>          : ^^^
 >yield 0 : any
+>        : ^^^
 >0 : 0
 >  : ^
 }

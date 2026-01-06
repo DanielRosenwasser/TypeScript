@@ -1,8 +1,12 @@
+arrayLiterals.ts(17,19): error TS7008: Member 'p' implicitly has an 'any' type.
 arrayLiterals.ts(24,77): error TS2353: Object literal may only specify known properties, and 'c' does not exist in type '{ a: string; b: number; }'.
 arrayLiterals.ts(24,101): error TS2353: Object literal may only specify known properties, and 'c' does not exist in type '{ a: string; b: number; }'.
+arrayLiterals.ts(28,22): error TS7008: Member 'p' implicitly has an 'any' type.
+arrayLiterals.ts(29,39): error TS7008: Member 'm' implicitly has an 'any' type.
+arrayLiterals.ts(30,39): error TS7008: Member 'n' implicitly has an 'any' type.
 
 
-==== arrayLiterals.ts (2 errors) ====
+==== arrayLiterals.ts (6 errors) ====
     // Empty array literal with no contextual type has type Undefined[]
     
     var arr1= [[], [1], ['']];
@@ -20,6 +24,8 @@ arrayLiterals.ts(24,101): error TS2353: Object literal may only specify known pr
     var boolArr = [false, true, false, true];
     
     class C { private p; }
+                      ~
+!!! error TS7008: Member 'p' implicitly has an 'any' type.
     var classArr = [new C(), new C()];
     
     var classTypeArray = [C, C, C];
@@ -37,8 +43,14 @@ arrayLiterals.ts(24,101): error TS2353: Object literal may only specify known pr
     
     // Contextual type C with numeric index signature of type Base makes array literal of Derived have type Base[]
     class Base { private p; }
+                         ~
+!!! error TS7008: Member 'p' implicitly has an 'any' type.
     class Derived1 extends Base { private m };
+                                          ~
+!!! error TS7008: Member 'm' implicitly has an 'any' type.
     class Derived2 extends Base { private n };
+                                          ~
+!!! error TS7008: Member 'n' implicitly has an 'any' type.
     var context3: Base[] = [new Derived1(), new Derived2()];
     
     // Contextual type C with numeric index signature of type Base makes array literal of Derived1 and Derived2 have type Base[]

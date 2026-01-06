@@ -21,6 +21,7 @@ resultIsString = (STRING, NUMBER);
 
 
 //// [commaOperatorInvalidAssignmentType.js]
+"use strict";
 var BOOLEAN;
 var NUMBER;
 var STRING;

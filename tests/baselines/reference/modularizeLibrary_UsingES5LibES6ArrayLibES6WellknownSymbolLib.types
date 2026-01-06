@@ -49,7 +49,8 @@ let a = ['c', 'd'];
 a[Symbol.isConcatSpreadable] = false;
 >a[Symbol.isConcatSpreadable] = false : false
 >                                     : ^^^^^
->a[Symbol.isConcatSpreadable] : error
+>a[Symbol.isConcatSpreadable] : any
+>                             : ^^^
 >a : string[]
 >  : ^^^^^^^^
 >Symbol.isConcatSpreadable : unique symbol

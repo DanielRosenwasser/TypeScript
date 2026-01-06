@@ -66,6 +66,7 @@ var resultIsObject3 = foo() / array[1] ? exprIsObject1 : exprIsObject2;
 var resultIsStringOrBoolean3 = foo() / array[1] ? exprString1 : exprBoolean1; // Union
 
 //// [conditionalOperatorConditionIsNumberType.js]
+"use strict";
 //Cond ? Expr1 : Expr2,  Cond is of number type, Expr1 and Expr2 have the same type
 var condNumber;
 var exprAny1;

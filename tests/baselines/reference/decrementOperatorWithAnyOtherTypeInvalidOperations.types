@@ -43,8 +43,8 @@ function foo(): any {
 >  : ^^^
 
     return a;
->a : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
 }
 class A {
 >A : A
@@ -63,8 +63,8 @@ class A {
 >  : ^^^
 
         return a;
->a : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
     }
 }
 module M {

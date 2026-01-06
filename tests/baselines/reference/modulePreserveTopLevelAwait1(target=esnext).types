@@ -2,9 +2,10 @@
 
 === modulePreserveTopLevelAwait1.ts ===
 for await (const x of []) {}
->x : any
->[] : undefined[]
->   : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 await Promise.resolve();
 >await Promise.resolve() : void

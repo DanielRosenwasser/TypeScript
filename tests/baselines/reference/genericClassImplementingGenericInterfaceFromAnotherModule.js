@@ -10,6 +10,7 @@ module bar {
 
 
 //// [genericClassImplementingGenericInterfaceFromAnotherModule.js]
+"use strict";
 var bar;
 (function (bar) {
     var Foo = /** @class */ (function () {

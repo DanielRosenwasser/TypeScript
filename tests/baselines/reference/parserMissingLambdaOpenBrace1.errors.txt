@@ -3,11 +3,14 @@ parserMissingLambdaOpenBrace1.ts(2,28): error TS2304: Cannot find name 'T'.
 parserMissingLambdaOpenBrace1.ts(2,42): error TS2304: Cannot find name 'Query'.
 parserMissingLambdaOpenBrace1.ts(2,48): error TS2304: Cannot find name 'T'.
 parserMissingLambdaOpenBrace1.ts(3,16): error TS2304: Cannot find name 'fromDoWhile'.
+parserMissingLambdaOpenBrace1.ts(3,28): error TS7006: Parameter 'test' implicitly has an 'any' type.
 parserMissingLambdaOpenBrace1.ts(4,13): error TS1005: '{' expected.
 parserMissingLambdaOpenBrace1.ts(5,25): error TS2339: Property 'doWhile' does not exist on type 'C'.
+parserMissingLambdaOpenBrace1.ts(5,34): error TS7006: Parameter 'item' implicitly has an 'any' type.
+parserMissingLambdaOpenBrace1.ts(5,40): error TS7006: Parameter 'i' implicitly has an 'any' type.
 
 
-==== parserMissingLambdaOpenBrace1.ts (7 errors) ====
+==== parserMissingLambdaOpenBrace1.ts (10 errors) ====
     class C {
         where(filter: Iterator<T, boolean>): Query<T> {
                       ~~~~~~~~
@@ -21,12 +24,18 @@ parserMissingLambdaOpenBrace1.ts(5,25): error TS2339: Property 'doWhile' does no
             return fromDoWhile(test =>
                    ~~~~~~~~~~~
 !!! error TS2304: Cannot find name 'fromDoWhile'.
+                               ~~~~
+!!! error TS7006: Parameter 'test' implicitly has an 'any' type.
                 var index = 0;
                 ~~~
 !!! error TS1005: '{' expected.
                 return this.doWhile((item, i) => filter(item, i) ? test(item, index++) : true);
                             ~~~~~~~
 !!! error TS2339: Property 'doWhile' does not exist on type 'C'.
+                                     ~~~~
+!!! error TS7006: Parameter 'item' implicitly has an 'any' type.
+                                           ~
+!!! error TS7006: Parameter 'i' implicitly has an 'any' type.
             });
         }
     }

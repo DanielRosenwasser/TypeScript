@@ -2,8 +2,8 @@
 
 === generatorES6_1.ts ===
 function* foo() {
->foo : () => Generator<any, void, unknown>
->    : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>foo : () => Generator<undefined, void, unknown>
+>    : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     yield
 >yield : any

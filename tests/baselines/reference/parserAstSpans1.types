@@ -1051,8 +1051,8 @@ class c6 extends c5 {
 >   : ^^
 
     public d;
->d : any
->  : ^^^
+>d : number
+>  : ^^^^^^
 
     constructor() {
         super();
@@ -1064,12 +1064,12 @@ class c6 extends c5 {
         this.d = super.b;
 >this.d = super.b : number
 >                 : ^^^^^^
->this.d : any
->       : ^^^
+>this.d : number
+>       : ^^^^^^
 >this : this
 >     : ^^^^
->d : any
->  : ^^^
+>d : number
+>  : ^^^^^^
 >super.b : number
 >        : ^^^^^^
 >super : c5

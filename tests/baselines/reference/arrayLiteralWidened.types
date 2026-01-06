@@ -6,8 +6,8 @@
 var a = []; // any[]
 >a : any[]
 >  : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 var a = [,,];
 >a : any[]
@@ -36,28 +36,28 @@ var a = [undefined, undefined];
 >          : ^^^^^^^^^
 
 var b = [[], [null, null]]; // any[][]
->b : any[][]
->  : ^^^^^^^
->[[], [null, null]] : undefined[][]
->                   : ^^^^^^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>b : null[][]
+>  : ^^^^^^^^
+>[[], [null, null]] : null[][]
+>                   : ^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 >[null, null] : null[]
 >             : ^^^^^^
 
 var b = [[], []];
->b : any[][]
->  : ^^^^^^^
->[[], []] : undefined[][]
->         : ^^^^^^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>b : null[][]
+>  : ^^^^^^^^
+>[[], []] : never[][]
+>         : ^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 var b = [[undefined, undefined]];
->b : any[][]
->  : ^^^^^^^
+>b : null[][]
+>  : ^^^^^^^^
 >[[undefined, undefined]] : undefined[][]
 >                         : ^^^^^^^^^^^^^
 >[undefined, undefined] : undefined[]
@@ -68,20 +68,20 @@ var b = [[undefined, undefined]];
 >          : ^^^^^^^^^
 
 var c = [[[]]]; // any[][][]
->c : any[][][]
->  : ^^^^^^^^^
->[[[]]] : undefined[][][]
->       : ^^^^^^^^^^^^^^^
->[[]] : undefined[][]
->     : ^^^^^^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>c : never[][][]
+>  : ^^^^^^^^^^^
+>[[[]]] : never[][][]
+>       : ^^^^^^^^^^^
+>[[]] : never[][]
+>     : ^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 var c = [[[null]],[undefined]]
->c : any[][][]
->  : ^^^^^^^^^
->[[[null]],[undefined]] : null[][][]
->                       : ^^^^^^^^^^
+>c : never[][][]
+>  : ^^^^^^^^^^^
+>[[[null]],[undefined]] : (undefined[] | null[][])[]
+>                       : ^^^^^^^^^^^^^^^^^^^^^^^^^^
 >[[null]] : null[][]
 >         : ^^^^^^^^
 >[null] : null[]

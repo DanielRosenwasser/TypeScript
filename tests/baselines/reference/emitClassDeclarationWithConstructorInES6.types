@@ -17,6 +17,7 @@ class A {
 >foo : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >a : any
+>  : ^^^
 
     foo() { }
 >foo : (a: any) => any

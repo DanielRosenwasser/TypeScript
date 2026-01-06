@@ -31,14 +31,14 @@ function f2(x) {
 >    : ^^^^^^^      ^^^^^^^^^^^^^^^^^
 >f1 : (params: any) => void
 >   : ^      ^^^^^^^^^^^^^^
->{ x, arguments: [] } : { x: any; arguments: undefined[]; }
->                     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>{ x, arguments: [] } : { x: any; arguments: never[]; }
+>                     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >x : any
 >  : ^^^
->arguments : undefined[]
->          : ^^^^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>arguments : never[]
+>          : ^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 }
 
 f2(1, 2, 3);

@@ -16,6 +16,7 @@ switch (x) {
 
 
 //// [stringLiteralsWithSwitchStatements01.js]
+"use strict";
 var x;
 var y;
 switch (x) {

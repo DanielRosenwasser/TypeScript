@@ -23,8 +23,8 @@ const testReflectApply = Reflect.apply(noOp, this, []);
 >     : ^^^^^^^^^^
 >this : typeof globalThis
 >     : ^^^^^^^^^^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 const testReflectConstruct = Reflect.construct(noOp, []);
 >testReflectConstruct : any
@@ -39,8 +39,8 @@ const testReflectConstruct = Reflect.construct(noOp, []);
 >          : ^^^
 >noOp : () => void
 >     : ^^^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 const testReflectDefineProperty = Reflect.defineProperty({}, "", {});
 >testReflectDefineProperty : any
@@ -339,8 +339,8 @@ const testArrayConstructorFrom = Array.from([]);
 >      : ^^^^^^^^^^^^^^^^
 >from : any
 >     : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 const testArrayConstructorOf = Array.of([]);
 >testArrayConstructorOf : any
@@ -353,8 +353,8 @@ const testArrayConstructorOf = Array.of([]);
 >      : ^^^^^^^^^^^^^^^^
 >of : any
 >   : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 const testObjectConstructorAssign = Object.assign({}, {});
 >testObjectConstructorAssign : any
@@ -781,8 +781,8 @@ const testPromiseAll = Promise.all([]);
 >        : ^^^
 >all : any
 >    : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 const testPromiseRace = Promise.race([]);
 >testPromiseRace : any
@@ -795,8 +795,8 @@ const testPromiseRace = Promise.race([]);
 >        : ^^^
 >race : any
 >     : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 const testPromiseResolve = Promise.resolve();
 >testPromiseResolve : any

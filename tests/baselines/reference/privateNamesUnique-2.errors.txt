@@ -1,9 +1,13 @@
+a.ts(2,5): error TS7008: Member '#x' implicitly has an 'any' type.
 a.ts(4,15): error TS18013: Property '#x' is not accessible outside class 'Foo' because it has a private identifier.
+b.ts(2,5): error TS7008: Member '#x' implicitly has an 'any' type.
 
 
-==== a.ts (1 errors) ====
+==== a.ts (2 errors) ====
     export class Foo {
         #x;
+        ~~
+!!! error TS7008: Member '#x' implicitly has an 'any' type.
         copy(other: import("./b").Foo) {
             other.#x; // error
                   ~~
@@ -11,9 +15,11 @@ a.ts(4,15): error TS18013: Property '#x' is not accessible outside class 'Foo' b
         }
     }
         
-==== b.ts (0 errors) ====
+==== b.ts (1 errors) ====
     export class Foo {
         #x;
+        ~~
+!!! error TS7008: Member '#x' implicitly has an 'any' type.
     }
     
 ==== main.ts (0 errors) ====

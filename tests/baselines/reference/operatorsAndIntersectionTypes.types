@@ -5,11 +5,13 @@ type Guid = string & { $Guid };          // Tagged string type
 >Guid : Guid
 >     : ^^^^
 >$Guid : any
+>      : ^^^
 
 type SerialNo = number & { $SerialNo };  // Tagged number type
 >SerialNo : SerialNo
 >         : ^^^^^^^^
 >$SerialNo : any
+>          : ^^^
 
 function createGuid() {
 >createGuid : () => Guid

@@ -68,6 +68,7 @@ module okay {
 }
 
 //// [arrowFunctionsMissingTokens.js]
+"use strict";
 var missingArrowsWithCurly;
 (function (missingArrowsWithCurly) {
     var a = function () { };

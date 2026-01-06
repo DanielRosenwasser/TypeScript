@@ -70,3 +70,4 @@ module MemberWithCallSignature {
 }
 
 //// [callSignatureAssignabilityInInheritance.js]
+"use strict";

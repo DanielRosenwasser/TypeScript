@@ -8,8 +8,8 @@ function a0() {
     for (let x in []) {
 >x : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         x = x + 1;
 >x = x + 1 : string
@@ -25,12 +25,17 @@ function a0() {
     }
     for (let x;;) {
 >x : any
+>  : ^^^
 
         x = x + 2;
 >x = x + 2 : any
+>          : ^^^
 >x : any
+>  : ^^^
 >x + 2 : any
+>      : ^^^
 >x : any
+>  : ^^^
 >2 : 2
 >  : ^
     }
@@ -43,8 +48,8 @@ function a1() {
     for (let x in []) {
 >x : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         x = x + 1;
 >x = x + 1 : string
@@ -66,12 +71,17 @@ function a1() {
     }
     for (let x;;) {
 >x : any
+>  : ^^^
 
         x = x + 2;
 >x = x + 2 : any
+>          : ^^^
 >x : any
+>  : ^^^
 >x + 2 : any
+>      : ^^^
 >x : any
+>  : ^^^
 >2 : 2
 >  : ^
     }
@@ -84,8 +94,8 @@ function a2() {
     for (let x in []) {
 >x : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         x = x + 1;
 >x = x + 1 : string
@@ -101,12 +111,17 @@ function a2() {
     }
     for (let x;;) {
 >x : any
+>  : ^^^
 
         x = x + 2;
 >x = x + 2 : any
+>          : ^^^
 >x : any
+>  : ^^^
 >x + 2 : any
+>      : ^^^
 >x : any
+>  : ^^^
 >2 : 2
 >  : ^
 
@@ -114,6 +129,7 @@ function a2() {
 >() => x : () => any
 >        : ^^^^^^^^^
 >x : any
+>  : ^^^
     }
 }
 
@@ -125,8 +141,8 @@ function a3() {
     for (let x in []) {
 >x : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         x = x + 1;
 >x = x + 1 : string
@@ -148,14 +164,19 @@ function a3() {
     }
     for (let x;false;) {
 >x : any
+>  : ^^^
 >false : false
 >      : ^^^^^
 
         x = x + 2;
 >x = x + 2 : any
+>          : ^^^
 >x : any
+>  : ^^^
 >x + 2 : any
+>      : ^^^
 >x : any
+>  : ^^^
 >2 : 2
 >  : ^
 
@@ -163,6 +184,7 @@ function a3() {
 >() => x : () => any
 >        : ^^^^^^^^^
 >x : any
+>  : ^^^
     }
     switch (1) {
 >1 : 1
@@ -174,11 +196,13 @@ function a3() {
 
             let x;
 >x : any
+>  : ^^^
 
             () => x;
->() => x : () => any
->        : ^^^^^^^^^
->x : any
+>() => x : () => undefined
+>        : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
 
             break;
     }
@@ -192,8 +216,8 @@ function a4() {
     for (let x in []) {
 >x : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         x = x + 1;
 >x = x + 1 : string
@@ -209,14 +233,19 @@ function a4() {
     }
     for (let x;false;) {
 >x : any
+>  : ^^^
 >false : false
 >      : ^^^^^
 
         x = x + 2;
 >x = x + 2 : any
+>          : ^^^
 >x : any
+>  : ^^^
 >x + 2 : any
+>      : ^^^
 >x : any
+>  : ^^^
 >2 : 2
 >  : ^
     }
@@ -230,11 +259,13 @@ function a4() {
 
             let x;
 >x : any
+>  : ^^^
 
             () => x;
->() => x : () => any
->        : ^^^^^^^^^
->x : any
+>() => x : () => undefined
+>        : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
 
             break;
     }
@@ -247,12 +278,13 @@ function a5() {
 
     let y;
 >y : any
+>  : ^^^
 
     for (let x in []) {
 >x : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         x = x + 1;
 >x = x + 1 : string
@@ -268,14 +300,19 @@ function a5() {
     }
     for (let x;false;) {
 >x : any
+>  : ^^^
 >false : false
 >      : ^^^^^
 
         x = x + 2;
 >x = x + 2 : any
+>          : ^^^
 >x : any
+>  : ^^^
 >x + 2 : any
+>      : ^^^
 >x : any
+>  : ^^^
 >2 : 2
 >  : ^
 
@@ -283,6 +320,7 @@ function a5() {
 >() => x : () => any
 >        : ^^^^^^^^^
 >x : any
+>  : ^^^
     }
     switch (1) {
 >1 : 1
@@ -294,6 +332,7 @@ function a5() {
 
             let x;
 >x : any
+>  : ^^^
 
             break;
     }

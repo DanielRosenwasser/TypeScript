@@ -5,14 +5,16 @@
 var arr = [];
 >arr : any[]
 >    : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 arr[0].prop[2] = {};
 >arr[0].prop[2] = {} : {}
 >                    : ^^
 >arr[0].prop[2] : any
+>               : ^^^
 >arr[0].prop : any
+>            : ^^^
 >arr[0] : any
 >       : ^^^
 >arr : any[]

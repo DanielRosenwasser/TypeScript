@@ -11,6 +11,7 @@ const a: ABC = { abc: "Hello" }
 window.localStorage
 
 //// [index.js]
+"use strict";
 /// <reference lib="dom" />
 var a = { abc: "Hello" };
 // This should fail because libdom has been replaced

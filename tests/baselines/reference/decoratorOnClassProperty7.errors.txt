@@ -1,8 +1,9 @@
 decoratorOnClassProperty7.ts(4,5): error TS1240: Unable to resolve signature of property decorator when called as an expression.
   The runtime will invoke the decorator with 2 arguments, but the decorator expects 3.
+decoratorOnClassProperty7.ts(4,10): error TS7008: Member 'prop' implicitly has an 'any' type.
 
 
-==== decoratorOnClassProperty7.ts (1 errors) ====
+==== decoratorOnClassProperty7.ts (2 errors) ====
     declare function dec(target: Function, propertyKey: string | symbol, paramIndex: number): void;
     
     class C {
@@ -11,4 +12,6 @@ decoratorOnClassProperty7.ts(4,5): error TS1240: Unable to resolve signature of 
 !!! error TS1240: Unable to resolve signature of property decorator when called as an expression.
 !!! error TS1240:   The runtime will invoke the decorator with 2 arguments, but the decorator expects 3.
 !!! related TS6210 decoratorOnClassProperty7.ts:1:70: An argument for 'paramIndex' was not provided.
+             ~~~~
+!!! error TS7008: Member 'prop' implicitly has an 'any' type.
     }

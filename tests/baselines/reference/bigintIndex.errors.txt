@@ -3,9 +3,10 @@ a.ts(8,11): error TS2538: Type 'bigint' cannot be used as an index type.
 a.ts(9,17): error TS2538: Type 'bigint' cannot be used as an index type.
 a.ts(15,1): error TS2322: Type 'bigint' is not assignable to type 'string | number | symbol'.
 a.ts(20,12): error TS2538: Type 'bigint' cannot be used as an index type.
+a.ts(21,12): error TS7015: Element implicitly has an 'any' type because index expression is not of type 'number'.
 
 
-==== a.ts (5 errors) ====
+==== a.ts (6 errors) ====
     interface BigIntIndex<E> {
         [index: bigint]: E; // should error
          ~~~~~
@@ -37,6 +38,8 @@ a.ts(20,12): error TS2538: Type 'bigint' cannot be used as an index type.
                ~~~~~~
 !!! error TS2538: Type 'bigint' cannot be used as an index type.
     typedArray[String(bigNum)] = 0xAA;
+               ~~~~~~~~~~~~~~
+!!! error TS7015: Element implicitly has an 'any' type because index expression is not of type 'number'.
     typedArray["1"] = 0xBB;
     typedArray[2] = 0xCC;
     

@@ -20,15 +20,16 @@ var foo: Foo;
 >    : ^^^
 
 foo.getFoo = bar => { };
->foo.getFoo = bar => { } : (bar: any) => void
->                        : ^   ^^^^^^^^^^^^^^
+>foo.getFoo = bar => { } : (bar: string | number) => void
+>                        : ^   ^^^^^^^^^^^^^^^^^^^^^^^^^^
 >foo.getFoo : { (n: number): void; (s: string): void; }
 >           : ^^^ ^^      ^^^    ^^^ ^^      ^^^    ^^^
 >foo : Foo
 >    : ^^^
 >getFoo : { (n: number): void; (s: string): void; }
 >       : ^^^ ^^      ^^^    ^^^ ^^      ^^^    ^^^
->bar => { } : (bar: any) => void
->           : ^   ^^^^^^^^^^^^^^
->bar : any
+>bar => { } : (bar: string | number) => void
+>           : ^   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>bar : string | number
+>    : ^^^^^^^^^^^^^^^
 

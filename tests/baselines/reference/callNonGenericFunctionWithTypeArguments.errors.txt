@@ -1,15 +1,20 @@
 callNonGenericFunctionWithTypeArguments.ts(5,11): error TS2558: Expected 0 type arguments, but got 1.
 callNonGenericFunctionWithTypeArguments.ts(8,13): error TS2558: Expected 0 type arguments, but got 1.
+callNonGenericFunctionWithTypeArguments.ts(11,10): error TS2454: Variable 'f3' is used before being assigned.
 callNonGenericFunctionWithTypeArguments.ts(11,13): error TS2558: Expected 0 type arguments, but got 1.
 callNonGenericFunctionWithTypeArguments.ts(18,22): error TS2558: Expected 0 type arguments, but got 1.
+callNonGenericFunctionWithTypeArguments.ts(24,10): error TS2454: Variable 'i' is used before being assigned.
 callNonGenericFunctionWithTypeArguments.ts(24,14): error TS2558: Expected 0 type arguments, but got 1.
 callNonGenericFunctionWithTypeArguments.ts(31,23): error TS2558: Expected 0 type arguments, but got 1.
+callNonGenericFunctionWithTypeArguments.ts(34,5): error TS7010: 'f', which lacks return-type annotation, implicitly has an 'any' return type.
+callNonGenericFunctionWithTypeArguments.ts(37,10): error TS2454: Variable 'i2' is used before being assigned.
 callNonGenericFunctionWithTypeArguments.ts(37,15): error TS2558: Expected 0 type arguments, but got 1.
-callNonGenericFunctionWithTypeArguments.ts(40,10): error TS2347: Untyped function calls may not accept type arguments.
+callNonGenericFunctionWithTypeArguments.ts(40,10): error TS2722: Cannot invoke an object which is possibly 'undefined'.
+callNonGenericFunctionWithTypeArguments.ts(40,10): error TS18048: 'a' is possibly 'undefined'.
 callNonGenericFunctionWithTypeArguments.ts(43,10): error TS2347: Untyped function calls may not accept type arguments.
 
 
-==== callNonGenericFunctionWithTypeArguments.ts (9 errors) ====
+==== callNonGenericFunctionWithTypeArguments.ts (14 errors) ====
     // it is always illegal to provide type arguments to a non-generic function
     // all invocations here are illegal
     
@@ -25,6 +30,8 @@ callNonGenericFunctionWithTypeArguments.ts(43,10): error TS2347: Untyped functio
     
     var f3: { (x: number): any; }
     var r3 = f3<string>(1);
+             ~~
+!!! error TS2454: Variable 'f3' is used before being assigned.
                 ~~~~~~
 !!! error TS2558: Expected 0 type arguments, but got 1.
     
@@ -42,6 +49,8 @@ callNonGenericFunctionWithTypeArguments.ts(43,10): error TS2347: Untyped functio
     }
     var i: I;
     var r5 = i.f<string>(1);
+             ~
+!!! error TS2454: Variable 'i' is used before being assigned.
                  ~~~~~~
 !!! error TS2558: Expected 0 type arguments, but got 1.
     
@@ -56,16 +65,22 @@ callNonGenericFunctionWithTypeArguments.ts(43,10): error TS2347: Untyped functio
     
     interface I2 {
         f(x: number);
+        ~~~~~~~~~~~~~
+!!! error TS7010: 'f', which lacks return-type annotation, implicitly has an 'any' return type.
     }
     var i2: I2;
     var r7 = i2.f<string>(1);
+             ~~
+!!! error TS2454: Variable 'i2' is used before being assigned.
                   ~~~~~~
 !!! error TS2558: Expected 0 type arguments, but got 1.
     
     var a;
     var r8 = a<number>();
-             ~~~~~~~~~~~
-!!! error TS2347: Untyped function calls may not accept type arguments.
+             ~
+!!! error TS2722: Cannot invoke an object which is possibly 'undefined'.
+             ~
+!!! error TS18048: 'a' is possibly 'undefined'.
     
     var a2: any;
     var r8 = a2<number>();

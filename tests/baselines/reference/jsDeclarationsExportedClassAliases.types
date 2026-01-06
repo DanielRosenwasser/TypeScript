@@ -8,6 +8,7 @@ const errors = require("./errors");
 >require("./errors") : typeof errors
 >                    : ^^^^^^^^^^^^^
 >require : any
+>        : ^^^
 >"./errors" : "./errors"
 >           : ^^^^^^^^^^
 
@@ -37,6 +38,7 @@ class FancyError extends Error {
 
     constructor(status) {
 >status : any
+>       : ^^^
 
         super(`error with status ${status}`);
 >super(`error with status ${status}`) : void
@@ -46,6 +48,7 @@ class FancyError extends Error {
 >`error with status ${status}` : string
 >                              : ^^^^^^
 >status : any
+>       : ^^^
     }
 }
 

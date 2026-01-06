@@ -6,3 +6,4 @@ declare module M {
 }
 
 //// [parserVariableDeclaration4.js]
+"use strict";

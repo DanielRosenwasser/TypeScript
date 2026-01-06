@@ -1,8 +1,19 @@
+functionImplementations.ts(19,10): error TS7023: 'rec1' implicitly has return type 'any' because it does not have a return type annotation and is referenced directly or indirectly in one of its return expressions.
+functionImplementations.ts(22,10): error TS7023: 'rec2' implicitly has return type 'any' because it does not have a return type annotation and is referenced directly or indirectly in one of its return expressions.
+functionImplementations.ts(46,5): error TS2403: Subsequent variable declarations must have the same type.  Variable 'nu' must be of type 'any', but here has type 'null'.
+functionImplementations.ts(52,5): error TS2403: Subsequent variable declarations must have the same type.  Variable 'un' must be of type 'any', but here has type 'undefined'.
+functionImplementations.ts(77,22): error TS7008: Member 'm' implicitly has an 'any' type.
+functionImplementations.ts(78,38): error TS7008: Member 'q' implicitly has an 'any' type.
 functionImplementations.ts(85,5): error TS2403: Subsequent variable declarations must have the same type.  Variable 'a' must be of type 'any', but here has type 'Base'.
 functionImplementations.ts(90,1): error TS2839: This condition will always return 'false' since JavaScript compares objects by reference, not value.
+functionImplementations.ts(96,13): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+functionImplementations.ts(109,9): error TS2403: Subsequent variable declarations must have the same type.  Variable 'm' must be of type '{ x: null; y: undefined; }', but here has type '{ x: any; y: any; }'.
+functionImplementations.ts(123,5): error TS2322: Type 'undefined' is not assignable to type 'number'.
+functionImplementations.ts(126,39): error TS2564: Property 'r' has no initializer and is not definitely assigned in the constructor.
+functionImplementations.ts(127,30): error TS7008: Member 'x' implicitly has an 'any' type.
 
 
-==== functionImplementations.ts (2 errors) ====
+==== functionImplementations.ts (13 errors) ====
     // FunctionExpression with no return type annotation and no return statement returns void
     var v: void = function () { } ();
     
@@ -22,9 +33,13 @@ functionImplementations.ts(90,1): error TS2839: This condition will always retur
     
     // Two mutually recursive function implementations with no return type annotations
     function rec1() {
+             ~~~~
+!!! error TS7023: 'rec1' implicitly has return type 'any' because it does not have a return type annotation and is referenced directly or indirectly in one of its return expressions.
         return rec2();
     }
     function rec2() {
+             ~~~~
+!!! error TS7023: 'rec2' implicitly has return type 'any' because it does not have a return type annotation and is referenced directly or indirectly in one of its return expressions.
         return rec1();
     }
     var a = rec1();
@@ -49,12 +64,18 @@ functionImplementations.ts(90,1): error TS2839: This condition will always retur
     // FunctionExpression with no return type annotation and returns null
     var nu = null;
     var nu = function () {
+        ~~
+!!! error TS2403: Subsequent variable declarations must have the same type.  Variable 'nu' must be of type 'any', but here has type 'null'.
+!!! related TS6203 functionImplementations.ts:45:5: 'nu' was also declared here.
         return null;
     } ();
     
     // FunctionExpression with no return type annotation and returns undefined
     var un = undefined;
     var un = function () {
+        ~~
+!!! error TS2403: Subsequent variable declarations must have the same type.  Variable 'un' must be of type 'any', but here has type 'undefined'.
+!!! related TS6203 functionImplementations.ts:51:5: 'un' was also declared here.
         return undefined;
     } ();
     
@@ -80,7 +101,11 @@ functionImplementations.ts(90,1): error TS2839: This condition will always retur
     // A compile - time error occurs if no return statement expression has a type that is a supertype of each of the others.
     // FunctionExpression with no return type annotation with multiple return statements with subtype relation between returns
     class Base { private m; }
+                         ~
+!!! error TS7008: Member 'm' implicitly has an 'any' type.
     class Derived extends Base { private q; }
+                                         ~
+!!! error TS7008: Member 'q' implicitly has an 'any' type.
     var b: Base;
     var b = function () {
         return new Base(); return new Derived();
@@ -106,6 +131,8 @@ functionImplementations.ts(90,1): error TS2839: This condition will always retur
     // Type of 'this' in function implementation is 'any'
     function thisFunc() {
         var x = this;
+                ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
         var x: any;
     }
     
@@ -119,6 +146,9 @@ functionImplementations.ts(90,1): error TS2839: This condition will always retur
     function opt2(n = { x: null, y: undefined }) {
         var m = n;
         var m: { x: any; y: any };
+            ~
+!!! error TS2403: Subsequent variable declarations must have the same type.  Variable 'm' must be of type '{ x: null; y: undefined; }', but here has type '{ x: any; y: any; }'.
+!!! related TS6203 functionImplementations.ts:108:9: 'm' was also declared here.
     }
     
     // Function signature with initializer referencing other parameter to the left
@@ -133,10 +163,16 @@ functionImplementations.ts(90,1): error TS2839: This condition will always retur
     // FunctionExpression with non -void return type annotation return with no expression
     function f6(): number {
         return;
+        ~~~~~~
+!!! error TS2322: Type 'undefined' is not assignable to type 'number'.
     }
     
     class Derived2 extends Base { private r: string; }
+                                          ~
+!!! error TS2564: Property 'r' has no initializer and is not definitely assigned in the constructor.
     class AnotherClass { private x }
+                                 ~
+!!! error TS7008: Member 'x' implicitly has an 'any' type.
     // if f is a contextually typed function expression, the inferred return type is the union type
     // of the types of the return statement expressions in the function body, 
     // ignoring return statements with no expressions.

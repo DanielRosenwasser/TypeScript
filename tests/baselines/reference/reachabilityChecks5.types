@@ -101,8 +101,8 @@ function f4(x): number {
         }
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
     }
 }
 
@@ -123,8 +123,8 @@ function f5(x): number {
         }
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
         return 2;
 >2 : 2
@@ -157,8 +157,8 @@ function f6(x): number {
         }
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
     }
 }
 
@@ -186,8 +186,8 @@ function f7(x): number {
         }
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
         return 1;
 >1 : 1
@@ -219,8 +219,8 @@ function f8(x): number {
         }
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
         return 1;
 >1 : 1
@@ -245,8 +245,8 @@ function f9(x): number {
         }
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
         return 1;
 >1 : 1
@@ -273,8 +273,8 @@ function f10(x): number {
 >     : ^^^^
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
         return 1;
 >1 : 1
@@ -314,8 +314,8 @@ function f11(x): number {
 >     : ^^^^
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
         return 1;
 >1 : 1

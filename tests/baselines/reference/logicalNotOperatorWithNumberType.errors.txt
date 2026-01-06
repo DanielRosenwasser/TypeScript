@@ -1,9 +1,17 @@
+logicalNotOperatorWithNumberType.ts(8,12): error TS2564: Property 'a' has no initializer and is not definitely assigned in the constructor.
+logicalNotOperatorWithNumberType.ts(18,25): error TS2454: Variable 'NUMBER' is used before being assigned.
 logicalNotOperatorWithNumberType.ts(23,25): error TS2872: This kind of expression is always truthy.
 logicalNotOperatorWithNumberType.ts(24,25): error TS2872: This kind of expression is always truthy.
+logicalNotOperatorWithNumberType.ts(32,27): error TS2454: Variable 'NUMBER' is used before being assigned.
+logicalNotOperatorWithNumberType.ts(32,36): error TS2454: Variable 'NUMBER' is used before being assigned.
+logicalNotOperatorWithNumberType.ts(35,27): error TS2454: Variable 'NUMBER' is used before being assigned.
+logicalNotOperatorWithNumberType.ts(36,29): error TS2454: Variable 'NUMBER' is used before being assigned.
+logicalNotOperatorWithNumberType.ts(36,38): error TS2454: Variable 'NUMBER' is used before being assigned.
+logicalNotOperatorWithNumberType.ts(40,2): error TS2454: Variable 'NUMBER' is used before being assigned.
 logicalNotOperatorWithNumberType.ts(45,1): error TS2695: Left side of comma operator is unused and has no side effects.
 
 
-==== logicalNotOperatorWithNumberType.ts (3 errors) ====
+==== logicalNotOperatorWithNumberType.ts (11 errors) ====
     // ! operator on number type
     var NUMBER: number;
     var NUMBER1: number[] = [1, 2];
@@ -12,6 +20,8 @@ logicalNotOperatorWithNumberType.ts(45,1): error TS2695: Left side of comma oper
     
     class A {
         public a: number;
+               ~
+!!! error TS2564: Property 'a' has no initializer and is not definitely assigned in the constructor.
         static foo() { return 1; }
     }
     module M {
@@ -22,6 +32,8 @@ logicalNotOperatorWithNumberType.ts(45,1): error TS2695: Left side of comma oper
     
     // number type var
     var ResultIsBoolean1 = !NUMBER;
+                            ~~~~~~
+!!! error TS2454: Variable 'NUMBER' is used before being assigned.
     var ResultIsBoolean2 = !NUMBER1;
     
     // number type literal
@@ -40,14 +52,26 @@ logicalNotOperatorWithNumberType.ts(45,1): error TS2695: Left side of comma oper
     var ResultIsBoolean9 = !foo();
     var ResultIsBoolean10 = !A.foo();
     var ResultIsBoolean11 = !(NUMBER + NUMBER);
+                              ~~~~~~
+!!! error TS2454: Variable 'NUMBER' is used before being assigned.
+                                       ~~~~~~
+!!! error TS2454: Variable 'NUMBER' is used before being assigned.
     
     // multiple ! operator
     var ResultIsBoolean12 = !!NUMBER;
+                              ~~~~~~
+!!! error TS2454: Variable 'NUMBER' is used before being assigned.
     var ResultIsBoolean13 = !!!(NUMBER + NUMBER);
+                                ~~~~~~
+!!! error TS2454: Variable 'NUMBER' is used before being assigned.
+                                         ~~~~~~
+!!! error TS2454: Variable 'NUMBER' is used before being assigned.
     
     // miss assignment operators
     !1;
     !NUMBER;
+     ~~~~~~
+!!! error TS2454: Variable 'NUMBER' is used before being assigned.
     !NUMBER1;
     !foo();
     !objA.a;

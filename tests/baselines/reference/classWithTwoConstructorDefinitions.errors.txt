@@ -1,10 +1,11 @@
 classWithTwoConstructorDefinitions.ts(2,5): error TS2392: Multiple constructor implementations are not allowed.
 classWithTwoConstructorDefinitions.ts(3,5): error TS2392: Multiple constructor implementations are not allowed.
+classWithTwoConstructorDefinitions.ts(3,17): error TS7006: Parameter 'x' implicitly has an 'any' type.
 classWithTwoConstructorDefinitions.ts(7,5): error TS2392: Multiple constructor implementations are not allowed.
 classWithTwoConstructorDefinitions.ts(8,5): error TS2392: Multiple constructor implementations are not allowed.
 
 
-==== classWithTwoConstructorDefinitions.ts (4 errors) ====
+==== classWithTwoConstructorDefinitions.ts (5 errors) ====
     class C {
         constructor() { } // error
         ~~~~~~~~~~~
@@ -12,6 +13,8 @@ classWithTwoConstructorDefinitions.ts(8,5): error TS2392: Multiple constructor i
         constructor(x) { } // error
         ~~~~~~~~~~~
 !!! error TS2392: Multiple constructor implementations are not allowed.
+                    ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
     }
     
     class D<T> {

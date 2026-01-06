@@ -7,11 +7,13 @@ class Base {
 
     constructor(opt?) { }
 >opt : any
+>    : ^^^
 
     foo(other?) { }
 >foo : (other?: any) => void
 >    : ^     ^^^^^^^^^^^^^^^
 >other : any
+>      : ^^^
 }
 class Derived extends Base {
 >Derived : Derived

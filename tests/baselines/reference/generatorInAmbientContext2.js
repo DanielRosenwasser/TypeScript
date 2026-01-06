@@ -6,3 +6,4 @@ declare module M {
 }
 
 //// [generatorInAmbientContext2.js]
+"use strict";

@@ -1,3 +1,5 @@
+error TS2318: Cannot find global type 'CallableFunction'.
+error TS2318: Cannot find global type 'NewableFunction'.
 file.tsx(15,4): error TS17021: Unicode escape sequence cannot appear here.
 file.tsx(16,4): error TS17021: Unicode escape sequence cannot appear here.
 file.tsx(17,4): error TS17021: Unicode escape sequence cannot appear here.
@@ -11,6 +13,8 @@ file.tsx(26,9): error TS17021: Unicode escape sequence cannot appear here.
 file.tsx(27,9): error TS17021: Unicode escape sequence cannot appear here.
 
 
+!!! error TS2318: Cannot find global type 'CallableFunction'.
+!!! error TS2318: Cannot find global type 'NewableFunction'.
 ==== file.tsx (11 errors) ====
     import * as React from "react";
     declare global {

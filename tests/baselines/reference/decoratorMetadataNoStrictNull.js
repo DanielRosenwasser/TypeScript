@@ -9,6 +9,7 @@ class Foo {
 }
 
 //// [decoratorMetadataNoStrictNull.js]
+"use strict";
 var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
     var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
     if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -24,7 +25,7 @@ var Foo = /** @class */ (function () {
     }
     __decorate([
         dec,
-        __metadata("design:type", String)
+        __metadata("design:type", Object)
     ], Foo.prototype, "foo", void 0);
     __decorate([
         dec,

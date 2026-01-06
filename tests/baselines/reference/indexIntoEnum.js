@@ -9,6 +9,7 @@ module M {
 }
 
 //// [indexIntoEnum.js]
+"use strict";
 var M;
 (function (M) {
     var E;

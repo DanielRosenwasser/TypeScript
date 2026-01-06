@@ -1,10 +1,15 @@
+promisesWithConstraints.ts(9,17): error TS7008: Member 'x' implicitly has an 'any' type.
+promisesWithConstraints.ts(10,17): error TS7008: Member 'x' implicitly has an 'any' type.
+promisesWithConstraints.ts(10,20): error TS7008: Member 'y' implicitly has an 'any' type.
+promisesWithConstraints.ts(14,5): error TS2454: Variable 'b' is used before being assigned.
 promisesWithConstraints.ts(15,1): error TS2322: Type 'Promise<Foo>' is not assignable to type 'Promise<Bar>'.
   Property 'y' is missing in type 'Foo' but required in type 'Bar'.
+promisesWithConstraints.ts(19,6): error TS2454: Variable 'b2' is used before being assigned.
 promisesWithConstraints.ts(20,1): error TS2322: Type 'CPromise<Foo>' is not assignable to type 'CPromise<Bar>'.
   Property 'y' is missing in type 'Foo' but required in type 'Bar'.
 
 
-==== promisesWithConstraints.ts (2 errors) ====
+==== promisesWithConstraints.ts (7 errors) ====
     interface Promise<T> {
         then<U>(cb: (x: T) => Promise<U>): Promise<U>;
     }
@@ -14,11 +19,19 @@ promisesWithConstraints.ts(20,1): error TS2322: Type 'CPromise<Foo>' is not assi
     }
     
     interface Foo { x; }
+                    ~
+!!! error TS7008: Member 'x' implicitly has an 'any' type.
     interface Bar { x; y; }
+                    ~
+!!! error TS7008: Member 'x' implicitly has an 'any' type.
+                       ~
+!!! error TS7008: Member 'y' implicitly has an 'any' type.
     
     var a: Promise<Foo>;
     var b: Promise<Bar>;
     a = b; // ok
+        ~
+!!! error TS2454: Variable 'b' is used before being assigned.
     b = a; // ok
     ~
 !!! error TS2322: Type 'Promise<Foo>' is not assignable to type 'Promise<Bar>'.
@@ -28,6 +41,8 @@ promisesWithConstraints.ts(20,1): error TS2322: Type 'CPromise<Foo>' is not assi
     var a2: CPromise<Foo>;
     var b2: CPromise<Bar>;
     a2 = b2; // ok
+         ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
     b2 = a2; // was error
     ~~
 !!! error TS2322: Type 'CPromise<Foo>' is not assignable to type 'CPromise<Bar>'.

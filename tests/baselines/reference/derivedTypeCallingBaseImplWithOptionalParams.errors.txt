@@ -1,9 +1,12 @@
+derivedTypeCallingBaseImplWithOptionalParams.ts(2,5): error TS7010: 'myMethod', which lacks return-type annotation, implicitly has an 'any' return type.
 derivedTypeCallingBaseImplWithOptionalParams.ts(13,3): error TS2554: Expected 1 arguments, but got 0.
 
 
-==== derivedTypeCallingBaseImplWithOptionalParams.ts (1 errors) ====
+==== derivedTypeCallingBaseImplWithOptionalParams.ts (2 errors) ====
     interface MyInterface {
         myMethod(...myList: any[]);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7010: 'myMethod', which lacks return-type annotation, implicitly has an 'any' return type.
     }
     class MyClass implements MyInterface {
         myMethod(myList: any[]) { // valid

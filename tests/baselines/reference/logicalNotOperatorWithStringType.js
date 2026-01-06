@@ -47,6 +47,7 @@ var ResultIsBoolean14 = !!!(STRING + STRING);
 !objA.a,M.n;
 
 //// [logicalNotOperatorWithStringType.js]
+"use strict";
 // ! operator on string type
 var STRING;
 var STRING1 = ["", "abc"];

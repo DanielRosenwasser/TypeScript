@@ -27,6 +27,7 @@ var w: C;
 w({ s: "", n: 0 }).toLowerCase();
 
 //// [orderMattersForSignatureGroupIdentity.js]
+"use strict";
 var v;
 var v;
 v({ s: "", n: 0 }).toLowerCase();

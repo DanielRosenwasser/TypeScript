@@ -6,13 +6,14 @@ export class Z {
 >  : ^
 
     f(x = 1, y) {
->f : (x: number, y: any) => any[]
->  : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^
+>f : (x: number | undefined, y: any) => any[]
+>  : ^ ^^^^^^^^^^^^^^^^^^^^^^ ^^^^^^^^^^^^^^^
 >x : number
 >  : ^^^^^^
 >1 : 1
 >  : ^
 >y : any
+>  : ^^^
 
         return [x, y];
 >[x, y] : any[]
@@ -20,5 +21,6 @@ export class Z {
 >x : number
 >  : ^^^^^^
 >y : any
+>  : ^^^
     }
 }

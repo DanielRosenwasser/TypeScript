@@ -4,6 +4,7 @@ functionWithUseStrictAndSimpleParameterList_es2016.ts(15,15): error TS1346: This
 functionWithUseStrictAndSimpleParameterList_es2016.ts(16,5): error TS1347: 'use strict' directive cannot be used with non-simple parameter list.
 functionWithUseStrictAndSimpleParameterList_es2016.ts(19,16): error TS1346: This parameter is not allowed with 'use strict' directive.
 functionWithUseStrictAndSimpleParameterList_es2016.ts(19,23): error TS1346: This parameter is not allowed with 'use strict' directive.
+functionWithUseStrictAndSimpleParameterList_es2016.ts(19,23): error TS7019: Rest parameter 'args' implicitly has an 'any[]' type.
 functionWithUseStrictAndSimpleParameterList_es2016.ts(20,5): error TS1347: 'use strict' directive cannot be used with non-simple parameter list.
 functionWithUseStrictAndSimpleParameterList_es2016.ts(23,23): error TS1346: This parameter is not allowed with 'use strict' directive.
 functionWithUseStrictAndSimpleParameterList_es2016.ts(24,5): error TS1347: 'use strict' directive cannot be used with non-simple parameter list.
@@ -19,7 +20,7 @@ functionWithUseStrictAndSimpleParameterList_es2016.ts(39,31): error TS1346: This
 functionWithUseStrictAndSimpleParameterList_es2016.ts(41,5): error TS1347: 'use strict' directive cannot be used with non-simple parameter list.
 
 
-==== functionWithUseStrictAndSimpleParameterList_es2016.ts (19 errors) ====
+==== functionWithUseStrictAndSimpleParameterList_es2016.ts (20 errors) ====
     function a(a = 10) {
                ~~~~~~
 !!! error TS1346: This parameter is not allowed with 'use strict' directive.
@@ -57,6 +58,8 @@ functionWithUseStrictAndSimpleParameterList_es2016.ts(41,5): error TS1347: 'use 
                           ~~~~~~~
 !!! error TS1346: This parameter is not allowed with 'use strict' directive.
 !!! related TS1349 functionWithUseStrictAndSimpleParameterList_es2016.ts:20:5: 'use strict' directive used here.
+                          ~~~~~~~
+!!! error TS7019: Rest parameter 'args' implicitly has an 'any[]' type.
         'use strict';
         ~~~~~~~~~~~~~
 !!! error TS1347: 'use strict' directive cannot be used with non-simple parameter list.

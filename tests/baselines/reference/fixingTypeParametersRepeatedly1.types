@@ -16,14 +16,14 @@ declare function f<T>(x: T, y: (p: T) => T, z: (p: T) => T): T;
 >  : ^
 
 f("", x => null, x => x.toLowerCase());
->f("", x => null, x => x.toLowerCase()) : string
->                                       : ^^^^^^
+>f("", x => null, x => x.toLowerCase()) : ""
+>                                       : ^^
 >f : <T>(x: T, y: (p: T) => T, z: (p: T) => T) => T
 >  : ^ ^^ ^^ ^^ ^^           ^^ ^^           ^^^^^ 
 >"" : ""
 >   : ^^
->x => null : (x: string) => any
->          : ^ ^^^^^^^^^^^^^^^^
+>x => null : (x: string) => null
+>          : ^ ^^^^^^^^^^^^^^^^^
 >x : string
 >  : ^^^^^^
 >x => x.toLowerCase() : (x: string) => string
@@ -59,13 +59,14 @@ declare function g();
 >  : ^^^ ^^ ^^ ^^ ^^           ^^ ^^           ^^^ ^^^^^^^^^^^^
 
 g("", x => null, x => x.toLowerCase());
->g("", x => null, x => x.toLowerCase()) : any
+>g("", x => null, x => x.toLowerCase()) : ""
+>                                       : ^^
 >g : { <T>(x: T, y: (p: T) => T, z: (p: T) => T): T; (): any; }
 >  : ^^^ ^^ ^^ ^^ ^^           ^^ ^^           ^^^ ^^^^^^^^^^^^
 >"" : ""
 >   : ^^
->x => null : (x: string) => any
->          : ^ ^^^^^^^^^^^^^^^^
+>x => null : (x: string) => null
+>          : ^ ^^^^^^^^^^^^^^^^^
 >x : string
 >  : ^^^^^^
 >x => x.toLowerCase() : (x: string) => string

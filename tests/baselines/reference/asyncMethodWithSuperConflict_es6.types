@@ -27,10 +27,12 @@ class B extends A {
 >       : ^^^^^^^^^^^^^^^^^^^
 
         const _super = null;
->_super : any
+>_super : null
+>       : ^^^^
 
         const _superIndex = null;
->_superIndex : any
+>_superIndex : null
+>            : ^^^^
 
         // call with property access
         super.x();
@@ -94,10 +96,12 @@ class B extends A {
 >         : ^^^^^^^^^^^^^^^^^^^
 
         const _super = null;
->_super : any
+>_super : null
+>       : ^^^^
 
         const _superIndex = null;
->_superIndex : any
+>_superIndex : null
+>            : ^^^^
 
         const f = () => {};
 >f : () => void

@@ -19,6 +19,7 @@ class foo {
 >bar : { (): any; (foo: string): any; }
 >    : ^^^^^^^^^^^^   ^^      ^^^^^^^^^
 >foo : any
+>    : ^^^
 >"foo" : "foo"
 >      : ^^^^^
 
@@ -28,7 +29,9 @@ class foo {
 
      var foo = this.bar();
 >foo : any
+>    : ^^^
 >this.bar() : any
+>           : ^^^
 >this.bar : { (): any; (foo: string): any; }
 >         : ^^^^^^^^^^^^   ^^      ^^^^^^^^^
 >this : this
@@ -38,8 +41,11 @@ class foo {
 
      foo = this.bar("test");
 >foo = this.bar("test") : any
+>                       : ^^^
 >foo : any
+>    : ^^^
 >this.bar("test") : any
+>                 : ^^^
 >this.bar : { (): any; (foo: string): any; }
 >         : ^^^^^^^^^^^^   ^^      ^^^^^^^^^
 >this : this

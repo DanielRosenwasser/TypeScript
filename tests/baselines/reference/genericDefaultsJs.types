@@ -4,14 +4,14 @@
 declare function f0<T>(x?: T): T;
 >f0 : <T>(x?: T) => T
 >   : ^ ^^ ^^^ ^^^^^ 
->x : T
->  : ^
+>x : T | undefined
+>  : ^^^^^^^^^^^^^
 
 declare function f1<T, U = number>(x?: T): [T, U];
 >f1 : <T, U = number>(x?: T) => [T, U]
 >   : ^ ^^ ^^^^^^^^^^^ ^^^ ^^^^^      
->x : T
->  : ^
+>x : T | undefined
+>  : ^^^^^^^^^^^^^
 
 declare class C0<T> {
 >C0 : C0<T>
@@ -22,8 +22,8 @@ declare class C0<T> {
 >  : ^
 
     constructor(x?: T);
->x : T
->  : ^
+>x : T | undefined
+>  : ^^^^^^^^^^^^^
 }
 declare class C1<T, U = number> {
 >C1 : C1<T, U>
@@ -34,13 +34,15 @@ declare class C1<T, U = number> {
 >  : ^^^^^^
 
     constructor(x?: T);
->x : T
->  : ^
+>x : T | undefined
+>  : ^^^^^^^^^^^^^
 }
 === main.js ===
 const f0_v0 = f0();
 >f0_v0 : any
+>      : ^^^
 >f0() : any
+>     : ^^^
 >f0 : <T>(x?: T) => T
 >   : ^ ^^ ^^^ ^^^^^ 
 
@@ -82,7 +84,9 @@ const C0_v0 = new C0();
 
 const C0_v0_y = C0_v0.y;
 >C0_v0_y : any
+>        : ^^^
 >C0_v0.y : any
+>        : ^^^
 >C0_v0 : C0<any>
 >      : ^^^^^^^
 >y : any
@@ -193,7 +197,9 @@ const C0_B0_v0 = new C0_B0();
 
 const C0_B0_v0_y = C0_B0_v0.y;
 >C0_B0_v0_y : any
+>           : ^^^
 >C0_B0_v0.y : any
+>           : ^^^
 >C0_B0_v0 : C0_B0
 >         : ^^^^^
 >y : any
@@ -211,7 +217,9 @@ const C0_B0_v1 = new C0_B0(1);
 
 const C0_B0_v1_y = C0_B0_v1.y;
 >C0_B0_v1_y : any
+>           : ^^^
 >C0_B0_v1.y : any
+>           : ^^^
 >C0_B0_v1 : C0_B0
 >         : ^^^^^
 >y : any
@@ -227,7 +235,9 @@ const C0_B1_v0 = new C0_B1();
 
 const C0_B1_v0_y = C0_B1_v0.y;
 >C0_B1_v0_y : any
+>           : ^^^
 >C0_B1_v0.y : any
+>           : ^^^
 >C0_B1_v0 : C0_B1
 >         : ^^^^^
 >y : any
@@ -243,7 +253,9 @@ const C0_B2_v0 = new C0_B2();
 
 const C0_B2_v0_y = C0_B2_v0.y;
 >C0_B2_v0_y : any
+>           : ^^^
 >C0_B2_v0.y : any
+>           : ^^^
 >C0_B2_v0 : C0_B2
 >         : ^^^^^
 >y : any

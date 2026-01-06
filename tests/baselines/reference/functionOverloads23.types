@@ -23,6 +23,7 @@ function foo(bar:(a?)=>void) { return 0 }
 >bar : (a?: any) => void
 >    : ^ ^^^^^^^^^^^    
 >a : any
+>  : ^^^
 >0 : 0
 >  : ^
 

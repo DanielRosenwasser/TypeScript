@@ -36,6 +36,7 @@ module m {
 }
 
 //// [declFileTypeAnnotationVisibilityErrorTypeLiteral.js]
+"use strict";
 var m;
 (function (m) {
     var private1 = /** @class */ (function () {

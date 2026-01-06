@@ -1,12 +1,18 @@
+test.tsx(3,16): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
 test.tsx(3,17): error TS2874: This JSX tag requires 'factory' to be in scope, but it could not be found.
+test.tsx(3,21): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
 
 
-==== test.tsx (1 errors) ====
+==== test.tsx (3 errors) ====
     export class C {
         factory() {
             return <div></div>;
+                   ~~~~~
+!!! error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
                     ~~~
 !!! error TS2874: This JSX tag requires 'factory' to be in scope, but it could not be found.
+                        ~~~~~~
+!!! error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
         }
     }
     

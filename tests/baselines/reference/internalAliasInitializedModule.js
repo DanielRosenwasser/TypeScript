@@ -14,6 +14,7 @@ module c {
 }
 
 //// [internalAliasInitializedModule.js]
+"use strict";
 var a;
 (function (a) {
     var b;

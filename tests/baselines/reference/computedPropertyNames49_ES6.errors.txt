@@ -1,10 +1,11 @@
 computedPropertyNames49_ES6.ts(9,9): error TS1049: A 'set' accessor must have exactly one parameter.
+computedPropertyNames49_ES6.ts(9,9): error TS7032: Property '[1 + 1]' implicitly has type 'any', because its set accessor lacks a parameter type annotation.
 computedPropertyNames49_ES6.ts(13,9): error TS2300: Duplicate identifier 'foo'.
 computedPropertyNames49_ES6.ts(18,9): error TS1118: An object literal cannot have multiple get/set accessors with the same name.
 computedPropertyNames49_ES6.ts(18,9): error TS2300: Duplicate identifier 'foo'.
 
 
-==== computedPropertyNames49_ES6.ts (4 errors) ====
+==== computedPropertyNames49_ES6.ts (5 errors) ====
     var x = {
         p1: 10,
         get [1 + 1]() {
@@ -16,6 +17,8 @@ computedPropertyNames49_ES6.ts(18,9): error TS2300: Duplicate identifier 'foo'.
         set [1 + 1]() {
             ~~~~~~~
 !!! error TS1049: A 'set' accessor must have exactly one parameter.
+            ~~~~~~~
+!!! error TS7032: Property '[1 + 1]' implicitly has type 'any', because its set accessor lacks a parameter type annotation.
             // just throw
             throw 10;
         },

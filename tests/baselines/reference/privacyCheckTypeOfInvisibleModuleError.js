@@ -11,6 +11,7 @@ module Outer {
 
 
 //// [privacyCheckTypeOfInvisibleModuleError.js]
+"use strict";
 var Outer;
 (function (Outer) {
     var Inner;

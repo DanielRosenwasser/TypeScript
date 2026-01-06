@@ -6,11 +6,12 @@ unknownSymbols2.ts(7,14): error TS2304: Cannot find name 'qwerty'.
 unknownSymbols2.ts(15,13): error TS2304: Cannot find name 'asdf'.
 unknownSymbols2.ts(16,14): error TS2304: Cannot find name 'qwerty'.
 unknownSymbols2.ts(22,19): error TS2304: Cannot find name 'asdf'.
+unknownSymbols2.ts(23,14): error TS7006: Parameter 'asdf' implicitly has an 'any' type.
 unknownSymbols2.ts(23,32): error TS2304: Cannot find name 'qwerty'.
 unknownSymbols2.ts(29,16): error TS2503: Cannot find namespace 'asdf'.
 
 
-==== unknownSymbols2.ts (10 errors) ====
+==== unknownSymbols2.ts (11 errors) ====
     module M {
         var x: asdf;
                ~~~~
@@ -50,6 +51,8 @@ unknownSymbols2.ts(29,16): error TS2503: Cannot find namespace 'asdf'.
                       ~~~~
 !!! error TS2304: Cannot find name 'asdf'.
         var b = (asdf) => { return qwerty };
+                 ~~~~
+!!! error TS7006: Parameter 'asdf' implicitly has an 'any' type.
                                    ~~~~~~
 !!! error TS2304: Cannot find name 'qwerty'.
     

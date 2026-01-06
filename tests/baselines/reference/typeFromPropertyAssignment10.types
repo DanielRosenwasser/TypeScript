@@ -4,8 +4,8 @@
 var Outer = Outer || {};
 >Outer : typeof Outer
 >      : ^^^^^^^^^^^^
->Outer || {} : typeof Outer | {}
->            : ^^^^^^^^^^^^^^^^^
+>Outer || {} : typeof Outer
+>            : ^^^^^^^^^^^^
 >Outer : typeof Outer
 >      : ^^^^^^^^^^^^
 >{} : {}
@@ -60,7 +60,9 @@ Outer.app.SomeView = (function () {
 
         var me = this;
 >me : any
+>   : ^^^
 >this : any
+>     : ^^^
     }
     return SomeView;
 >SomeView : () => void
@@ -188,12 +190,15 @@ Outer.app.Application = (function () {
 
         me.view = new Outer.app.SomeView();
 >me.view = new Outer.app.SomeView() : any
+>                                   : ^^^
 >me.view : any
+>        : ^^^
 >me : this
 >   : ^^^^
 >view : any
 >     : ^^^
 >new Outer.app.SomeView() : any
+>                         : ^^^
 >Outer.app.SomeView : () => void
 >                   : ^^^^^^^^^^
 >Outer.app : typeof Outer.app

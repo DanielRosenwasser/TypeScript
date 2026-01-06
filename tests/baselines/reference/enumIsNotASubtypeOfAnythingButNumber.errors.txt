@@ -5,18 +5,22 @@ enumIsNotASubtypeOfAnythingButNumber.ts(36,5): error TS2411: Property 'foo' of t
 enumIsNotASubtypeOfAnythingButNumber.ts(42,5): error TS2411: Property 'foo' of type 'E' is not assignable to 'string' index type '{ bar: number; }'.
 enumIsNotASubtypeOfAnythingButNumber.ts(48,5): error TS2411: Property 'foo' of type 'E' is not assignable to 'string' index type 'number[]'.
 enumIsNotASubtypeOfAnythingButNumber.ts(54,5): error TS2411: Property 'foo' of type 'E' is not assignable to 'string' index type 'I8'.
+enumIsNotASubtypeOfAnythingButNumber.ts(57,11): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
 enumIsNotASubtypeOfAnythingButNumber.ts(60,5): error TS2411: Property 'foo' of type 'E' is not assignable to 'string' index type 'A'.
+enumIsNotASubtypeOfAnythingButNumber.ts(63,15): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
 enumIsNotASubtypeOfAnythingButNumber.ts(66,5): error TS2411: Property 'foo' of type 'E' is not assignable to 'string' index type 'A2<number>'.
+enumIsNotASubtypeOfAnythingButNumber.ts(71,19): error TS7006: Parameter 'x' implicitly has an 'any' type.
 enumIsNotASubtypeOfAnythingButNumber.ts(72,5): error TS2411: Property 'foo' of type 'E' is not assignable to 'string' index type '(x: any) => number'.
 enumIsNotASubtypeOfAnythingButNumber.ts(78,5): error TS2411: Property 'foo' of type 'E' is not assignable to 'string' index type '<T>(x: T) => T'.
 enumIsNotASubtypeOfAnythingButNumber.ts(85,5): error TS2411: Property 'foo' of type 'E' is not assignable to 'string' index type 'E2'.
 enumIsNotASubtypeOfAnythingButNumber.ts(95,5): error TS2411: Property 'foo' of type 'E' is not assignable to 'string' index type 'typeof f'.
+enumIsNotASubtypeOfAnythingButNumber.ts(99,11): error TS2564: Property 'baz' has no initializer and is not definitely assigned in the constructor.
 enumIsNotASubtypeOfAnythingButNumber.ts(105,5): error TS2411: Property 'foo' of type 'E' is not assignable to 'string' index type 'typeof c'.
 enumIsNotASubtypeOfAnythingButNumber.ts(111,5): error TS2411: Property 'foo' of type 'E' is not assignable to 'string' index type 'T'.
 enumIsNotASubtypeOfAnythingButNumber.ts(117,5): error TS2411: Property 'foo' of type 'E' is not assignable to 'string' index type 'U'.
 
 
-==== enumIsNotASubtypeOfAnythingButNumber.ts (16 errors) ====
+==== enumIsNotASubtypeOfAnythingButNumber.ts (20 errors) ====
     // enums are only subtypes of number, any and no other types
     
     enum E { A }
@@ -88,6 +92,8 @@ enumIsNotASubtypeOfAnythingButNumber.ts(117,5): error TS2411: Property 'foo' of 
     }
     
     class A { foo: number; }
+              ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
     interface I10 {
         [x: string]: A;
         foo: E;
@@ -96,6 +102,8 @@ enumIsNotASubtypeOfAnythingButNumber.ts(117,5): error TS2411: Property 'foo' of 
     }
     
     class A2<T> { foo: T; }
+                  ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
     interface I11 {
         [x: string]: A2<number>;
         foo: E;
@@ -106,6 +114,8 @@ enumIsNotASubtypeOfAnythingButNumber.ts(117,5): error TS2411: Property 'foo' of 
     
     interface I12 {
         [x: string]: (x) => number;
+                      ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         foo: E;
         ~~~
 !!! error TS2411: Property 'foo' of type 'E' is not assignable to 'string' index type '(x: any) => number'.
@@ -142,6 +152,8 @@ enumIsNotASubtypeOfAnythingButNumber.ts(117,5): error TS2411: Property 'foo' of 
     
     
     class c { baz: string }
+              ~~~
+!!! error TS2564: Property 'baz' has no initializer and is not definitely assigned in the constructor.
     module c {
         export var bar = 1;
     }

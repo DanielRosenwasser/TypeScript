@@ -6,8 +6,8 @@ var a: [any];
 >  : ^^^^^
 
 var b = a = [undefined, null];
->b : [any, any]
->  : ^^^^^^^^^^
+>b : [undefined, null]
+>  : ^^^^^^^^^^^^^^^^^
 >a = [undefined, null] : [undefined, null]
 >                      : ^^^^^^^^^^^^^^^^^
 >a : [any]
@@ -20,8 +20,8 @@ var b = a = [undefined, null];
 b = ["", ""];
 >b = ["", ""] : [string, string]
 >             : ^^^^^^^^^^^^^^^^
->b : [any, any]
->  : ^^^^^^^^^^
+>b : [undefined, null]
+>  : ^^^^^^^^^^^^^^^^^
 >["", ""] : [string, string]
 >         : ^^^^^^^^^^^^^^^^
 >"" : ""

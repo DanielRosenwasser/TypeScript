@@ -1,9 +1,13 @@
 index.js(22,15): error TS2348: Value of type 'typeof C3' is not callable. Did you mean to include 'new'?
 index.js(30,15): error TS2348: Value of type 'typeof C4' is not callable. Did you mean to include 'new'?
+index.js(35,1): error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
+index.js(43,21): error TS7006: Parameter 'x' implicitly has an 'any' type.
+index.js(43,29): error TS7006: Parameter 'x' implicitly has an 'any' type.
+index.js(43,41): error TS7006: Parameter 'x' implicitly has an 'any' type.
 index.js(55,13): error TS2554: Expected 1 arguments, but got 0.
 
 
-==== index.js (3 errors) ====
+==== index.js (7 errors) ====
     function C1() {
         if (!(this instanceof C1)) return new C1();
         this.x = 1;
@@ -43,6 +47,8 @@ index.js(55,13): error TS2554: Expected 1 arguments, but got 0.
     var c5_v1;
     c5_v1 = function f() { };
     new c5_v1();
+    ~~~~~~~~~~~
+!!! error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
     
     var c5_v2;
     c5_v2 = class { };
@@ -51,6 +57,12 @@ index.js(55,13): error TS2554: Expected 1 arguments, but got 0.
     /** @class */
     function C6() {
       this.functions = [x => x, x => x + 1, x => x - 1]
+                        ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
+                                ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
+                                            ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
     };
     
     var c6_v1 = new C6();

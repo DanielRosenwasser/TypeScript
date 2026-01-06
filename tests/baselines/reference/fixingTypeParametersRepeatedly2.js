@@ -20,6 +20,7 @@ declare function bar<T>(x: T, func: (p: T) => T): T;
 var result = bar(derived, d => d.toBase());
 
 //// [fixingTypeParametersRepeatedly2.js]
+"use strict";
 var derived;
 var result = foo(derived, function (d) { return d.toBase(); });
 var result = bar(derived, function (d) { return d.toBase(); });

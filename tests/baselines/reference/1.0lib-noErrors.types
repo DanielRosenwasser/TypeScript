@@ -52,8 +52,8 @@ declare function parseInt(s: string, radix?: number): number;
 >         : ^ ^^      ^^     ^^^      ^^^^^      
 >s : string
 >  : ^^^^^^
->radix : number
->      : ^^^^^^
+>radix : number | undefined
+>      : ^^^^^^^^^^^^^^^^^^
 
 /**
   * Converts a string to a floating-point number. 
@@ -127,28 +127,30 @@ declare function encodeURIComponent(uriComponent: string | number | boolean): st
 
 interface PropertyDescriptor {
     configurable?: boolean;
->configurable : boolean
->             : ^^^^^^^
+>configurable : boolean | undefined
+>             : ^^^^^^^^^^^^^^^^^^^
 
     enumerable?: boolean;
->enumerable : boolean
->           : ^^^^^^^
+>enumerable : boolean | undefined
+>           : ^^^^^^^^^^^^^^^^^^^
 
     value?: any;
 >value : any
+>      : ^^^
 
     writable?: boolean;
->writable : boolean
->         : ^^^^^^^
+>writable : boolean | undefined
+>         : ^^^^^^^^^^^^^^^^^^^
 
     get?(): any;
->get : () => any
->    : ^^^^^^   
+>get : (() => any) | undefined
+>    : ^^^^^^^   ^^^^^^^^^^^^^
 
     set?(v: any): void;
->set : (v: any) => void
->    : ^ ^^   ^^^^^    
+>set : ((v: any) => void) | undefined
+>    : ^^ ^^   ^^^^^    ^^^^^^^^^^^^^
 >v : any
+>  : ^^^
 }
 
 interface PropertyDescriptorMap {
@@ -218,10 +220,12 @@ declare var Object: {
 
     new (value?: any): Object;
 >value : any
+>      : ^^^
 
     (): any;
     (value: any): any;
 >value : any
+>      : ^^^
 
     /** A reference to the prototype for a class of objects. */
     prototype: Object;
@@ -236,6 +240,7 @@ declare var Object: {
 >getPrototypeOf : (o: any) => any
 >               : ^ ^^   ^^^^^   
 >o : any
+>  : ^^^
 
     /**
       * Gets the own property descriptor of the specified object. 
@@ -247,6 +252,7 @@ declare var Object: {
 >getOwnPropertyDescriptor : (o: any, p: string) => PropertyDescriptor
 >                         : ^ ^^   ^^ ^^      ^^^^^                  
 >o : any
+>  : ^^^
 >p : string
 >  : ^^^^^^
 
@@ -259,6 +265,7 @@ declare var Object: {
 >getOwnPropertyNames : (o: any) => string[]
 >                    : ^ ^^   ^^^^^        
 >o : any
+>  : ^^^
 
     /** 
       * Creates an object that has the specified prototype, and that optionally contains specified properties.
@@ -269,8 +276,9 @@ declare var Object: {
 >create : (o: any, properties?: PropertyDescriptorMap) => any
 >       : ^ ^^   ^^          ^^^                     ^^^^^   
 >o : any
->properties : PropertyDescriptorMap
->           : ^^^^^^^^^^^^^^^^^^^^^
+>  : ^^^
+>properties : PropertyDescriptorMap | undefined
+>           : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     /**
       * Adds a property to an object, or modifies attributes of an existing property. 
@@ -282,6 +290,7 @@ declare var Object: {
 >defineProperty : (o: any, p: string, attributes: PropertyDescriptor) => any
 >               : ^ ^^   ^^ ^^      ^^          ^^                  ^^^^^   
 >o : any
+>  : ^^^
 >p : string
 >  : ^^^^^^
 >attributes : PropertyDescriptor
@@ -296,6 +305,7 @@ declare var Object: {
 >defineProperties : (o: any, properties: PropertyDescriptorMap) => any
 >                 : ^ ^^   ^^          ^^                     ^^^^^   
 >o : any
+>  : ^^^
 >properties : PropertyDescriptorMap
 >           : ^^^^^^^^^^^^^^^^^^^^^
 
@@ -307,6 +317,7 @@ declare var Object: {
 >seal : (o: any) => any
 >     : ^ ^^   ^^^^^   
 >o : any
+>  : ^^^
 
     /**
       * Prevents the modification of existing property attributes and values, and prevents the addition of new properties.
@@ -316,6 +327,7 @@ declare var Object: {
 >freeze : (o: any) => any
 >       : ^ ^^   ^^^^^   
 >o : any
+>  : ^^^
 
     /**
       * Prevents the addition of new properties to an object.
@@ -325,6 +337,7 @@ declare var Object: {
 >preventExtensions : (o: any) => any
 >                  : ^ ^^   ^^^^^   
 >o : any
+>  : ^^^
 
     /**
       * Returns true if existing property attributes cannot be modified in an object and new properties cannot be added to the object.
@@ -334,6 +347,7 @@ declare var Object: {
 >isSealed : (o: any) => boolean
 >         : ^ ^^   ^^^^^       
 >o : any
+>  : ^^^
 
     /**
       * Returns true if existing property attributes and values cannot be modified in an object, and new properties cannot be added to the object.
@@ -343,6 +357,7 @@ declare var Object: {
 >isFrozen : (o: any) => boolean
 >         : ^ ^^   ^^^^^       
 >o : any
+>  : ^^^
 
     /**
       * Returns a value that indicates whether new properties can be added to an object.
@@ -352,6 +367,7 @@ declare var Object: {
 >isExtensible : (o: any) => boolean
 >             : ^ ^^   ^^^^^       
 >o : any
+>  : ^^^
 
     /**
       * Returns the names of the enumerable properties and methods of an object.
@@ -361,6 +377,7 @@ declare var Object: {
 >keys : (o: any) => string[]
 >     : ^ ^^   ^^^^^        
 >o : any
+>  : ^^^
 }
 
 /**
@@ -376,7 +393,9 @@ interface Function {
 >apply : (thisArg: any, argArray?: any) => any
 >      : ^       ^^   ^^        ^^^   ^^^^^   
 >thisArg : any
+>        : ^^^
 >argArray : any
+>         : ^^^
 
     /**
       * Calls a method of an object, substituting another object for the current object.
@@ -387,6 +406,7 @@ interface Function {
 >call : (thisArg: any, ...argArray: any[]) => any
 >     : ^       ^^   ^^^^^        ^^     ^^^^^   
 >thisArg : any
+>        : ^^^
 >argArray : any[]
 >         : ^^^^^
 
@@ -400,11 +420,13 @@ interface Function {
 >bind : (thisArg: any, ...argArray: any[]) => any
 >     : ^       ^^   ^^^^^        ^^     ^^^^^   
 >thisArg : any
+>        : ^^^
 >argArray : any[]
 >         : ^^^^^
 
     prototype: any;
 >prototype : any
+>          : ^^^
 
     length: number;
 >length : number
@@ -413,6 +435,7 @@ interface Function {
     // Non-standard extensions
     arguments: any;
 >arguments : any
+>          : ^^^
 
     caller: Function;
 >caller : Function
@@ -500,8 +523,8 @@ interface String {
 >        : ^            ^^      ^^        ^^^      ^^^^^      
 >searchString : string
 >             : ^^^^^^
->position : number
->         : ^^^^^^
+>position : number | undefined
+>         : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Returns the last occurrence of a substring in the string.
@@ -513,8 +536,8 @@ interface String {
 >            : ^            ^^      ^^        ^^^      ^^^^^      
 >searchString : string
 >             : ^^^^^^
->position : number
->         : ^^^^^^
+>position : number | undefined
+>         : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Determines whether two strings are equivalent in the current locale.
@@ -635,10 +658,10 @@ interface String {
     slice(start?: number, end?: number): string;
 >slice : (start?: number, end?: number) => string
 >      : ^     ^^^      ^^   ^^^      ^^^^^      
->start : number
->      : ^^^^^^
->end : number
->    : ^^^^^^
+>start : number | undefined
+>      : ^^^^^^^^^^^^^^^^^^
+>end : number | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Split a string into substrings using the specified separator and return them as an array.
@@ -650,8 +673,8 @@ interface String {
 >      : ^^^         ^^      ^^     ^^^      ^^^        ^^^         ^^      ^^     ^^^      ^^^        ^^^
 >separator : string
 >          : ^^^^^^
->limit : number
->      : ^^^^^^
+>limit : number | undefined
+>      : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Split a string into substrings using the specified separator and return them as an array.
@@ -663,8 +686,8 @@ interface String {
 >      : ^^^         ^^      ^^     ^^^      ^^^        ^^^         ^^      ^^     ^^^      ^^^        ^^^
 >separator : RegExp
 >          : ^^^^^^
->limit : number
->      : ^^^^^^
+>limit : number | undefined
+>      : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Returns the substring at the specified location within a String object. 
@@ -677,8 +700,8 @@ interface String {
 >          : ^     ^^      ^^   ^^^      ^^^^^      
 >start : number
 >      : ^^^^^^
->end : number
->    : ^^^^^^
+>end : number | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 
     /** Converts all the alphabetic characters in a string to lowercase. */
     toLowerCase(): string;
@@ -721,8 +744,8 @@ interface String {
 >       : ^    ^^      ^^      ^^^      ^^^^^      
 >from : number
 >     : ^^^^^^
->length : number
->       : ^^^^^^
+>length : number | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 
     [index: number]: string;
 >index : number
@@ -738,9 +761,11 @@ declare var String: {
 
     new (value?: any): String;
 >value : any
+>      : ^^^
 
     (value?: any): string;
 >value : any
+>      : ^^^
 
     prototype: String;
 >prototype : String
@@ -761,9 +786,11 @@ declare var Boolean: {
 
     new (value?: any): Boolean;
 >value : any
+>      : ^^^
 
     (value?: any): boolean;
 >value : any
+>      : ^^^
 
     prototype: Boolean;
 >prototype : Boolean
@@ -778,8 +805,8 @@ interface Number {
     toString(radix?: number): string;
 >toString : (radix?: number) => string
 >         : ^     ^^^      ^^^^^      
->radix : number
->      : ^^^^^^
+>radix : number | undefined
+>      : ^^^^^^^^^^^^^^^^^^
 
     /** 
       * Returns a string representing a number in fixed-point notation.
@@ -788,8 +815,8 @@ interface Number {
     toFixed(fractionDigits?: number): string;
 >toFixed : (fractionDigits?: number) => string
 >        : ^              ^^^      ^^^^^      
->fractionDigits : number
->               : ^^^^^^
+>fractionDigits : number | undefined
+>               : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Returns a string containing a number represented in exponential notation.
@@ -798,8 +825,8 @@ interface Number {
     toExponential(fractionDigits?: number): string;
 >toExponential : (fractionDigits?: number) => string
 >              : ^              ^^^      ^^^^^      
->fractionDigits : number
->               : ^^^^^^
+>fractionDigits : number | undefined
+>               : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Returns a string containing a number represented either in exponential or fixed-point notation with a specified number of digits.
@@ -808,8 +835,8 @@ interface Number {
     toPrecision(precision?: number): string;
 >toPrecision : (precision?: number) => string
 >            : ^         ^^^      ^^^^^      
->precision : number
->          : ^^^^^^
+>precision : number | undefined
+>          : ^^^^^^^^^^^^^^^^^^
 }
 
 /** An object that represents a number of any kind. All JavaScript numbers are 64-bit floating-point numbers. */
@@ -819,9 +846,11 @@ declare var Number: {
 
     new (value?: any): Number;
 >value : any
+>      : ^^^
 
     (value?: any): number;
 >value : any
+>      : ^^^
 
     prototype: Number;
 >prototype : Number
@@ -1257,8 +1286,8 @@ interface Date {
 >           : ^   ^^      ^^  ^^^      ^^^^^      
 >sec : number
 >    : ^^^^^^
->ms : number
->   : ^^^^^^
+>ms : number | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Sets the seconds value in the Date object using Universal Coordinated Time (UTC).
@@ -1270,8 +1299,8 @@ interface Date {
 >              : ^   ^^      ^^  ^^^      ^^^^^      
 >sec : number
 >    : ^^^^^^
->ms : number
->   : ^^^^^^
+>ms : number | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Sets the minutes value in the Date object using local time. 
@@ -1284,10 +1313,10 @@ interface Date {
 >           : ^   ^^      ^^   ^^^      ^^  ^^^      ^^^^^      
 >min : number
 >    : ^^^^^^
->sec : number
->    : ^^^^^^
->ms : number
->   : ^^^^^^
+>sec : number | undefined
+>    : ^^^^^^^^^^^^^^^^^^
+>ms : number | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Sets the minutes value in the Date object using Universal Coordinated Time (UTC).
@@ -1300,10 +1329,10 @@ interface Date {
 >              : ^   ^^      ^^   ^^^      ^^  ^^^      ^^^^^      
 >min : number
 >    : ^^^^^^
->sec : number
->    : ^^^^^^
->ms : number
->   : ^^^^^^
+>sec : number | undefined
+>    : ^^^^^^^^^^^^^^^^^^
+>ms : number | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Sets the hour value in the Date object using local time.
@@ -1317,12 +1346,12 @@ interface Date {
 >         : ^     ^^      ^^   ^^^      ^^   ^^^      ^^  ^^^      ^^^^^      
 >hours : number
 >      : ^^^^^^
->min : number
->    : ^^^^^^
->sec : number
->    : ^^^^^^
->ms : number
->   : ^^^^^^
+>min : number | undefined
+>    : ^^^^^^^^^^^^^^^^^^
+>sec : number | undefined
+>    : ^^^^^^^^^^^^^^^^^^
+>ms : number | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Sets the hours value in the Date object using Universal Coordinated Time (UTC).
@@ -1336,12 +1365,12 @@ interface Date {
 >            : ^     ^^      ^^   ^^^      ^^   ^^^      ^^  ^^^      ^^^^^      
 >hours : number
 >      : ^^^^^^
->min : number
->    : ^^^^^^
->sec : number
->    : ^^^^^^
->ms : number
->   : ^^^^^^
+>min : number | undefined
+>    : ^^^^^^^^^^^^^^^^^^
+>sec : number | undefined
+>    : ^^^^^^^^^^^^^^^^^^
+>ms : number | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Sets the numeric day-of-the-month value of the Date object using local time. 
@@ -1373,8 +1402,8 @@ interface Date {
 >         : ^     ^^      ^^    ^^^      ^^^^^      
 >month : number
 >      : ^^^^^^
->date : number
->     : ^^^^^^
+>date : number | undefined
+>     : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Sets the month value in the Date object using Universal Coordinated Time (UTC).
@@ -1386,8 +1415,8 @@ interface Date {
 >            : ^     ^^      ^^    ^^^      ^^^^^      
 >month : number
 >      : ^^^^^^
->date : number
->     : ^^^^^^
+>date : number | undefined
+>     : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Sets the year of the Date object using local time.
@@ -1400,10 +1429,10 @@ interface Date {
 >            : ^    ^^      ^^     ^^^      ^^    ^^^      ^^^^^      
 >year : number
 >     : ^^^^^^
->month : number
->      : ^^^^^^
->date : number
->     : ^^^^^^
+>month : number | undefined
+>      : ^^^^^^^^^^^^^^^^^^
+>date : number | undefined
+>     : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Sets the year value in the Date object using Universal Coordinated Time (UTC).
@@ -1416,10 +1445,10 @@ interface Date {
 >               : ^    ^^      ^^     ^^^      ^^    ^^^      ^^^^^      
 >year : number
 >     : ^^^^^^
->month : number
->      : ^^^^^^
->date : number
->     : ^^^^^^
+>month : number | undefined
+>      : ^^^^^^^^^^^^^^^^^^
+>date : number | undefined
+>     : ^^^^^^^^^^^^^^^^^^
 
     /** Returns a date converted to a string using Universal Coordinated Time (UTC). */
     toUTCString(): string;
@@ -1436,6 +1465,7 @@ interface Date {
 >toJSON : (key?: any) => string
 >       : ^   ^^^   ^^^^^      
 >key : any
+>    : ^^^
 }
 
 declare var Date: {
@@ -1456,16 +1486,16 @@ declare var Date: {
 >     : ^^^^^^
 >month : number
 >      : ^^^^^^
->date : number
->     : ^^^^^^
->hours : number
->      : ^^^^^^
->minutes : number
->        : ^^^^^^
->seconds : number
->        : ^^^^^^
->ms : number
->   : ^^^^^^
+>date : number | undefined
+>     : ^^^^^^^^^^^^^^^^^^
+>hours : number | undefined
+>      : ^^^^^^^^^^^^^^^^^^
+>minutes : number | undefined
+>        : ^^^^^^^^^^^^^^^^^^
+>seconds : number | undefined
+>        : ^^^^^^^^^^^^^^^^^^
+>ms : number | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     (): string;
     prototype: Date;
@@ -1499,16 +1529,16 @@ declare var Date: {
 >     : ^^^^^^
 >month : number
 >      : ^^^^^^
->date : number
->     : ^^^^^^
->hours : number
->      : ^^^^^^
->minutes : number
->        : ^^^^^^
->seconds : number
->        : ^^^^^^
->ms : number
->   : ^^^^^^
+>date : number | undefined
+>     : ^^^^^^^^^^^^^^^^^^
+>hours : number | undefined
+>      : ^^^^^^^^^^^^^^^^^^
+>minutes : number | undefined
+>        : ^^^^^^^^^^^^^^^^^^
+>seconds : number | undefined
+>        : ^^^^^^^^^^^^^^^^^^
+>ms : number | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     now(): number;
 >now : () => number
@@ -1549,8 +1579,8 @@ interface RegExpExecArray {
     join(separator?: string): string;
 >join : (separator?: string) => string
 >     : ^         ^^^      ^^^^^      
->separator : string
->          : ^^^^^^
+>separator : string | undefined
+>          : ^^^^^^^^^^^^^^^^^^
 
     pop(): string;
 >pop : () => string
@@ -1573,16 +1603,16 @@ interface RegExpExecArray {
     slice(start?: number, end?: number): string[];
 >slice : (start?: number, end?: number) => string[]
 >      : ^     ^^^      ^^   ^^^      ^^^^^        
->start : number
->      : ^^^^^^
->end : number
->    : ^^^^^^
+>start : number | undefined
+>      : ^^^^^^^^^^^^^^^^^^
+>end : number | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 
     sort(compareFn?: (a: string, b: string) => number): string[];
 >sort : (compareFn?: (a: string, b: string) => number) => string[]
 >     : ^         ^^^                                ^^^^^        
->compareFn : (a: string, b: string) => number
->          : ^ ^^      ^^ ^^      ^^^^^      
+>compareFn : ((a: string, b: string) => number) | undefined
+>          : ^^ ^^      ^^ ^^      ^^^^^      ^^^^^^^^^^^^^
 >a : string
 >  : ^^^^^^
 >b : string
@@ -1615,16 +1645,16 @@ interface RegExpExecArray {
 >        : ^             ^^      ^^         ^^^      ^^^^^      
 >searchElement : string
 >              : ^^^^^^
->fromIndex : number
->          : ^^^^^^
+>fromIndex : number | undefined
+>          : ^^^^^^^^^^^^^^^^^^
 
     lastIndexOf(searchElement: string, fromIndex?: number): number;
 >lastIndexOf : (searchElement: string, fromIndex?: number) => number
 >            : ^             ^^      ^^         ^^^      ^^^^^      
 >searchElement : string
 >              : ^^^^^^
->fromIndex : number
->          : ^^^^^^
+>fromIndex : number | undefined
+>          : ^^^^^^^^^^^^^^^^^^
 
     every(callbackfn: (value: string, index: number, array: string[]) => boolean, thisArg?: any): boolean;
 >every : (callbackfn: (value: string, index: number, array: string[]) => boolean, thisArg?: any) => boolean
@@ -1638,6 +1668,7 @@ interface RegExpExecArray {
 >array : string[]
 >      : ^^^^^^^^
 >thisArg : any
+>        : ^^^
 
     some(callbackfn: (value: string, index: number, array: string[]) => boolean, thisArg?: any): boolean;
 >some : (callbackfn: (value: string, index: number, array: string[]) => boolean, thisArg?: any) => boolean
@@ -1651,6 +1682,7 @@ interface RegExpExecArray {
 >array : string[]
 >      : ^^^^^^^^
 >thisArg : any
+>        : ^^^
 
     forEach(callbackfn: (value: string, index: number, array: string[]) => void, thisArg?: any): void;
 >forEach : (callbackfn: (value: string, index: number, array: string[]) => void, thisArg?: any) => void
@@ -1664,6 +1696,7 @@ interface RegExpExecArray {
 >array : string[]
 >      : ^^^^^^^^
 >thisArg : any
+>        : ^^^
 
     map(callbackfn: (value: string, index: number, array: string[]) => any, thisArg?: any): any[];
 >map : (callbackfn: (value: string, index: number, array: string[]) => any, thisArg?: any) => any[]
@@ -1677,6 +1710,7 @@ interface RegExpExecArray {
 >array : string[]
 >      : ^^^^^^^^
 >thisArg : any
+>        : ^^^
 
     filter(callbackfn: (value: string, index: number, array: string[]) => boolean, thisArg?: any): string[];
 >filter : (callbackfn: (value: string, index: number, array: string[]) => boolean, thisArg?: any) => string[]
@@ -1690,6 +1724,7 @@ interface RegExpExecArray {
 >array : string[]
 >      : ^^^^^^^^
 >thisArg : any
+>        : ^^^
 
     reduce(callbackfn: (previousValue: any, currentValue: any, currentIndex: number, array: string[]) => any, initialValue?: any): any;
 >reduce : (callbackfn: (previousValue: any, currentValue: any, currentIndex: number, array: string[]) => any, initialValue?: any) => any
@@ -1697,12 +1732,15 @@ interface RegExpExecArray {
 >callbackfn : (previousValue: any, currentValue: any, currentIndex: number, array: string[]) => any
 >           : ^             ^^   ^^            ^^   ^^            ^^      ^^     ^^        ^^^^^   
 >previousValue : any
+>              : ^^^
 >currentValue : any
+>             : ^^^
 >currentIndex : number
 >             : ^^^^^^
 >array : string[]
 >      : ^^^^^^^^
 >initialValue : any
+>             : ^^^
 
     reduceRight(callbackfn: (previousValue: any, currentValue: any, currentIndex: number, array: string[]) => any, initialValue?: any): any;
 >reduceRight : (callbackfn: (previousValue: any, currentValue: any, currentIndex: number, array: string[]) => any, initialValue?: any) => any
@@ -1710,12 +1748,15 @@ interface RegExpExecArray {
 >callbackfn : (previousValue: any, currentValue: any, currentIndex: number, array: string[]) => any
 >           : ^             ^^   ^^            ^^   ^^            ^^      ^^     ^^        ^^^^^   
 >previousValue : any
+>              : ^^^
 >currentValue : any
+>             : ^^^
 >currentIndex : number
 >             : ^^^^^^
 >array : string[]
 >      : ^^^^^^^^
 >initialValue : any
+>             : ^^^
 }
 
 
@@ -1776,14 +1817,14 @@ declare var RegExp: {
     new (pattern: string, flags?: string): RegExp;
 >pattern : string
 >        : ^^^^^^
->flags : string
->      : ^^^^^^
+>flags : string | undefined
+>      : ^^^^^^^^^^^^^^^^^^
 
     (pattern: string, flags?: string): RegExp;
 >pattern : string
 >        : ^^^^^^
->flags : string
->      : ^^^^^^
+>flags : string | undefined
+>      : ^^^^^^^^^^^^^^^^^^
 
     // Non-standard extensions
     $1: string;
@@ -1841,12 +1882,12 @@ declare var Error: {
 >      : ^^^       ^^^      ^^^     ^^^^^^^       ^^^      ^^^     ^^^^^^^^^^^^^     ^^^
 
     new (message?: string): Error;
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 
     (message?: string): Error;
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 
     prototype: Error;
 >prototype : Error
@@ -1860,12 +1901,12 @@ declare var EvalError: {
 >          : ^^^       ^^^      ^^^         ^^^^^^^       ^^^      ^^^         ^^^^^^^^^^^^^         ^^^
 
     new (message?: string): EvalError;
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 
     (message?: string): EvalError;
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 
     prototype: EvalError;
 >prototype : EvalError
@@ -1879,12 +1920,12 @@ declare var RangeError: {
 >           : ^^^       ^^^      ^^^          ^^^^^^^       ^^^      ^^^          ^^^^^^^^^^^^^          ^^^
 
     new (message?: string): RangeError;
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 
     (message?: string): RangeError;
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 
     prototype: RangeError;
 >prototype : RangeError
@@ -1898,12 +1939,12 @@ declare var ReferenceError: {
 >               : ^^^       ^^^      ^^^              ^^^^^^^       ^^^      ^^^              ^^^^^^^^^^^^^              ^^^
 
     new (message?: string): ReferenceError;
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 
     (message?: string): ReferenceError;
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 
     prototype: ReferenceError;
 >prototype : ReferenceError
@@ -1917,12 +1958,12 @@ declare var SyntaxError: {
 >            : ^^^       ^^^      ^^^           ^^^^^^^       ^^^      ^^^           ^^^^^^^^^^^^^           ^^^
 
     new (message?: string): SyntaxError;
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 
     (message?: string): SyntaxError;
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 
     prototype: SyntaxError;
 >prototype : SyntaxError
@@ -1936,12 +1977,12 @@ declare var TypeError: {
 >          : ^^^       ^^^      ^^^         ^^^^^^^       ^^^      ^^^         ^^^^^^^^^^^^^         ^^^
 
     new (message?: string): TypeError;
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 
     (message?: string): TypeError;
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 
     prototype: TypeError;
 >prototype : TypeError
@@ -1955,12 +1996,12 @@ declare var URIError: {
 >         : ^^^       ^^^      ^^^        ^^^^^^^       ^^^      ^^^        ^^^^^^^^^^^^^        ^^^
 
     new (message?: string): URIError;
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 
     (message?: string): URIError;
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 
     prototype: URIError;
 >prototype : URIError
@@ -1979,10 +2020,12 @@ interface JSON {
 >      : ^    ^^      ^^       ^^^                             ^^^^^   
 >text : string
 >     : ^^^^^^
->reviver : (key: any, value: any) => any
->        : ^   ^^   ^^     ^^   ^^^^^   
+>reviver : ((key: any, value: any) => any) | undefined
+>        : ^^   ^^   ^^     ^^   ^^^^^   ^^^^^^^^^^^^^
 >key : any
+>    : ^^^
 >value : any
+>      : ^^^
 
     /**
       * Converts a JavaScript value to a JavaScript Object Notation (JSON) string.
@@ -1992,6 +2035,7 @@ interface JSON {
 >stringify : { (value: any): string; (value: any, replacer: (key: string, value: any) => any): string; (value: any, replacer: any[]): string; (value: any, replacer: (key: string, value: any) => any, space: any): string; (value: any, replacer: any[], space: any): string; }
 >          : ^^^     ^^   ^^^      ^^^     ^^   ^^        ^^                                ^^^      ^^^     ^^   ^^        ^^     ^^^      ^^^     ^^   ^^        ^^                                ^^     ^^   ^^^      ^^^     ^^   ^^        ^^     ^^     ^^   ^^^      ^^^
 >value : any
+>      : ^^^
 
     /**
       * Converts a JavaScript value to a JavaScript Object Notation (JSON) string.
@@ -2002,11 +2046,13 @@ interface JSON {
 >stringify : { (value: any): string; (value: any, replacer: (key: string, value: any) => any): string; (value: any, replacer: any[]): string; (value: any, replacer: (key: string, value: any) => any, space: any): string; (value: any, replacer: any[], space: any): string; }
 >          : ^^^     ^^   ^^^      ^^^     ^^   ^^        ^^                                ^^^      ^^^     ^^   ^^        ^^     ^^^      ^^^     ^^   ^^        ^^                                ^^     ^^   ^^^      ^^^     ^^   ^^        ^^     ^^     ^^   ^^^      ^^^
 >value : any
+>      : ^^^
 >replacer : (key: string, value: any) => any
 >         : ^   ^^      ^^     ^^   ^^^^^   
 >key : string
 >    : ^^^^^^
 >value : any
+>      : ^^^
 
     /**
       * Converts a JavaScript value to a JavaScript Object Notation (JSON) string.
@@ -2017,6 +2063,7 @@ interface JSON {
 >stringify : { (value: any): string; (value: any, replacer: (key: string, value: any) => any): string; (value: any, replacer: any[]): string; (value: any, replacer: (key: string, value: any) => any, space: any): string; (value: any, replacer: any[], space: any): string; }
 >          : ^^^     ^^   ^^^      ^^^     ^^   ^^        ^^                                ^^^      ^^^     ^^   ^^        ^^     ^^^      ^^^     ^^   ^^        ^^                                ^^     ^^   ^^^      ^^^     ^^   ^^        ^^     ^^     ^^   ^^^      ^^^
 >value : any
+>      : ^^^
 >replacer : any[]
 >         : ^^^^^
 
@@ -2030,12 +2077,15 @@ interface JSON {
 >stringify : { (value: any): string; (value: any, replacer: (key: string, value: any) => any): string; (value: any, replacer: any[]): string; (value: any, replacer: (key: string, value: any) => any, space: any): string; (value: any, replacer: any[], space: any): string; }
 >          : ^^^     ^^   ^^^      ^^^     ^^   ^^        ^^                                ^^^      ^^^     ^^   ^^        ^^     ^^^      ^^^     ^^   ^^        ^^                                ^^     ^^   ^^^      ^^^     ^^   ^^        ^^     ^^     ^^   ^^^      ^^^
 >value : any
+>      : ^^^
 >replacer : (key: string, value: any) => any
 >         : ^   ^^      ^^     ^^   ^^^^^   
 >key : string
 >    : ^^^^^^
 >value : any
+>      : ^^^
 >space : any
+>      : ^^^
 
     /**
       * Converts a JavaScript value to a JavaScript Object Notation (JSON) string.
@@ -2047,9 +2097,11 @@ interface JSON {
 >stringify : { (value: any): string; (value: any, replacer: (key: string, value: any) => any): string; (value: any, replacer: any[]): string; (value: any, replacer: (key: string, value: any) => any, space: any): string; (value: any, replacer: any[], space: any): string; }
 >          : ^^^     ^^   ^^^      ^^^     ^^   ^^        ^^                                ^^^      ^^^     ^^   ^^        ^^     ^^^      ^^^     ^^   ^^        ^^                                ^^     ^^   ^^^      ^^^     ^^   ^^        ^^     ^^     ^^   ^^^      ^^^
 >value : any
+>      : ^^^
 >replacer : any[]
 >         : ^^^^^
 >space : any
+>      : ^^^
 }
 /**
   * An intrinsic object that provides functions to convert JavaScript values to and from the JavaScript Object Notation (JSON) format.
@@ -2102,8 +2154,8 @@ interface Array<T> {
     join(separator?: string): string;
 >join : (separator?: string) => string
 >     : ^         ^^^      ^^^^^      
->separator : string
->          : ^^^^^^
+>separator : string | undefined
+>          : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Removes the last element from an array and returns it.
@@ -2144,10 +2196,10 @@ interface Array<T> {
     slice(start?: number, end?: number): T[];
 >slice : (start?: number, end?: number) => T[]
 >      : ^     ^^^      ^^   ^^^      ^^^^^   
->start : number
->      : ^^^^^^
->end : number
->    : ^^^^^^
+>start : number | undefined
+>      : ^^^^^^^^^^^^^^^^^^
+>end : number | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Sorts an array.
@@ -2156,8 +2208,8 @@ interface Array<T> {
     sort(compareFn?: (a: T, b: T) => number): T[];
 >sort : (compareFn?: (a: T, b: T) => number) => T[]
 >     : ^         ^^^                      ^^^^^   
->compareFn : (a: T, b: T) => number
->          : ^ ^^ ^^ ^^ ^^^^^      
+>compareFn : ((a: T, b: T) => number) | undefined
+>          : ^^ ^^ ^^ ^^ ^^^^^      ^^^^^^^^^^^^^
 >a : T
 >  : ^
 >b : T
@@ -2209,8 +2261,8 @@ interface Array<T> {
 >        : ^             ^^ ^^         ^^^      ^^^^^      
 >searchElement : T
 >              : ^
->fromIndex : number
->          : ^^^^^^
+>fromIndex : number | undefined
+>          : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Returns the index of the last occurrence of a specified value in an array.
@@ -2222,8 +2274,8 @@ interface Array<T> {
 >            : ^             ^^ ^^         ^^^      ^^^^^      
 >searchElement : T
 >              : ^
->fromIndex : number
->          : ^^^^^^
+>fromIndex : number | undefined
+>          : ^^^^^^^^^^^^^^^^^^
 
     /**
       * Determines whether all the members of an array satisfy the specified test.
@@ -2242,6 +2294,7 @@ interface Array<T> {
 >array : T[]
 >      : ^^^
 >thisArg : any
+>        : ^^^
 
     /**
       * Determines whether the specified callback function returns true for any element of an array.
@@ -2260,6 +2313,7 @@ interface Array<T> {
 >array : T[]
 >      : ^^^
 >thisArg : any
+>        : ^^^
 
     /**
       * Performs the specified action for each element in an array.
@@ -2278,6 +2332,7 @@ interface Array<T> {
 >array : T[]
 >      : ^^^
 >thisArg : any
+>        : ^^^
 
     /**
       * Calls a defined callback function on each element of an array, and returns an array that contains the results.
@@ -2296,6 +2351,7 @@ interface Array<T> {
 >array : T[]
 >      : ^^^
 >thisArg : any
+>        : ^^^
 
     /**
       * Returns the elements of an array that meet the condition specified in a callback function. 
@@ -2314,6 +2370,7 @@ interface Array<T> {
 >array : T[]
 >      : ^^^
 >thisArg : any
+>        : ^^^
 
     /**
       * Calls the specified callback function for all the elements in an array. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
@@ -2333,8 +2390,8 @@ interface Array<T> {
 >             : ^^^^^^
 >array : T[]
 >      : ^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 
     /**
       * Calls the specified callback function for all the elements in an array. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
@@ -2375,8 +2432,8 @@ interface Array<T> {
 >             : ^^^^^^
 >array : T[]
 >      : ^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 
     /** 
       * Calls the specified callback function for all the elements in an array, in descending order. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
@@ -2415,8 +2472,8 @@ declare var Array: {
 >      : ^^^           ^^^      ^^^     ^^^ ^^           ^^      ^^^   ^^^ ^^^^^     ^^   ^^^   ^^^^^^^           ^^^      ^^^     ^^^^^^^ ^^           ^^      ^^^   ^^^^^^^ ^^^^^     ^^   ^^^   ^^^^^^^^^^   ^^   ^^^       ^^^^^^^^^^^^^          ^^^
 
     new (arrayLength?: number): any[];
->arrayLength : number
->            : ^^^^^^
+>arrayLength : number | undefined
+>            : ^^^^^^^^^^^^^^^^^^
 
     new <T>(arrayLength: number): T[];
 >arrayLength : number
@@ -2427,8 +2484,8 @@ declare var Array: {
 >      : ^^^
 
     (arrayLength?: number): any[];
->arrayLength : number
->            : ^^^^^^
+>arrayLength : number | undefined
+>            : ^^^^^^^^^^^^^^^^^^
 
     <T>(arrayLength: number): T[];
 >arrayLength : number
@@ -2442,6 +2499,7 @@ declare var Array: {
 >isArray : (arg: any) => boolean
 >        : ^   ^^   ^^^^^       
 >arg : any
+>    : ^^^
 
     prototype: Array<any>;
 >prototype : any[]

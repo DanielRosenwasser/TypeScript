@@ -13,6 +13,7 @@ class A {
 >this.x = 10 : 10
 >            : ^^
 >this.x : any
+>       : ^^^
 >this : any
 >     : ^^^
 >x : any
@@ -26,6 +27,7 @@ class A {
 >function (a, ...b) {} : (a: any, ...b: any[]) => void
 >                      : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^
 >a : any
+>  : ^^^
 >b : any[]
 >  : ^^^^^
 
@@ -71,6 +73,7 @@ class A {
 
         new A.#fieldFunc();
 >new A.#fieldFunc() : any
+>                   : ^^^
 >A.#fieldFunc : () => void
 >             : ^^^^^^^^^^
 >A : typeof A
@@ -104,7 +107,9 @@ class A {
 
         const b = new A.#fieldFunc2(0, ...arr, 3);
 >b : any
+>  : ^^^
 >new A.#fieldFunc2(0, ...arr, 3) : any
+>                                : ^^^
 >A.#fieldFunc2 : (a: any, ...b: any[]) => void
 >              : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^
 >A : typeof A

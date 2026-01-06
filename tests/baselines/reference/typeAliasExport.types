@@ -11,8 +11,11 @@ declare module "a" {
 
   export var a;
 >a : any
+>  : ^^^
 
   export type a = typeof a;
 >a : any
+>  : ^^^
 >a : any
+>  : ^^^
 }

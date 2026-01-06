@@ -1,7 +1,8 @@
+ES5SymbolProperty5.ts(7,9): error TS2454: Variable 'Symbol' is used before being assigned.
 ES5SymbolProperty5.ts(7,26): error TS2554: Expected 0 arguments, but got 1.
 
 
-==== ES5SymbolProperty5.ts (1 errors) ====
+==== ES5SymbolProperty5.ts (2 errors) ====
     var Symbol: { iterator: symbol };
     
     class C {
@@ -9,5 +10,7 @@ ES5SymbolProperty5.ts(7,26): error TS2554: Expected 0 arguments, but got 1.
     }
     
     (new C)[Symbol.iterator](0) // Should error
+            ~~~~~~
+!!! error TS2454: Variable 'Symbol' is used before being assigned.
                              ~
 !!! error TS2554: Expected 0 arguments, but got 1.

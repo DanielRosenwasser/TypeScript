@@ -2,9 +2,13 @@ duplicatePropertyNames.ts(4,5): error TS2300: Duplicate identifier 'foo'.
 duplicatePropertyNames.ts(5,5): error TS2300: Duplicate identifier 'foo'.
 duplicatePropertyNames.ts(14,5): error TS2300: Duplicate identifier 'foo'.
 duplicatePropertyNames.ts(15,5): error TS2300: Duplicate identifier 'foo'.
+duplicatePropertyNames.ts(19,5): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
 duplicatePropertyNames.ts(20,5): error TS2300: Duplicate identifier 'foo'.
+duplicatePropertyNames.ts(20,5): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
 duplicatePropertyNames.ts(22,5): error TS2393: Duplicate function implementation.
+duplicatePropertyNames.ts(22,9): error TS7006: Parameter 'x' implicitly has an 'any' type.
 duplicatePropertyNames.ts(23,5): error TS2393: Duplicate function implementation.
+duplicatePropertyNames.ts(23,9): error TS7006: Parameter 'x' implicitly has an 'any' type.
 duplicatePropertyNames.ts(26,5): error TS2300: Duplicate identifier 'baz'.
 duplicatePropertyNames.ts(30,5): error TS2300: Duplicate identifier 'foo'.
 duplicatePropertyNames.ts(31,5): error TS2300: Duplicate identifier 'foo'.
@@ -16,7 +20,7 @@ duplicatePropertyNames.ts(44,5): error TS1117: An object literal cannot have mul
 duplicatePropertyNames.ts(46,5): error TS1117: An object literal cannot have multiple properties with the same name.
 
 
-==== duplicatePropertyNames.ts (16 errors) ====
+==== duplicatePropertyNames.ts (20 errors) ====
     // duplicate property names are an error in all types
     
     interface Number {
@@ -44,16 +48,24 @@ duplicatePropertyNames.ts(46,5): error TS1117: An object literal cannot have mul
     
     class C {
         foo: string;
+        ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
         foo: string;
         ~~~
 !!! error TS2300: Duplicate identifier 'foo'.
+        ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
     
         bar(x) { }
         ~~~
 !!! error TS2393: Duplicate function implementation.
+            ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         bar(x) { }
         ~~~
 !!! error TS2393: Duplicate function implementation.
+            ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
     
         baz = () => { }
         baz = () => { }

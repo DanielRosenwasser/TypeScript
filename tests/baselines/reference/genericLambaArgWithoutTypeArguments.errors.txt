@@ -1,11 +1,14 @@
+genericLambaArgWithoutTypeArguments.ts(4,14): error TS7006: Parameter 'a' implicitly has an 'any' type.
 genericLambaArgWithoutTypeArguments.ts(7,11): error TS2314: Generic type 'Foo<T>' requires 1 type argument(s).
 
 
-==== genericLambaArgWithoutTypeArguments.ts (1 errors) ====
+==== genericLambaArgWithoutTypeArguments.ts (2 errors) ====
     interface Foo<T> {
        x: T;
     }
     function foo(a) {
+                 ~
+!!! error TS7006: Parameter 'a' implicitly has an 'any' type.
        return null;
     }
     foo((arg: Foo) => { return arg.x; });

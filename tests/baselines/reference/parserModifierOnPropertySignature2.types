@@ -4,8 +4,10 @@
 interface Foo{
     public
 >public : any
+>       : ^^^
 
     biz;
 >biz : any
+>    : ^^^
 }
 

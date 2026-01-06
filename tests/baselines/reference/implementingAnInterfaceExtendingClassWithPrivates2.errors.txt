@@ -1,36 +1,62 @@
+implementingAnInterfaceExtendingClassWithPrivates2.ts(2,13): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(10,5): error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
 implementingAnInterfaceExtendingClassWithPrivates2.ts(13,7): error TS2415: Class 'Bar2' incorrectly extends base class 'Foo'.
   Property 'x' is private in type 'Foo' but not in type 'Bar2'.
 implementingAnInterfaceExtendingClassWithPrivates2.ts(13,7): error TS2420: Class 'Bar2' incorrectly implements interface 'I'.
   Property 'x' is private in type 'I' but not in type 'Bar2'.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(14,5): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(15,5): error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
 implementingAnInterfaceExtendingClassWithPrivates2.ts(18,7): error TS2415: Class 'Bar3' incorrectly extends base class 'Foo'.
   Types have separate declarations of a private property 'x'.
 implementingAnInterfaceExtendingClassWithPrivates2.ts(18,7): error TS2420: Class 'Bar3' incorrectly implements interface 'I'.
   Types have separate declarations of a private property 'x'.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(19,13): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(20,5): error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(26,17): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(30,9): error TS2564: Property 'z' has no initializer and is not definitely assigned in the constructor.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(38,9): error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(39,9): error TS2564: Property 'z' has no initializer and is not definitely assigned in the constructor.
 implementingAnInterfaceExtendingClassWithPrivates2.ts(42,11): error TS2415: Class 'Bar2' incorrectly extends base class 'Foo'.
   Property 'x' is private in type 'Foo' but not in type 'Bar2'.
 implementingAnInterfaceExtendingClassWithPrivates2.ts(42,11): error TS2420: Class 'Bar2' incorrectly implements interface 'I'.
   Property 'z' is missing in type 'Bar2' but required in type 'I'.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(43,9): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(44,9): error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
 implementingAnInterfaceExtendingClassWithPrivates2.ts(47,11): error TS2415: Class 'Bar3' incorrectly extends base class 'Foo'.
   Types have separate declarations of a private property 'x'.
 implementingAnInterfaceExtendingClassWithPrivates2.ts(47,11): error TS2420: Class 'Bar3' incorrectly implements interface 'I'.
   Property 'z' is missing in type 'Bar3' but required in type 'I'.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(48,17): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(49,9): error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(56,17): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(60,17): error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
 implementingAnInterfaceExtendingClassWithPrivates2.ts(67,11): error TS2420: Class 'Bar' incorrectly implements interface 'I'.
   Property 'y' is missing in type 'Bar' but required in type 'I'.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(68,9): error TS2564: Property 'z' has no initializer and is not definitely assigned in the constructor.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(72,14): error TS2454: Variable 'b' is used before being assigned.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(73,14): error TS2454: Variable 'b' is used before being assigned.
 implementingAnInterfaceExtendingClassWithPrivates2.ts(73,16): error TS2341: Property 'x' is private and only accessible within class 'Foo'.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(74,14): error TS2454: Variable 'b' is used before being assigned.
 implementingAnInterfaceExtendingClassWithPrivates2.ts(74,16): error TS2339: Property 'y' does not exist on type 'Bar'.
 implementingAnInterfaceExtendingClassWithPrivates2.ts(76,11): error TS2415: Class 'Bar2' incorrectly extends base class 'Foo'.
   Property 'x' is private in type 'Foo' but not in type 'Bar2'.
 implementingAnInterfaceExtendingClassWithPrivates2.ts(76,11): error TS2420: Class 'Bar2' incorrectly implements interface 'I'.
   Property 'y' is missing in type 'Bar2' but required in type 'I'.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(77,9): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(78,9): error TS2564: Property 'z' has no initializer and is not definitely assigned in the constructor.
 implementingAnInterfaceExtendingClassWithPrivates2.ts(81,11): error TS2415: Class 'Bar3' incorrectly extends base class 'Foo'.
   Types have separate declarations of a private property 'x'.
 implementingAnInterfaceExtendingClassWithPrivates2.ts(81,11): error TS2420: Class 'Bar3' incorrectly implements interface 'I'.
   Property 'y' is missing in type 'Bar3' but required in type 'I'.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(82,17): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
+implementingAnInterfaceExtendingClassWithPrivates2.ts(83,9): error TS2564: Property 'z' has no initializer and is not definitely assigned in the constructor.
 
 
-==== implementingAnInterfaceExtendingClassWithPrivates2.ts (15 errors) ====
+==== implementingAnInterfaceExtendingClassWithPrivates2.ts (39 errors) ====
     class Foo {
         private x: string;
+                ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
     }
     
     interface I extends Foo {
@@ -39,6 +65,8 @@ implementingAnInterfaceExtendingClassWithPrivates2.ts(81,11): error TS2420: Clas
     
     class Bar extends Foo implements I { // ok
         y: number;
+        ~
+!!! error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
     }
     
     class Bar2 extends Foo implements I { // error
@@ -49,7 +77,11 @@ implementingAnInterfaceExtendingClassWithPrivates2.ts(81,11): error TS2420: Clas
 !!! error TS2420: Class 'Bar2' incorrectly implements interface 'I'.
 !!! error TS2420:   Property 'x' is private in type 'I' but not in type 'Bar2'.
         x: string;
+        ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
         y: number;
+        ~
+!!! error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
     }
     
     class Bar3 extends Foo implements I { // error
@@ -60,17 +92,25 @@ implementingAnInterfaceExtendingClassWithPrivates2.ts(81,11): error TS2420: Clas
 !!! error TS2420: Class 'Bar3' incorrectly implements interface 'I'.
 !!! error TS2420:   Types have separate declarations of a private property 'x'.
         private x: string;
+                ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
         y: number;
+        ~
+!!! error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
     }
     
     // another level of indirection
     module M {
         class Foo {
             private x: string;
+                    ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
         }
     
         class Baz extends Foo {
             z: number;
+            ~
+!!! error TS2564: Property 'z' has no initializer and is not definitely assigned in the constructor.
         }
     
         interface I extends Baz {
@@ -79,7 +119,11 @@ implementingAnInterfaceExtendingClassWithPrivates2.ts(81,11): error TS2420: Clas
     
         class Bar extends Foo implements I { // ok
             y: number;
+            ~
+!!! error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
             z: number;
+            ~
+!!! error TS2564: Property 'z' has no initializer and is not definitely assigned in the constructor.
         }
     
         class Bar2 extends Foo implements I { // error
@@ -91,7 +135,11 @@ implementingAnInterfaceExtendingClassWithPrivates2.ts(81,11): error TS2420: Clas
 !!! error TS2420:   Property 'z' is missing in type 'Bar2' but required in type 'I'.
 !!! related TS2728 implementingAnInterfaceExtendingClassWithPrivates2.ts:30:9: 'z' is declared here.
             x: string;
+            ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
             y: number;
+            ~
+!!! error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
         }
     
         class Bar3 extends Foo implements I { // error
@@ -103,7 +151,11 @@ implementingAnInterfaceExtendingClassWithPrivates2.ts(81,11): error TS2420: Clas
 !!! error TS2420:   Property 'z' is missing in type 'Bar3' but required in type 'I'.
 !!! related TS2728 implementingAnInterfaceExtendingClassWithPrivates2.ts:30:9: 'z' is declared here.
             private x: string;
+                    ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
             y: number;
+            ~
+!!! error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
         }
     }
     
@@ -111,10 +163,14 @@ implementingAnInterfaceExtendingClassWithPrivates2.ts(81,11): error TS2420: Clas
     module M2 {
         class Foo {
             private x: string;
+                    ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
         }
     
         class Baz extends Foo {
             private y: number;
+                    ~
+!!! error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
         }
     
         interface I extends Baz {
@@ -127,14 +183,22 @@ implementingAnInterfaceExtendingClassWithPrivates2.ts(81,11): error TS2420: Clas
 !!! error TS2420:   Property 'y' is missing in type 'Bar' but required in type 'I'.
 !!! related TS2728 implementingAnInterfaceExtendingClassWithPrivates2.ts:60:17: 'y' is declared here.
             z: number;
+            ~
+!!! error TS2564: Property 'z' has no initializer and is not definitely assigned in the constructor.
         }
     
         var b: Bar;
         var r1 = b.z;
+                 ~
+!!! error TS2454: Variable 'b' is used before being assigned.
         var r2 = b.x; // error
+                 ~
+!!! error TS2454: Variable 'b' is used before being assigned.
                    ~
 !!! error TS2341: Property 'x' is private and only accessible within class 'Foo'.
         var r3 = b.y; // error
+                 ~
+!!! error TS2454: Variable 'b' is used before being assigned.
                    ~
 !!! error TS2339: Property 'y' does not exist on type 'Bar'.
     
@@ -147,7 +211,11 @@ implementingAnInterfaceExtendingClassWithPrivates2.ts(81,11): error TS2420: Clas
 !!! error TS2420:   Property 'y' is missing in type 'Bar2' but required in type 'I'.
 !!! related TS2728 implementingAnInterfaceExtendingClassWithPrivates2.ts:60:17: 'y' is declared here.
             x: string;
+            ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
             z: number;
+            ~
+!!! error TS2564: Property 'z' has no initializer and is not definitely assigned in the constructor.
         }
     
         class Bar3 extends Foo implements I { // error
@@ -159,6 +227,10 @@ implementingAnInterfaceExtendingClassWithPrivates2.ts(81,11): error TS2420: Clas
 !!! error TS2420:   Property 'y' is missing in type 'Bar3' but required in type 'I'.
 !!! related TS2728 implementingAnInterfaceExtendingClassWithPrivates2.ts:60:17: 'y' is declared here.
             private x: string;
+                    ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
             z: number;
+            ~
+!!! error TS2564: Property 'z' has no initializer and is not definitely assigned in the constructor.
         }
     }

@@ -3,11 +3,13 @@
 === objectRestAssignment.ts ===
 let ka: any;
 >ka : any
+>   : ^^^
 
 let nested: { ki };
 >nested : { ki: any; }
 >       : ^^^^^^^^^^^^
 >ki : any
+>   : ^^^
 
 let other: number;
 >other : number
@@ -23,7 +25,9 @@ let complex: { x: { ka, ki }, y: number };
 >x : { ka: any; ki: any; }
 >  : ^^^^^^^^^^^^^^^^^^^^^
 >ka : any
+>   : ^^^
 >ki : any
+>   : ^^^
 >y : number
 >  : ^^^^^^
 
@@ -39,6 +43,7 @@ let complex: { x: { ka, ki }, y: number };
 >{ ka, ...nested } : { ki: any; ka: any; }
 >                  : ^^^^^^^^^^^^^^^^^^^^^
 >ka : any
+>   : ^^^
 >nested : { ki: any; }
 >       : ^^^^^^^^^^^^
 >y : number

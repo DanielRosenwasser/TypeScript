@@ -23,7 +23,9 @@ class C {
 >foo : { (x: number): any; (x: number, y: string): any; }
 >    : ^^^ ^^      ^^^^^^^^^ ^^      ^^ ^^      ^^^^^^^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 
     public bar(x: 'hi');
 >bar : { (x: "hi"): any; (x: string): any; (x: number, y: string): any; }
@@ -49,7 +51,9 @@ class C {
 >bar : { (x: "hi"): any; (x: string): any; (x: number, y: string): any; }
 >    : ^^^ ^^    ^^^^^^^^^ ^^      ^^^^^^^^^ ^^      ^^ ^^      ^^^^^^^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 
     public static foo(x: number);
 >foo : { (x: number): any; (x: number, y: string): any; }
@@ -69,7 +73,9 @@ class C {
 >foo : { (x: number): any; (x: number, y: string): any; }
 >    : ^^^ ^^      ^^^^^^^^^ ^^      ^^ ^^      ^^^^^^^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 
     public static bar(x: 'hi');
 >bar : { (x: "hi"): any; (x: string): any; (x: number, y: string): any; }
@@ -95,7 +101,9 @@ class C {
 >bar : { (x: "hi"): any; (x: string): any; (x: number, y: string): any; }
 >    : ^^^ ^^    ^^^^^^^^^ ^^      ^^^^^^^^^ ^^      ^^ ^^      ^^^^^^^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 }
 
 class D<T> {
@@ -120,7 +128,9 @@ class D<T> {
 >foo : { (x: number): any; (x: T, y: T): any; }
 >    : ^^^ ^^      ^^^^^^^^^ ^^ ^^ ^^ ^^^^^^^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 
     public bar(x: 'hi');
 >bar : { (x: "hi"): any; (x: string): any; (x: T, y: T): any; }
@@ -146,7 +156,9 @@ class D<T> {
 >bar : { (x: "hi"): any; (x: string): any; (x: T, y: T): any; }
 >    : ^^^ ^^    ^^^^^^^^^ ^^      ^^^^^^^^^ ^^ ^^ ^^ ^^^^^^^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 
     public static foo(x: number);
 >foo : { (x: number): any; (x: number, y: string): any; }
@@ -166,7 +178,9 @@ class D<T> {
 >foo : { (x: number): any; (x: number, y: string): any; }
 >    : ^^^ ^^      ^^^^^^^^^ ^^      ^^ ^^      ^^^^^^^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 
     public static bar(x: 'hi');
 >bar : { (x: "hi"): any; (x: string): any; (x: number, y: string): any; }
@@ -192,6 +206,8 @@ class D<T> {
 >bar : { (x: "hi"): any; (x: string): any; (x: number, y: string): any; }
 >    : ^^^ ^^    ^^^^^^^^^ ^^      ^^^^^^^^^ ^^      ^^ ^^      ^^^^^^^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 
 }

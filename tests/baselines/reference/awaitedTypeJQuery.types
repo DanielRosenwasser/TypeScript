@@ -137,8 +137,8 @@ interface PromiseBase<TR, TJ, TN,
 >           : ^^^^
 
             progressFilter?: (t: TN, u: UN, v: VN, ...s: SN[]) => PromiseBase<ARP, AJP, ANP,
->progressFilter : (t: TN, u: UN, v: VN, ...s: SN[]) => PromiseBase<ARP, AJP, ANP, BRP, BJP, BNP, CRP, CJP, CNP, RRP, RJP, RNP> | Thenable<ANP> | ANP
->               : ^ ^^  ^^ ^^  ^^ ^^  ^^^^^ ^^    ^^^^^                                                                                             
+>progressFilter : ((t: TN, u: UN, v: VN, ...s: SN[]) => PromiseBase<ARP, AJP, ANP, BRP, BJP, BNP, CRP, CJP, CNP, RRP, RJP, RNP> | Thenable<ANP> | ANP) | undefined
+>               : ^^ ^^  ^^ ^^  ^^ ^^  ^^^^^ ^^    ^^^^^                                                                                             ^^^^^^^^^^^^^
 >t : TN
 >  : ^^
 >u : UN
@@ -196,8 +196,8 @@ interface PromiseBase<TR, TJ, TN,
                 CRF, CJF, CNF,
                 RRF, RJF, RNF> | Thenable<ARF> | ARF,
             progressFilter?: null): PromiseBase<ARD | ARF, AJD | AJF, AND | ANF,
->progressFilter : null
->               : ^^^^
+>progressFilter : null | undefined
+>               : ^^^^^^^^^^^^^^^^
 
         BRD | BRF, BJD | BJF, BND | BNF,
         CRD | CRF, CJD | CJF, CND | CNF,
@@ -229,8 +229,8 @@ interface PromiseBase<TR, TJ, TN,
                 CRF, CJF, CNF,
                 RRF, RJF, RNF> | Thenable<ARF> | ARF,
             progressFilter?: null): PromiseBase<ARF, AJF, ANF,
->progressFilter : null
->               : ^^^^
+>progressFilter : null | undefined
+>               : ^^^^^^^^^^^^^^^^
 
         BRF, BJF, BNF,
         CRF, CJF, CNF,
@@ -258,12 +258,12 @@ interface PromiseBase<TR, TJ, TN,
                 CRD, CJD, CND,
                 RRD, RJD, RND> | Thenable<ARD> | ARD,
             failFilter?: null,
->failFilter : null
->           : ^^^^
+>failFilter : null | undefined
+>           : ^^^^^^^^^^^^^^^^
 
             progressFilter?: null): PromiseBase<ARD, AJD, AND,
->progressFilter : null
->               : ^^^^
+>progressFilter : null | undefined
+>               : ^^^^^^^^^^^^^^^^
 
         BRD, BJD, BND,
         CRD, CJD, CND,

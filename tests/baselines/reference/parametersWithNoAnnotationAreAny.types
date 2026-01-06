@@ -5,7 +5,9 @@ function foo(x) { return x; }
 >foo : (x: any) => any
 >    : ^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >x : any
+>  : ^^^
 
 var f = function foo(x) { return x; }
 >f : (x: any) => any
@@ -15,7 +17,9 @@ var f = function foo(x) { return x; }
 >foo : (x: any) => any
 >    : ^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >x : any
+>  : ^^^
 
 var f2 = (x) => x;
 >f2 : (x: any) => any
@@ -23,7 +27,9 @@ var f2 = (x) => x;
 >(x) => x : (x: any) => any
 >         : ^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >x : any
+>  : ^^^
 
 var f3 = <T>(x) => x;
 >f3 : <T>(x: any) => any
@@ -31,7 +37,9 @@ var f3 = <T>(x) => x;
 ><T>(x) => x : <T>(x: any) => any
 >            : ^ ^^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >x : any
+>  : ^^^
 
 class C {
 >C : C
@@ -41,9 +49,11 @@ class C {
 >foo : (x: any) => any
 >    : ^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
         return x;
 >x : any
+>  : ^^^
     }
 }
 
@@ -52,12 +62,15 @@ interface I {
 >foo : (x: any) => any
 >    : ^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     foo2(x, y);
 >foo2 : (x: any, y: any) => any
 >     : ^ ^^^^^^^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 }
 
 var a: {
@@ -68,6 +81,7 @@ var a: {
 >foo : (x: any) => any
 >    : ^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 }
 
 var b = {
@@ -80,9 +94,11 @@ var b = {
 >foo : (x: any) => any
 >    : ^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
         return x;
 >x : any
+>  : ^^^
 
     },
     a: function foo(x) {
@@ -93,9 +109,11 @@ var b = {
 >foo : (x: any) => any
 >    : ^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
         return x;
 >x : any
+>  : ^^^
 
     },
     b: (x) => x
@@ -104,5 +122,7 @@ var b = {
 >(x) => x : (x: any) => any
 >         : ^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >x : any
+>  : ^^^
 }

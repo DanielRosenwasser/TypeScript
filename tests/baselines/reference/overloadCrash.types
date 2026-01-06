@@ -43,6 +43,7 @@ var i3:I3;
 
 foo(i3, i3); // should not crash the compiler :)
 >foo(i3, i3) : any
+>            : ^^^
 >foo : { (...n: I1[]): any; (n1: I2, n3: I2): any; }
 >    : ^^^^^^ ^^    ^^^^^^^^^  ^^  ^^  ^^  ^^^^^^^^^
 >i3 : I3

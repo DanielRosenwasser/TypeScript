@@ -44,10 +44,12 @@ Output::
 
 
 //// [/users/username/projects/project/file1.js]
+"use strict";
 var x = 10;
 
 
 //// [/users/username/projects/project/file2.js]
+"use strict";
 var y = 20;
 
 
@@ -207,6 +209,7 @@ Output::
 
 
 //// [/users/username/projects/project/file1.js]
+"use strict";
 var z = 10;
 
 

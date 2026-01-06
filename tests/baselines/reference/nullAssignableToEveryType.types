@@ -50,6 +50,7 @@ var e: Date = null;
 
 var f: any = null;
 >f : any
+>  : ^^^
 
 var g: void = null;
 >g : void

@@ -15,6 +15,7 @@ declare module JSX {
 <span w='err' />;
 
 //// [file.jsx]
+"use strict";
 // OK
 <div n='x'/>;
 // Error

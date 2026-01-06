@@ -5,6 +5,7 @@ function foo(x:any) {}
 >foo : (x: any) => void
 >    : ^ ^^   ^^^^^^^^^
 >x : any
+>  : ^^^
 
 foo(()=>this.window);
 >foo(()=>this.window) : void

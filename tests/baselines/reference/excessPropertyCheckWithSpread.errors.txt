@@ -1,11 +1,14 @@
 excessPropertyCheckWithSpread.ts(1,25): error TS2842: 'number' is an unused renaming of 'a'. Did you intend to use it as a type annotation?
+excessPropertyCheckWithSpread.ts(1,25): error TS7031: Binding element 'number' implicitly has an 'any' type.
 
 
-==== excessPropertyCheckWithSpread.ts (1 errors) ====
+==== excessPropertyCheckWithSpread.ts (2 errors) ====
     declare function f({ a: number }): void
                             ~~~~~~
 !!! error TS2842: 'number' is an unused renaming of 'a'. Did you intend to use it as a type annotation?
 !!! related TS2843 excessPropertyCheckWithSpread.ts:1:33: We can only write a type for 'a' by adding a type for the entire parameter here.
+                            ~~~~~~
+!!! error TS7031: Binding element 'number' implicitly has an 'any' type.
     interface I {
         readonly n: number;
     }

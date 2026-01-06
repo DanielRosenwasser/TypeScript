@@ -17,7 +17,9 @@ class C {
 
     let a = yield 1;
 >a : any
+>  : ^^^
 >yield 1 : any
+>        : ^^^
 >1 : 1
 >  : ^
   }

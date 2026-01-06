@@ -10,6 +10,7 @@ class B {
 >this.n = 1 : 1
 >           : ^
 >this.n : any
+>       : ^^^
 >this : this
 >     : ^^^^
 >n : any
@@ -73,6 +74,7 @@ D.prototype.foo = () =>  {
 >this.n = 'not checked, so no error' : "not checked, so no error"
 >                                    : ^^^^^^^^^^^^^^^^^^^^^^^^^^
 >this.n : any
+>       : ^^^
 >this : typeof globalThis
 >     : ^^^^^^^^^^^^^^^^^
 >n : any
@@ -90,6 +92,7 @@ Module.prototype.identifier = undefined
 >Module.prototype.identifier = undefined : undefined
 >                                        : ^^^^^^^^^
 >Module.prototype.identifier : any
+>                            : ^^^
 >Module.prototype : Module
 >                 : ^^^^^^
 >Module : typeof Module
@@ -105,6 +108,7 @@ Module.prototype.size = null
 >Module.prototype.size = null : null
 >                             : ^^^^
 >Module.prototype.size : any
+>                      : ^^^
 >Module.prototype : Module
 >                 : ^^^^^^
 >Module : typeof Module

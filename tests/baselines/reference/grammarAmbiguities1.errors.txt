@@ -1,3 +1,5 @@
+grammarAmbiguities1.ts(3,12): error TS7006: Parameter 'x' implicitly has an 'any' type.
+grammarAmbiguities1.ts(4,18): error TS7006: Parameter 'x' implicitly has an 'any' type.
 grammarAmbiguities1.ts(8,3): error TS2365: Operator '<' cannot be applied to types '<T, U>(x: any) => any' and 'typeof A'.
 grammarAmbiguities1.ts(8,10): error TS2365: Operator '>' cannot be applied to types 'typeof B' and 'number'.
 grammarAmbiguities1.ts(8,10): error TS2554: Expected 1 arguments, but got 2.
@@ -6,11 +8,15 @@ grammarAmbiguities1.ts(9,10): error TS2365: Operator '>' cannot be applied to ty
 grammarAmbiguities1.ts(9,10): error TS2554: Expected 1 arguments, but got 2.
 
 
-==== grammarAmbiguities1.ts (6 errors) ====
+==== grammarAmbiguities1.ts (8 errors) ====
     class A { foo() { } }
     class B { bar() { }}
     function f(x) { return x; }
+               ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
     function g<T, U>(x) { return f(x); }
+                     ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
     g<A, B>(7)
     
     f(g<A, B>(7));

@@ -3,6 +3,7 @@
 === compoundAssignmentLHSIsReference.ts ===
 var value;
 >value : any
+>      : ^^^
 
 // identifiers: variable and parameter
 var x1: number;
@@ -14,13 +15,16 @@ x1 *= value;
 >            : ^^^^^^
 >x1 : number
 >   : ^^^^^^
->value : any
+>value : undefined
+>      : ^^^^^^^^^
 
 x1 += value;
 >x1 += value : any
+>            : ^^^
 >x1 : number
 >   : ^^^^^^
->value : any
+>value : undefined
+>      : ^^^^^^^^^
 
 function fn1(x2: number) {
 >fn1 : (x2: number) => void
@@ -34,12 +38,15 @@ function fn1(x2: number) {
 >x2 : number
 >   : ^^^^^^
 >value : any
+>      : ^^^
 
     x2 += value;
 >x2 += value : any
+>            : ^^^
 >x2 : number
 >   : ^^^^^^
 >value : any
+>      : ^^^
 }
 
 // property accesses
@@ -58,17 +65,20 @@ x3.a *= value;
 >   : ^^^^^      ^^^
 >a : number
 >  : ^^^^^^
->value : any
+>value : undefined
+>      : ^^^^^^^^^
 
 x3.a += value;
 >x3.a += value : any
+>              : ^^^
 >x3.a : number
 >     : ^^^^^^
 >x3 : { a: number; }
 >   : ^^^^^      ^^^
 >a : number
 >  : ^^^^^^
->value : any
+>value : undefined
+>      : ^^^^^^^^^
 
 x3['a'] *= value;
 >x3['a'] *= value : number
@@ -79,17 +89,20 @@ x3['a'] *= value;
 >   : ^^^^^      ^^^
 >'a' : "a"
 >    : ^^^
->value : any
+>value : undefined
+>      : ^^^^^^^^^
 
 x3['a'] += value;
 >x3['a'] += value : any
+>                 : ^^^
 >x3['a'] : number
 >        : ^^^^^^
 >x3 : { a: number; }
 >   : ^^^^^      ^^^
 >'a' : "a"
 >    : ^^^
->value : any
+>value : undefined
+>      : ^^^^^^^^^
 
 // parentheses, the contained expression is reference
 (x1) *= value;
@@ -99,15 +112,18 @@ x3['a'] += value;
 >     : ^^^^^^
 >x1 : number
 >   : ^^^^^^
->value : any
+>value : undefined
+>      : ^^^^^^^^^
 
 (x1) += value;
 >(x1) += value : any
+>              : ^^^
 >(x1) : number
 >     : ^^^^^^
 >x1 : number
 >   : ^^^^^^
->value : any
+>value : undefined
+>      : ^^^^^^^^^
 
 function fn2(x4: number) {
 >fn2 : (x4: number) => void
@@ -123,14 +139,17 @@ function fn2(x4: number) {
 >x4 : number
 >   : ^^^^^^
 >value : any
+>      : ^^^
 
     (x4) += value;
 >(x4) += value : any
+>              : ^^^
 >(x4) : number
 >     : ^^^^^^
 >x4 : number
 >   : ^^^^^^
 >value : any
+>      : ^^^
 }
 
 (x3.a) *= value;
@@ -144,10 +163,12 @@ function fn2(x4: number) {
 >   : ^^^^^      ^^^
 >a : number
 >  : ^^^^^^
->value : any
+>value : undefined
+>      : ^^^^^^^^^
 
 (x3.a) += value;
 >(x3.a) += value : any
+>                : ^^^
 >(x3.a) : number
 >       : ^^^^^^
 >x3.a : number
@@ -156,7 +177,8 @@ function fn2(x4: number) {
 >   : ^^^^^      ^^^
 >a : number
 >  : ^^^^^^
->value : any
+>value : undefined
+>      : ^^^^^^^^^
 
 (x3['a']) *= value;
 >(x3['a']) *= value : number
@@ -169,10 +191,12 @@ function fn2(x4: number) {
 >   : ^^^^^      ^^^
 >'a' : "a"
 >    : ^^^
->value : any
+>value : undefined
+>      : ^^^^^^^^^
 
 (x3['a']) += value;
 >(x3['a']) += value : any
+>                   : ^^^
 >(x3['a']) : number
 >          : ^^^^^^
 >x3['a'] : number
@@ -181,5 +205,6 @@ function fn2(x4: number) {
 >   : ^^^^^      ^^^
 >'a' : "a"
 >    : ^^^
->value : any
+>value : undefined
+>      : ^^^^^^^^^
 

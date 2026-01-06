@@ -1,4 +1,9 @@
 error TS5053: Option 'reactNamespace' cannot be specified with option 'jsxFactory'.
+test.tsx(12,4): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+test.tsx(12,31): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+test.tsx(13,4): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+test.tsx(13,19): error TS2454: Variable 'c' is used before being assigned.
+test.tsx(13,27): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
 
 
 !!! error TS5053: Option 'reactNamespace' cannot be specified with option 'jsxFactory'.
@@ -33,7 +38,7 @@ error TS5053: Option 'reactNamespace' cannot be specified with option 'jsxFactor
         return text[0].toLowerCase() + text.substring(1);
     }
     
-==== test.tsx (0 errors) ====
+==== test.tsx (5 errors) ====
     import { Element} from './Element';
     
     let c: {
@@ -46,7 +51,17 @@ error TS5053: Option 'reactNamespace' cannot be specified with option 'jsxFactor
     	view() {
     		return [
     			<meta content="helloworld"></meta>,
+    			~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+    			                           ~~~~~~~
+!!! error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
     			<meta content={c.a!.b}></meta>
+    			~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+    			               ~
+!!! error TS2454: Variable 'c' is used before being assigned.
+    			                       ~~~~~~~
+!!! error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
     		];
     	}
     }

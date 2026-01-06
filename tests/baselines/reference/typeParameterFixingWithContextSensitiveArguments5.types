@@ -33,6 +33,7 @@ interface A { a: A; }
 
 interface B extends A { b: any; }
 >b : any
+>  : ^^^
 
 var a: A, b: B;
 >a : A
@@ -56,6 +57,7 @@ var d = f(a, b, u2 => u2.b, t2 => t2);
 >u2 : B
 >   : ^
 >u2.b : any
+>     : ^^^
 >u2 : B
 >   : ^
 >b : any
@@ -63,5 +65,7 @@ var d = f(a, b, u2 => u2.b, t2 => t2);
 >t2 => t2 : (t2: any) => any
 >         : ^  ^^^^^^^^^^^^^
 >t2 : any
+>   : ^^^
 >t2 : any
+>   : ^^^
 

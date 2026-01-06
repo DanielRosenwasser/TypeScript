@@ -44,3 +44,4 @@ module M3 {
 }
 
 //// [mergedInterfacesWithConflictingPropertyNames.js]
+"use strict";

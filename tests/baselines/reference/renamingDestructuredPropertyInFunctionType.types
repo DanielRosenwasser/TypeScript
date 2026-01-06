@@ -6,8 +6,8 @@
 type O = { a?: string; b: number; c: number; };
 >O : O
 >  : ^
->a : string
->  : ^^^^^^
+>a : string | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >b : number
 >  : ^^^^^^
 >c : number
@@ -24,16 +24,16 @@ type F2 = ({ a: string }: O) => any; // Error
 >   : ^^
 >a : any
 >  : ^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 
 type F3 = ({ a: string, b, c }: O) => any; // Error
 >F3 : F3
 >   : ^^
 >a : any
 >  : ^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 >b : number
 >  : ^^^^^^
 >c : number
@@ -44,16 +44,16 @@ type F4 = ({ a: string }: O) => any; // Error
 >   : ^^
 >a : any
 >  : ^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 
 type F5 = ({ a: string, b, c }: O) => any; // Error
 >F5 : F5
 >   : ^^
 >a : any
 >  : ^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 >b : number
 >  : ^^^^^^
 >c : number
@@ -116,16 +116,16 @@ type G2 = new ({ a: string }: O) => any; // Error
 >   : ^^
 >a : any
 >  : ^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 
 type G3 = new ({ a: string, b, c }: O) => any; // Error
 >G3 : G3
 >   : ^^
 >a : any
 >  : ^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 >b : number
 >  : ^^^^^^
 >c : number
@@ -136,16 +136,16 @@ type G4 = new ({ a: string }: O) => any; // Error
 >   : ^^
 >a : any
 >  : ^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 
 type G5 = new ({ a: string, b, c }: O) => any; // Error
 >G5 : G5
 >   : ^^
 >a : any
 >  : ^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 >b : number
 >  : ^^^^^^
 >c : number
@@ -216,8 +216,8 @@ type F12 = ({ ["a"]: string }: O) => void; // Error
 >    : ^^^
 >"a" : "a"
 >    : ^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 
 type F13 = ({ [2]: string }) => void; // Error
 >F13 : F13
@@ -244,8 +244,8 @@ type G12 = new ({ ["a"]: string }: O) => void; // Error
 >    : ^^^
 >"a" : "a"
 >    : ^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 
 type G13 = new ({ [2]: string }) => void; // Error
 >G13 : G13
@@ -297,8 +297,8 @@ function f1({ a: string }: O) { }
 >   : ^             ^^ ^^^^^^^^^
 >a : any
 >  : ^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 
 const f2 = function({ a: string }: O) { };
 >f2 : ({ a: string }: O) => void
@@ -307,8 +307,8 @@ const f2 = function({ a: string }: O) { };
 >                               : ^             ^^ ^^^^^^^^^
 >a : any
 >  : ^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 
 const f3 = ({ a: string, b, c }: O) => { };
 >f3 : ({ a: string, b, c }: O) => void
@@ -317,8 +317,8 @@ const f3 = ({ a: string, b, c }: O) => { };
 >                                : ^                   ^^ ^^^^^^^^^
 >a : any
 >  : ^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 >b : number
 >  : ^^^^^^
 >c : number
@@ -331,12 +331,12 @@ const f4 = function({ a: string }: O): typeof string { return string; };
 >                                                             : ^             ^^ ^^^^^             
 >a : any
 >  : ^^^
->string : string
->       : ^^^^^^
->string : string
->       : ^^^^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 
 const f5 = ({ a: string, b, c }: O): typeof string => '';
 >f5 : ({ a: string, b, c }: O) => typeof string
@@ -345,14 +345,14 @@ const f5 = ({ a: string, b, c }: O): typeof string => '';
 >                                              : ^                   ^^ ^^^^^             
 >a : any
 >  : ^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 >b : number
 >  : ^^^^^^
 >c : number
 >  : ^^^^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 >'' : ""
 >   : ^^
 
@@ -367,8 +367,8 @@ const obj1 = {
 >       : ^             ^^ ^^^^^^^^^
 >a : any
 >  : ^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 
 };
 const obj2 = {
@@ -382,12 +382,12 @@ const obj2 = {
 >       : ^             ^^ ^^^^^             
 >a : any
 >  : ^^^
->string : string
->       : ^^^^^^
->string : string
->       : ^^^^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 
 };
 function f6({ a: string = "" }: O) { }
@@ -421,8 +421,8 @@ const f8 = ({ "a": string }: O) => { };
 >   : ^               ^^ ^^^^^^^^^
 >({ "a": string }: O) => { } : ({ "a": string }: O) => void
 >                            : ^               ^^ ^^^^^^^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 
 function f9 ({ 2: string }) { };
 >f9 : ({ 2: string }: { 2: any; }) => void
@@ -435,8 +435,8 @@ function f10 ({ ["a"]: string }: O) { };
 >    : ^                 ^^ ^^^^^^^^^
 >"a" : "a"
 >    : ^^^
->string : string
->       : ^^^^^^
+>string : string | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 
 const f11 =  ({ [2]: string }) => { };
 >f11 : ({ [2]: string }: { 2: any; }) => void

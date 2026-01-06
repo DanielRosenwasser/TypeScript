@@ -2,9 +2,19 @@ exportNonInitializedVariablesAMD.ts(1,4): error TS1123: Variable declaration lis
 exportNonInitializedVariablesAMD.ts(2,1): error TS1214: Identifier expected. 'let' is a reserved word in strict mode. Modules are automatically in strict mode.
 exportNonInitializedVariablesAMD.ts(2,1): error TS2304: Cannot find name 'let'.
 exportNonInitializedVariablesAMD.ts(3,6): error TS1123: Variable declaration list cannot be empty.
+exportNonInitializedVariablesAMD.ts(5,12): error TS7005: Variable 'a' implicitly has an 'any' type.
+exportNonInitializedVariablesAMD.ts(6,12): error TS7005: Variable 'b' implicitly has an 'any' type.
+exportNonInitializedVariablesAMD.ts(14,23): error TS7005: Variable 'b' implicitly has an 'any' type.
+exportNonInitializedVariablesAMD.ts(15,16): error TS7005: Variable 'x' implicitly has an 'any' type.
+exportNonInitializedVariablesAMD.ts(15,19): error TS7005: Variable 'y' implicitly has an 'any' type.
+exportNonInitializedVariablesAMD.ts(15,22): error TS7005: Variable 'z' implicitly has an 'any' type.
+exportNonInitializedVariablesAMD.ts(19,23): error TS7005: Variable 'b' implicitly has an 'any' type.
+exportNonInitializedVariablesAMD.ts(20,16): error TS7005: Variable 'x' implicitly has an 'any' type.
+exportNonInitializedVariablesAMD.ts(20,19): error TS7005: Variable 'y' implicitly has an 'any' type.
+exportNonInitializedVariablesAMD.ts(20,22): error TS7005: Variable 'z' implicitly has an 'any' type.
 
 
-==== exportNonInitializedVariablesAMD.ts (4 errors) ====
+==== exportNonInitializedVariablesAMD.ts (14 errors) ====
     var;
        
 !!! error TS1123: Variable declaration list cannot be empty.
@@ -18,7 +28,11 @@ exportNonInitializedVariablesAMD.ts(3,6): error TS1123: Variable declaration lis
 !!! error TS1123: Variable declaration list cannot be empty.
     
     export var a;
+               ~
+!!! error TS7005: Variable 'a' implicitly has an 'any' type.
     export let b;
+               ~
+!!! error TS7005: Variable 'b' implicitly has an 'any' type.
     export var c: string;
     export let d: number;
     class A {}
@@ -27,12 +41,28 @@ exportNonInitializedVariablesAMD.ts(3,6): error TS1123: Variable declaration lis
     
     namespace B {
         export let a = 1, b, c = 2;
+                          ~
+!!! error TS7005: Variable 'b' implicitly has an 'any' type.
         export let x, y, z;
+                   ~
+!!! error TS7005: Variable 'x' implicitly has an 'any' type.
+                      ~
+!!! error TS7005: Variable 'y' implicitly has an 'any' type.
+                         ~
+!!! error TS7005: Variable 'z' implicitly has an 'any' type.
     }
     
     module C {
         export var a = 1, b, c = 2;
+                          ~
+!!! error TS7005: Variable 'b' implicitly has an 'any' type.
         export var x, y, z;
+                   ~
+!!! error TS7005: Variable 'x' implicitly has an 'any' type.
+                      ~
+!!! error TS7005: Variable 'y' implicitly has an 'any' type.
+                         ~
+!!! error TS7005: Variable 'z' implicitly has an 'any' type.
     }
     
     // Shouldn't be filtered

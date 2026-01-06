@@ -13,6 +13,7 @@ class A {
 >this.x = 10 : 10
 >            : ^^
 >this.x : any
+>       : ^^^
 >this : any
 >     : ^^^
 >x : any
@@ -26,6 +27,7 @@ class A {
 >function(a, ...b) {} : (a: any, ...b: any[]) => void
 >                     : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^
 >a : any
+>  : ^^^
 >b : any[]
 >  : ^^^^^
 
@@ -71,6 +73,7 @@ class A {
 
         new this.#fieldFunc();
 >new this.#fieldFunc() : any
+>                      : ^^^
 >this.#fieldFunc : () => void
 >                : ^^^^^^^^^^
 >this : this
@@ -104,7 +107,9 @@ class A {
 
         const b = new this.#fieldFunc2(0, ...arr, 3);
 >b : any
+>  : ^^^
 >new this.#fieldFunc2(0, ...arr, 3) : any
+>                                   : ^^^
 >this.#fieldFunc2 : (a: any, ...b: any[]) => void
 >                 : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^
 >this : this

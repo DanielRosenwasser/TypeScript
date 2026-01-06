@@ -18,6 +18,7 @@ module A {
 var x: A.B = A.B.createB();
 
 //// [interMixingModulesInterfaces0.js]
+"use strict";
 var A;
 (function (A) {
     var B;

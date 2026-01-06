@@ -1,4 +1,5 @@
 service.ts(1,8): error TS2613: Module '"db"' has no default export. Did you mean to use 'import { db } from "db"' instead?
+service.ts(2,24): error TS7006: Parameter 'target' implicitly has an 'any' type.
 
 
 ==== db.ts (0 errors) ====
@@ -7,11 +8,13 @@ service.ts(1,8): error TS2613: Module '"db"' has no default export. Did you mean
         }
     }
     
-==== service.ts (1 errors) ====
+==== service.ts (2 errors) ====
     import db from './db'; // error no default export
            ~~
 !!! error TS2613: Module '"db"' has no default export. Did you mean to use 'import { db } from "db"' instead?
     function someDecorator(target) {
+                           ~~~~~~
+!!! error TS7006: Parameter 'target' implicitly has an 'any' type.
         return target;
     }
     @someDecorator

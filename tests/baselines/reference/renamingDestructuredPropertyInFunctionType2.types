@@ -65,6 +65,7 @@ type F6 = ({ a: string }) => typeof string;
 >string : any
 >       : ^^^
 >string : any
+>       : ^^^
 
 type F7 = ({ a: string, b: number }) => typeof number; 
 >F7 : F7
@@ -78,6 +79,7 @@ type F7 = ({ a: string, b: number }) => typeof number;
 >number : any
 >       : ^^^
 >number : any
+>       : ^^^
 
 type F8 = ({ a, b: number }) => typeof number; 
 >F8 : F8
@@ -89,6 +91,7 @@ type F8 = ({ a, b: number }) => typeof number;
 >number : any
 >       : ^^^
 >number : any
+>       : ^^^
 
 type F9 = ([a, b, c]) => void; 
 >F9 : F9
@@ -154,6 +157,7 @@ type G6 = ({ a: string }) => typeof string;
 >string : any
 >       : ^^^
 >string : any
+>       : ^^^
 
 type G7 = ({ a: string, b: number }) => typeof number; 
 >G7 : G7
@@ -167,6 +171,7 @@ type G7 = ({ a: string, b: number }) => typeof number;
 >number : any
 >       : ^^^
 >number : any
+>       : ^^^
 
 type G8 = ({ a, b: number }) => typeof number; 
 >G8 : G8
@@ -178,6 +183,7 @@ type G8 = ({ a, b: number }) => typeof number;
 >number : any
 >       : ^^^
 >number : any
+>       : ^^^
 
 type G9 = ([a, b, c]) => void; 
 >G9 : G9

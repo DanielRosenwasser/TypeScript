@@ -9,6 +9,7 @@ const example = {
 
         return item => this.bar(item);
 >item : Symbol(item, Decl(emitThisInObjectLiteralGetter.ts, 2, 14))
+>this : Symbol(example, Decl(emitThisInObjectLiteralGetter.ts, 0, 15))
 >item : Symbol(item, Decl(emitThisInObjectLiteralGetter.ts, 2, 14))
     }
 };

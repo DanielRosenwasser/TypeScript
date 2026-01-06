@@ -24,6 +24,7 @@ module M {
 }
 
 //// [declInput-2.js]
+"use strict";
 var M;
 (function (M) {
     var C = /** @class */ (function () {

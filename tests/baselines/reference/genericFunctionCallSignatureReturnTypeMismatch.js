@@ -14,6 +14,7 @@ console.log(s);
 
 
 //// [genericFunctionCallSignatureReturnTypeMismatch.js]
+"use strict";
 var f;
 var g;
 f = g;

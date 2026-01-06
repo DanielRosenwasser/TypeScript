@@ -15,9 +15,11 @@ class B<T> {
 
     constructor(a: any)
 >a : any
+>  : ^^^
 
     constructor(a: any,b: T)
 >a : any
+>  : ^^^
 >b : T
 >  : ^
 
@@ -45,6 +47,7 @@ class B<T> {
 >foo : { (a: T): any; (a: any): any; (b: string): any; }
 >    : ^^^ ^^ ^^^^^^^^^ ^^   ^^^^^^^^^ ^^      ^^^^^^^^^
 >a : any
+>  : ^^^
 
     foo(b: string)
 >foo : { (a: T): any; (a: any): any; (b: string): any; }

@@ -7,7 +7,9 @@ var Outer = function(element, config) {};
 >function(element, config) {} : { (element: any, config: any): void; Pos(line: any, ch: any): void; }
 >                             : ^^^       ^^^^^^^      ^^^^^^^^^^^^^^^^^^    ^^^^^^^  ^^^^^^^^^^^^^^^
 >element : any
+>        : ^^^
 >config : any
+>       : ^^^
 
 === usage.js ===
 /** @constructor */
@@ -23,11 +25,14 @@ Outer.Pos = function (line, ch) {};
 >function (line, ch) {} : typeof Pos
 >                       : ^^^^^^^^^^
 >line : any
+>     : ^^^
 >ch : any
+>   : ^^^
 
 /** @type {number} */
 Outer.Pos.prototype.line;
 >Outer.Pos.prototype.line : any
+>                         : ^^^
 >Outer.Pos.prototype : any
 >                    : ^^^
 >Outer.Pos : typeof Pos

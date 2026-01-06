@@ -23,6 +23,7 @@ class AA {
 >#method2 : (a: any, ...b: any[]) => void
 >         : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^
 >a : any
+>  : ^^^
 >b : any[]
 >  : ^^^^^
 
@@ -60,6 +61,7 @@ class AA {
 
         new this.#method();
 >new this.#method() : any
+>                   : ^^^
 >this.#method : () => void
 >             : ^^^^^^^^^^
 >this : this
@@ -93,7 +95,9 @@ class AA {
 
         const b = new this.#method2(0, ...arr, 3); //Error 
 >b : any
+>  : ^^^
 >new this.#method2(0, ...arr, 3) : any
+>                                : ^^^
 >this.#method2 : (a: any, ...b: any[]) => void
 >              : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^
 >this : this
@@ -167,7 +171,9 @@ class AA {
 
         const b2 = new (this.getInstance().#method2)(0, ...arr, 3); //Error 
 >b2 : any
+>   : ^^^
 >new (this.getInstance().#method2)(0, ...arr, 3) : any
+>                                                : ^^^
 >(this.getInstance().#method2) : (a: any, ...b: any[]) => void
 >                              : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^
 >this.getInstance().#method2 : (a: any, ...b: any[]) => void

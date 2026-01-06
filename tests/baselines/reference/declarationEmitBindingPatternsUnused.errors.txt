@@ -3,10 +3,12 @@ declarationEmitBindingPatternsUnused.ts(99,41): error TS2842: 'alias' is an unus
 declarationEmitBindingPatternsUnused.ts(105,11): error TS2842: 'alias' is an unused renaming of 'name'. Did you intend to use it as a type annotation?
 declarationEmitBindingPatternsUnused.ts(106,15): error TS2842: 'alias' is an unused renaming of 'name'. Did you intend to use it as a type annotation?
 declarationEmitBindingPatternsUnused.ts(107,16): error TS2842: 'alias' is an unused renaming of 'name'. Did you intend to use it as a type annotation?
+declarationEmitBindingPatternsUnused.ts(108,2): error TS7010: 'm', which lacks return-type annotation, implicitly has an 'any' return type.
 declarationEmitBindingPatternsUnused.ts(108,12): error TS2842: 'alias' is an unused renaming of 'name'. Did you intend to use it as a type annotation?
+declarationEmitBindingPatternsUnused.ts(120,5): error TS7010: 'mParameter', which lacks return-type annotation, implicitly has an 'any' return type.
 
 
-==== declarationEmitBindingPatternsUnused.ts (6 errors) ====
+==== declarationEmitBindingPatternsUnused.ts (8 errors) ====
     type Named = { name: string }
     
     // Resons we can't remove aliases that are not used in the function signature: 
@@ -125,6 +127,8 @@ declarationEmitBindingPatternsUnused.ts(108,12): error TS2842: 'alias' is an unu
     	              ~~~~~
 !!! error TS2842: 'alias' is an unused renaming of 'name'. Did you intend to use it as a type annotation?
     	m({ name: alias }: Named);
+    	~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7010: 'm', which lacks return-type annotation, implicitly has an 'any' return type.
     	          ~~~~~
 !!! error TS2842: 'alias' is an unused renaming of 'name'. Did you intend to use it as a type annotation?
     }
@@ -139,4 +143,6 @@ declarationEmitBindingPatternsUnused.ts(108,12): error TS2842: 'alias' is an unu
     	mReturnType({ name: alias }: Named): typeof alias;
     	mRerturnTypeNested({ name: alias }: Named): NonNullable<typeof alias>;
         mParameter({ name: alias }: Named, p: typeof alias);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7010: 'mParameter', which lacks return-type annotation, implicitly has an 'any' return type.
     }

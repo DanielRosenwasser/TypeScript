@@ -27,12 +27,17 @@ function a0() {
     }
     for (let x;;) {
 >x : any
+>  : ^^^
 
         x = x + 2;
 >x = x + 2 : any
+>          : ^^^
 >x : any
+>  : ^^^
 >x + 2 : any
+>      : ^^^
 >x : any
+>  : ^^^
 >2 : 2
 >  : ^
     }
@@ -70,12 +75,17 @@ function a1() {
     }
     for (let x;;) {
 >x : any
+>  : ^^^
 
         x = x + 2;
 >x = x + 2 : any
+>          : ^^^
 >x : any
+>  : ^^^
 >x + 2 : any
+>      : ^^^
 >x : any
+>  : ^^^
 >2 : 2
 >  : ^
     }
@@ -107,12 +117,17 @@ function a2() {
     }
     for (let x;;) {
 >x : any
+>  : ^^^
 
         x = x + 2;
 >x = x + 2 : any
+>          : ^^^
 >x : any
+>  : ^^^
 >x + 2 : any
+>      : ^^^
 >x : any
+>  : ^^^
 >2 : 2
 >  : ^
 
@@ -120,6 +135,7 @@ function a2() {
 >() => x : () => any
 >        : ^^^^^^^^^
 >x : any
+>  : ^^^
     }
 }
 
@@ -155,12 +171,17 @@ function a3() {
     }
     for (let x;;) {
 >x : any
+>  : ^^^
 
         x = x + 2;
 >x = x + 2 : any
+>          : ^^^
 >x : any
+>  : ^^^
 >x + 2 : any
+>      : ^^^
 >x : any
+>  : ^^^
 >2 : 2
 >  : ^
 
@@ -168,6 +189,7 @@ function a3() {
 >() => x : () => any
 >        : ^^^^^^^^^
 >x : any
+>  : ^^^
     }
 }
 
@@ -211,6 +233,7 @@ function a4() {
 
             let x;
 >x : any
+>  : ^^^
 
             break;
     }
@@ -251,11 +274,13 @@ function a5() {
 
             let x;
 >x : any
+>  : ^^^
 
             () => x;
->() => x : () => any
->        : ^^^^^^^^^
->x : any
+>() => x : () => undefined
+>        : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
 
             break;
     }
@@ -295,6 +320,7 @@ function a6() {
 
             let x;
 >x : any
+>  : ^^^
 
             break;
     }
@@ -340,11 +366,13 @@ function a7() {
 
             let x;
 >x : any
+>  : ^^^
 
             () => x;
->() => x : () => any
->        : ^^^^^^^^^
->x : any
+>() => x : () => undefined
+>        : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
 
             break;
     }

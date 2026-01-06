@@ -1,13 +1,24 @@
 blockScopedVariablesUseBeforeDef.ts(2,13): error TS2448: Block-scoped variable 'x' used before its declaration.
 blockScopedVariablesUseBeforeDef.ts(58,20): error TS2448: Block-scoped variable 'x' used before its declaration.
 blockScopedVariablesUseBeforeDef.ts(65,20): error TS2448: Block-scoped variable 'x' used before its declaration.
+blockScopedVariablesUseBeforeDef.ts(82,13): error TS7008: Member 'a' implicitly has an 'any' type.
 blockScopedVariablesUseBeforeDef.ts(100,12): error TS2448: Block-scoped variable 'x' used before its declaration.
 blockScopedVariablesUseBeforeDef.ts(111,28): error TS2448: Block-scoped variable 'a' used before its declaration.
+blockScopedVariablesUseBeforeDef.ts(111,28): error TS2454: Variable 'a' is used before being assigned.
 blockScopedVariablesUseBeforeDef.ts(112,21): error TS2448: Block-scoped variable 'a' used before its declaration.
+blockScopedVariablesUseBeforeDef.ts(112,21): error TS2454: Variable 'a' is used before being assigned.
+blockScopedVariablesUseBeforeDef.ts(122,10): error TS7022: 'a' implicitly has type 'any' because it does not have a type annotation and is referenced directly or indirectly in its own initializer.
+blockScopedVariablesUseBeforeDef.ts(122,16): error TS7024: Function implicitly has return type 'any' because it does not have a return type annotation and is referenced directly or indirectly in one of its return expressions.
 blockScopedVariablesUseBeforeDef.ts(122,22): error TS2448: Block-scoped variable 'a' used before its declaration.
+blockScopedVariablesUseBeforeDef.ts(127,9): error TS2454: Variable 'promise' is used before being assigned.
+blockScopedVariablesUseBeforeDef.ts(128,9): error TS2454: Variable 'foo' is used before being assigned.
+blockScopedVariablesUseBeforeDef.ts(130,9): error TS2454: Variable 'promise' is used before being assigned.
+blockScopedVariablesUseBeforeDef.ts(131,9): error TS2454: Variable 'foo' is used before being assigned.
+blockScopedVariablesUseBeforeDef.ts(140,9): error TS2454: Variable 'iter' is used before being assigned.
+blockScopedVariablesUseBeforeDef.ts(147,9): error TS2454: Variable 'iter' is used before being assigned.
 
 
-==== blockScopedVariablesUseBeforeDef.ts (7 errors) ====
+==== blockScopedVariablesUseBeforeDef.ts (18 errors) ====
     function foo0() {
         let a = x;
                 ~
@@ -99,6 +110,8 @@ blockScopedVariablesUseBeforeDef.ts(122,22): error TS2448: Block-scoped variable
         function f () {
             let y = class {
                 a;
+                ~
+!!! error TS7008: Member 'a' implicitly has an 'any' type.
                 constructor() {
                     this.a = x;
                 }
@@ -134,10 +147,14 @@ blockScopedVariablesUseBeforeDef.ts(122,22): error TS2448: Block-scoped variable
                                ~
 !!! error TS2448: Block-scoped variable 'a' used before its declaration.
 !!! related TS2728 blockScopedVariablesUseBeforeDef.ts:108:9: 'a' is declared here.
+                               ~
+!!! error TS2454: Variable 'a' is used before being assigned.
             console.log(a);            // should error
                         ~
 !!! error TS2448: Block-scoped variable 'a' used before its declaration.
 !!! related TS2728 blockScopedVariablesUseBeforeDef.ts:108:9: 'a' is declared here.
+                        ~
+!!! error TS2454: Variable 'a' is used before being assigned.
             const b = () => a;         // should be ok
             return [
                 0,
@@ -148,6 +165,10 @@ blockScopedVariablesUseBeforeDef.ts(122,22): error TS2448: Block-scoped variable
     
     function foo16() {
         let [a] = (() => a)();
+             ~
+!!! error TS7022: 'a' implicitly has type 'any' because it does not have a type annotation and is referenced directly or indirectly in its own initializer.
+                   ~~~~~~~
+!!! error TS7024: Function implicitly has return type 'any' because it does not have a return type annotation and is referenced directly or indirectly in one of its return expressions.
                          ~
 !!! error TS2448: Block-scoped variable 'a' used before its declaration.
 !!! related TS2728 blockScopedVariablesUseBeforeDef.ts:122:10: 'a' is declared here.
@@ -156,10 +177,18 @@ blockScopedVariablesUseBeforeDef.ts(122,22): error TS2448: Block-scoped variable
     function foo17() {
         const promise = (async () => {
             promise
+            ~~~~~~~
+!!! error TS2454: Variable 'promise' is used before being assigned.
             foo
+            ~~~
+!!! error TS2454: Variable 'foo' is used before being assigned.
             await null
             promise
+            ~~~~~~~
+!!! error TS2454: Variable 'promise' is used before being assigned.
             foo
+            ~~~
+!!! error TS2454: Variable 'foo' is used before being assigned.
         })()
     
         const foo = 1;
@@ -169,6 +198,8 @@ blockScopedVariablesUseBeforeDef.ts(122,22): error TS2448: Block-scoped variable
     function wrapI1() {
         const iter = (function* foo() {
             iter;
+            ~~~~
+!!! error TS2454: Variable 'iter' is used before being assigned.
             yield 1;
         })();
     }
@@ -176,6 +207,8 @@ blockScopedVariablesUseBeforeDef.ts(122,22): error TS2448: Block-scoped variable
     function wrapI2() {
         const iter = (async function* foo() {
             iter;
+            ~~~~
+!!! error TS2454: Variable 'iter' is used before being assigned.
             yield 1;
         })();
     }

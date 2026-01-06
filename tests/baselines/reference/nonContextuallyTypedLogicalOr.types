@@ -4,18 +4,21 @@
 interface Contextual {
     dummy;
 >dummy : any
+>      : ^^^
 
     p?: number;
->p : number
->  : ^^^^^^
+>p : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 }
 
 interface Ellement {
     dummy;
 >dummy : any
+>      : ^^^
 
     p: any;
 >p : any
+>  : ^^^
 }
 
 var c: Contextual;
@@ -28,10 +31,11 @@ var e: Ellement;
 
 (c || e).dummy;
 >(c || e).dummy : any
->(c || e) : Contextual | Ellement
->         : ^^^^^^^^^^^^^^^^^^^^^
->c || e : Contextual | Ellement
->       : ^^^^^^^^^^^^^^^^^^^^^
+>               : ^^^
+>(c || e) : Contextual
+>         : ^^^^^^^^^^
+>c || e : Contextual
+>       : ^^^^^^^^^^
 >c : Contextual
 >  : ^^^^^^^^^^
 >e : Ellement

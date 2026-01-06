@@ -118,7 +118,8 @@ class C2 {
 >  : ^^^^^^
 
     protected get y() { () => this.x; return null; }
->y : any
+>y : null
+>  : ^^^^
 >() => this.x : () => string
 >             : ^^^^^^^^^^^^
 >this.x : string
@@ -129,17 +130,20 @@ class C2 {
 >  : ^^^^^^
 
     protected set y(x) { () => { this.y = this.x; } }
->y : any
->x : any
+>y : null
+>  : ^^^^
+>x : null
+>  : ^^^^
 >() => { this.y = this.x; } : () => void
 >                           : ^^^^^^^^^^
 >this.y = this.x : string
 >                : ^^^^^^
->this.y : any
+>this.y : null
+>       : ^^^^
 >this : this
 >     : ^^^^
->y : any
->  : ^^^
+>y : null
+>  : ^^^^
 >this.x : string
 >       : ^^^^^^
 >this : this
@@ -164,7 +168,8 @@ class C2 {
 >  : ^^^^^^
 
     protected static get y() { () => this.x; return null; }
->y : any
+>y : null
+>  : ^^^^
 >() => this.x : () => string
 >             : ^^^^^^^^^^^^
 >this.x : string
@@ -175,19 +180,22 @@ class C2 {
 >  : ^^^^^^
 
     protected static set y(x) {
->y : any
->x : any
+>y : null
+>  : ^^^^
+>x : null
+>  : ^^^^
 
         () => { this.y = this.x; }
 >() => { this.y = this.x; } : () => void
 >                           : ^^^^^^^^^^
 >this.y = this.x : string
 >                : ^^^^^^
->this.y : any
+>this.y : null
+>       : ^^^^
 >this : typeof C2
 >     : ^^^^^^^^^
->y : any
->  : ^^^
+>y : null
+>  : ^^^^
 >this.x : string
 >       : ^^^^^^
 >this : typeof C2

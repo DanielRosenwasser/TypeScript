@@ -7,11 +7,13 @@ class C {
 
     foo;
 >foo : any
+>    : ^^^
 }
 
 interface I {
     foo;
 >foo : any
+>    : ^^^
 }
 
 var a: {
@@ -20,11 +22,12 @@ var a: {
 
     foo;
 >foo : any
+>    : ^^^
 }
 
 var b = {
->b : { foo: any; }
->  : ^^^^^^^^^^^^^
+>b : { foo: null; }
+>  : ^^^^^^^^^^^^^^
 >{    foo: null} : { foo: null; }
 >                : ^^^^^^^^^^^^^^
 
@@ -36,7 +39,9 @@ var b = {
 // These should all be of type 'any'
 var r1 = (new C()).foo;
 >r1 : any
+>   : ^^^
 >(new C()).foo : any
+>              : ^^^
 >(new C()) : C
 >          : ^
 >new C() : C
@@ -48,7 +53,9 @@ var r1 = (new C()).foo;
 
 var r2 = (<I>null).foo;
 >r2 : any
+>   : ^^^
 >(<I>null).foo : any
+>              : ^^^
 >(<I>null) : I
 >          : ^
 ><I>null : I
@@ -58,17 +65,21 @@ var r2 = (<I>null).foo;
 
 var r3 = a.foo;
 >r3 : any
+>   : ^^^
 >a.foo : any
+>      : ^^^
 >a : { foo: any; }
 >  : ^^^^^^^^^^^^^
 >foo : any
 >    : ^^^
 
 var r4 = b.foo;
->r4 : any
->b.foo : any
->b : { foo: any; }
->  : ^^^^^^^^^^^^^
->foo : any
->    : ^^^
+>r4 : null
+>   : ^^^^
+>b.foo : null
+>      : ^^^^
+>b : { foo: null; }
+>  : ^^^^^^^^^^^^^^
+>foo : null
+>    : ^^^^
 

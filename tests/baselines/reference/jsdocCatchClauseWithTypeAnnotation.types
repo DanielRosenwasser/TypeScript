@@ -14,8 +14,8 @@ function fn() {
 >   : ^^^^^^^^^^
 
     try { } catch (x) { }                                            // should be OK
->x : any
->  : ^^^
+>x : unknown
+>  : ^^^^^^^
 
     try { } catch (/** @type {any} */ err) { }                       // should be OK
 >err : any
@@ -34,12 +34,12 @@ function fn() {
 >    : ^^^^^^^
 
     try { } catch (err) { err.foo; }                                 // should be OK
->err : any
->    : ^^^
+>err : unknown
+>    : ^^^^^^^
 >err.foo : any
 >        : ^^^
->err : any
->    : ^^^
+>err : unknown
+>    : ^^^^^^^
 >foo : any
 >    : ^^^
 
@@ -156,8 +156,8 @@ function fn() {
 	// minor bug: shows that the `catch` argument is skipped when checking scope
 	try { }
 	catch (err) {
->err : any
->    : ^^^
+>err : unknown
+>    : ^^^^^^^
 
 		/** @type {string} */
 		let err;
@@ -166,8 +166,8 @@ function fn() {
 	}
 	try { }
 	catch (err) {
->err : any
->    : ^^^
+>err : unknown
+>    : ^^^^^^^
 
 		/** @type {boolean} */
 		var err;

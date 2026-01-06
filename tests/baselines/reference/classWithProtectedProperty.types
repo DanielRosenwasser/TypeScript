@@ -9,6 +9,7 @@ class C {
 
     protected x;
 >x : any
+>  : ^^^
 
     protected a = '';
 >a : string
@@ -38,6 +39,7 @@ class C {
 
     protected static e;
 >e : any
+>  : ^^^
 
     protected static f() { return '' }
 >f : () => string
@@ -77,6 +79,7 @@ class D extends C {
 >r1 : string
 >   : ^^^^^^
 >d.x : any
+>    : ^^^
 >d : D
 >  : ^
 >x : any
@@ -130,6 +133,7 @@ class D extends C {
 >r6 : string
 >   : ^^^^^^
 >C.e : any
+>    : ^^^
 >C : typeof C
 >  : ^^^^^^^^
 >e : any

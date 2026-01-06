@@ -19,5 +19,6 @@ class foo {
 >fnOverload : { (): any; (foo: string): any; }
 >           : ^^^^^^^^^^^^   ^^      ^^^^^^^^^
 >foo : any
+>    : ^^^
 }
 

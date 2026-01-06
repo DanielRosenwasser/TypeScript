@@ -63,16 +63,16 @@ type ItemType = "".typeof(nodes.item(0));
 >         : ^^
 >typeof(nodes.item(0)) : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
 >                      : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->(nodes.item(0)) : HTMLLIElement
->                : ^^^^^^^^^^^^^
->nodes.item(0) : HTMLLIElement
->              : ^^^^^^^^^^^^^
->nodes.item : (index: number) => HTMLLIElement
->           : ^     ^^      ^^^^^^^^^^^^^^^^^^
+>(nodes.item(0)) : HTMLLIElement | null
+>                : ^^^^^^^^^^^^^^^^^^^^
+>nodes.item(0) : HTMLLIElement | null
+>              : ^^^^^^^^^^^^^^^^^^^^
+>nodes.item : (index: number) => HTMLLIElement | null
+>           : ^     ^^      ^^^^^^^^^^^^^^^^^^^^^^^^^
 >nodes : HTMLCollectionOf<HTMLLIElement>
 >      : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->item : (index: number) => HTMLLIElement
->     : ^     ^^      ^^^^^^^^^^^^^^^^^^
+>item : (index: number) => HTMLLIElement | null
+>     : ^     ^^      ^^^^^^^^^^^^^^^^^^^^^^^^^
 >0 : 0
 >  : ^
 
@@ -128,16 +128,16 @@ type ItemType2 = 4..typeof(nodes.item(0));
 >          : ^
 >typeof(nodes.item(0)) : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
 >                      : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->(nodes.item(0)) : HTMLLIElement
->                : ^^^^^^^^^^^^^
->nodes.item(0) : HTMLLIElement
->              : ^^^^^^^^^^^^^
->nodes.item : (index: number) => HTMLLIElement
->           : ^     ^^      ^^^^^^^^^^^^^^^^^^
+>(nodes.item(0)) : HTMLLIElement | null
+>                : ^^^^^^^^^^^^^^^^^^^^
+>nodes.item(0) : HTMLLIElement | null
+>              : ^^^^^^^^^^^^^^^^^^^^
+>nodes.item : (index: number) => HTMLLIElement | null
+>           : ^     ^^      ^^^^^^^^^^^^^^^^^^^^^^^^^
 >nodes : HTMLCollectionOf<HTMLLIElement>
 >      : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->item : (index: number) => HTMLLIElement
->     : ^     ^^      ^^^^^^^^^^^^^^^^^^
+>item : (index: number) => HTMLLIElement | null
+>     : ^     ^^      ^^^^^^^^^^^^^^^^^^^^^^^^^
 >0 : 0
 >  : ^
 
@@ -197,16 +197,16 @@ type ItemType3 = true.typeof(nodes.item(0));
 >     : ^^^^
 >typeof(nodes.item(0)) : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
 >                      : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->(nodes.item(0)) : HTMLLIElement
->                : ^^^^^^^^^^^^^
->nodes.item(0) : HTMLLIElement
->              : ^^^^^^^^^^^^^
->nodes.item : (index: number) => HTMLLIElement
->           : ^     ^^      ^^^^^^^^^^^^^^^^^^
+>(nodes.item(0)) : HTMLLIElement | null
+>                : ^^^^^^^^^^^^^^^^^^^^
+>nodes.item(0) : HTMLLIElement | null
+>              : ^^^^^^^^^^^^^^^^^^^^
+>nodes.item : (index: number) => HTMLLIElement | null
+>           : ^     ^^      ^^^^^^^^^^^^^^^^^^^^^^^^^
 >nodes : HTMLCollectionOf<HTMLLIElement>
 >      : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->item : (index: number) => HTMLLIElement
->     : ^     ^^      ^^^^^^^^^^^^^^^^^^
+>item : (index: number) => HTMLLIElement | null
+>     : ^     ^^      ^^^^^^^^^^^^^^^^^^^^^^^^^
 >0 : 0
 >  : ^
 

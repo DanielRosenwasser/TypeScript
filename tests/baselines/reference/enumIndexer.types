@@ -56,7 +56,8 @@ var x = _arr.map(o => MyEnumType[o.key] === enumValue); // these are not same ty
 >  : ^^^^^^^^^^^^^^^^
 >MyEnumType[o.key] === enumValue : boolean
 >                                : ^^^^^^^
->MyEnumType[o.key] : error
+>MyEnumType[o.key] : any
+>                  : ^^^
 >MyEnumType : typeof MyEnumType
 >           : ^^^^^^^^^^^^^^^^^
 >o.key : string

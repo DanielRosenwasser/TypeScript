@@ -48,8 +48,8 @@ function foo(): any {
 >  : ^^^
 
     return a;
->a : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
 }
 class A {
 >A : A
@@ -60,16 +60,16 @@ class A {
 >  : ^^^
 
     static foo() {
->foo : () => any
->    : ^^^^^^^^^
+>foo : () => undefined
+>    : ^^^^^^^^^^^^^^^
 
         var a;
 >a : any
 >  : ^^^
 
         return a;
->a : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
     }
 }
 module M {
@@ -94,8 +94,8 @@ var ResultIsString1 = typeof ANY1;
 >                : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >typeof ANY1 : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
 >            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->ANY1 : any
->     : ^^^
+>ANY1 : undefined
+>     : ^^^^^^^^^
 
 var ResultIsString2 = typeof ANY2;
 >ResultIsString2 : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
@@ -224,14 +224,14 @@ var ResultIsString15 = typeof A.foo();
 >                 : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >typeof A.foo() : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
 >               : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->A.foo() : any
->        : ^^^
->A.foo : () => any
->      : ^^^^^^^^^
+>A.foo() : undefined
+>        : ^^^^^^^^^
+>A.foo : () => undefined
+>      : ^^^^^^^^^^^^^^^
 >A : typeof A
 >  : ^^^^^^^^
->foo : () => any
->    : ^^^^^^^^^
+>foo : () => undefined
+>    : ^^^^^^^^^^^^^^^
 
 var ResultIsString16 = typeof (ANY + ANY1);
 >ResultIsString16 : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
@@ -244,8 +244,8 @@ var ResultIsString16 = typeof (ANY + ANY1);
 >           : ^^^
 >ANY : any
 >    : ^^^
->ANY1 : any
->     : ^^^
+>ANY1 : undefined
+>     : ^^^^^^^^^
 
 var ResultIsString17 = typeof (null + undefined);
 >ResultIsString17 : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
@@ -309,8 +309,8 @@ var ResultIsString21 = typeof typeof typeof (ANY + ANY1);
 >           : ^^^
 >ANY : any
 >    : ^^^
->ANY1 : any
->     : ^^^
+>ANY1 : undefined
+>     : ^^^^^^^^^
 
 // miss assignment operators
 typeof ANY;
@@ -322,8 +322,8 @@ typeof ANY;
 typeof ANY1;
 >typeof ANY1 : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
 >            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->ANY1 : any
->     : ^^^
+>ANY1 : undefined
+>     : ^^^^^^^^^
 
 typeof ANY2[0];
 >typeof ANY2[0] : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
@@ -336,14 +336,14 @@ typeof ANY2[0];
 >  : ^
 
 typeof ANY, ANY1;
->typeof ANY, ANY1 : any
->                 : ^^^
+>typeof ANY, ANY1 : undefined
+>                 : ^^^^^^^^^
 >typeof ANY : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
 >           : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >ANY : any
 >    : ^^^
->ANY1 : any
->     : ^^^
+>ANY1 : undefined
+>     : ^^^^^^^^^
 
 typeof obj1;
 >typeof obj1 : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
@@ -435,12 +435,12 @@ z: typeof A.foo;
 >  : ^^^
 >typeof A.foo : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
 >             : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->A.foo : () => any
->      : ^^^^^^^^^
+>A.foo : () => undefined
+>      : ^^^^^^^^^^^^^^^
 >A : typeof A
 >  : ^^^^^^^^
->foo : () => any
->    : ^^^^^^^^^
+>foo : () => undefined
+>    : ^^^^^^^^^^^^^^^
 
 z: typeof M.n;
 >z : any

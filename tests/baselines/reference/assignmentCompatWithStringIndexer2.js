@@ -56,6 +56,7 @@ module Generics {
 }
 
 //// [assignmentCompatWithStringIndexer2.js]
+"use strict";
 // index signatures must be compatible in assignments
 var a;
 var b;

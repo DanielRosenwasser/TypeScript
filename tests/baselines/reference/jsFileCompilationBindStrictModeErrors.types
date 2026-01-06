@@ -44,8 +44,8 @@ delete a; // error
 
 try {
 } catch (eval) { // error
->eval : any
->     : ^^^
+>eval : unknown
+>     : ^^^^^^^
 }
 function arguments() { // error
 >arguments : () => void

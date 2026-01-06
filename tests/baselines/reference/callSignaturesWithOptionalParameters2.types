@@ -6,17 +6,18 @@
 function foo(x?: number);
 >foo : (x?: number) => any
 >    : ^ ^^^      ^^^^^^^^
->x : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 
 function foo(x?: number) { }
 >foo : (x?: number) => any
 >    : ^ ^^^      ^^^^^^^^
->x : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 
 foo(1);
 >foo(1) : any
+>       : ^^^
 >foo : (x?: number) => any
 >    : ^ ^^^      ^^^^^^^^
 >1 : 1
@@ -24,6 +25,7 @@ foo(1);
 
 foo();
 >foo() : any
+>      : ^^^
 >foo : (x?: number) => any
 >    : ^ ^^^      ^^^^^^^^
 
@@ -38,19 +40,20 @@ function foo2(x: number, y?: number);
 >     : ^^^ ^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^^^^^^^^
 >x : number
 >  : ^^^^^^
->y : number
->  : ^^^^^^
+>y : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 
 function foo2(x: number, y?: number) { }
 >foo2 : { (x: number): any; (x: number, y?: number): any; }
 >     : ^^^ ^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^^^^^^^^
 >x : number
 >  : ^^^^^^
->y : number
->  : ^^^^^^
+>y : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 
 foo2(1);
 >foo2(1) : any
+>        : ^^^
 >foo2 : { (x: number): any; (x: number, y?: number): any; }
 >     : ^^^ ^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^^^^^^^^
 >1 : 1
@@ -58,6 +61,7 @@ foo2(1);
 
 foo2(1, 2);
 >foo2(1, 2) : any
+>           : ^^^
 >foo2 : { (x: number): any; (x: number, y?: number): any; }
 >     : ^^^ ^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^^^^^^^^
 >1 : 1
@@ -72,14 +76,14 @@ class C {
     foo(x?: number);
 >foo : (x?: number) => any
 >    : ^ ^^^      ^^^^^^^^
->x : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 
     foo(x?: number) { }
 >foo : (x?: number) => any
 >    : ^ ^^^      ^^^^^^^^
->x : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 
     foo2(x: number);
 >foo2 : { (x: number): any; (x: number, y?: number): any; }
@@ -92,16 +96,16 @@ class C {
 >     : ^^^ ^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^^^^^^^^
 >x : number
 >  : ^^^^^^
->y : number
->  : ^^^^^^
+>y : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 
     foo2(x: number, y?: number) { }
 >foo2 : { (x: number): any; (x: number, y?: number): any; }
 >     : ^^^ ^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^^^^^^^^
 >x : number
 >  : ^^^^^^
->y : number
->  : ^^^^^^
+>y : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 }
 
 var c: C;
@@ -110,6 +114,7 @@ var c: C;
 
 c.foo();
 >c.foo() : any
+>        : ^^^
 >c.foo : (x?: number) => any
 >      : ^ ^^^      ^^^^^^^^
 >c : C
@@ -119,6 +124,7 @@ c.foo();
 
 c.foo(1);
 >c.foo(1) : any
+>         : ^^^
 >c.foo : (x?: number) => any
 >      : ^ ^^^      ^^^^^^^^
 >c : C
@@ -130,6 +136,7 @@ c.foo(1);
 
 c.foo2(1);
 >c.foo2(1) : any
+>          : ^^^
 >c.foo2 : { (x: number): any; (x: number, y?: number): any; }
 >       : ^^^ ^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^^^^^^^^
 >c : C
@@ -141,6 +148,7 @@ c.foo2(1);
 
 c.foo2(1, 2);
 >c.foo2(1, 2) : any
+>             : ^^^
 >c.foo2 : { (x: number): any; (x: number, y?: number): any; }
 >       : ^^^ ^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^^^^^^^^
 >c : C
@@ -154,32 +162,32 @@ c.foo2(1, 2);
 
 interface I {
     (x?: number);
->x : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 
     (x?: number, y?: number);
->x : number
->  : ^^^^^^
->y : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
+>y : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 
     foo(x: number, y?: number);
 >foo : { (x: number, y?: number): any; (x: number, y?: number, z?: number): any; }
 >    : ^^^ ^^      ^^ ^^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^ ^^^      ^^^^^^^^^
 >x : number
 >  : ^^^^^^
->y : number
->  : ^^^^^^
+>y : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 
     foo(x: number, y?: number, z?: number);
 >foo : { (x: number, y?: number): any; (x: number, y?: number, z?: number): any; }
 >    : ^^^ ^^      ^^ ^^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^ ^^^      ^^^^^^^^^
 >x : number
 >  : ^^^^^^
->y : number
->  : ^^^^^^
->z : number
->  : ^^^^^^
+>y : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
+>z : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 }
 
 var i: I;
@@ -188,11 +196,13 @@ var i: I;
 
 i();
 >i() : any
+>    : ^^^
 >i : I
 >  : ^
 
 i(1);
 >i(1) : any
+>     : ^^^
 >i : I
 >  : ^
 >1 : 1
@@ -200,6 +210,7 @@ i(1);
 
 i(1, 2);
 >i(1, 2) : any
+>        : ^^^
 >i : I
 >  : ^
 >1 : 1
@@ -209,6 +220,7 @@ i(1, 2);
 
 i.foo(1);
 >i.foo(1) : any
+>         : ^^^
 >i.foo : { (x: number, y?: number): any; (x: number, y?: number, z?: number): any; }
 >      : ^^^ ^^      ^^ ^^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^ ^^^      ^^^^^^^^^
 >i : I
@@ -220,6 +232,7 @@ i.foo(1);
 
 i.foo(1, 2);
 >i.foo(1, 2) : any
+>            : ^^^
 >i.foo : { (x: number, y?: number): any; (x: number, y?: number, z?: number): any; }
 >      : ^^^ ^^      ^^ ^^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^ ^^^      ^^^^^^^^^
 >i : I
@@ -233,6 +246,7 @@ i.foo(1, 2);
 
 i.foo(1, 2, 3);
 >i.foo(1, 2, 3) : any
+>               : ^^^
 >i.foo : { (x: number, y?: number): any; (x: number, y?: number, z?: number): any; }
 >      : ^^^ ^^      ^^ ^^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^ ^^^      ^^^^^^^^^
 >i : I
@@ -251,41 +265,43 @@ var a: {
 >  : ^^^ ^^^      ^^^^^^^^^ ^^^      ^^ ^^^      ^^^^^^^^^^^^ ^^      ^^ ^^^      ^^^^^^^^^^^^ ^^      ^^ ^^^      ^^ ^^^      ^^^^^^^^^
 
     (x?: number);
->x : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 
     (x?: number, y?: number);
->x : number
->  : ^^^^^^
->y : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
+>y : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 
     foo(x: number, y?: number);
 >foo : { (x: number, y?: number): any; (x: number, y?: number, z?: number): any; }
 >    : ^^^ ^^      ^^ ^^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^ ^^^      ^^^^^^^^^
 >x : number
 >  : ^^^^^^
->y : number
->  : ^^^^^^
+>y : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 
     foo(x: number, y?: number, z?: number);
 >foo : { (x: number, y?: number): any; (x: number, y?: number, z?: number): any; }
 >    : ^^^ ^^      ^^ ^^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^ ^^^      ^^^^^^^^^
 >x : number
 >  : ^^^^^^
->y : number
->  : ^^^^^^
->z : number
->  : ^^^^^^
+>y : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
+>z : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 }
 
 a();
 >a() : any
+>    : ^^^
 >a : { (x?: number): any; (x?: number, y?: number): any; foo(x: number, y?: number): any; foo(x: number, y?: number, z?: number): any; }
 >  : ^^^ ^^^      ^^^^^^^^^ ^^^      ^^ ^^^      ^^^^^^^^^^^^ ^^      ^^ ^^^      ^^^^^^^^^^^^ ^^      ^^ ^^^      ^^ ^^^      ^^^^^^^^^
 
 a(1);
 >a(1) : any
+>     : ^^^
 >a : { (x?: number): any; (x?: number, y?: number): any; foo(x: number, y?: number): any; foo(x: number, y?: number, z?: number): any; }
 >  : ^^^ ^^^      ^^^^^^^^^ ^^^      ^^ ^^^      ^^^^^^^^^^^^ ^^      ^^ ^^^      ^^^^^^^^^^^^ ^^      ^^ ^^^      ^^ ^^^      ^^^^^^^^^
 >1 : 1
@@ -293,6 +309,7 @@ a(1);
 
 a(1, 2);
 >a(1, 2) : any
+>        : ^^^
 >a : { (x?: number): any; (x?: number, y?: number): any; foo(x: number, y?: number): any; foo(x: number, y?: number, z?: number): any; }
 >  : ^^^ ^^^      ^^^^^^^^^ ^^^      ^^ ^^^      ^^^^^^^^^^^^ ^^      ^^ ^^^      ^^^^^^^^^^^^ ^^      ^^ ^^^      ^^ ^^^      ^^^^^^^^^
 >1 : 1
@@ -302,6 +319,7 @@ a(1, 2);
 
 a.foo(1);
 >a.foo(1) : any
+>         : ^^^
 >a.foo : { (x: number, y?: number): any; (x: number, y?: number, z?: number): any; }
 >      : ^^^ ^^      ^^ ^^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^ ^^^      ^^^^^^^^^
 >a : { (x?: number): any; (x?: number, y?: number): any; foo(x: number, y?: number): any; foo(x: number, y?: number, z?: number): any; }
@@ -313,6 +331,7 @@ a.foo(1);
 
 a.foo(1, 2);
 >a.foo(1, 2) : any
+>            : ^^^
 >a.foo : { (x: number, y?: number): any; (x: number, y?: number, z?: number): any; }
 >      : ^^^ ^^      ^^ ^^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^ ^^^      ^^^^^^^^^
 >a : { (x?: number): any; (x?: number, y?: number): any; foo(x: number, y?: number): any; foo(x: number, y?: number, z?: number): any; }
@@ -326,6 +345,7 @@ a.foo(1, 2);
 
 a.foo(1, 2, 3);
 >a.foo(1, 2, 3) : any
+>               : ^^^
 >a.foo : { (x: number, y?: number): any; (x: number, y?: number, z?: number): any; }
 >      : ^^^ ^^      ^^ ^^^      ^^^^^^^^^ ^^      ^^ ^^^      ^^ ^^^      ^^^^^^^^^
 >a : { (x?: number): any; (x?: number, y?: number): any; foo(x: number, y?: number): any; foo(x: number, y?: number, z?: number): any; }

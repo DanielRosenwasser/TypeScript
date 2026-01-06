@@ -3,6 +3,7 @@
 === genericPrototypeProperty2.ts ===
 interface EventTarget { x } 
 >x : any
+>  : ^^^
 
 class BaseEvent {
 >BaseEvent : BaseEvent

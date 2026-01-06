@@ -9,9 +9,11 @@ declare function use(a: any);
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >a : any
+>  : ^^^
 
 var x;
 >x : any
+>  : ^^^
 
 for (let x = 10; ;) {
 >x : number
@@ -21,6 +23,7 @@ for (let x = 10; ;) {
 
     use(x);
 >use(x) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x : number
@@ -28,9 +31,11 @@ for (let x = 10; ;) {
 }
 use(x);
 >use(x) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x : any
+>  : ^^^
 
 for (const x = 10; ;) {
 >x : 10
@@ -40,6 +45,7 @@ for (const x = 10; ;) {
 
     use(x);
 >use(x) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x : 10
@@ -55,6 +61,7 @@ for (; ;) {
 
     use(x);
 >use(x) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x : number
@@ -78,6 +85,7 @@ for (; ;) {
 
     use(x);
 >use(x) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x : 10
@@ -86,17 +94,21 @@ for (; ;) {
 
 for (let x; ;) {
 >x : any
+>  : ^^^
 
     use(x);
 >use(x) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x : any
+>  : ^^^
 
     x = 1;
 >x = 1 : 1
 >      : ^
 >x : any
+>  : ^^^
 >1 : 1
 >  : ^
 }
@@ -104,17 +116,21 @@ for (let x; ;) {
 for (; ;) {
     let x;
 >x : any
+>  : ^^^
 
     use(x);
 >use(x) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x : any
+>  : ^^^
 
     x = 1;
 >x = 1 : 1
 >      : ^
 >x : any
+>  : ^^^
 >1 : 1
 >  : ^
 }
@@ -125,12 +141,15 @@ while (true) {
 
     let x;
 >x : any
+>  : ^^^
 
     use(x);
 >use(x) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x : any
+>  : ^^^
 }
 
 while (true) {
@@ -145,6 +164,7 @@ while (true) {
 
     use(x);
 >use(x) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x : true
@@ -154,12 +174,15 @@ while (true) {
 do {
     let x;
 >x : any
+>  : ^^^
 
     use(x);
 >use(x) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x : any
+>  : ^^^
 
 } while (true);
 >true : true
@@ -168,12 +191,15 @@ do {
 do {
     let x;
 >x : any
+>  : ^^^
 
     use(x);
 >use(x) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x : any
+>  : ^^^
 
 } while (true);
 >true : true
@@ -182,11 +208,12 @@ do {
 for (let x in []) {
 >x : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     use(x);
 >use(x) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x : string
@@ -196,11 +223,12 @@ for (let x in []) {
 for (const x in []) {
 >x : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     use(x);
 >use(x) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x : string
@@ -208,13 +236,16 @@ for (const x in []) {
 }
 
 for (const x of []) {
->x : any
->[] : undefined[]
->   : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     use(x);
 >use(x) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
->x : any
+>x : never
+>  : ^^^^^
 }

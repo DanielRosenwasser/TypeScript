@@ -494,8 +494,8 @@ function f10() {
 >  : ^^^
 >b : any
 >  : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 }
 
 function f11() {
@@ -682,8 +682,8 @@ function f13() {
 }
 
 function f14([a = 1, [b = "hello", { x, y: c = false }]]) {
->f14 : ([a, [b, { x, y: c }]]: [number, [string, { x: any; y?: boolean; }]]) => void
->    : ^                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>f14 : ([a, [b, { x, y: c }]]: [number | undefined, [string | undefined, { x: any; y?: boolean | undefined; }]]) => void
+>    : ^                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >a : number
 >  : ^^^^^^
 >1 : 1
@@ -716,8 +716,8 @@ function f14([a = 1, [b = "hello", { x, y: c = false }]]) {
 f14([2, ["abc", { x: 0, y: true }]]);
 >f14([2, ["abc", { x: 0, y: true }]]) : void
 >                                     : ^^^^
->f14 : ([a, [b, { x, y: c }]]: [number, [string, { x: any; y?: boolean; }]]) => void
->    : ^                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>f14 : ([a, [b, { x, y: c }]]: [number | undefined, [string | undefined, { x: any; y?: boolean | undefined; }]]) => void
+>    : ^                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >[2, ["abc", { x: 0, y: true }]] : [number, [string, { x: number; y: true; }]]
 >                                : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >2 : 2
@@ -740,8 +740,8 @@ f14([2, ["abc", { x: 0, y: true }]]);
 f14([2, ["abc", { x: 0 }]]);
 >f14([2, ["abc", { x: 0 }]]) : void
 >                            : ^^^^
->f14 : ([a, [b, { x, y: c }]]: [number, [string, { x: any; y?: boolean; }]]) => void
->    : ^                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>f14 : ([a, [b, { x, y: c }]]: [number | undefined, [string | undefined, { x: any; y?: boolean | undefined; }]]) => void
+>    : ^                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >[2, ["abc", { x: 0 }]] : [number, [string, { x: number; }]]
 >                       : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >2 : 2
@@ -760,8 +760,8 @@ f14([2, ["abc", { x: 0 }]]);
 f14([2, ["abc", { y: false }]]);  // Error, no x
 >f14([2, ["abc", { y: false }]]) : void
 >                                : ^^^^
->f14 : ([a, [b, { x, y: c }]]: [number, [string, { x: any; y?: boolean; }]]) => void
->    : ^                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>f14 : ([a, [b, { x, y: c }]]: [number | undefined, [string | undefined, { x: any; y?: boolean | undefined; }]]) => void
+>    : ^                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >[2, ["abc", { y: false }]] : [number, [string, { y: false; }]]
 >                           : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >2 : 2
@@ -845,8 +845,8 @@ function f16() {
 }
 
 function f17({ a = "", b = 0, c = false }) {
->f17 : ({ a, b, c }: { a?: string; b?: number; c?: boolean; }) => void
->    : ^           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>f17 : ({ a, b, c }: { a?: string | undefined; b?: number | undefined; c?: boolean | undefined; }) => void
+>    : ^           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >a : string
 >  : ^^^^^^
 >"" : ""
@@ -864,16 +864,16 @@ function f17({ a = "", b = 0, c = false }) {
 f17({});
 >f17({}) : void
 >        : ^^^^
->f17 : ({ a, b, c }: { a?: string; b?: number; c?: boolean; }) => void
->    : ^           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>f17 : ({ a, b, c }: { a?: string | undefined; b?: number | undefined; c?: boolean | undefined; }) => void
+>    : ^           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >{} : {}
 >   : ^^
 
 f17({ a: "hello" });
 >f17({ a: "hello" }) : void
 >                    : ^^^^
->f17 : ({ a, b, c }: { a?: string; b?: number; c?: boolean; }) => void
->    : ^           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>f17 : ({ a, b, c }: { a?: string | undefined; b?: number | undefined; c?: boolean | undefined; }) => void
+>    : ^           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >{ a: "hello" } : { a: string; }
 >               : ^^^^^^^^^^^^^^
 >a : string
@@ -884,8 +884,8 @@ f17({ a: "hello" });
 f17({ c: true });
 >f17({ c: true }) : void
 >                 : ^^^^
->f17 : ({ a, b, c }: { a?: string; b?: number; c?: boolean; }) => void
->    : ^           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>f17 : ({ a, b, c }: { a?: string | undefined; b?: number | undefined; c?: boolean | undefined; }) => void
+>    : ^           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >{ c: true } : { c: true; }
 >            : ^^^^^^^^^^^^
 >c : true
@@ -896,8 +896,8 @@ f17({ c: true });
 f17(f15());
 >f17(f15()) : void
 >           : ^^^^
->f17 : ({ a, b, c }: { a?: string; b?: number; c?: boolean; }) => void
->    : ^           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>f17 : ({ a, b, c }: { a?: string | undefined; b?: number | undefined; c?: boolean | undefined; }) => void
+>    : ^           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >f15() : { a: string; b: number; c: boolean; }
 >      : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >f15 : () => { a: string; b: number; c: boolean; }
@@ -1043,38 +1043,38 @@ function f19() {
 >  : ^
 
     [a, b] = [b, a];
->[a, b] = [b, a] : [any, any]
->                : ^^^^^^^^^^
+>[a, b] = [b, a] : [number, number]
+>                : ^^^^^^^^^^^^^^^^
 >[a, b] : [any, any]
 >       : ^^^^^^^^^^
 >a : any
 >  : ^^^
 >b : any
 >  : ^^^
->[b, a] : [any, any]
->       : ^^^^^^^^^^
->b : any
->  : ^^^
->a : any
->  : ^^^
+>[b, a] : [number, number]
+>       : ^^^^^^^^^^^^^^^^
+>b : number
+>  : ^^^^^^
+>a : number
+>  : ^^^^^^
 
     ({ a, b } = { b, a });
->({ a, b } = { b, a }) : { b: any; a: any; }
->                      : ^^^^^^^^^^^^^^^^^^^
->{ a, b } = { b, a } : { b: any; a: any; }
->                    : ^^^^^^^^^^^^^^^^^^^
+>({ a, b } = { b, a }) : { b: number; a: number; }
+>                      : ^^^^^^^^^^^^^^^^^^^^^^^^^
+>{ a, b } = { b, a } : { b: number; a: number; }
+>                    : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >{ a, b } : { a: any; b: any; }
 >         : ^^^^^^^^^^^^^^^^^^^
 >a : any
 >  : ^^^
 >b : any
 >  : ^^^
->{ b, a } : { b: any; a: any; }
->         : ^^^^^^^^^^^^^^^^^^^
->b : any
->  : ^^^
->a : any
->  : ^^^
+>{ b, a } : { b: number; a: number; }
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^
+>b : number
+>  : ^^^^^^
+>a : number
+>  : ^^^^^^
 
     [[a, b] = [1, 2]] = [[2, 3]];
 >[[a, b] = [1, 2]] = [[2, 3]] : [[number, number]]

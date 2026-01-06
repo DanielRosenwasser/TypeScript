@@ -19,8 +19,8 @@ declare function foo<T, U>(x: T, y: Int<T, U>, z: Int<U, T>): T;
 >  : ^^^^^^^^^
 
 foo("", { method(p1) { return p1.length } }, { method(p2) { return undefined } });
->foo("", { method(p1) { return p1.length } }, { method(p2) { return undefined } }) : string
->                                                                                  : ^^^^^^
+>foo("", { method(p1) { return p1.length } }, { method(p2) { return undefined } }) : ""
+>                                                                                  : ^^
 >foo : <T, U>(x: T, y: Int<T, U>, z: Int<U, T>) => T
 >    : ^ ^^ ^^ ^^ ^^ ^^         ^^ ^^         ^^^^^ 
 >"" : ""
@@ -37,10 +37,10 @@ foo("", { method(p1) { return p1.length } }, { method(p2) { return undefined } }
 >   : ^^^^^^
 >length : number
 >       : ^^^^^^
->{ method(p2) { return undefined } } : { method(p2: number): any; }
->                                    : ^^^^^^^^^  ^^^^^^^^^^^^^^^^^
->method : (p2: number) => any
->       : ^  ^^^^^^^^^^^^^^^^
+>{ method(p2) { return undefined } } : { method(p2: number): undefined; }
+>                                    : ^^^^^^^^^  ^^^^^^^^^^^^^^^^^^^^^^^
+>method : (p2: number) => undefined
+>       : ^  ^^^^^^^^^^^^^^^^^^^^^^
 >p2 : number
 >   : ^^^^^^
 >undefined : undefined

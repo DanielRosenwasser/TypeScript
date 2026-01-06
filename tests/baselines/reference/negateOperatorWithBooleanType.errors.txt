@@ -1,7 +1,10 @@
+negateOperatorWithBooleanType.ts(7,12): error TS2564: Property 'a' has no initializer and is not definitely assigned in the constructor.
+negateOperatorWithBooleanType.ts(17,24): error TS2454: Variable 'BOOLEAN' is used before being assigned.
+negateOperatorWithBooleanType.ts(31,2): error TS2454: Variable 'BOOLEAN' is used before being assigned.
 negateOperatorWithBooleanType.ts(33,1): error TS2695: Left side of comma operator is unused and has no side effects.
 
 
-==== negateOperatorWithBooleanType.ts (1 errors) ====
+==== negateOperatorWithBooleanType.ts (4 errors) ====
     // - operator on boolean type
     var BOOLEAN: boolean;
     
@@ -9,6 +12,8 @@ negateOperatorWithBooleanType.ts(33,1): error TS2695: Left side of comma operato
     
     class A {
         public a: boolean;
+               ~
+!!! error TS2564: Property 'a' has no initializer and is not definitely assigned in the constructor.
         static foo() { return false; }
     }
     module M {
@@ -19,6 +24,8 @@ negateOperatorWithBooleanType.ts(33,1): error TS2695: Left side of comma operato
     
     // boolean type var
     var ResultIsNumber1 = -BOOLEAN;
+                           ~~~~~~~
+!!! error TS2454: Variable 'BOOLEAN' is used before being assigned.
     
     // boolean type literal
     var ResultIsNumber2 = -true;
@@ -33,6 +40,8 @@ negateOperatorWithBooleanType.ts(33,1): error TS2695: Left side of comma operato
     // miss assignment operators
     -true;
     -BOOLEAN;
+     ~~~~~~~
+!!! error TS2454: Variable 'BOOLEAN' is used before being assigned.
     -foo();
     -true, false;
     ~~~~~

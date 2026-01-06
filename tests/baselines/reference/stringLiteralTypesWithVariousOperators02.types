@@ -16,8 +16,8 @@ let xyz: "XYZ" = "XYZ";
 let abcOrXyz: "ABC" | "XYZ" = abc || xyz;
 >abcOrXyz : "ABC" | "XYZ"
 >         : ^^^^^^^^^^^^^
->abc || xyz : "ABC" | "XYZ"
->           : ^^^^^^^^^^^^^
+>abc || xyz : "ABC"
+>           : ^^^^^
 >abc : "ABC"
 >    : ^^^^^
 >xyz : "XYZ"
@@ -26,86 +26,86 @@ let abcOrXyz: "ABC" | "XYZ" = abc || xyz;
 let abcOrXyzOrNumber: "ABC" | "XYZ" | number = abcOrXyz || 100;
 >abcOrXyzOrNumber : number | "ABC" | "XYZ"
 >                 : ^^^^^^^^^^^^^^^^^^^^^^
->abcOrXyz || 100 : "ABC" | "XYZ" | 100
->                : ^^^^^^^^^^^^^^^^^^^
->abcOrXyz : "ABC" | "XYZ"
->         : ^^^^^^^^^^^^^
+>abcOrXyz || 100 : "ABC"
+>                : ^^^^^
+>abcOrXyz : "ABC"
+>         : ^^^^^
 >100 : 100
 >    : ^^^
 
 let a = abcOrXyzOrNumber + 100;
->a : any
->  : ^^^
->abcOrXyzOrNumber + 100 : any
->                       : ^^^
->abcOrXyzOrNumber : number | "ABC" | "XYZ"
->                 : ^^^^^^^^^^^^^^^^^^^^^^
+>a : string
+>  : ^^^^^^
+>abcOrXyzOrNumber + 100 : string
+>                       : ^^^^^^
+>abcOrXyzOrNumber : "ABC"
+>                 : ^^^^^
 >100 : 100
 >    : ^^^
 
 let b = 100 + abcOrXyzOrNumber;
->b : any
->  : ^^^
->100 + abcOrXyzOrNumber : any
->                       : ^^^
+>b : string
+>  : ^^^^^^
+>100 + abcOrXyzOrNumber : string
+>                       : ^^^^^^
 >100 : 100
 >    : ^^^
->abcOrXyzOrNumber : number | "ABC" | "XYZ"
->                 : ^^^^^^^^^^^^^^^^^^^^^^
+>abcOrXyzOrNumber : "ABC"
+>                 : ^^^^^
 
 let c = abcOrXyzOrNumber + abcOrXyzOrNumber;
->c : any
->  : ^^^
->abcOrXyzOrNumber + abcOrXyzOrNumber : any
->                                    : ^^^
->abcOrXyzOrNumber : number | "ABC" | "XYZ"
->                 : ^^^^^^^^^^^^^^^^^^^^^^
->abcOrXyzOrNumber : number | "ABC" | "XYZ"
->                 : ^^^^^^^^^^^^^^^^^^^^^^
+>c : string
+>  : ^^^^^^
+>abcOrXyzOrNumber + abcOrXyzOrNumber : string
+>                                    : ^^^^^^
+>abcOrXyzOrNumber : "ABC"
+>                 : ^^^^^
+>abcOrXyzOrNumber : "ABC"
+>                 : ^^^^^
 
 let d = abcOrXyzOrNumber + true;
->d : any
->  : ^^^
->abcOrXyzOrNumber + true : any
->                        : ^^^
->abcOrXyzOrNumber : number | "ABC" | "XYZ"
->                 : ^^^^^^^^^^^^^^^^^^^^^^
+>d : string
+>  : ^^^^^^
+>abcOrXyzOrNumber + true : string
+>                        : ^^^^^^
+>abcOrXyzOrNumber : "ABC"
+>                 : ^^^^^
 >true : true
 >     : ^^^^
 
 let e = false + abcOrXyzOrNumber;
->e : any
->  : ^^^
->false + abcOrXyzOrNumber : any
->                         : ^^^
+>e : string
+>  : ^^^^^^
+>false + abcOrXyzOrNumber : string
+>                         : ^^^^^^
 >false : false
 >      : ^^^^^
->abcOrXyzOrNumber : number | "ABC" | "XYZ"
->                 : ^^^^^^^^^^^^^^^^^^^^^^
+>abcOrXyzOrNumber : "ABC"
+>                 : ^^^^^
 
 let f = abcOrXyzOrNumber++;
 >f : number
 >  : ^^^^^^
 >abcOrXyzOrNumber++ : number
 >                   : ^^^^^^
->abcOrXyzOrNumber : string | number
->                 : ^^^^^^^^^^^^^^^
+>abcOrXyzOrNumber : string
+>                 : ^^^^^^
 
 let g = --abcOrXyzOrNumber;
 >g : number
 >  : ^^^^^^
 >--abcOrXyzOrNumber : number
 >                   : ^^^^^^
->abcOrXyzOrNumber : string | number
->                 : ^^^^^^^^^^^^^^^
+>abcOrXyzOrNumber : string
+>                 : ^^^^^^
 
 let h = abcOrXyzOrNumber ^ 10;
 >h : number
 >  : ^^^^^^
 >abcOrXyzOrNumber ^ 10 : number
 >                      : ^^^^^^
->abcOrXyzOrNumber : string | number
->                 : ^^^^^^^^^^^^^^^
+>abcOrXyzOrNumber : string
+>                 : ^^^^^^
 >10 : 10
 >   : ^^
 
@@ -114,8 +114,8 @@ let i = abcOrXyzOrNumber | 10;
 >  : ^^^^^^
 >abcOrXyzOrNumber | 10 : number
 >                      : ^^^^^^
->abcOrXyzOrNumber : string | number
->                 : ^^^^^^^^^^^^^^^
+>abcOrXyzOrNumber : string
+>                 : ^^^^^^
 >10 : 10
 >   : ^^
 

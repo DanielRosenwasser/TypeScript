@@ -12,6 +12,7 @@ module c {
 }
 
 //// [internalAliasClass.js]
+"use strict";
 var a;
 (function (a) {
     var c = /** @class */ (function () {

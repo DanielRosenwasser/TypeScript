@@ -140,8 +140,8 @@ function referencedInSignartureKeyword({ function: alias }: { function: string }
 >      : ^^^^^^
 
     return null!;
->null! : null
->      : ^^^^
+>null! : never
+>      : ^^^^^
 }
 
 function referencedInInferredType({ name: alias }: Named) {
@@ -163,8 +163,8 @@ function referencedInInferredType({ name: alias }: Named) {
     return null! as Named2
 >null! as Named2 : { name: typeof alias; }
 >                : ^^^^^^^^            ^^^
->null! : null
->      : ^^^^
+>null! : never
+>      : ^^^^^
 }
 
 function referencedInNestedFunction({ name: alias }: Named) {
@@ -391,8 +391,8 @@ class ReferencedInSignartureClass {
 >      : ^^^^^^
 
         return null!
->null! : null
->      : ^^^^
+>null! : never
+>      : ^^^^^
     }
 	mRerturnTypeNested({ name: alias }: Named): NonNullable<typeof alias> {
 >mRerturnTypeNested : ({ name: alias }: Named) => NonNullable<typeof alias>
@@ -405,12 +405,12 @@ class ReferencedInSignartureClass {
 >      : ^^^^^^
 
         return null!
->null! : null
->      : ^^^^
+>null! : never
+>      : ^^^^^
     }
     mParameter({ name: alias }: Named, p: typeof alias) {
->mParameter : ({ name: alias }: Named, p: typeof alias) => any
->           : ^               ^^     ^^ ^^            ^^^^^^^^
+>mParameter : ({ name: alias }: Named, p: typeof alias) => never
+>           : ^               ^^     ^^ ^^            ^^^^^^^^^^
 >name : any
 >     : ^^^
 >alias : string
@@ -421,8 +421,8 @@ class ReferencedInSignartureClass {
 >      : ^^^^^^
 
         return null!
->null! : null
->      : ^^^^
+>null! : never
+>      : ^^^^^
     }
 }
 

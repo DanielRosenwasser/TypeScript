@@ -6,8 +6,8 @@ class C {
 >  : ^
 
     [Symbol.iterator](x: string): string;
->[Symbol.iterator] : { (x: string): string; (x: any): any; }
->                  : ^^^ ^^      ^^^      ^^^ ^^   ^^^^^^^^^
+>[Symbol.iterator] : { (x: string): string; (x: any): undefined; }
+>                  : ^^^ ^^      ^^^      ^^^ ^^   ^^^^^^^^^^^^^^^
 >Symbol.iterator : unique symbol
 >                : ^^^^^^^^^^^^^
 >Symbol : SymbolConstructor
@@ -30,8 +30,8 @@ class C {
 >  : ^^^^^^
 
     [Symbol.iterator](x: any) {
->[Symbol.iterator] : { (x: string): string; (x: any): any; }
->                  : ^^^ ^^      ^^^      ^^^ ^^   ^^^^^^^^^
+>[Symbol.iterator] : { (x: string): string; (x: any): undefined; }
+>                  : ^^^ ^^      ^^^      ^^^ ^^   ^^^^^^^^^^^^^^^
 >Symbol.iterator : unique symbol
 >                : ^^^^^^^^^^^^^
 >Symbol : SymbolConstructor

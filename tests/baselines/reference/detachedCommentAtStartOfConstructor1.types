@@ -11,6 +11,7 @@ class TestFile {
 
     public name;
 >name : any
+>     : ^^^
 
     constructor(message: string) {
 >message : string
@@ -28,6 +29,7 @@ class TestFile {
 >message : string
 >        : ^^^^^^
 >this.name : any
+>          : ^^^
 >this : this
 >     : ^^^^
 >name : any

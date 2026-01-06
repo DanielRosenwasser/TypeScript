@@ -19,6 +19,7 @@ class C {
 
     set [Symbol.toStringTag](x) { }
 >[Symbol.toStringTag] : any
+>                     : ^^^
 >Symbol.toStringTag : unique symbol
 >                   : ^^^^^^^^^^^^^
 >Symbol : SymbolConstructor
@@ -26,4 +27,5 @@ class C {
 >toStringTag : unique symbol
 >            : ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 }

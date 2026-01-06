@@ -9,6 +9,10 @@ arrowFunctionErrorSpan.ts(17,3): error TS2345: Argument of type '() => void' is 
 arrowFunctionErrorSpan.ts(18,5): error TS1200: Line terminator not permitted before arrow.
 arrowFunctionErrorSpan.ts(21,3): error TS2345: Argument of type '(a: any, b: any, c: any, d: any) => void' is not assignable to parameter of type '() => number'.
   Target signature provides too few arguments. Expected 4 or more, but got 0.
+arrowFunctionErrorSpan.ts(21,4): error TS7006: Parameter 'a' implicitly has an 'any' type.
+arrowFunctionErrorSpan.ts(22,5): error TS7006: Parameter 'b' implicitly has an 'any' type.
+arrowFunctionErrorSpan.ts(23,5): error TS7006: Parameter 'c' implicitly has an 'any' type.
+arrowFunctionErrorSpan.ts(24,5): error TS7006: Parameter 'd' implicitly has an 'any' type.
 arrowFunctionErrorSpan.ts(28,7): error TS2345: Argument of type '() => void' is not assignable to parameter of type '() => number'.
   Type 'void' is not assignable to type 'number'.
 arrowFunctionErrorSpan.ts(32,7): error TS2345: Argument of type '() => void' is not assignable to parameter of type '() => number'.
@@ -17,11 +21,12 @@ arrowFunctionErrorSpan.ts(36,7): error TS2345: Argument of type '() => void' is 
   Type 'void' is not assignable to type 'number'.
 arrowFunctionErrorSpan.ts(43,5): error TS2345: Argument of type '() => void' is not assignable to parameter of type '() => number'.
   Type 'void' is not assignable to type 'number'.
+arrowFunctionErrorSpan.ts(52,3): error TS7006: Parameter '_' implicitly has an 'any' type.
 arrowFunctionErrorSpan.ts(52,3): error TS2345: Argument of type '(_: any) => number' is not assignable to parameter of type '() => number'.
   Target signature provides too few arguments. Expected 1 or more, but got 0.
 
 
-==== arrowFunctionErrorSpan.ts (11 errors) ====
+==== arrowFunctionErrorSpan.ts (16 errors) ====
     function f(a: () => number) { }
     
     // oneliner
@@ -59,14 +64,22 @@ arrowFunctionErrorSpan.ts(52,3): error TS2345: Argument of type '(_: any) => num
     // multiline 4, arguments
     f((a,
       ~~~
+       ~
+!!! error TS7006: Parameter 'a' implicitly has an 'any' type.
         b,
     ~~~~~~
+        ~
+!!! error TS7006: Parameter 'b' implicitly has an 'any' type.
         c,
     ~~~~~~
+        ~
+!!! error TS7006: Parameter 'c' implicitly has an 'any' type.
         d) => { });
     ~~~~~~~~~~~~~
 !!! error TS2345: Argument of type '(a: any, b: any, c: any, d: any) => void' is not assignable to parameter of type '() => number'.
 !!! error TS2345:   Target signature provides too few arguments. Expected 4 or more, but got 0.
+        ~
+!!! error TS7006: Parameter 'd' implicitly has an 'any' type.
     
     // single line with a comment
     f(/*
@@ -107,6 +120,8 @@ arrowFunctionErrorSpan.ts(52,3): error TS2345: Argument of type '(_: any) => num
     
     // body is not a block
     f(_ => 1 +
+      ~
+!!! error TS7006: Parameter '_' implicitly has an 'any' type.
       ~~~~~~~~
         2);
     ~~~~~

@@ -1,9 +1,13 @@
+error TS2318: Cannot find global type 'CallableFunction'.
+error TS2318: Cannot find global type 'NewableFunction'.
 file.tsx(9,14): error TS2786: 'Foo' cannot be used as a JSX component.
   Its return type 'undefined' is not a valid JSX element.
 file.tsx(10,12): error TS2786: 'Greet' cannot be used as a JSX component.
   Its return type 'undefined' is not a valid JSX element.
 
 
+!!! error TS2318: Cannot find global type 'CallableFunction'.
+!!! error TS2318: Cannot find global type 'NewableFunction'.
 ==== file.tsx (2 errors) ====
     import React = require('react');
     

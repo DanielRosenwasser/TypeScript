@@ -14,6 +14,7 @@ var s: string = x;
 
 
 //// [errorWithTruncatedType.js]
+"use strict";
 var x;
 // String representation of type of 'x' should be truncated in error message
 var s = x;

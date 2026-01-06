@@ -1,16 +1,30 @@
+typeOfThisGeneral.ts(7,22): error TS2565: Property 'canary' is used before being assigned.
 typeOfThisGeneral.ts(14,13): error TS2403: Subsequent variable declarations must have the same type.  Variable 't' must be of type 'this', but here has type 'MyTestClass'.
 typeOfThisGeneral.ts(18,13): error TS2403: Subsequent variable declarations must have the same type.  Variable 'p' must be of type 'this', but here has type 'MyTestClass'.
 typeOfThisGeneral.ts(24,13): error TS2403: Subsequent variable declarations must have the same type.  Variable 'p' must be of type 'this', but here has type 'MyTestClass'.
 typeOfThisGeneral.ts(29,13): error TS2403: Subsequent variable declarations must have the same type.  Variable 'p' must be of type 'this', but here has type 'MyTestClass'.
 typeOfThisGeneral.ts(37,13): error TS2403: Subsequent variable declarations must have the same type.  Variable 't' must be of type 'this', but here has type 'MyTestClass'.
+typeOfThisGeneral.ts(76,22): error TS2565: Property 'canary' is used before being assigned.
 typeOfThisGeneral.ts(83,13): error TS2403: Subsequent variable declarations must have the same type.  Variable 't' must be of type 'this', but here has type 'MyGenericTestClass<T, U>'.
 typeOfThisGeneral.ts(87,13): error TS2403: Subsequent variable declarations must have the same type.  Variable 'p' must be of type 'this', but here has type 'MyGenericTestClass<T, U>'.
 typeOfThisGeneral.ts(93,13): error TS2403: Subsequent variable declarations must have the same type.  Variable 'p' must be of type 'this', but here has type 'MyGenericTestClass<T, U>'.
 typeOfThisGeneral.ts(98,13): error TS2403: Subsequent variable declarations must have the same type.  Variable 'p' must be of type 'this', but here has type 'MyGenericTestClass<T, U>'.
 typeOfThisGeneral.ts(106,13): error TS2403: Subsequent variable declarations must have the same type.  Variable 't' must be of type 'this', but here has type 'MyGenericTestClass<T, U>'.
+typeOfThisGeneral.ts(140,17): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+typeOfThisGeneral.ts(146,13): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+typeOfThisGeneral.ts(147,5): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+typeOfThisGeneral.ts(151,24): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+typeOfThisGeneral.ts(157,13): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+typeOfThisGeneral.ts(158,5): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+typeOfThisGeneral.ts(162,15): error TS7041: The containing arrow function captures the global value of 'this'.
+typeOfThisGeneral.ts(164,7): error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
+typeOfThisGeneral.ts(168,13): error TS7041: The containing arrow function captures the global value of 'this'.
+typeOfThisGeneral.ts(169,5): error TS7041: The containing arrow function captures the global value of 'this'.
+typeOfThisGeneral.ts(169,10): error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
+typeOfThisGeneral.ts(175,6): error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
 
 
-==== typeOfThisGeneral.ts (10 errors) ====
+==== typeOfThisGeneral.ts (24 errors) ====
     class MyTestClass {
         private canary: number;
         static staticCanary: number;
@@ -18,6 +32,8 @@ typeOfThisGeneral.ts(106,13): error TS2403: Subsequent variable declarations mus
         constructor() {
             //type of 'this' in constructor body is the class instance type
             var p = this.canary;
+                         ~~~~~~
+!!! error TS2565: Property 'canary' is used before being assigned.
             var p: number;
             this.canary = 3;
         }
@@ -102,6 +118,8 @@ typeOfThisGeneral.ts(106,13): error TS2403: Subsequent variable declarations mus
         constructor() {
             //type of 'this' in constructor body is the class instance type
             var p = this.canary;
+                         ~~~~~~
+!!! error TS2565: Property 'canary' is used before being assigned.
             var p: number;
             this.canary = 3;
         }
@@ -181,40 +199,64 @@ typeOfThisGeneral.ts(106,13): error TS2403: Subsequent variable declarations mus
     
     //type of 'this' in a function declaration param list is Any
     function fn(s = this) {
+                    ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
         var s: any;
         s.spaaaaaaace = 4;
     
         //type of 'this' in a function declaration body is Any
         var t: any;
         var t = this;
+                ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
         this.spaaaaace = 4;
+        ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
     }
     
     //type of 'this' in a function expression param list list is Any
     var q1 = function (s = this) {
+                           ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
         var s: any;
         s.spaaaaaaace = 4;
     
         //type of 'this' in a function expression body is Any
         var t: any;
         var t = this;
+                ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
         this.spaaaaace = 4;
+        ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
     }
     
     //type of 'this' in a fat arrow expression param list is typeof globalThis
     var q2 = (s = this) => {
+                  ~~~~
+!!! error TS7041: The containing arrow function captures the global value of 'this'.
         var s: typeof globalThis;
         s.spaaaaaaace = 4;
+          ~~~~~~~~~~~
+!!! error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
     
         //type of 'this' in a fat arrow expression body is typeof globalThis
         var t: typeof globalThis;
         var t = this;
+                ~~~~
+!!! error TS7041: The containing arrow function captures the global value of 'this'.
         this.spaaaaace = 4;
+        ~~~~
+!!! error TS7041: The containing arrow function captures the global value of 'this'.
+             ~~~~~~~~~
+!!! error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
     }
     
     //type of 'this' in global module is GlobalThis
     var t: typeof globalThis;
     var t = this;
     this.spaaaaace = 4;
+         ~~~~~~~~~
+!!! error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
     
     

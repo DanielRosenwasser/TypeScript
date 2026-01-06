@@ -43,9 +43,11 @@ class C {
 
     constructor(x) {
 >x : any
+>  : ^^^
 
         return x;
 >x : any
+>  : ^^^
     }
 }
 var c = new C('a');

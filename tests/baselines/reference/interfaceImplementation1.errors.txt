@@ -2,11 +2,17 @@ interfaceImplementation1.ts(12,7): error TS2420: Class 'C1' incorrectly implemen
   Property 'iObj' is private in type 'C1' but not in type 'I1'.
 interfaceImplementation1.ts(12,7): error TS2420: Class 'C1' incorrectly implements interface 'I2'.
   Property 'iFn' is private in type 'C1' but not in type 'I2'.
+interfaceImplementation1.ts(13,13): error TS7010: 'iFn', which lacks return-type annotation, implicitly has an 'any' return type.
+interfaceImplementation1.ts(16,13): error TS2564: Property 'iNum' has no initializer and is not definitely assigned in the constructor.
+interfaceImplementation1.ts(17,13): error TS2564: Property 'iObj' has no initializer and is not definitely assigned in the constructor.
 interfaceImplementation1.ts(34,5): error TS2322: Type '() => C2' is not assignable to type 'I4'.
   Type '() => C2' provides no match for the signature 'new (): I3'.
+interfaceImplementation1.ts(44,1): error TS2454: Variable 'c' is used before being assigned.
+interfaceImplementation1.ts(45,1): error TS2454: Variable 'c' is used before being assigned.
+interfaceImplementation1.ts(45,3): error TS7015: Element implicitly has an 'any' type because index expression is not of type 'number'.
 
 
-==== interfaceImplementation1.ts (3 errors) ====
+==== interfaceImplementation1.ts (9 errors) ====
     interface I1 {
         iObj:{ };
         iNum:number;
@@ -26,10 +32,16 @@ interfaceImplementation1.ts(34,5): error TS2322: Type '() => C2' is not assignab
 !!! error TS2420: Class 'C1' incorrectly implements interface 'I2'.
 !!! error TS2420:   Property 'iFn' is private in type 'C1' but not in type 'I2'.
         private iFn();
+                ~~~
+!!! error TS7010: 'iFn', which lacks return-type annotation, implicitly has an 'any' return type.
     	private iFn(n?:number, s?:string) { }
         private iAny:any;
         private iNum:number;
+                ~~~~
+!!! error TS2564: Property 'iNum' has no initializer and is not definitely assigned in the constructor.
         private iObj:{ };
+                ~~~~
+!!! error TS2564: Property 'iObj' has no initializer and is not definitely assigned in the constructor.
     }
     
     interface I3 {
@@ -60,5 +72,11 @@ interfaceImplementation1.ts(34,5): error TS2322: Type '() => C2' is not assignab
     
     var c:I4;
     c[5];
+    ~
+!!! error TS2454: Variable 'c' is used before being assigned.
     c["foo"];
+    ~
+!!! error TS2454: Variable 'c' is used before being assigned.
+      ~~~~~
+!!! error TS7015: Element implicitly has an 'any' type because index expression is not of type 'number'.
     

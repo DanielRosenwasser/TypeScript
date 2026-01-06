@@ -25,7 +25,9 @@ class Foo {
 >x => this : (x: any) => any
 >          : ^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >this : any
+>     : ^^^
         }
     }
     y() {
@@ -44,6 +46,7 @@ class Foo {
 >x => this : (x: any) => this
 >          : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >this : this
 >     : ^^^^
         }
@@ -64,6 +67,7 @@ class Foo {
 >x => this : (x: any) => this
 >          : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >this : this
 >     : ^^^^
         }
@@ -133,12 +137,15 @@ class Foo1 {
 >(callback) => () => {                return callback(this);            } : (callback: any) => () => any
 >                                                                         : ^        ^^^^^^^^^^^^^^^^^^^
 >callback : any
+>         : ^^^
 >() => {                return callback(this);            } : () => any
 >                                                           : ^^^^^^^^^
 
                 return callback(this);
 >callback(this) : any
+>               : ^^^
 >callback : any
+>         : ^^^
 >this : this
 >     : ^^^^
             }
@@ -153,6 +160,7 @@ declare var console: {
 >log : (msg: any) => any
 >    : ^   ^^   ^^^^^^^^
 >msg : any
+>    : ^^^
 }
 
 function f1(_this: number) {
@@ -165,7 +173,9 @@ function f1(_this: number) {
 >x => { console.log(this.x); } : (x: any) => void
 >                              : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >console.log(this.x) : any
+>                    : ^^^
 >console.log : (msg: any) => any
 >            : ^   ^^   ^^^^^^^^
 >console : { log(msg: any): any; }
@@ -173,6 +183,7 @@ function f1(_this: number) {
 >log : (msg: any) => any
 >    : ^   ^^   ^^^^^^^^
 >this.x : any
+>       : ^^^
 >this : any
 >     : ^^^
 >x : any
@@ -213,6 +224,7 @@ class Foo3 {
 
     constructor(_this: any) { // Error
 >_this : any
+>      : ^^^
 
         var x2 = {
 >x2 : { doStuff: (callback: any) => () => any; }
@@ -226,12 +238,15 @@ class Foo3 {
 >(callback) => () => {                return callback(this);            } : (callback: any) => () => any
 >                                                                         : ^        ^^^^^^^^^^^^^^^^^^^
 >callback : any
+>         : ^^^
 >() => {                return callback(this);            } : () => any
 >                                                           : ^^^^^^^^^
 
                 return callback(this);
 >callback(this) : any
+>               : ^^^
 >callback : any
+>         : ^^^
 >this : this
 >     : ^^^^
             }
@@ -254,6 +269,7 @@ class Foo3 {
 >z : { (_this: string): any; (_this: number): any; }
 >  : ^^^     ^^      ^^^^^^^^^     ^^      ^^^^^^^^^
 >_this : any
+>      : ^^^
 
         var lambda = () => {
 >lambda : () => (x: any) => this
@@ -265,6 +281,7 @@ class Foo3 {
 >x => this : (x: any) => this
 >          : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >this : this
 >     : ^^^^
         }
@@ -278,6 +295,7 @@ declare var console: {
 >log : (msg: any) => any
 >    : ^   ^^   ^^^^^^^^
 >msg : any
+>    : ^^^
 }
 
 function f3(_this: number); // no code gen - no error
@@ -296,12 +314,15 @@ function f3(_this: any) {
 >f3 : { (_this: number): any; (_this: string): any; }
 >   : ^^^     ^^      ^^^^^^^^^     ^^      ^^^^^^^^^
 >_this : any
+>      : ^^^
 
     x => { console.log(this.x); };
 >x => { console.log(this.x); } : (x: any) => void
 >                              : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >console.log(this.x) : any
+>                    : ^^^
 >console.log : (msg: any) => any
 >            : ^   ^^   ^^^^^^^^
 >console : { log(msg: any): any; }
@@ -309,6 +330,7 @@ function f3(_this: any) {
 >log : (msg: any) => any
 >    : ^   ^^   ^^^^^^^^
 >this.x : any
+>       : ^^^
 >this : any
 >     : ^^^
 >x : any

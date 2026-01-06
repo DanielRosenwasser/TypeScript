@@ -16,6 +16,7 @@ module c {
 
 
 //// [internalAliasEnum.js]
+"use strict";
 var a;
 (function (a) {
     var weekend;

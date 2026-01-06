@@ -8,3 +8,4 @@ declare module M {
 }
 
 //// [generatorOverloads2.js]
+"use strict";

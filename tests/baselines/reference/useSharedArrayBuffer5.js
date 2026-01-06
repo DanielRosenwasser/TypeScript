@@ -6,6 +6,7 @@ var species = foge[Symbol.species];
 var stringTag = foge[Symbol.toStringTag];
 
 //// [useSharedArrayBuffer5.js]
+"use strict";
 var foge = new SharedArrayBuffer(1024);
 var species = foge[Symbol.species];
 var stringTag = foge[Symbol.toStringTag];

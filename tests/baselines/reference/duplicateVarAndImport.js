@@ -8,5 +8,6 @@ module M { }
 import a = M;
 
 //// [duplicateVarAndImport.js]
+"use strict";
 // no error since module is not instantiated
 var a;

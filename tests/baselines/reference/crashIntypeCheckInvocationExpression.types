@@ -6,8 +6,8 @@ var nake;
 >     : ^^^
 
 function doCompile<P0, P1, P2>(fileset: P0, moduleType: P1) {
->doCompile : <P0, P1, P2>(fileset: P0, moduleType: P1) => any
->          : ^  ^^  ^^  ^^       ^^  ^^          ^^  ^^^^^^^^
+>doCompile : <P0, P1, P2>(fileset: P0, moduleType: P1) => undefined
+>          : ^  ^^  ^^  ^^       ^^  ^^          ^^  ^^^^^^^^^^^^^^
 >fileset : P0
 >        : ^^
 >moduleType : P1
@@ -24,8 +24,8 @@ export var compileServer = task<number, number, any>(<P0, P1, P2>() => {
 >                                                                                                                                                                                                         : ^^^
 >task : any
 >     : ^^^
-><P0, P1, P2>() => {    var folder = path.join(),        fileset = nake.fileSetSync<number, number, any>(folder)  return doCompile<number, number, any>(fileset, moduleType);} : <P0, P1, P2>() => any
->                                                                                                                                                                              : ^  ^^  ^^  ^^^^^^^^^^
+><P0, P1, P2>() => {    var folder = path.join(),        fileset = nake.fileSetSync<number, number, any>(folder)  return doCompile<number, number, any>(fileset, moduleType);} : <P0, P1, P2>() => undefined
+>                                                                                                                                                                              : ^  ^^  ^^  ^^^^^^^^^^^^^^^^
 
     var folder = path.join(),
 >folder : any
@@ -54,10 +54,10 @@ export var compileServer = task<number, number, any>(<P0, P1, P2>() => {
 >       : ^^^
 
   return doCompile<number, number, any>(fileset, moduleType);
->doCompile<number, number, any>(fileset, moduleType) : any
->                                                    : ^^^
->doCompile : <P0_1, P1_1, P2_1>(fileset: P0_1, moduleType: P1_1) => any
->          : ^^^^^^^^^^^^^^^^^^^       ^^    ^^          ^^    ^^^^^^^^
+>doCompile<number, number, any>(fileset, moduleType) : undefined
+>                                                    : ^^^^^^^^^
+>doCompile : <P0_1, P1_1, P2_1>(fileset: P0_1, moduleType: P1_1) => undefined
+>          : ^^^^^^^^^^^^^^^^^^^       ^^    ^^          ^^    ^^^^^^^^^^^^^^
 >fileset : any
 >        : ^^^
 >moduleType : any

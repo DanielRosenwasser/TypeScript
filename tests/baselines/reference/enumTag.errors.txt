@@ -1,9 +1,16 @@
 a.js(6,5): error TS2322: Type 'number' is not assignable to type 'string'.
 a.js(12,5): error TS2322: Type 'string' is not assignable to type 'number'.
+a.js(19,11): error TS7006: Parameter 'n' implicitly has an 'any' type.
+a.js(20,9): error TS7006: Parameter 'n' implicitly has an 'any' type.
+a.js(21,11): error TS7006: Parameter 'n' implicitly has an 'any' type.
 a.js(37,16): error TS2339: Property 'UNKNOWN' does not exist on type '{ START: string; MIDDLE: string; END: string; MISTAKE: number; OK_I_GUESS: number; }'.
+a.js(44,10): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{ START: string; MIDDLE: string; END: string; MISTAKE: number; OK_I_GUESS: number; }'.
+  No index signature with a parameter of type 'string' was found on type '{ START: string; MIDDLE: string; END: string; MISTAKE: number; OK_I_GUESS: number; }'.
+a.js(48,16): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{ START: string; MIDDLE: string; END: string; MISTAKE: number; OK_I_GUESS: number; }'.
+  No index signature with a parameter of type 'string' was found on type '{ START: string; MIDDLE: string; END: string; MISTAKE: number; OK_I_GUESS: number; }'.
 
 
-==== a.js (3 errors) ====
+==== a.js (8 errors) ====
     /** @enum {string} */
     const Target = {
         START: "start",
@@ -27,8 +34,14 @@ a.js(37,16): error TS2339: Property 'UNKNOWN' does not exist on type '{ START: s
     /** @enum {function(number): number} */
     const Fs = {
         ADD1: n => n + 1,
+              ~
+!!! error TS7006: Parameter 'n' implicitly has an 'any' type.
         ID: n => n,
+            ~
+!!! error TS7006: Parameter 'n' implicitly has an 'any' type.
         SUB1: n => n - 1
+              ~
+!!! error TS7006: Parameter 'n' implicitly has an 'any' type.
     }
     
     /** @param {Target} t
@@ -54,10 +67,16 @@ a.js(37,16): error TS2339: Property 'UNKNOWN' does not exist on type '{ START: s
     function ff(s) {
         // element access with arbitrary string is an error only with noImplicitAny
         if (!Target[s]) {
+             ~~~~~~~~~
+!!! error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{ START: string; MIDDLE: string; END: string; MISTAKE: number; OK_I_GUESS: number; }'.
+!!! error TS7053:   No index signature with a parameter of type 'string' was found on type '{ START: string; MIDDLE: string; END: string; MISTAKE: number; OK_I_GUESS: number; }'.
             return null
         }
         else {
             return Target[s]
+                   ~~~~~~~~~
+!!! error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{ START: string; MIDDLE: string; END: string; MISTAKE: number; OK_I_GUESS: number; }'.
+!!! error TS7053:   No index signature with a parameter of type 'string' was found on type '{ START: string; MIDDLE: string; END: string; MISTAKE: number; OK_I_GUESS: number; }'.
         }
     }
     

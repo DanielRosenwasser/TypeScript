@@ -7,6 +7,7 @@ class Base {
 
     constructor(c) { }
 >c : any
+>  : ^^^
 }
 class D extends Base {
 >D : D
@@ -16,6 +17,7 @@ class D extends Base {
 
     private _t;
 >_t : any
+>   : ^^^
 
     constructor() {
         super(() => { this._t }); // no error. only check when this is directly accessing in constructor
@@ -26,6 +28,7 @@ class D extends Base {
 >() => { this._t } : () => void
 >                  : ^^^^^^^^^^
 >this._t : any
+>        : ^^^
 >this : this
 >     : ^^^^
 >_t : any

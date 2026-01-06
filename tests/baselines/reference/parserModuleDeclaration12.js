@@ -5,3 +5,4 @@ module A.string {
 }
 
 //// [parserModuleDeclaration12.js]
+"use strict";

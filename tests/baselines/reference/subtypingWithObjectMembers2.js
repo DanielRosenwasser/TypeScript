@@ -77,3 +77,4 @@ module Optional {
 }
 
 //// [subtypingWithObjectMembers2.js]
+"use strict";

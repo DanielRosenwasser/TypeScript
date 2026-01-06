@@ -1,14 +1,26 @@
+arrowFunctionContexts.ts(2,1): error TS1101: 'with' statements are not allowed in strict mode.
 arrowFunctionContexts.ts(2,1): error TS2410: The 'with' statement is not supported. All symbols in a 'with' block will have type 'any'.
 arrowFunctionContexts.ts(30,9): error TS18033: Type '() => number' is not assignable to type 'number' as required for computed enum member values.
 arrowFunctionContexts.ts(31,16): error TS2332: 'this' cannot be referenced in current location.
+arrowFunctionContexts.ts(31,16): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+arrowFunctionContexts.ts(36,21): error TS7006: Parameter 's' implicitly has an 'any' type.
+arrowFunctionContexts.ts(37,14): error TS7006: Parameter 's' implicitly has an 'any' type.
+arrowFunctionContexts.ts(43,5): error TS1101: 'with' statements are not allowed in strict mode.
 arrowFunctionContexts.ts(43,5): error TS2410: The 'with' statement is not supported. All symbols in a 'with' block will have type 'any'.
 arrowFunctionContexts.ts(71,13): error TS18033: Type '() => number' is not assignable to type 'number' as required for computed enum member values.
 arrowFunctionContexts.ts(72,20): error TS2332: 'this' cannot be referenced in current location.
+arrowFunctionContexts.ts(72,20): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+arrowFunctionContexts.ts(77,25): error TS7006: Parameter 's' implicitly has an 'any' type.
+arrowFunctionContexts.ts(78,18): error TS7006: Parameter 's' implicitly has an 'any' type.
+arrowFunctionContexts.ts(90,24): error TS7006: Parameter 'n' implicitly has an 'any' type.
+arrowFunctionContexts.ts(92,24): error TS7006: Parameter 'n' implicitly has an 'any' type.
 
 
-==== arrowFunctionContexts.ts (6 errors) ====
+==== arrowFunctionContexts.ts (16 errors) ====
     // Arrow function used in with statement
     with (window) {
+    ~~~~
+!!! error TS1101: 'with' statements are not allowed in strict mode.
     ~~~~~~~~~~~~~
 !!! error TS2410: The 'with' statement is not supported. All symbols in a 'with' block will have type 'any'.
         var p = () => this;
@@ -44,18 +56,26 @@ arrowFunctionContexts.ts(72,20): error TS2332: 'this' cannot be referenced in cu
         y = (() => this).length // error, can't use this in enum
                    ~~~~
 !!! error TS2332: 'this' cannot be referenced in current location.
+                   ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
     }
     
     // Arrow function as module variable initializer
     module M {
         export var a = (s) => '';
+                        ~
+!!! error TS7006: Parameter 's' implicitly has an 'any' type.
         var b = (s) => s;
+                 ~
+!!! error TS7006: Parameter 's' implicitly has an 'any' type.
     }
     
     // Repeat above for module members that are functions? (necessary to redo all of them?)
     module M2 {
         // Arrow function used in with statement
         with (window) {
+        ~~~~
+!!! error TS1101: 'with' statements are not allowed in strict mode.
         ~~~~~~~~~~~~~
 !!! error TS2410: The 'with' statement is not supported. All symbols in a 'with' block will have type 'any'.
             var p = () => this;
@@ -91,12 +111,18 @@ arrowFunctionContexts.ts(72,20): error TS2332: 'this' cannot be referenced in cu
             y = (() => this).length
                        ~~~~
 !!! error TS2332: 'this' cannot be referenced in current location.
+                       ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
         }
     
         // Arrow function as module variable initializer
         module M {
             export var a = (s) => '';
+                            ~
+!!! error TS7006: Parameter 's' implicitly has an 'any' type.
             var b = (s) => s;
+                     ~
+!!! error TS7006: Parameter 's' implicitly has an 'any' type.
         }
     
     }
@@ -109,8 +135,12 @@ arrowFunctionContexts.ts(72,20): error TS2332: 'this' cannot be referenced in cu
     
     // <Identifier> ((ParamList) => { ... } ) is a type assertion to an arrow function
     var asserted1 = <any>((n) => [n]);
+                           ~
+!!! error TS7006: Parameter 'n' implicitly has an 'any' type.
     var asserted1: any;
     var asserted2 = <any>((n) => { return n; });
+                           ~
+!!! error TS7006: Parameter 'n' implicitly has an 'any' type.
     var asserted2: any;
     
     

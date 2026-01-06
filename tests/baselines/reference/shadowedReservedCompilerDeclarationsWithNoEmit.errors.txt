@@ -1,7 +1,9 @@
 shadowedReservedCompilerDeclarationsWithNoEmit.ts(23,13): error TS1215: Invalid use of 'arguments'. Modules are automatically in strict mode.
+shadowedReservedCompilerDeclarationsWithNoEmit.ts(23,13): error TS7006: Parameter 'arguments' implicitly has an 'any' type.
+shadowedReservedCompilerDeclarationsWithNoEmit.ts(23,24): error TS7019: Rest parameter 'a' implicitly has an 'any[]' type.
 
 
-==== shadowedReservedCompilerDeclarationsWithNoEmit.ts (1 errors) ====
+==== shadowedReservedCompilerDeclarationsWithNoEmit.ts (3 errors) ====
     // Shadowed captured this and super
     class Base { }
     class C extends Base {
@@ -27,6 +29,10 @@ shadowedReservedCompilerDeclarationsWithNoEmit.ts(23,13): error TS1215: Invalid 
     function f1(arguments, ...a) {
                 ~~~~~~~~~
 !!! error TS1215: Invalid use of 'arguments'. Modules are automatically in strict mode.
+                ~~~~~~~~~
+!!! error TS7006: Parameter 'arguments' implicitly has an 'any' type.
+                           ~~~~
+!!! error TS7019: Rest parameter 'a' implicitly has an 'any[]' type.
     }
     
     class C2 extends Base {

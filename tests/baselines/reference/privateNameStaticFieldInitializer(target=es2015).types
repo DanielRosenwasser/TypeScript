@@ -13,5 +13,6 @@ class A {
 
     static #uninitialized;
 >#uninitialized : any
+>               : ^^^
 }
 

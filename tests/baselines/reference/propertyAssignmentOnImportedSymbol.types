@@ -16,6 +16,7 @@ hurk.expando = 4
 >hurk.expando = 4 : 4
 >                 : ^
 >hurk.expando : any
+>             : ^^^
 >hurk : {}
 >     : ^^
 >expando : any

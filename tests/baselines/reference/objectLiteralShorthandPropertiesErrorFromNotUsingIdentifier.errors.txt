@@ -1,6 +1,7 @@
 objectLiteralShorthandPropertiesErrorFromNotUsingIdentifier.ts(3,20): error TS1005: ':' expected.
 objectLiteralShorthandPropertiesErrorFromNotUsingIdentifier.ts(4,7): error TS1005: ':' expected.
 objectLiteralShorthandPropertiesErrorFromNotUsingIdentifier.ts(5,10): error TS1005: '(' expected.
+objectLiteralShorthandPropertiesErrorFromNotUsingIdentifier.ts(6,9): error TS7032: Property 'f' implicitly has type 'any', because its set accessor lacks a parameter type annotation.
 objectLiteralShorthandPropertiesErrorFromNotUsingIdentifier.ts(6,10): error TS1005: '(' expected.
 objectLiteralShorthandPropertiesErrorFromNotUsingIdentifier.ts(7,9): error TS1005: ':' expected.
 objectLiteralShorthandPropertiesErrorFromNotUsingIdentifier.ts(8,10): error TS1005: ':' expected.
@@ -18,7 +19,7 @@ objectLiteralShorthandPropertiesErrorFromNotUsingIdentifier.ts(17,9): error TS10
 objectLiteralShorthandPropertiesErrorFromNotUsingIdentifier.ts(20,17): error TS1005: ':' expected.
 
 
-==== objectLiteralShorthandPropertiesErrorFromNotUsingIdentifier.ts (18 errors) ====
+==== objectLiteralShorthandPropertiesErrorFromNotUsingIdentifier.ts (19 errors) ====
     // errors
     var y = {
         "stringLiteral",
@@ -31,6 +32,8 @@ objectLiteralShorthandPropertiesErrorFromNotUsingIdentifier.ts(20,17): error TS1
              ~
 !!! error TS1005: '(' expected.
         set f,
+            ~
+!!! error TS7032: Property 'f' implicitly has type 'any', because its set accessor lacks a parameter type annotation.
              ~
 !!! error TS1005: '(' expected.
         this,

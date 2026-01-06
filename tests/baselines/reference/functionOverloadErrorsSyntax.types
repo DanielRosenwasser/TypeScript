@@ -5,8 +5,8 @@
 function fn4a(x?: number, y: string);
 >fn4a : (x?: number, y: string) => any
 >     : ^ ^^^      ^^ ^^      ^^^^^^^^
->x : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >y : string
 >  : ^^^^^^
 
@@ -19,8 +19,8 @@ function fn4b(n: string, x?: number, y: string);
 >     : ^ ^^      ^^ ^^^      ^^ ^^      ^^^^^^^^
 >n : string
 >  : ^^^^^^
->x : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >y : string
 >  : ^^^^^^
 

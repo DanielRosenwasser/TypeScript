@@ -1,25 +1,47 @@
+protectedMembers.ts(3,15): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
+protectedMembers.ts(25,5): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
+protectedMembers.ts(40,1): error TS2454: Variable 'c1' is used before being assigned.
 protectedMembers.ts(40,4): error TS2445: Property 'x' is protected and only accessible within class 'C1' and its subclasses.
+protectedMembers.ts(41,1): error TS2454: Variable 'c1' is used before being assigned.
 protectedMembers.ts(41,4): error TS2445: Property 'f' is protected and only accessible within class 'C1' and its subclasses.
 protectedMembers.ts(42,4): error TS2445: Property 'sx' is protected and only accessible within class 'C1' and its subclasses.
 protectedMembers.ts(43,4): error TS2445: Property 'sf' is protected and only accessible within class 'C1' and its subclasses.
+protectedMembers.ts(46,1): error TS2454: Variable 'c2' is used before being assigned.
 protectedMembers.ts(46,4): error TS2445: Property 'x' is protected and only accessible within class 'C1' and its subclasses.
+protectedMembers.ts(47,1): error TS2454: Variable 'c2' is used before being assigned.
 protectedMembers.ts(47,4): error TS2445: Property 'f' is protected and only accessible within class 'C2' and its subclasses.
 protectedMembers.ts(48,4): error TS2445: Property 'sx' is protected and only accessible within class 'C1' and its subclasses.
 protectedMembers.ts(49,4): error TS2445: Property 'sf' is protected and only accessible within class 'C2' and its subclasses.
+protectedMembers.ts(52,1): error TS2454: Variable 'c3' is used before being assigned.
+protectedMembers.ts(53,1): error TS2454: Variable 'c3' is used before being assigned.
+protectedMembers.ts(58,15): error TS7008: Member 'x' implicitly has an 'any' type.
+protectedMembers.ts(62,5): error TS7008: Member 'y' implicitly has an 'any' type.
+protectedMembers.ts(66,5): error TS7008: Member 'z' implicitly has an 'any' type.
 protectedMembers.ts(68,11): error TS2446: Property 'x' is protected and only accessible through an instance of class 'C'. This is an instance of class 'A'.
 protectedMembers.ts(69,11): error TS2446: Property 'x' is protected and only accessible through an instance of class 'C'. This is an instance of class 'B'.
+protectedMembers.ts(77,5): error TS7008: Member 'd' implicitly has an 'any' type.
+protectedMembers.ts(81,5): error TS7008: Member 'e' implicitly has an 'any' type.
+protectedMembers.ts(90,15): error TS7008: Member 'x' implicitly has an 'any' type.
+protectedMembers.ts(93,5): error TS7008: Member 'x' implicitly has an 'any' type.
 protectedMembers.ts(97,1): error TS2322: Type 'B1' is not assignable to type 'A1'.
   Property 'x' is protected but type 'B1' is not a class derived from 'A1'.
+protectedMembers.ts(97,6): error TS2454: Variable 'b1' is used before being assigned.
 protectedMembers.ts(98,1): error TS2322: Type 'A1' is not assignable to type 'B1'.
   Property 'x' is protected in type 'A1' but public in type 'B1'.
+protectedMembers.ts(101,15): error TS7008: Member 'x' implicitly has an 'any' type.
+protectedMembers.ts(104,5): error TS7008: Member 'x' implicitly has an 'any' type.
+protectedMembers.ts(108,5): error TS7008: Member 'x' implicitly has an 'any' type.
 protectedMembers.ts(111,7): error TS2415: Class 'B3' incorrectly extends base class 'A3'.
   Property 'x' is protected in type 'B3' but public in type 'A3'.
+protectedMembers.ts(112,15): error TS7008: Member 'x' implicitly has an 'any' type.
 
 
-==== protectedMembers.ts (13 errors) ====
+==== protectedMembers.ts (33 errors) ====
     // Class with protected members
     class C1 {
         protected x: number;
+                  ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
         protected static sx: number;
         protected f() {
             return this.x;
@@ -42,6 +64,8 @@ protectedMembers.ts(111,7): error TS2415: Class 'B3' incorrectly extends base cl
     // Derived class making protected members public
     class C3 extends C2 {
         x: number;
+        ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
         static sx: number;
         f() {
             return super.f();
@@ -57,9 +81,13 @@ protectedMembers.ts(111,7): error TS2415: Class 'B3' incorrectly extends base cl
     
     // All of these should be errors
     c1.x;
+    ~~
+!!! error TS2454: Variable 'c1' is used before being assigned.
        ~
 !!! error TS2445: Property 'x' is protected and only accessible within class 'C1' and its subclasses.
     c1.f();
+    ~~
+!!! error TS2454: Variable 'c1' is used before being assigned.
        ~
 !!! error TS2445: Property 'f' is protected and only accessible within class 'C1' and its subclasses.
     C1.sx;
@@ -71,9 +99,13 @@ protectedMembers.ts(111,7): error TS2415: Class 'B3' incorrectly extends base cl
     
     // All of these should be errors
     c2.x;
+    ~~
+!!! error TS2454: Variable 'c2' is used before being assigned.
        ~
 !!! error TS2445: Property 'x' is protected and only accessible within class 'C1' and its subclasses.
     c2.f();
+    ~~
+!!! error TS2454: Variable 'c2' is used before being assigned.
        ~
 !!! error TS2445: Property 'f' is protected and only accessible within class 'C2' and its subclasses.
     C2.sx;
@@ -85,20 +117,30 @@ protectedMembers.ts(111,7): error TS2415: Class 'B3' incorrectly extends base cl
     
     // All of these should be ok
     c3.x;
+    ~~
+!!! error TS2454: Variable 'c3' is used before being assigned.
     c3.f();
+    ~~
+!!! error TS2454: Variable 'c3' is used before being assigned.
     C3.sx;
     C3.sf();
     
     class A {
         protected x;
+                  ~
+!!! error TS7008: Member 'x' implicitly has an 'any' type.
     }
     
     class B extends A {
         y;
+        ~
+!!! error TS7008: Member 'y' implicitly has an 'any' type.
     }
     
     class C extends A {
         z;
+        ~
+!!! error TS7008: Member 'z' implicitly has an 'any' type.
         static foo(a: A, b: B, c: C, d: D, e: E) {
             a.x = 1;  // Error, access must be through C or type derived from C
               ~
@@ -114,10 +156,14 @@ protectedMembers.ts(111,7): error TS2415: Class 'B3' incorrectly extends base cl
     
     class D extends C {
         d;
+        ~
+!!! error TS7008: Member 'd' implicitly has an 'any' type.
     }
     
     interface E extends C {
         e;
+        ~
+!!! error TS7008: Member 'e' implicitly has an 'any' type.
     }
     
     class CC {
@@ -127,9 +173,13 @@ protectedMembers.ts(111,7): error TS2415: Class 'B3' incorrectly extends base cl
     
     class A1 {
         protected x;
+                  ~
+!!! error TS7008: Member 'x' implicitly has an 'any' type.
     }
     class B1 {
         x;
+        ~
+!!! error TS7008: Member 'x' implicitly has an 'any' type.
     }
     var a1: A1;
     var b1: B1;
@@ -137,6 +187,8 @@ protectedMembers.ts(111,7): error TS2415: Class 'B3' incorrectly extends base cl
     ~~
 !!! error TS2322: Type 'B1' is not assignable to type 'A1'.
 !!! error TS2322:   Property 'x' is protected but type 'B1' is not a class derived from 'A1'.
+         ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
     b1 = a1;  // Error, x is protected in A1 but public in B1
     ~~
 !!! error TS2322: Type 'A1' is not assignable to type 'B1'.
@@ -144,13 +196,19 @@ protectedMembers.ts(111,7): error TS2415: Class 'B3' incorrectly extends base cl
     
     class A2 {
         protected x;
+                  ~
+!!! error TS7008: Member 'x' implicitly has an 'any' type.
     }
     class B2 extends A2 {
         x;
+        ~
+!!! error TS7008: Member 'x' implicitly has an 'any' type.
     }
     
     class A3 {
         x;
+        ~
+!!! error TS7008: Member 'x' implicitly has an 'any' type.
     }
     // Error x is protected in B3 but public in A3
     class B3 extends A3 {
@@ -158,6 +216,8 @@ protectedMembers.ts(111,7): error TS2415: Class 'B3' incorrectly extends base cl
 !!! error TS2415: Class 'B3' incorrectly extends base class 'A3'.
 !!! error TS2415:   Property 'x' is protected in type 'B3' but public in type 'A3'.
         protected x;
+                  ~
+!!! error TS7008: Member 'x' implicitly has an 'any' type.
     }
     
     

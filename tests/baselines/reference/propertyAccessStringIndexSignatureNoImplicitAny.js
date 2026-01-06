@@ -15,6 +15,7 @@ empty["not allowed either"];
 
 
 //// [propertyAccessStringIndexSignatureNoImplicitAny.js]
+"use strict";
 var flags;
 flags.b;
 flags.f;

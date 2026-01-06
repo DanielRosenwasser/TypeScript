@@ -1,9 +1,12 @@
+narrowExceptionVariableInCatchClause.ts(1,58): error TS7010: 'dontPanic', which lacks return-type annotation, implicitly has an 'any' return type.
 narrowExceptionVariableInCatchClause.ts(11,17): error TS2551: Property 'doPanic' does not exist on type '{ type: "foo"; dontPanic(): any; }'. Did you mean 'dontPanic'?
 narrowExceptionVariableInCatchClause.ts(16,17): error TS2551: Property 'massage' does not exist on type 'Error'. Did you mean 'message'?
 
 
-==== narrowExceptionVariableInCatchClause.ts (2 errors) ====
+==== narrowExceptionVariableInCatchClause.ts (3 errors) ====
     declare function isFooError(x: any): x is { type: 'foo'; dontPanic(); };
+                                                             ~~~~~~~~~~~~
+!!! error TS7010: 'dontPanic', which lacks return-type annotation, implicitly has an 'any' return type.
     
     function tryCatch() {
         try {

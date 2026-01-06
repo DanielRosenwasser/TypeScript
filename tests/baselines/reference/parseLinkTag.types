@@ -4,6 +4,7 @@
 /** trailing @link tag {@link */
 var x;
 >x : any
+>  : ^^^
 
 /** @returns trailing @link tag {@link */
 function f() {
@@ -12,5 +13,6 @@ function f() {
 
     return x
 >x : any
+>  : ^^^
 }
 

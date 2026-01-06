@@ -2,10 +2,11 @@ optionalArgsWithDefaultValues.ts(1,25): error TS1015: Parameter cannot have ques
 optionalArgsWithDefaultValues.ts(4,27): error TS1015: Parameter cannot have question mark and initializer.
 optionalArgsWithDefaultValues.ts(5,28): error TS1015: Parameter cannot have question mark and initializer.
 optionalArgsWithDefaultValues.ts(8,10): error TS1015: Parameter cannot have question mark and initializer.
+optionalArgsWithDefaultValues.ts(9,10): error TS7006: Parameter 'x' implicitly has an 'any' type.
 optionalArgsWithDefaultValues.ts(9,13): error TS1015: Parameter cannot have question mark and initializer.
 
 
-==== optionalArgsWithDefaultValues.ts (5 errors) ====
+==== optionalArgsWithDefaultValues.ts (6 errors) ====
     function foo(x: number, y?:boolean=false, z?=0) {}
                             ~
 !!! error TS1015: Parameter cannot have question mark and initializer.
@@ -23,5 +24,7 @@ optionalArgsWithDefaultValues.ts(9,13): error TS1015: Parameter cannot have ques
              ~
 !!! error TS1015: Parameter cannot have question mark and initializer.
     var b = (x, y?:number = 2) => { x; };
+             ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
                 ~
 !!! error TS1015: Parameter cannot have question mark and initializer.

@@ -1,9 +1,12 @@
+fallFromLastCase2.ts(1,18): error TS7010: 'use', which lacks return-type annotation, implicitly has an 'any' return type.
 fallFromLastCase2.ts(8,9): error TS7029: Fallthrough case in switch.
 fallFromLastCase2.ts(21,9): error TS7029: Fallthrough case in switch.
 
 
-==== fallFromLastCase2.ts (2 errors) ====
+==== fallFromLastCase2.ts (3 errors) ====
     declare function use(a: string);
+                     ~~~
+!!! error TS7010: 'use', which lacks return-type annotation, implicitly has an 'any' return type.
     
     function foo1(a: number) {
         switch (a) {

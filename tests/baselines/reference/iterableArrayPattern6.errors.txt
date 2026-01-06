@@ -1,10 +1,16 @@
+iterableArrayPattern6.ts(1,13): error TS7008: Member 'x' implicitly has an 'any' type.
+iterableArrayPattern6.ts(2,25): error TS7008: Member 'y' implicitly has an 'any' type.
 iterableArrayPattern6.ts(17,8): error TS2322: Type 'Foo[]' is not assignable to type 'string[]'.
   Type 'Foo' is not assignable to type 'string'.
 
 
-==== iterableArrayPattern6.ts (1 errors) ====
+==== iterableArrayPattern6.ts (3 errors) ====
     class Bar { x }
+                ~
+!!! error TS7008: Member 'x' implicitly has an 'any' type.
     class Foo extends Bar { y }
+                            ~
+!!! error TS7008: Member 'y' implicitly has an 'any' type.
     class FooIterator {
         next() {
             return {

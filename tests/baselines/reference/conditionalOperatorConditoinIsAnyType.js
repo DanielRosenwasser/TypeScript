@@ -66,6 +66,7 @@ var resultIsObject3 = x.doSomeThing() ? exprIsObject1 : exprIsObject2;
 var resultIsStringOrBoolean5 = x.doSomeThing() ? exprString1 : exprBoolean1; // union
 
 //// [conditionalOperatorConditoinIsAnyType.js]
+"use strict";
 //Cond ? Expr1 : Expr2,  Cond is of any type, Expr1 and Expr2 have the same type
 var condAny;
 var x;

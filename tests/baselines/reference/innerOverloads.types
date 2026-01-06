@@ -21,10 +21,13 @@ function outer() {
 >inner : { (x: number): any; (x: string): any; }
 >      : ^^^ ^^      ^^^^^^^^^ ^^      ^^^^^^^^^
 >a : any
+>  : ^^^
 >a : any
+>  : ^^^
 
     return inner(0);
 >inner(0) : any
+>         : ^^^
 >inner : { (x: number): any; (x: string): any; }
 >      : ^^^ ^^      ^^^^^^^^^ ^^      ^^^^^^^^^
 >0 : 0
@@ -33,7 +36,9 @@ function outer() {
 
 var x = outer(); // should work
 >x : any
+>  : ^^^
 >outer() : any
+>        : ^^^
 >outer : () => any
 >      : ^^^^^^^^^
 

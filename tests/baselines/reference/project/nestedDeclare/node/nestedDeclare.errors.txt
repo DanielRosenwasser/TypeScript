@@ -1,0 +1,16 @@
+consume.ts(4,21): error TS7010: 'baz', which lacks return-type annotation, implicitly has an 'any' return type.
+
+
+==== consume.ts (1 errors) ====
+    declare module "math" 
+    {
+        import blah = require("blah");
+        export function baz();
+                        ~~~
+!!! error TS7010: 'baz', which lacks return-type annotation, implicitly has an 'any' return type.
+    }
+    
+    declare module "blah"
+    {
+    }
+    

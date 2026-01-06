@@ -1,4 +1,6 @@
 error TS2318: Cannot find global type 'IterableIterator'.
+canFollowGetSetKeyword.ts(2,5): error TS7008: Member 'get' implicitly has an 'any' type.
+canFollowGetSetKeyword.ts(6,5): error TS7008: Member 'set' implicitly has an 'any' type.
 canFollowGetSetKeyword.ts(10,5): error TS18004: No value exists in scope for the shorthand property 'get'. Either declare one or provide an initializer.
 canFollowGetSetKeyword.ts(11,5): error TS1005: ',' expected.
 canFollowGetSetKeyword.ts(14,5): error TS18004: No value exists in scope for the shorthand property 'set'. Either declare one or provide an initializer.
@@ -6,13 +8,17 @@ canFollowGetSetKeyword.ts(15,5): error TS1005: ',' expected.
 
 
 !!! error TS2318: Cannot find global type 'IterableIterator'.
-==== canFollowGetSetKeyword.ts (4 errors) ====
+==== canFollowGetSetKeyword.ts (6 errors) ====
     class A {
         get
+        ~~~
+!!! error TS7008: Member 'get' implicitly has an 'any' type.
         *x() {}
     }
     class B {
         set
+        ~~~
+!!! error TS7008: Member 'set' implicitly has an 'any' type.
         *x() {}
     }
     const c = {

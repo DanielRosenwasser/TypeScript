@@ -21,6 +21,7 @@ class C2 {
 
     set;
 >set : any
+>    : ^^^
 }
 class C3 {
 >C3 : C3
@@ -30,10 +31,13 @@ class C3 {
 >set : (x: any) => any
 >    : ^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
         return x + 1;
 >x + 1 : any
+>      : ^^^
 >x : any
+>  : ^^^
 >1 : 1
 >  : ^
     }
@@ -68,6 +72,8 @@ class C5 {
 
     set t(x) { }
 >t : any
+>  : ^^^
 >x : any
+>  : ^^^
 }
 

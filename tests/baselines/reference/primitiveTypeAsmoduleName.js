@@ -4,3 +4,4 @@
 module string {}
 
 //// [primitiveTypeAsmoduleName.js]
+"use strict";

@@ -44,6 +44,7 @@ module Editor {
 }
 
 //// [listFailure.js]
+"use strict";
 var Editor;
 (function (Editor) {
     var Buffer = /** @class */ (function () {

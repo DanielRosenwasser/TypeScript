@@ -14,7 +14,9 @@ use((req, res) => {});
 >(req, res) => {} : (req: any, res: any) => void
 >                 : ^   ^^^^^^^   ^^^^^^^^^^^^^^
 >req : any
+>    : ^^^
 >res : any
+>    : ^^^
 
 interface Overload {
     (handler1: (req1: string) => void): void;
@@ -48,9 +50,13 @@ app.use((err: any, req, res, next) => { return; });
 >(err: any, req, res, next) => { return; } : (err: any, req: any, res: any, next: any) => void
 >                                          : ^   ^^   ^^   ^^^^^^^   ^^^^^^^    ^^^^^^^^^^^^^^
 >err : any
+>    : ^^^
 >req : any
+>    : ^^^
 >res : any
+>    : ^^^
 >next : any
+>     : ^^^
 
 
 interface MyApp {
@@ -104,6 +110,7 @@ interface RequestHandler {
 interface ErrorRequestHandler {
     (err: any, req: Request, res: Response, next: NextFunction): any;
 >err : any
+>    : ^^^
 >req : Request
 >    : ^^^^^^^
 >res : Response
@@ -127,5 +134,6 @@ interface Response {
 interface NextFunction {
     (err?: any): void;
 >err : any
+>    : ^^^
 }
 

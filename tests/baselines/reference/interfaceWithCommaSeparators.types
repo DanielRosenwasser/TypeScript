@@ -7,9 +7,11 @@ var v: { bar(): void, baz }
 >bar : () => void
 >    : ^^^^^^    
 >baz : any
+>    : ^^^
 
 interface Foo { bar(): void, baz }
 >bar : () => void
 >    : ^^^^^^    
 >baz : any
+>    : ^^^
 

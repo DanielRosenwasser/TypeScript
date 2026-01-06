@@ -6,8 +6,8 @@ function x3(callback: (x?: 'hi') => number);
 >   : ^^^        ^^                    ^^^^^^^^^        ^^                     ^^^^^^^^^
 >callback : (x?: "hi") => number
 >         : ^ ^^^    ^^^^^      
->x : "hi"
->  : ^^^^
+>x : "hi" | undefined
+>  : ^^^^^^^^^^^^^^^^
 
 function x3(callback: (x: string) => number);
 >x3 : { (callback: (x?: "hi") => number): any; (callback: (x: string) => number): any; }

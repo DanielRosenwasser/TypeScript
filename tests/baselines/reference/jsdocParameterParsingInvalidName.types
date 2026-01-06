@@ -12,5 +12,6 @@ class c {
 >method : (foo: any) => void
 >       : ^   ^^^^^^^^^^^^^^
 >foo : any
+>    : ^^^
     }
 }

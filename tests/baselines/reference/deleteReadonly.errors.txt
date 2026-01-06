@@ -1,11 +1,14 @@
+deleteReadonly.ts(2,12): error TS7008: Member 'b' implicitly has an 'any' type.
 deleteReadonly.ts(8,8): error TS2704: The operand of a 'delete' operator cannot be a read-only property.
 deleteReadonly.ts(18,8): error TS2542: Index signature in type 'B' only permits reading.
 deleteReadonly.ts(20,12): error TS2542: Index signature in type 'B' only permits reading.
 
 
-==== deleteReadonly.ts (3 errors) ====
+==== deleteReadonly.ts (4 errors) ====
     interface A {
       readonly b
+               ~
+!!! error TS7008: Member 'b' implicitly has an 'any' type.
     }
     var a: A = {
       b: 123

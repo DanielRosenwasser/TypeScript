@@ -20,6 +20,7 @@ declare module JSX {
 
 
 //// [file.jsx]
+"use strict";
 // OK
 <div n='x'/>;
 // OK

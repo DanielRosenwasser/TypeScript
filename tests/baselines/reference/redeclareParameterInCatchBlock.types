@@ -4,19 +4,19 @@
 try {
 
 } catch(e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
     const e = null;
->e : any
->  : ^^^
+>e : null
+>  : ^^^^
 }
 
 try {
 
 } catch(e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
     let e;
 >e : any
@@ -61,8 +61,8 @@ try {
 try {
 
 } catch(e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
     function test() {
 >test : () => void

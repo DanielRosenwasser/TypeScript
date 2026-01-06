@@ -20,6 +20,7 @@ function foo(x: any) { }
 >foo : { (x: "a"): any; (x: string): any; }
 >    : ^^^ ^^   ^^^^^^^^^ ^^      ^^^^^^^^^
 >x : any
+>  : ^^^
 
 class C {
 >C : C
@@ -41,6 +42,7 @@ class C {
 >foo : { (x: "a"): any; (x: string): any; }
 >    : ^^^ ^^   ^^^^^^^^^ ^^      ^^^^^^^^^
 >x : any
+>  : ^^^
 }
 
 class C2<T> {
@@ -69,6 +71,7 @@ class C2<T> {
 >foo : { (x: "a"): any; (x: string): any; (x: T): any; }
 >    : ^^^ ^^   ^^^^^^^^^ ^^      ^^^^^^^^^ ^^ ^^^^^^^^^
 >x : any
+>  : ^^^
 }
 
 class C3<T extends String> {
@@ -97,6 +100,7 @@ class C3<T extends String> {
 >foo : { (x: "a"): any; (x: string): any; (x: T): any; }
 >    : ^^^ ^^   ^^^^^^^^^ ^^      ^^^^^^^^^ ^^ ^^^^^^^^^
 >x : any
+>  : ^^^
 }
 
 interface I {

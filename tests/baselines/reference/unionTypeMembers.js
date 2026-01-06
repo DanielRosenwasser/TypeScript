@@ -57,6 +57,7 @@ x.methodOnlyInI1("hello"); // error
 x.methodOnlyInI2(10); // error
 
 //// [unionTypeMembers.js]
+"use strict";
 // a union type U has those members that are present in every one of its constituent types, 
 // with types that are unions of the respective members in the constituent types
 var x;

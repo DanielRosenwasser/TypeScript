@@ -1,9 +1,12 @@
+inheritanceMemberAccessorOverridingProperty.ts(2,5): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
 inheritanceMemberAccessorOverridingProperty.ts(6,9): error TS2611: 'x' is defined as a property in class 'a', but is overridden here in 'b' as an accessor.
 
 
-==== inheritanceMemberAccessorOverridingProperty.ts (1 errors) ====
+==== inheritanceMemberAccessorOverridingProperty.ts (2 errors) ====
     class a {
         x: string;
+        ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
     }
     
     class b extends a {

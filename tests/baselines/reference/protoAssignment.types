@@ -32,14 +32,14 @@ Number.prototype.compareTo = function (other: number) {
    return this.valueOf() == other;
 >this.valueOf() == other : boolean
 >                        : ^^^^^^^
->this.valueOf() : any
->               : ^^^
->this.valueOf : any
->             : ^^^
->this : any
->     : ^^^
->valueOf : any
->        : ^^^
+>this.valueOf() : number
+>               : ^^^^^^
+>this.valueOf : () => number
+>             : ^^^^^^      
+>this : Number
+>     : ^^^^^^
+>valueOf : () => number
+>        : ^^^^^^      
 >other : number
 >      : ^^^^^^
 

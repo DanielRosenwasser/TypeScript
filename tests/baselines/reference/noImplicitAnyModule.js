@@ -22,3 +22,4 @@ declare module Module {
 
 
 //// [noImplicitAnyModule.js]
+"use strict";

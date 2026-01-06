@@ -28,6 +28,7 @@ var y: Foo1;
 var y: Foo2;
 
 //// [propertyIdentityWithPrivacyMismatch_0.js]
+"use strict";
 //// [propertyIdentityWithPrivacyMismatch_1.js]
 define(["require", "exports"], function (require, exports) {
     "use strict";

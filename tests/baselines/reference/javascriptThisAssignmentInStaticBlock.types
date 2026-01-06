@@ -9,12 +9,12 @@ class Thing {
         this.doSomething = () => {};
 >this.doSomething = () => {} : () => void
 >                            : ^^^^^^^^^^
->this.doSomething : () => void
->                 : ^^^^^^^^^^
+>this.doSomething : (() => void) | undefined
+>                 : ^^^^^^^^^^^^^^^^^^^^^^^^
 >this : typeof Thing
 >     : ^^^^^^^^^^^^
->doSomething : () => void
->            : ^^^^^^^^^^
+>doSomething : (() => void) | undefined
+>            : ^^^^^^^^^^^^^^^^^^^^^^^^
 >() => {} : () => void
 >         : ^^^^^^^^^^
     }
@@ -23,12 +23,12 @@ class Thing {
 Thing.doSomething();
 >Thing.doSomething() : void
 >                    : ^^^^
->Thing.doSomething : () => void
->                  : ^^^^^^^^^^
+>Thing.doSomething : (() => void) | undefined
+>                  : ^^^^^^^^^^^^^^^^^^^^^^^^
 >Thing : typeof Thing
 >      : ^^^^^^^^^^^^
->doSomething : () => void
->            : ^^^^^^^^^^
+>doSomething : (() => void) | undefined
+>            : ^^^^^^^^^^^^^^^^^^^^^^^^
 
 // GH#46468
 class ElementsArray extends Array {
@@ -54,21 +54,23 @@ class ElementsArray extends Array {
 >(arg)=> superisArray(arg) : (arg: any) => arg is any[]
 >                          : ^   ^^^^^^^^^^^^^^^^^^^^^^
 >arg : any
+>    : ^^^
 >superisArray(arg) : boolean
 >                  : ^^^^^^^
 >superisArray : (arg: any) => arg is any[]
 >             : ^   ^^   ^^^^^            
 >arg : any
+>    : ^^^
 
         this.isArray = customIsArray;
 >this.isArray = customIsArray : (arg: any) => arg is any[]
 >                             : ^   ^^^^^^^^^^^^^^^^^^^^^^
->this.isArray : (arg: any) => arg is any[]
->             : ^   ^^^^^^^^^^^^^^^^^^^^^^
+>this.isArray : ((arg: any) => arg is any[]) | undefined
+>             : ^^   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >this : typeof ElementsArray
 >     : ^^^^^^^^^^^^^^^^^^^^
->isArray : (arg: any) => arg is any[]
->        : ^   ^^^^^^^^^^^^^^^^^^^^^^
+>isArray : ((arg: any) => arg is any[]) | undefined
+>        : ^^   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >customIsArray : (arg: any) => arg is any[]
 >              : ^   ^^^^^^^^^^^^^^^^^^^^^^
     }
@@ -77,12 +79,12 @@ class ElementsArray extends Array {
 ElementsArray.isArray(new ElementsArray());
 >ElementsArray.isArray(new ElementsArray()) : boolean
 >                                           : ^^^^^^^
->ElementsArray.isArray : (arg: any) => arg is any[]
->                      : ^   ^^^^^^^^^^^^^^^^^^^^^^
+>ElementsArray.isArray : ((arg: any) => arg is any[]) | undefined
+>                      : ^^   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >ElementsArray : typeof ElementsArray
 >              : ^^^^^^^^^^^^^^^^^^^^
->isArray : (arg: any) => arg is any[]
->        : ^   ^^^^^^^^^^^^^^^^^^^^^^
+>isArray : ((arg: any) => arg is any[]) | undefined
+>        : ^^   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >new ElementsArray() : ElementsArray
 >                    : ^^^^^^^^^^^^^
 >ElementsArray : typeof ElementsArray

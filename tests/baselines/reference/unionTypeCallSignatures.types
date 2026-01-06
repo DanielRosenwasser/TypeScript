@@ -206,12 +206,12 @@ var unionWithOptionalParameter1: { (a: string, b?: number): string; } | { (a: st
 >                            : ^^ ^^      ^^ ^^^      ^^^^^      ^^^^^^ ^^      ^^ ^^^      ^^^^^      ^
 >a : string
 >  : ^^^^^^
->b : number
->  : ^^^^^^
+>b : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >a : string
 >  : ^^^^^^
->b : number
->  : ^^^^^^
+>b : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 
 strOrNum = unionWithOptionalParameter1('hello');
 >strOrNum = unionWithOptionalParameter1('hello') : string | number
@@ -268,8 +268,8 @@ var unionWithOptionalParameter2: { (a: string, b?: number): string; } | { (a: st
 >                            : ^^ ^^      ^^ ^^^      ^^^^^      ^^^^^^ ^^      ^^ ^^      ^^^^^      ^
 >a : string
 >  : ^^^^^^
->b : number
->  : ^^^^^^
+>b : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >a : string
 >  : ^^^^^^
 >b : number
@@ -330,8 +330,8 @@ var unionWithOptionalParameter3: { (a: string, b?: number): string; } | { (a: st
 >                            : ^^ ^^      ^^ ^^^      ^^^^^      ^^^^^^ ^^      ^^^^^      ^
 >a : string
 >  : ^^^^^^
->b : number
->  : ^^^^^^
+>b : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >a : string
 >  : ^^^^^^
 

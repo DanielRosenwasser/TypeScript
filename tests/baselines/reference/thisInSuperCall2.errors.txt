@@ -1,14 +1,17 @@
+thisInSuperCall2.ts(6,12): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
 thisInSuperCall2.ts(8,15): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
 thisInSuperCall2.ts(16,15): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
 
 
-==== thisInSuperCall2.ts (2 errors) ====
+==== thisInSuperCall2.ts (3 errors) ====
     class Base { 
         constructor(a: any) {}
     }
     
     class Foo extends Base {
         public x: number;
+               ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
         constructor() {
             super(this); // error: "super" has to be called before "this" accessing
                   ~~~~

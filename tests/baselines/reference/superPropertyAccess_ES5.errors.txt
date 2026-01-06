@@ -1,8 +1,9 @@
 superPropertyAccess_ES5.ts(11,22): error TS2340: Only public and protected methods of the base class are accessible via the 'super' keyword.
+superPropertyAccess_ES5.ts(19,13): error TS2564: Property '_property' has no initializer and is not definitely assigned in the constructor.
 superPropertyAccess_ES5.ts(26,15): error TS2340: Only public and protected methods of the base class are accessible via the 'super' keyword.
 
 
-==== superPropertyAccess_ES5.ts (2 errors) ====
+==== superPropertyAccess_ES5.ts (3 errors) ====
     class MyBase {
       getValue(): number { return 1; }
       get value(): number { return 1; }
@@ -24,6 +25,8 @@ superPropertyAccess_ES5.ts(26,15): error TS2340: Only public and protected metho
     
     class A {
         private _property: string;
+                ~~~~~~~~~
+!!! error TS2564: Property '_property' has no initializer and is not definitely assigned in the constructor.
         get property() { return this._property; }
         set property(value: string) { this._property = value }
     }

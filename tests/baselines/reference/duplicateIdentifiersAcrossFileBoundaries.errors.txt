@@ -5,6 +5,7 @@ file2.ts(3,10): error TS2814: Function with bodies can only merge with classes t
 file2.ts(4,7): error TS2813: Class declaration cannot implement overload list for 'f'.
 file2.ts(7,8): error TS2433: A namespace declaration cannot be in a different file from a class or function with which it is merged.
 file2.ts(8,16): error TS2300: Duplicate identifier 'x'.
+file2.ts(12,21): error TS7010: 'F', which lacks return-type annotation, implicitly has an 'any' return type.
 
 
 ==== file1.ts (3 errors) ====
@@ -33,7 +34,7 @@ file2.ts(8,16): error TS2300: Duplicate identifier 'x'.
         }
     }
     
-==== file2.ts (4 errors) ====
+==== file2.ts (5 errors) ====
     class I { } // error -- cannot merge interface with non-ambient class
     interface C1 { } // error -- cannot merge interface with non-ambient class
     function C2() { } // error -- cannot merge function with non-ambient class
@@ -57,5 +58,7 @@ file2.ts(8,16): error TS2300: Duplicate identifier 'x'.
     
     declare module N {
         export function F(); // no error because function is ambient
+                        ~
+!!! error TS7010: 'F', which lacks return-type annotation, implicitly has an 'any' return type.
     }
     

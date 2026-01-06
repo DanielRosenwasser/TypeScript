@@ -17,6 +17,7 @@ foo2 = bar2;
 foo3 = bar3; // should be an error
 
 //// [propertyAssignment.js]
+"use strict";
 var foo1;
 var bar1;
 var foo2; // should be an error, used to be indexer, now it is a computed property

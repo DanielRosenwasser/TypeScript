@@ -7,14 +7,16 @@ errorSuperCalls.ts(26,9): error TS2337: Super calls are not permitted outside co
 errorSuperCalls.ts(30,16): error TS2337: Super calls are not permitted outside constructors or in nested functions inside constructors.
 errorSuperCalls.ts(34,9): error TS2337: Super calls are not permitted outside constructors or in nested functions inside constructors.
 errorSuperCalls.ts(38,9): error TS2337: Super calls are not permitted outside constructors or in nested functions inside constructors.
+errorSuperCalls.ts(42,25): error TS2564: Property 'n' has no initializer and is not definitely assigned in the constructor.
 errorSuperCalls.ts(46,14): error TS2754: 'super' may not use type arguments.
+errorSuperCalls.ts(53,13): error TS2564: Property 'n' has no initializer and is not definitely assigned in the constructor.
 errorSuperCalls.ts(58,9): error TS2337: Super calls are not permitted outside constructors or in nested functions inside constructors.
 errorSuperCalls.ts(62,9): error TS2337: Super calls are not permitted outside constructors or in nested functions inside constructors.
 errorSuperCalls.ts(67,9): error TS2337: Super calls are not permitted outside constructors or in nested functions inside constructors.
 errorSuperCalls.ts(71,9): error TS2337: Super calls are not permitted outside constructors or in nested functions inside constructors.
 
 
-==== errorSuperCalls.ts (14 errors) ====
+==== errorSuperCalls.ts (16 errors) ====
     //super call in class constructor with no base type
     class NoBase {
         constructor() {
@@ -75,6 +77,8 @@ errorSuperCalls.ts(71,9): error TS2337: Super calls are not permitted outside co
     }
     
     class Base<T> { private n: T; }
+                            ~
+!!! error TS2564: Property 'n' has no initializer and is not definitely assigned in the constructor.
     class Derived<T> extends Base<T> {
         //super call with type arguments 
         constructor() {
@@ -88,6 +92,8 @@ errorSuperCalls.ts(71,9): error TS2337: Super calls are not permitted outside co
     
     class OtherBase {
         private n: string;
+                ~
+!!! error TS2564: Property 'n' has no initializer and is not definitely assigned in the constructor.
     }
     
     class OtherDerived extends OtherBase {

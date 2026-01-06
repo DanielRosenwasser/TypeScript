@@ -51,11 +51,13 @@ class c1 {
 >f4 : { (_i: number, ...rest: any[]): any; (_i: string, ...rest: any[]): any; }
 >   : ^^^  ^^      ^^^^^    ^^^^^^^^^^^^^^^^  ^^      ^^^^^    ^^^^^^^^^^^^^^^^
 >_i : any
+>   : ^^^
 >rest : any[]
 >     : ^^^^^
 
         var _i: any; // no error
 >_i : any
+>   : ^^^
     }
 
     public f4NoError(_i: number); // no error
@@ -74,9 +76,11 @@ class c1 {
 >f4NoError : { (_i: number): any; (_i: string): any; }
 >          : ^^^  ^^      ^^^^^^^^^  ^^      ^^^^^^^^^
 >_i : any
+>   : ^^^
 
         var _i: any; // no error
 >_i : any
+>   : ^^^
     }
 }
 

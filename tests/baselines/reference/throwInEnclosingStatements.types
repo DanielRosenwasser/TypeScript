@@ -5,9 +5,11 @@ function fn(x) {
 >fn : (x: any) => void
 >   : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     throw x;
 >x : any
+>  : ^^^
 }
 
 <T>(x: T) => { throw x; }
@@ -140,7 +142,8 @@ var aa = {
 >    : ^^^^^^^^^^^
 
         throw this;
->this : any
+>this : { id: number; biz(): never; }
+>     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     }
 }
 

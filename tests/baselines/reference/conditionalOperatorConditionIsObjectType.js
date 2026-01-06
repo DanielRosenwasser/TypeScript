@@ -67,6 +67,7 @@ var resultIsStringOrBoolean3 = C.doIt() ? exprString1 : exprBoolean1; // union
 
 
 //// [conditionalOperatorConditionIsObjectType.js]
+"use strict";
 //Cond ? Expr1 : Expr2,  Cond is of object type, Expr1 and Expr2 have the same type
 var condObject;
 var exprAny1;

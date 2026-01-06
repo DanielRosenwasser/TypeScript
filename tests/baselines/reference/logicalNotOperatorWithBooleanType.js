@@ -41,6 +41,7 @@ var ResultIsBoolean = !!BOOLEAN;
 !M.n;
 
 //// [logicalNotOperatorWithBooleanType.js]
+"use strict";
 // ! operator on boolean type
 var BOOLEAN;
 function foo() { return true; }

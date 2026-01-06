@@ -1,19 +1,26 @@
+downlevelLetConst16.ts(3,18): error TS7010: 'use', which lacks return-type annotation, implicitly has an 'any' return type.
+downlevelLetConst16.ts(6,5): error TS7034: Variable 'y' implicitly has type 'any' in some locations where its type cannot be determined.
+downlevelLetConst16.ts(7,5): error TS7034: Variable 'z' implicitly has type 'any' in some locations where its type cannot be determined.
+downlevelLetConst16.ts(143,9): error TS7005: Variable 'y' implicitly has an 'any' type.
+downlevelLetConst16.ts(144,9): error TS7005: Variable 'z' implicitly has an 'any' type.
 downlevelLetConst16.ts(151,15): error TS2493: Tuple type '[]' of length '0' has no element at index '0'.
 downlevelLetConst16.ts(164,17): error TS2493: Tuple type '[]' of length '0' has no element at index '0'.
-downlevelLetConst16.ts(195,14): error TS2461: Type 'undefined' is not an array type.
-downlevelLetConst16.ts(202,15): error TS2339: Property 'a' does not exist on type 'undefined'.
-downlevelLetConst16.ts(216,16): error TS2461: Type 'undefined' is not an array type.
-downlevelLetConst16.ts(223,17): error TS2339: Property 'a' does not exist on type 'undefined'.
 
 
-==== downlevelLetConst16.ts (6 errors) ====
+==== downlevelLetConst16.ts (7 errors) ====
     'use strict'
     
     declare function use(a: any);
+                     ~~~
+!!! error TS7010: 'use', which lacks return-type annotation, implicitly has an 'any' return type.
     
     var x = 10;
     var y;
+        ~
+!!! error TS7034: Variable 'y' implicitly has type 'any' in some locations where its type cannot be determined.
     var z;
+        ~
+!!! error TS7034: Variable 'z' implicitly has type 'any' in some locations where its type cannot be determined.
     use(x);
     use(y);
     use(z);
@@ -150,7 +157,11 @@ downlevelLetConst16.ts(223,17): error TS2339: Property 'a' does not exist on typ
         }
         use(x);
         use(y);
+            ~
+!!! error TS7005: Variable 'y' implicitly has an 'any' type.
         use(z);
+            ~
+!!! error TS7005: Variable 'z' implicitly has an 'any' type.
     }
     
     function foo3() {
@@ -206,8 +217,6 @@ downlevelLetConst16.ts(223,17): error TS2339: Property 'a' does not exist on typ
     
     function foo8() {
         for (let [x] of []) {
-                 ~~~
-!!! error TS2461: Type 'undefined' is not an array type.
             use(x);
         }
         use(x);
@@ -215,8 +224,6 @@ downlevelLetConst16.ts(223,17): error TS2339: Property 'a' does not exist on typ
     
     function foo9() {
         for (let {a: x} of []) {
-                  ~
-!!! error TS2339: Property 'a' does not exist on type 'undefined'.
             use(x);
         }
         use(x);
@@ -231,8 +238,6 @@ downlevelLetConst16.ts(223,17): error TS2339: Property 'a' does not exist on typ
     
     function foo11() {
         for (const [x] of []) {
-                   ~~~
-!!! error TS2461: Type 'undefined' is not an array type.
             use(x);
         }
         use(x);
@@ -240,8 +245,6 @@ downlevelLetConst16.ts(223,17): error TS2339: Property 'a' does not exist on typ
     
     function foo12() {
         for (const {a: x} of []) {
-                    ~
-!!! error TS2339: Property 'a' does not exist on type 'undefined'.
             use(x);
         }
         use(x);

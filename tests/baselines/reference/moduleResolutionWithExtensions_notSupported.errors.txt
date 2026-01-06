@@ -1,8 +1,9 @@
 /a.ts(1,17): error TS6142: Module './tsx' was resolved to '/tsx.tsx', but '--jsx' is not set.
 /a.ts(2,17): error TS6142: Module './jsx' was resolved to '/jsx.jsx', but '--jsx' is not set.
+/a.ts(3,16): error TS7016: Could not find a declaration file for module './js'. '/js.js' implicitly has an 'any' type.
 
 
-==== /a.ts (2 errors) ====
+==== /a.ts (3 errors) ====
     import tsx from "./tsx"; // Not allowed.
                     ~~~~~~~
 !!! error TS6142: Module './tsx' was resolved to '/tsx.tsx', but '--jsx' is not set.
@@ -10,6 +11,8 @@
                     ~~~~~~~
 !!! error TS6142: Module './jsx' was resolved to '/jsx.jsx', but '--jsx' is not set.
     import js from "./js"; // OK because it's an untyped module.
+                   ~~~~~~
+!!! error TS7016: Could not find a declaration file for module './js'. '/js.js' implicitly has an 'any' type.
     
 ==== /tsx.tsx (0 errors) ====
     

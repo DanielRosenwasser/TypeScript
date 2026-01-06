@@ -36,6 +36,7 @@ var b: { Foo?: Derived; }
 var r = true ? a : b; // ok
 
 //// [subtypingWithObjectMembersOptionality2.js]
+"use strict";
 // Derived member is optional but base member is not, should be an error
 // object literal case
 var a;

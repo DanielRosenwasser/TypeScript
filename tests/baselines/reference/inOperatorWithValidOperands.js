@@ -49,6 +49,7 @@ var rc2 = x in (c2 || c3);
 
 
 //// [inOperatorWithValidOperands.js]
+"use strict";
 var x;
 // valid left operands
 // the left operand is required to be of type Any, the String primitive type, or the Number primitive type

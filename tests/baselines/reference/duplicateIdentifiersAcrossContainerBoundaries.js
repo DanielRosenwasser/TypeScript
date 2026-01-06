@@ -55,6 +55,7 @@ declare module N {
 
 
 //// [duplicateIdentifiersAcrossContainerBoundaries.js]
+"use strict";
 var M;
 (function (M) {
     var I = /** @class */ (function () {

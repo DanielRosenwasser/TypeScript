@@ -1,10 +1,16 @@
+typeArgumentConstraintResolution1.ts(1,10): error TS7010: 'foo1', which lacks return-type annotation, implicitly has an 'any' return type.
+typeArgumentConstraintResolution1.ts(2,10): error TS7010: 'foo1', which lacks return-type annotation, implicitly has an 'any' return type.
 typeArgumentConstraintResolution1.ts(4,12): error TS2345: Argument of type 'string' is not assignable to parameter of type 'Date'.
 typeArgumentConstraintResolution1.ts(11,12): error TS2345: Argument of type 'string' is not assignable to parameter of type 'Date'.
 
 
-==== typeArgumentConstraintResolution1.ts (2 errors) ====
+==== typeArgumentConstraintResolution1.ts (4 errors) ====
     function foo1<T extends Date>(test: T);
+             ~~~~
+!!! error TS7010: 'foo1', which lacks return-type annotation, implicitly has an 'any' return type.
     function foo1<T extends Number>(test: string);
+             ~~~~
+!!! error TS7010: 'foo1', which lacks return-type annotation, implicitly has an 'any' return type.
     function foo1<T extends String>(test: any) { }
     foo1<Date>(""); // should error
                ~~

@@ -9,6 +9,7 @@ var console: {
 >log : (val: any) => any
 >    : ^   ^^   ^^^^^^^^
 >val : any
+>    : ^^^
 }
 function x() {
 >x : () => void
@@ -24,7 +25,9 @@ function x() {
 >x => { console.log(this.x); } : (x: any) => void
 >                              : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >console.log(this.x) : any
+>                    : ^^^
 >console.log : (val: any) => any
 >            : ^   ^^   ^^^^^^^^
 >console : { log(val: any): any; }
@@ -32,6 +35,7 @@ function x() {
 >log : (val: any) => any
 >    : ^   ^^   ^^^^^^^^
 >this.x : any
+>       : ^^^
 >this : any
 >     : ^^^
 >x : any

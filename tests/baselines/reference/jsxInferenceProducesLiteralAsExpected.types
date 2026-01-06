@@ -71,8 +71,8 @@ const el1 = <Test model={model} foo="c" />;
 >      : ^^^^^^^^^^
 >model : TestObject
 >      : ^^^^^^^^^^
->foo : "c"
->    : ^^^
+>foo : string
+>    : ^^^^^^
 
 const el2 = <Test<TestObject> model={model} foo="c" />;
 >el2 : JSX.Element
@@ -85,6 +85,6 @@ const el2 = <Test<TestObject> model={model} foo="c" />;
 >      : ^^^^^^^^^^
 >model : TestObject
 >      : ^^^^^^^^^^
->foo : "c"
->    : ^^^
+>foo : string
+>    : ^^^^^^
 

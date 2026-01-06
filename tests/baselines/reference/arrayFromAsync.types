@@ -6,6 +6,7 @@ async function * asyncGen (n) {
 >asyncGen : (n: any) => AsyncGenerator<number, void, unknown>
 >         : ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >n : any
+>  : ^^^
 
     for (let i = 0; i < n; i++)
 >i : number
@@ -17,6 +18,7 @@ async function * asyncGen (n) {
 >i : number
 >  : ^^^^^^
 >n : any
+>  : ^^^
 >i++ : number
 >    : ^^^^^^
 >i : number
@@ -24,6 +26,7 @@ async function * asyncGen (n) {
 
       yield i * 2;
 >yield i * 2 : any
+>            : ^^^
 >i * 2 : number
 >      : ^^^^^^
 >i : number
@@ -36,6 +39,7 @@ function * genPromises (n) {
 >genPromises : (n: any) => Generator<Promise<number>, void, unknown>
 >            : ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >n : any
+>  : ^^^
 
     for (let i = 0; i < n; i++) {
 >i : number
@@ -47,6 +51,7 @@ function * genPromises (n) {
 >i : number
 >  : ^^^^^^
 >n : any
+>  : ^^^
 >i++ : number
 >    : ^^^^^^
 >i : number
@@ -54,6 +59,7 @@ function * genPromises (n) {
 
         yield Promise.resolve(i * 2);
 >yield Promise.resolve(i * 2) : any
+>                             : ^^^
 >Promise.resolve(i * 2) : Promise<number>
 >                       : ^^^^^^^^^^^^^^^
 >Promise.resolve : { (): Promise<void>; <T>(value: T): Promise<Awaited<T>>; <T>(value: T | PromiseLike<T>): Promise<Awaited<T>>; }
@@ -143,8 +149,8 @@ const arrLike = {
 const arr : number[] = [];
 >arr : number[]
 >    : ^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for await (const v of asyncGen(4)) {
 >v : number
@@ -285,6 +291,7 @@ function Data (n) {}
 >Data : typeof Data
 >     : ^^^^^^^^^^^
 >n : any
+>  : ^^^
 
 Data.fromAsync = Array.fromAsync;
 >Data.fromAsync = Array.fromAsync : { <T>(iterableOrArrayLike: AsyncIterable<T> | Iterable<T | PromiseLike<T>> | ArrayLike<T | PromiseLike<T>>): Promise<T[]>; <T, U>(iterableOrArrayLike: AsyncIterable<T> | Iterable<T> | ArrayLike<T>, mapFn: (value: Awaited<T>, index: number) => U, thisArg?: any): Promise<Awaited<U>[]>; }

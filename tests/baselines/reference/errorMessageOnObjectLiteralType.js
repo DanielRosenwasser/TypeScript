@@ -9,6 +9,7 @@ x.getOwnPropertyNamess();
 Object.getOwnPropertyNamess(null);
 
 //// [errorMessageOnObjectLiteralType.js]
+"use strict";
 var x;
 x.getOwnPropertyNamess();
 Object.getOwnPropertyNamess(null);

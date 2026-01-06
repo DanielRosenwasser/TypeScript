@@ -75,6 +75,7 @@ ANY2--;
 ++ANY2[0]--;
 
 //// [decrementOperatorWithAnyOtherTypeInvalidOperations.js]
+"use strict";
 // -- operator on any type
 var ANY1;
 var ANY2 = ["", ""];

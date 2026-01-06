@@ -1,7 +1,13 @@
+plusOperatorWithStringType.ts(8,12): error TS2564: Property 'a' has no initializer and is not definitely assigned in the constructor.
+plusOperatorWithStringType.ts(18,24): error TS2454: Variable 'STRING' is used before being assigned.
+plusOperatorWithStringType.ts(32,26): error TS2454: Variable 'STRING' is used before being assigned.
+plusOperatorWithStringType.ts(32,35): error TS2454: Variable 'STRING' is used before being assigned.
+plusOperatorWithStringType.ts(33,25): error TS2454: Variable 'STRING' is used before being assigned.
+plusOperatorWithStringType.ts(37,2): error TS2454: Variable 'STRING' is used before being assigned.
 plusOperatorWithStringType.ts(40,1): error TS2695: Left side of comma operator is unused and has no side effects.
 
 
-==== plusOperatorWithStringType.ts (1 errors) ====
+==== plusOperatorWithStringType.ts (7 errors) ====
     // + operator on string type
     var STRING: string;
     var STRING1: string[] = ["", "abc"];
@@ -10,6 +16,8 @@ plusOperatorWithStringType.ts(40,1): error TS2695: Left side of comma operator i
     
     class A {
         public a: string;
+               ~
+!!! error TS2564: Property 'a' has no initializer and is not definitely assigned in the constructor.
         static foo() { return ""; }
     }
     module M {
@@ -20,6 +28,8 @@ plusOperatorWithStringType.ts(40,1): error TS2695: Left side of comma operator i
     
     // string type var
     var ResultIsNumber1 = +STRING;
+                           ~~~~~~
+!!! error TS2454: Variable 'STRING' is used before being assigned.
     var ResultIsNumber2 = +STRING1;
     
     // string type literal
@@ -34,11 +44,19 @@ plusOperatorWithStringType.ts(40,1): error TS2695: Left side of comma operator i
     var ResultIsNumber9 = +foo();
     var ResultIsNumber10 = +A.foo();
     var ResultIsNumber11 = +(STRING + STRING);
+                             ~~~~~~
+!!! error TS2454: Variable 'STRING' is used before being assigned.
+                                      ~~~~~~
+!!! error TS2454: Variable 'STRING' is used before being assigned.
     var ResultIsNumber12 = +STRING.charAt(0);
+                            ~~~~~~
+!!! error TS2454: Variable 'STRING' is used before being assigned.
     
     // miss assignment operators
     +"";
     +STRING;
+     ~~~~~~
+!!! error TS2454: Variable 'STRING' is used before being assigned.
     +STRING1;
     +foo();
     +objA.a,M.n;

@@ -9,6 +9,7 @@ function Multimap4() {
 >this._map = {} : {}
 >               : ^^
 >this._map : any
+>          : ^^^
 >this : this
 >     : ^^^^
 >_map : any
@@ -42,6 +43,7 @@ Multimap4["prototype"] = {
 
     return this._map[key + ''];
 >this._map[key + ''] : any
+>                    : ^^^
 >this._map : {}
 >          : ^^
 >this : this
@@ -61,6 +63,7 @@ Multimap4["prototype"]["add-on"] = function() {};
 >Multimap4["prototype"]["add-on"] = function() {} : () => void
 >                                                 : ^^^^^^^^^^
 >Multimap4["prototype"]["add-on"] : any
+>                                 : ^^^
 >Multimap4["prototype"] : { get(key: string): number; }
 >                       : ^^^^^^   ^^      ^^^      ^^^
 >Multimap4 : typeof Multimap4
@@ -76,6 +79,7 @@ Multimap4["prototype"]["addon"] = function() {};
 >Multimap4["prototype"]["addon"] = function() {} : () => void
 >                                                : ^^^^^^^^^^
 >Multimap4["prototype"]["addon"] : any
+>                                : ^^^
 >Multimap4["prototype"] : { get(key: string): number; }
 >                       : ^^^^^^   ^^      ^^^      ^^^
 >Multimap4 : typeof Multimap4
@@ -91,6 +95,7 @@ Multimap4["prototype"]["__underscores__"] = function() {};
 >Multimap4["prototype"]["__underscores__"] = function() {} : () => void
 >                                                          : ^^^^^^^^^^
 >Multimap4["prototype"]["__underscores__"] : any
+>                                          : ^^^
 >Multimap4["prototype"] : { get(key: string): number; }
 >                       : ^^^^^^   ^^      ^^^      ^^^
 >Multimap4 : typeof Multimap4

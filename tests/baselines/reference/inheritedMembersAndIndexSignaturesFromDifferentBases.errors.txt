@@ -1,3 +1,6 @@
+inheritedMembersAndIndexSignaturesFromDifferentBases.ts(4,9): error TS7008: Member 'a' implicitly has an 'any' type.
+inheritedMembersAndIndexSignaturesFromDifferentBases.ts(9,9): error TS7008: Member 'a' implicitly has an 'any' type.
+inheritedMembersAndIndexSignaturesFromDifferentBases.ts(10,9): error TS7008: Member 'b' implicitly has an 'any' type.
 inheritedMembersAndIndexSignaturesFromDifferentBases.ts(17,11): error TS2411: Property 'm' of type '{}' is not assignable to 'string' index type '{ a: any; }'.
 inheritedMembersAndIndexSignaturesFromDifferentBases.ts(23,11): error TS2411: Property '0' of type '{}' is not assignable to 'number' index type '{ a: any; b: any; }'.
 inheritedMembersAndIndexSignaturesFromDifferentBases.ts(23,11): error TS2411: Property '0' of type '{}' is not assignable to 'string' index type '{ a: any; }'.
@@ -6,17 +9,23 @@ inheritedMembersAndIndexSignaturesFromDifferentBases.ts(25,11): error TS2411: Pr
 inheritedMembersAndIndexSignaturesFromDifferentBases.ts(25,11): error TS2411: Property 'm' of type '{}' is not assignable to 'string' index type '{ a: any; }'.
 
 
-==== inheritedMembersAndIndexSignaturesFromDifferentBases.ts (6 errors) ====
+==== inheritedMembersAndIndexSignaturesFromDifferentBases.ts (9 errors) ====
     // indexer in B is a subtype of indexer in A
     interface A {
         [s: string]: {
             a;
+            ~
+!!! error TS7008: Member 'a' implicitly has an 'any' type.
         };
     }
     interface B {
         [s: number]: {
             a;
+            ~
+!!! error TS7008: Member 'a' implicitly has an 'any' type.
             b;
+            ~
+!!! error TS7008: Member 'b' implicitly has an 'any' type.
         };
     }
     interface C {

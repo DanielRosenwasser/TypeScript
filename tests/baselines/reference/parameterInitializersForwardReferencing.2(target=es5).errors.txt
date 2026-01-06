@@ -1,9 +1,12 @@
 parameterInitializersForwardReferencing.2.ts(5,18): error TS2373: Parameter 'b' cannot reference identifier 'a' declared after it.
+parameterInitializersForwardReferencing.2.ts(5,18): error TS2722: Cannot invoke an object which is possibly 'undefined'.
 parameterInitializersForwardReferencing.2.ts(5,32): error TS2373: Parameter '{ b = a(), ...x }' cannot reference identifier 'a' declared after it.
+parameterInitializersForwardReferencing.2.ts(5,32): error TS2722: Cannot invoke an object which is possibly 'undefined'.
+parameterInitializersForwardReferencing.2.ts(5,32): error TS18048: 'a' is possibly 'undefined'.
 parameterInitializersForwardReferencing.2.ts(11,35): error TS2373: Parameter 'd' cannot reference identifier 'x' declared after it.
 
 
-==== parameterInitializersForwardReferencing.2.ts (3 errors) ====
+==== parameterInitializersForwardReferencing.2.ts (6 errors) ====
     // https://github.com/microsoft/TypeScript/issues/36295
     
     function a(): any {}
@@ -11,8 +14,14 @@ parameterInitializersForwardReferencing.2.ts(11,35): error TS2373: Parameter 'd'
     function b({ b = a(), ...x } = a()) {
                      ~
 !!! error TS2373: Parameter 'b' cannot reference identifier 'a' declared after it.
+                     ~
+!!! error TS2722: Cannot invoke an object which is possibly 'undefined'.
                                    ~
 !!! error TS2373: Parameter '{ b = a(), ...x }' cannot reference identifier 'a' declared after it.
+                                   ~
+!!! error TS2722: Cannot invoke an object which is possibly 'undefined'.
+                                   ~
+!!! error TS18048: 'a' is possibly 'undefined'.
         var a;
     }
     

@@ -289,6 +289,7 @@ Output::
 }
 
 //// [/home/src/projects/outFile.js]
+"use strict";
 var a = "hello";
 
 

@@ -1,9 +1,12 @@
+ClassDeclaration13.ts(2,4): error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
 ClassDeclaration13.ts(3,4): error TS2389: Function implementation name must be 'foo'.
 
 
-==== ClassDeclaration13.ts (1 errors) ====
+==== ClassDeclaration13.ts (2 errors) ====
     class C {
        foo();
+       ~~~
+!!! error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
        bar() { }
        ~~~
 !!! error TS2389: Function implementation name must be 'foo'.

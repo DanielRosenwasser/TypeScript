@@ -1,7 +1,12 @@
+error TS2318: Cannot find global type 'CallableFunction'.
+error TS2318: Cannot find global type 'NewableFunction'.
 file.tsx(17,39): error TS2842: 'string' is an unused renaming of 'y1'. Did you intend to use it as a type annotation?
+file.tsx(17,39): error TS7031: Binding element 'string' implicitly has an 'any' type.
 
 
-==== file.tsx (1 errors) ====
+!!! error TS2318: Cannot find global type 'CallableFunction'.
+!!! error TS2318: Cannot find global type 'NewableFunction'.
+==== file.tsx (2 errors) ====
     import React = require('react')
     
     declare function OneThing(k: {yxx: string}): JSX.Element;
@@ -22,6 +27,8 @@ file.tsx(17,39): error TS2842: 'string' is an unused renaming of 'y1'. Did you i
                                           ~~~~~~
 !!! error TS2842: 'string' is an unused renaming of 'y1'. Did you intend to use it as a type annotation?
 !!! related TS2843 file.tsx:17:46: We can only write a type for 'y1' by adding a type for the entire parameter here.
+                                          ~~~~~~
+!!! error TS7031: Binding element 'string' implicitly has an 'any' type.
     declare function TestingOneThing(j: {"extra-data": string, yy?: string}): JSX.Element;
     declare function TestingOneThing(n: {yy: number, direction?: number}): JSX.Element;
     declare function TestingOneThing(n: {yy: string, name: string}): JSX.Element;

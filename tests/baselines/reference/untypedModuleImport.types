@@ -10,18 +10,25 @@ import foo, { bar } from "foo";
 import "./a";
 import "./b";
 foo(bar());
->foo(bar()) : error
->foo : error
->bar() : error
->bar : error
+>foo(bar()) : any
+>           : ^^^
+>foo : any
+>    : ^^^
+>bar() : any
+>      : ^^^
+>bar : any
+>    : ^^^
 
 === /a.ts ===
 import * as foo from "foo";
->foo : error
+>foo : any
+>    : ^^^
 
 foo.bar();
->foo.bar() : error
->foo.bar : error
+>foo.bar() : any
+>          : ^^^
+>foo.bar : any
+>        : ^^^
 >foo : any
 >    : ^^^
 >bar : any
@@ -33,6 +40,8 @@ import foo = require("foo");
 >    : ^^^
 
 foo();
->foo() : error
->foo : error
+>foo() : any
+>      : ^^^
+>foo : any
+>    : ^^^
 

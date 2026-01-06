@@ -223,8 +223,8 @@ try {
 >  : ^
 }
 catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
     const c = 0;
 >c : 0

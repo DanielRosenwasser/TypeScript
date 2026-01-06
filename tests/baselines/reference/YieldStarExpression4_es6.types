@@ -2,11 +2,12 @@
 
 === YieldStarExpression4_es6.ts ===
 function *g() {
->g : () => Generator<any, void, unknown>
->  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>g : () => Generator<never, void, unknown>
+>  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     yield * [];
->yield * [] : any
->[] : undefined[]
->   : ^^^^^^^^^^^
+>yield * [] : undefined
+>           : ^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 }

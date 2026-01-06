@@ -12,8 +12,10 @@ for (var key in a) {
 >  : ^^^^^^
 
     var value = a[key];
->value : error
->a[key] : error
+>value : any
+>      : ^^^
+>a[key] : any
+>       : ^^^
 >a : object
 >  : ^^^^^^
 >key : string

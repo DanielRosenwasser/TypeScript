@@ -27,6 +27,7 @@ module Consumer {
 }
 
 //// [fatArrowSelf.js]
+"use strict";
 var Events;
 (function (Events) {
     var EventEmitter = /** @class */ (function () {

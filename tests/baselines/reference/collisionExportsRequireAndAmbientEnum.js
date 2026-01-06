@@ -69,6 +69,7 @@ define(["require", "exports"], function (require, exports) {
     })(m2 || (m2 = {}));
 });
 //// [collisionExportsRequireAndAmbientEnum_globalFile.js]
+"use strict";
 var m4;
 (function (m4) {
 })(m4 || (m4 = {}));

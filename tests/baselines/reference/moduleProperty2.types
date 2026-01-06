@@ -28,10 +28,10 @@ module M {
 >  : ^^^
 
     var test2=y; // y visible because same module
->test2 : any
->      : ^^^
->y : any
->  : ^^^
+>test2 : undefined
+>      : ^^^^^^^^^
+>y : undefined
+>  : ^^^^^^^^^
 }
 
 module N {

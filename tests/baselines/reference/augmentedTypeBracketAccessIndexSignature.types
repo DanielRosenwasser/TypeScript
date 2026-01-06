@@ -3,9 +3,11 @@
 === augmentedTypeBracketAccessIndexSignature.ts ===
 interface Foo { a }
 >a : any
+>  : ^^^
 
 interface Bar { b }
 >b : any
+>  : ^^^
 
 interface Object {
     [n: number]: Foo;
@@ -20,16 +22,20 @@ interface Function {
 }
 
 var a = {}[0]; // Should be Foo
->a : error
->{}[0] : error
+>a : undefined
+>  : ^^^^^^^^^
+>{}[0] : undefined
+>      : ^^^^^^^^^
 >{} : {}
 >   : ^^
 >0 : 0
 >  : ^
 
 var b = (() => { })[0]; // Should be Bar
->b : error
->(() => { })[0] : error
+>b : any
+>  : ^^^
+>(() => { })[0] : any
+>               : ^^^
 >(() => { }) : () => void
 >            : ^^^^^^^^^^
 >() => { } : () => void

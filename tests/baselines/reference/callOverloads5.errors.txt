@@ -2,9 +2,11 @@ callOverloads5.ts(1,10): error TS2814: Function with bodies can only merge with 
 callOverloads5.ts(2,10): error TS2391: Function implementation is missing or not immediately following the declaration.
 callOverloads5.ts(2,10): error TS2814: Function with bodies can only merge with classes that are ambient.
 callOverloads5.ts(3,7): error TS2813: Class declaration cannot implement overload list for 'Foo'.
+callOverloads5.ts(4,2): error TS7010: 'bar1', which lacks return-type annotation, implicitly has an 'any' return type.
+callOverloads5.ts(5,2): error TS7010: 'bar1', which lacks return-type annotation, implicitly has an 'any' return type.
 
 
-==== callOverloads5.ts (4 errors) ====
+==== callOverloads5.ts (6 errors) ====
     function Foo():Foo; // error
              ~~~
 !!! error TS2814: Function with bodies can only merge with classes that are ambient.
@@ -20,7 +22,11 @@ callOverloads5.ts(3,7): error TS2813: Class declaration cannot implement overloa
 !!! error TS2813: Class declaration cannot implement overload list for 'Foo'.
 !!! related TS6506 callOverloads5.ts:3:7: Consider adding a 'declare' modifier to this class.
     	bar1(s:string);
+    	~~~~
+!!! error TS7010: 'bar1', which lacks return-type annotation, implicitly has an 'any' return type.
     	bar1(n:number);
+    	~~~~
+!!! error TS7010: 'bar1', which lacks return-type annotation, implicitly has an 'any' return type.
         bar1(a:any) { /*WScript.Echo(a);*/ }
         constructor(x: any) {
             // WScript.Echo("Constructor function has executed");

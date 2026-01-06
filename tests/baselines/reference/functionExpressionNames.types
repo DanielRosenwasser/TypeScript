@@ -17,6 +17,7 @@ exports.E = function() {
 >this.e = 'exported' : "exported"
 >                    : ^^^^^^^^^^
 >this.e : any
+>       : ^^^
 >this : this
 >     : ^^^^
 >e : any
@@ -52,6 +53,7 @@ var o = {
 >this.c = 'nested object' : "nested object"
 >                         : ^^^^^^^^^^^^^^^
 >this.c : any
+>       : ^^^
 >this : { C: typeof C; }
 >     : ^^^^^^^^^^^^^^^^
 >c : any
@@ -82,6 +84,7 @@ var V = function () {
 >this.v = 'simple' : "simple"
 >                  : ^^^^^^^^
 >this.v : any
+>       : ^^^
 >this : this
 >     : ^^^^
 >v : any
@@ -99,11 +102,13 @@ var v = new V();
 
 var A;
 >A : any
+>  : ^^^
 
 A = function () {
 >A = function () {    this.a = 'assignment'} : typeof A
 >                                            : ^^^^^^^^
 >A : any
+>  : ^^^
 >function () {    this.a = 'assignment'} : typeof A
 >                                        : ^^^^^^^^
 
@@ -111,6 +116,7 @@ A = function () {
 >this.a = 'assignment' : "assignment"
 >                      : ^^^^^^^^^^^^
 >this.a : any
+>       : ^^^
 >this : this
 >     : ^^^^
 >a : any
@@ -137,6 +143,7 @@ const {
 >this.b = 'binding pattern' : "binding pattern"
 >                           : ^^^^^^^^^^^^^^^^^
 >this.b : any
+>       : ^^^
 >this : this
 >     : ^^^^
 >b : any

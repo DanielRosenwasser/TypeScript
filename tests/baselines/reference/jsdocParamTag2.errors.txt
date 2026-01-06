@@ -1,9 +1,10 @@
 0.js(68,19): error TS2339: Property 'a' does not exist on type 'String'.
 0.js(68,22): error TS2339: Property 'b' does not exist on type 'String'.
 0.js(70,20): error TS8024: JSDoc '@param' tag has name 'y', but there is no parameter with that name.
+0.js(73,15): error TS7006: Parameter 'x' implicitly has an 'any' type.
 
 
-==== 0.js (3 errors) ====
+==== 0.js (4 errors) ====
     // Object literal syntax
     /**
      * @param {{a: string, b: string}} obj
@@ -83,4 +84,6 @@
      * @param {{a: string, b: string}} obj
      */
     function bad2(x, {a, b}) {}
+                  ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
     

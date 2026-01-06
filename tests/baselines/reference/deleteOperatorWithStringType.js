@@ -47,6 +47,7 @@ delete foo();
 delete objA.a,M.n;
 
 //// [deleteOperatorWithStringType.js]
+"use strict";
 // delete  operator on string type
 var STRING;
 var STRING1 = ["", "abc"];

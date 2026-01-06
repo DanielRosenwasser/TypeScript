@@ -1,5 +1,6 @@
 parserRealSource10.ts(4,21): error TS6053: File 'typescript.ts' not found.
 parserRealSource10.ts(127,33): error TS2449: Class 'TokenInfo' used before its declaration.
+parserRealSource10.ts(127,33): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type 'typeof TokenInfo'.
 parserRealSource10.ts(127,43): error TS1011: An element access expression should take an argument.
 parserRealSource10.ts(128,36): error TS2693: 'string' only refers to a type, but is being used as a value here.
 parserRealSource10.ts(128,43): error TS1011: An element access expression should take an argument.
@@ -338,12 +339,15 @@ parserRealSource10.ts(311,144): error TS2304: Cannot find name 'ErrorRecoverySet
 parserRealSource10.ts(312,88): error TS2304: Cannot find name 'NodeType'.
 parserRealSource10.ts(312,128): error TS2304: Cannot find name 'NodeType'.
 parserRealSource10.ts(312,149): error TS2304: Cannot find name 'ErrorRecoverySet'.
+parserRealSource10.ts(340,36): error TS7006: Parameter 'outfile' implicitly has an 'any' type.
 parserRealSource10.ts(355,52): error TS2304: Cannot find name 'NodeType'.
 parserRealSource10.ts(356,53): error TS2304: Cannot find name 'NodeType'.
+parserRealSource10.ts(435,21): error TS7006: Parameter 'regex' implicitly has an 'any' type.
+parserRealSource10.ts(449,35): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type 'typeof Token'.
 parserRealSource10.ts(449,41): error TS1011: An element access expression should take an argument.
 
 
-==== parserRealSource10.ts (343 errors) ====
+==== parserRealSource10.ts (347 errors) ====
     // Copyright (c) Microsoft. All rights reserved. Licensed under the Apache License, Version 2.0. 
     // See LICENSE.txt in the project root for complete license information.
     
@@ -476,6 +480,8 @@ parserRealSource10.ts(449,41): error TS1011: An element access expression should
                                     ~~~~~~~~~
 !!! error TS2449: Class 'TokenInfo' used before its declaration.
 !!! related TS2728 parserRealSource10.ts:175:18: 'TokenInfo' is declared here.
+                                    ~~~~~~~~~~~
+!!! error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type 'typeof TokenInfo'.
                                               
 !!! error TS1011: An element access expression should take an argument.
         export var nodeTypeTable = new string[];
@@ -1365,6 +1371,8 @@ parserRealSource10.ts(449,41): error TS1011: An element access expression should
             }
     
             public print(line: number, outfile) {
+                                       ~~~~~~~
+!!! error TS7006: Parameter 'outfile' implicitly has an 'any' type.
                 outfile.WriteLine(this.toString() + ",on line" + line);
             }
     
@@ -1464,6 +1472,8 @@ parserRealSource10.ts(449,41): error TS1011: An element access expression should
     
         export class RegularExpressionLiteralToken extends Token {
             constructor(public regex) {
+                        ~~~~~~~~~~~~
+!!! error TS7006: Parameter 'regex' implicitly has an 'any' type.
                 super(TokenID.RegularExpressionLiteral);
             }
     
@@ -1478,6 +1488,8 @@ parserRealSource10.ts(449,41): error TS1011: An element access expression should
     
         // TODO: new with length TokenID.LimFixed
         export var staticTokens = new Token[];
+                                      ~~~~~~~
+!!! error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type 'typeof Token'.
                                             
 !!! error TS1011: An element access expression should take an argument.
         export function initializeStaticTokens() {

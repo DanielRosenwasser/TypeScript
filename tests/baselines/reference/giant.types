@@ -130,8 +130,8 @@ interface I {
 >   : ^^^^^^
 
     (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     (...p3: any[]);
 >p3 : any[]
@@ -140,8 +140,8 @@ interface I {
     (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     (p6: string, ...p7: any[]);
 >p6 : string
@@ -160,8 +160,8 @@ interface I {
 >  : ^^^^^^
 
     new (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     new (...p3: any[]);
 >p3 : any[]
@@ -170,8 +170,8 @@ interface I {
     new (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     new (p6: string, ...p7: any[]);
 >p6 : string
@@ -206,8 +206,8 @@ interface I {
 >   : ^^^
 
     p2?: string;
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
     
     //Function Signature
     p3();
@@ -215,12 +215,12 @@ interface I {
 >   : ^^^^^^^^^
 
     p4? ();
->p4 : () => any
->   : ^^^^^^^^^
+>p4 : (() => any) | undefined
+>   : ^^^^^^^^^^^^^^^^^^^^^^^
 
     p5? (): void;
->p5 : () => void
->   : ^^^^^^    
+>p5 : (() => void) | undefined
+>   : ^^^^^^^    ^^^^^^^^^^^^^
 
     p6(pa1): void;
 >p6 : (pa1: any) => void
@@ -229,16 +229,16 @@ interface I {
 >    : ^^^
 
     p7(pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
 >    : ^^^
 
     p7? (pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
@@ -358,8 +358,8 @@ module M {
 >   : ^^^^^^
 
         (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         (...p3: any[]);
 >p3 : any[]
@@ -368,8 +368,8 @@ module M {
         (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         (p6: string, ...p7: any[]);
 >p6 : string
@@ -388,8 +388,8 @@ module M {
 >  : ^^^^^^
 
         new (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         new (...p3: any[]);
 >p3 : any[]
@@ -398,8 +398,8 @@ module M {
         new (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         new (p6: string, ...p7: any[]);
 >p6 : string
@@ -434,8 +434,8 @@ module M {
 >   : ^^^
 
         p2?: string;
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
     
         //Function Signature
         p3();
@@ -443,12 +443,12 @@ module M {
 >   : ^^^^^^^^^
 
         p4? ();
->p4 : () => any
->   : ^^^^^^^^^
+>p4 : (() => any) | undefined
+>   : ^^^^^^^^^^^^^^^^^^^^^^^
 
         p5? (): void;
->p5 : () => void
->   : ^^^^^^    
+>p5 : (() => void) | undefined
+>   : ^^^^^^^    ^^^^^^^^^^^^^
 
         p6(pa1): void;
 >p6 : (pa1: any) => void
@@ -457,16 +457,16 @@ module M {
 >    : ^^^
 
         p7(pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
 >    : ^^^
 
         p7? (pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
@@ -628,8 +628,8 @@ module M {
 >   : ^^^^^^
 
         (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         (...p3: any[]);
 >p3 : any[]
@@ -638,8 +638,8 @@ module M {
         (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         (p6: string, ...p7: any[]);
 >p6 : string
@@ -658,8 +658,8 @@ module M {
 >  : ^^^^^^
 
         new (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         new (...p3: any[]);
 >p3 : any[]
@@ -668,8 +668,8 @@ module M {
         new (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         new (p6: string, ...p7: any[]);
 >p6 : string
@@ -704,8 +704,8 @@ module M {
 >   : ^^^
 
         p2?: string;
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
     
         //Function Signature
         p3();
@@ -713,12 +713,12 @@ module M {
 >   : ^^^^^^^^^
 
         p4? ();
->p4 : () => any
->   : ^^^^^^^^^
+>p4 : (() => any) | undefined
+>   : ^^^^^^^^^^^^^^^^^^^^^^^
 
         p5? (): void;
->p5 : () => void
->   : ^^^^^^    
+>p5 : (() => void) | undefined
+>   : ^^^^^^^    ^^^^^^^^^^^^^
 
         p6(pa1): void;
 >p6 : (pa1: any) => void
@@ -727,16 +727,16 @@ module M {
 >    : ^^^
 
         p7(pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
 >    : ^^^
 
         p7? (pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
@@ -1029,8 +1029,8 @@ export interface eI {
 >   : ^^^^^^
 
     (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     (...p3: any[]);
 >p3 : any[]
@@ -1039,8 +1039,8 @@ export interface eI {
     (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     (p6: string, ...p7: any[]);
 >p6 : string
@@ -1059,8 +1059,8 @@ export interface eI {
 >  : ^^^^^^
 
     new (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     new (...p3: any[]);
 >p3 : any[]
@@ -1069,8 +1069,8 @@ export interface eI {
     new (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     new (p6: string, ...p7: any[]);
 >p6 : string
@@ -1105,8 +1105,8 @@ export interface eI {
 >   : ^^^
 
     p2?: string;
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
     
     //Function Signature
     p3();
@@ -1114,12 +1114,12 @@ export interface eI {
 >   : ^^^^^^^^^
 
     p4? ();
->p4 : () => any
->   : ^^^^^^^^^
+>p4 : (() => any) | undefined
+>   : ^^^^^^^^^^^^^^^^^^^^^^^
 
     p5? (): void;
->p5 : () => void
->   : ^^^^^^    
+>p5 : (() => void) | undefined
+>   : ^^^^^^^    ^^^^^^^^^^^^^
 
     p6(pa1): void;
 >p6 : (pa1: any) => void
@@ -1128,16 +1128,16 @@ export interface eI {
 >    : ^^^
 
     p7(pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
 >    : ^^^
 
     p7? (pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
@@ -1257,8 +1257,8 @@ export module eM {
 >   : ^^^^^^
 
         (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         (...p3: any[]);
 >p3 : any[]
@@ -1267,8 +1267,8 @@ export module eM {
         (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         (p6: string, ...p7: any[]);
 >p6 : string
@@ -1287,8 +1287,8 @@ export module eM {
 >  : ^^^^^^
 
         new (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         new (...p3: any[]);
 >p3 : any[]
@@ -1297,8 +1297,8 @@ export module eM {
         new (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         new (p6: string, ...p7: any[]);
 >p6 : string
@@ -1333,8 +1333,8 @@ export module eM {
 >   : ^^^
 
         p2?: string;
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
     
         //Function Signature
         p3();
@@ -1342,12 +1342,12 @@ export module eM {
 >   : ^^^^^^^^^
 
         p4? ();
->p4 : () => any
->   : ^^^^^^^^^
+>p4 : (() => any) | undefined
+>   : ^^^^^^^^^^^^^^^^^^^^^^^
 
         p5? (): void;
->p5 : () => void
->   : ^^^^^^    
+>p5 : (() => void) | undefined
+>   : ^^^^^^^    ^^^^^^^^^^^^^
 
         p6(pa1): void;
 >p6 : (pa1: any) => void
@@ -1356,16 +1356,16 @@ export module eM {
 >    : ^^^
 
         p7(pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
 >    : ^^^
 
         p7? (pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
@@ -1527,8 +1527,8 @@ export module eM {
 >   : ^^^^^^
 
         (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         (...p3: any[]);
 >p3 : any[]
@@ -1537,8 +1537,8 @@ export module eM {
         (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         (p6: string, ...p7: any[]);
 >p6 : string
@@ -1557,8 +1557,8 @@ export module eM {
 >  : ^^^^^^
 
         new (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         new (...p3: any[]);
 >p3 : any[]
@@ -1567,8 +1567,8 @@ export module eM {
         new (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         new (p6: string, ...p7: any[]);
 >p6 : string
@@ -1603,8 +1603,8 @@ export module eM {
 >   : ^^^
 
         p2?: string;
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
     
         //Function Signature
         p3();
@@ -1612,12 +1612,12 @@ export module eM {
 >   : ^^^^^^^^^
 
         p4? ();
->p4 : () => any
->   : ^^^^^^^^^
+>p4 : (() => any) | undefined
+>   : ^^^^^^^^^^^^^^^^^^^^^^^
 
         p5? (): void;
->p5 : () => void
->   : ^^^^^^    
+>p5 : (() => void) | undefined
+>   : ^^^^^^^    ^^^^^^^^^^^^^
 
         p6(pa1): void;
 >p6 : (pa1: any) => void
@@ -1626,16 +1626,16 @@ export module eM {
 >    : ^^^
 
         p7(pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
 >    : ^^^
 
         p7? (pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
@@ -1961,8 +1961,8 @@ export declare module eaM {
 >  : ^^^^^^
 
         (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         (...p3: any[]);
 >p3 : any[]
@@ -1971,8 +1971,8 @@ export declare module eaM {
         (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         (p6: string, ...p7: any[]);
 >p6 : string
@@ -1991,8 +1991,8 @@ export declare module eaM {
 >  : ^^^^^^
 
         new (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         new (...p3: any[]);
 >p3 : any[]
@@ -2001,8 +2001,8 @@ export declare module eaM {
         new (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         new (p6: string, ...p7: any[]);
 >p6 : string
@@ -2037,8 +2037,8 @@ export declare module eaM {
 >   : ^^^
 
         p2?: string;
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
     
         //Function Signature
         p3();
@@ -2046,12 +2046,12 @@ export declare module eaM {
 >   : ^^^^^^^^^
 
         p4? ();
->p4 : () => any
->   : ^^^^^^^^^
+>p4 : (() => any) | undefined
+>   : ^^^^^^^^^^^^^^^^^^^^^^^
 
         p5? (): void;
->p5 : () => void
->   : ^^^^^^    
+>p5 : (() => void) | undefined
+>   : ^^^^^^^    ^^^^^^^^^^^^^
 
         p6(pa1): void;
 >p6 : (pa1: any) => void
@@ -2060,16 +2060,16 @@ export declare module eaM {
 >    : ^^^
 
         p7(pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
 >    : ^^^
 
         p7? (pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
@@ -2167,8 +2167,8 @@ export declare module eaM {
 >   : ^^^^^^
 
         (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         (...p3: any[]);
 >p3 : any[]
@@ -2177,8 +2177,8 @@ export declare module eaM {
         (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         (p6: string, ...p7: any[]);
 >p6 : string
@@ -2197,8 +2197,8 @@ export declare module eaM {
 >  : ^^^^^^
 
         new (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         new (...p3: any[]);
 >p3 : any[]
@@ -2207,8 +2207,8 @@ export declare module eaM {
         new (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
         new (p6: string, ...p7: any[]);
 >p6 : string
@@ -2243,8 +2243,8 @@ export declare module eaM {
 >   : ^^^
 
         p2?: string;
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
     
         //Function Signature
         p3();
@@ -2252,12 +2252,12 @@ export declare module eaM {
 >   : ^^^^^^^^^
 
         p4? ();
->p4 : () => any
->   : ^^^^^^^^^
+>p4 : (() => any) | undefined
+>   : ^^^^^^^^^^^^^^^^^^^^^^^
 
         p5? (): void;
->p5 : () => void
->   : ^^^^^^    
+>p5 : (() => void) | undefined
+>   : ^^^^^^^    ^^^^^^^^^^^^^
 
         p6(pa1): void;
 >p6 : (pa1: any) => void
@@ -2266,16 +2266,16 @@ export declare module eaM {
 >    : ^^^
 
         p7(pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
 >    : ^^^
 
         p7? (pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any

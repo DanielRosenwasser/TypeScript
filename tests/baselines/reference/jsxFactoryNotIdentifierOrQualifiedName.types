@@ -18,14 +18,14 @@ declare namespace JSX {
         toString(renderId?: number): string;
 >toString : (renderId?: number) => string
 >         : ^        ^^^      ^^^^^      
->renderId : number
->         : ^^^^^^
+>renderId : number | undefined
+>         : ^^^^^^^^^^^^^^^^^^
 
         bindDOM(renderId?: number): number;
 >bindDOM : (renderId?: number) => number
 >        : ^        ^^^      ^^^^^      
->renderId : number
->         : ^^^^^^
+>renderId : number | undefined
+>         : ^^^^^^^^^^^^^^^^^^
 
         resetComponent(): void;
 >resetComponent : () => void
@@ -34,8 +34,8 @@ declare namespace JSX {
         instantiateComponents(renderId?: number): number;
 >instantiateComponents : (renderId?: number) => number
 >                      : ^        ^^^      ^^^^^      
->renderId : number
->         : ^^^^^^
+>renderId : number | undefined
+>         : ^^^^^^^^^^^^^^^^^^
 
         props: any;
 >props : any
@@ -133,8 +133,8 @@ let c: {
 >  : ^^^^^^              ^^^
 
 	a?: {
->a : { b: string; }
->  : ^^^^^      ^^^
+>a : { b: string; } | undefined
+>  : ^^^^^      ^^^^^^^^^^^^^^^
 
 		b: string
 >b : string
@@ -175,12 +175,12 @@ class A {
 >       : ^^^^^^
 >c.a! : { b: string; }
 >     : ^^^^^      ^^^
->c.a : { b: string; }
->    : ^^^^^      ^^^
+>c.a : { b: string; } | undefined
+>    : ^^^^^      ^^^^^^^^^^^^^^^
 >c : { a?: { b: string; }; }
 >  : ^^^^^^              ^^^
->a : { b: string; }
->  : ^^^^^      ^^^
+>a : { b: string; } | undefined
+>  : ^^^^^      ^^^^^^^^^^^^^^^
 >b : string
 >  : ^^^^^^
 >meta : any

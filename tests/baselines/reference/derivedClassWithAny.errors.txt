@@ -1,11 +1,17 @@
+derivedClassWithAny.ts(2,5): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
+derivedClassWithAny.ts(37,5): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
+derivedClassWithAny.ts(56,5): error TS2454: Variable 'd' is used before being assigned.
 derivedClassWithAny.ts(57,1): error TS2322: Type 'E' is not assignable to type 'C'.
   Types of property 'x' are incompatible.
     Type 'string' is not assignable to type 'number'.
+derivedClassWithAny.ts(57,5): error TS2454: Variable 'e' is used before being assigned.
 
 
-==== derivedClassWithAny.ts (1 errors) ====
+==== derivedClassWithAny.ts (5 errors) ====
     class C {
         x: number;
+        ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
         get X(): number { return 1; }
         foo(): number {
             return 1;
@@ -41,6 +47,8 @@ derivedClassWithAny.ts(57,1): error TS2322: Type 'E' is not assignable to type '
     // if D is a valid class definition than E is now not safe tranisitively through C
     class E extends D {
         x: string;
+        ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
         get X(): string{ return ''; }
         foo(): string {
             return '';
@@ -60,10 +68,14 @@ derivedClassWithAny.ts(57,1): error TS2322: Type 'E' is not assignable to type '
     var e: E;
     
     c = d;
+        ~
+!!! error TS2454: Variable 'd' is used before being assigned.
     c = e;
     ~
 !!! error TS2322: Type 'E' is not assignable to type 'C'.
 !!! error TS2322:   Types of property 'x' are incompatible.
 !!! error TS2322:     Type 'string' is not assignable to type 'number'.
+        ~
+!!! error TS2454: Variable 'e' is used before being assigned.
     var r = c.foo(); // e.foo would return string
     

@@ -1,13 +1,17 @@
+file1.ts(1,12): error TS7005: Variable 'x' implicitly has an 'any' type.
 file1.ts(3,15): error TS2792: Cannot find module 'bar'. Did you mean to set the 'moduleResolution' option to 'nodenext', or to add aliases to the 'paths' option?
 file2.ts(6,15): error TS2792: Cannot find module 'bar'. Did you mean to set the 'moduleResolution' option to 'nodenext', or to add aliases to the 'paths' option?
 file3.ts(1,25): error TS2792: Cannot find module 'a'. Did you mean to set the 'moduleResolution' option to 'nodenext', or to add aliases to the 'paths' option?
 file3.ts(3,15): error TS2792: Cannot find module 'bar'. Did you mean to set the 'moduleResolution' option to 'nodenext', or to add aliases to the 'paths' option?
+file4.ts(1,12): error TS7005: Variable 'x' implicitly has an 'any' type.
 file4.ts(8,27): error TS2792: Cannot find module 'a'. Did you mean to set the 'moduleResolution' option to 'nodenext', or to add aliases to the 'paths' option?
 file5.ts(2,15): error TS2792: Cannot find module 'a'. Did you mean to set the 'moduleResolution' option to 'nodenext', or to add aliases to the 'paths' option?
 
 
-==== file1.ts (1 errors) ====
+==== file1.ts (2 errors) ====
     export var x;
+               ~
+!!! error TS7005: Variable 'x' implicitly has an 'any' type.
     export function foo() {}
     export * from 'bar';
                   ~~~~~
@@ -32,8 +36,10 @@ file5.ts(2,15): error TS2792: Cannot find module 'a'. Did you mean to set the 'm
                   ~~~~~
 !!! error TS2792: Cannot find module 'bar'. Did you mean to set the 'moduleResolution' option to 'nodenext', or to add aliases to the 'paths' option?
     
-==== file4.ts (1 errors) ====
+==== file4.ts (2 errors) ====
     export var x;
+               ~
+!!! error TS7005: Variable 'x' implicitly has an 'any' type.
     export function foo() {}
     export default function (){}
     

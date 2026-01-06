@@ -7,6 +7,7 @@ class C {
 
     constructor(x);
 >x : any
+>  : ^^^
 
     constructor(x = 1) {
 >x : number
@@ -28,6 +29,7 @@ class D<T> {
 
     constructor(x);
 >x : any
+>  : ^^^
 
     constructor(x:T = null) {
 >x : T
@@ -47,6 +49,7 @@ class E<T extends Date> {
 
     constructor(x);
 >x : any
+>  : ^^^
 
     constructor(x: T = null) {
 >x : T

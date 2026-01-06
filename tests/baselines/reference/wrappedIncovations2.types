@@ -3,14 +3,19 @@
 === wrappedIncovations2.ts ===
 var v = this.
 >v : any
+>  : ^^^
 >this.  foo().  bar().  baz() : any
+>                             : ^^^
 >this.  foo().  bar().  baz : any
+>                           : ^^^
 >this.  foo().  bar() : any
 >                     : ^^^
 >this.  foo().  bar : any
+>                   : ^^^
 >this.  foo() : any
 >             : ^^^
 >this.  foo : any
+>           : ^^^
 >this : typeof globalThis
 >     : ^^^^^^^^^^^^^^^^^
 

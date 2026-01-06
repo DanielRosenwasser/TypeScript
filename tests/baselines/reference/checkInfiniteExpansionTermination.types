@@ -15,9 +15,11 @@ interface ISubject<T> extends IObservable<T> { }
 
 interface Foo { x }
 >x : any
+>  : ^^^
 
 interface Bar { y }
 >y : any
+>  : ^^^
 
 var values: IObservable<Foo>;
 >values : IObservable<Foo>

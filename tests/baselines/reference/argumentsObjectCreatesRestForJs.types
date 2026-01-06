@@ -29,7 +29,9 @@ function someRest(x, y) { arguments; }
 >someRest : (x: any, y: any, ...args: any[]) => void
 >         : ^ ^^^^^^^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 >arguments : IArguments
 >          : ^^^^^^^^^^
 
@@ -74,6 +76,7 @@ function dontDoubleRest(x, ...y) { arguments; }
 >dontDoubleRest : (x: any, ...y: any[]) => void
 >               : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >y : any[]
 >  : ^^^^^
 >arguments : IArguments

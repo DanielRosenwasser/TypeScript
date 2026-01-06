@@ -23,12 +23,12 @@ export class Base {
     constructor() { }
 
     toJSON() {
->toJSON : () => { type: any; name: any; inheritance: any; }
->       : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>toJSON : () => { type: undefined; name: undefined; inheritance: undefined; }
+>       : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
         const json = { type: undefined, name: undefined, inheritance: undefined };
->json : { type: any; name: any; inheritance: any; }
->     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>json : { type: undefined; name: undefined; inheritance: undefined; }
+>     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >{ type: undefined, name: undefined, inheritance: undefined } : { type: undefined; name: undefined; inheritance: undefined; }
 >                                                             : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >type : undefined
@@ -45,8 +45,8 @@ export class Base {
 >          : ^^^^^^^^^
 
         return json;
->json : { type: any; name: any; inheritance: any; }
->     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>json : { type: undefined; name: undefined; inheritance: undefined; }
+>     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     }
 }
 === argument.js ===

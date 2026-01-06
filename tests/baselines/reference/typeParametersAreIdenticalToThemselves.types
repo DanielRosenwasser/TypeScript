@@ -81,6 +81,7 @@ function foo3<T, U>(x: T, y: U) {
 >inner2 : { (x: T): any; <T_1>(x: T_1): any; }
 >       : ^^^ ^^ ^^^^^^^^^^^^^^ ^^   ^^^^^^^^^
 >x : any
+>  : ^^^
 }
 
 class C<T> {

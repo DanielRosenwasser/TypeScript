@@ -45,6 +45,7 @@ class C {
 >iterator : unique symbol
 >         : ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
         return undefined;
 >undefined : undefined

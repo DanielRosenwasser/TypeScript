@@ -11,5 +11,6 @@ var i: I;
 var it = i[Symbol.iterator];
 
 //// [symbolProperty17.js]
+"use strict";
 var i;
 var it = i[Symbol.iterator];

@@ -35,6 +35,7 @@ var a =  observableArray<string>();
 
 a.push('Some Value');
 >a.push('Some Value') : any
+>                     : ^^^
 >a.push : (...values: string[]) => any
 >       : ^^^^      ^^^^^^^^^^^^^^^^^^
 >a : ObservableArray<string>

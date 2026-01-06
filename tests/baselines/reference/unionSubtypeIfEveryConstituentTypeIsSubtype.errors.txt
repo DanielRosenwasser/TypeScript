@@ -13,10 +13,13 @@ unionSubtypeIfEveryConstituentTypeIsSubtype.ts(56,5): error TS2411: Property 'fo
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(57,5): error TS2411: Property 'foo2' of type 'number' is not assignable to 'string' index type 'number[]'.
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(63,5): error TS2411: Property 'foo' of type 'string | number' is not assignable to 'string' index type 'I8'.
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(64,5): error TS2411: Property 'foo2' of type 'number' is not assignable to 'string' index type 'I8'.
+unionSubtypeIfEveryConstituentTypeIsSubtype.ts(67,11): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(70,5): error TS2411: Property 'foo' of type 'string | number' is not assignable to 'string' index type 'A'.
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(71,5): error TS2411: Property 'foo2' of type 'number' is not assignable to 'string' index type 'A'.
+unionSubtypeIfEveryConstituentTypeIsSubtype.ts(74,15): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(77,5): error TS2411: Property 'foo' of type 'string | number' is not assignable to 'string' index type 'A2<number>'.
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(78,5): error TS2411: Property 'foo2' of type 'number' is not assignable to 'string' index type 'A2<number>'.
+unionSubtypeIfEveryConstituentTypeIsSubtype.ts(83,19): error TS7006: Parameter 'x' implicitly has an 'any' type.
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(84,5): error TS2411: Property 'foo' of type 'string | number' is not assignable to 'string' index type '(x: any) => number'.
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(85,5): error TS2411: Property 'foo2' of type 'number' is not assignable to 'string' index type '(x: any) => number'.
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(91,5): error TS2411: Property 'foo' of type 'string | number' is not assignable to 'string' index type '<T>(x: T) => T'.
@@ -24,13 +27,14 @@ unionSubtypeIfEveryConstituentTypeIsSubtype.ts(92,5): error TS2411: Property 'fo
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(99,5): error TS2411: Property 'foo' of type 'string | number' is not assignable to 'string' index type 'E2'.
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(110,5): error TS2411: Property 'foo' of type 'string | number' is not assignable to 'string' index type 'typeof f'.
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(111,5): error TS2411: Property 'foo2' of type 'number' is not assignable to 'string' index type 'typeof f'.
+unionSubtypeIfEveryConstituentTypeIsSubtype.ts(115,11): error TS2564: Property 'baz' has no initializer and is not definitely assigned in the constructor.
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(121,5): error TS2411: Property 'foo' of type 'string | number' is not assignable to 'string' index type 'typeof c'.
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(122,5): error TS2411: Property 'foo2' of type 'number' is not assignable to 'string' index type 'typeof c'.
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(128,5): error TS2411: Property 'foo' of type 'string | number' is not assignable to 'string' index type 'T'.
 unionSubtypeIfEveryConstituentTypeIsSubtype.ts(129,5): error TS2411: Property 'foo2' of type 'number' is not assignable to 'string' index type 'T'.
 
 
-==== unionSubtypeIfEveryConstituentTypeIsSubtype.ts (30 errors) ====
+==== unionSubtypeIfEveryConstituentTypeIsSubtype.ts (34 errors) ====
     enum e {
         e1,
         e2
@@ -128,6 +132,8 @@ unionSubtypeIfEveryConstituentTypeIsSubtype.ts(129,5): error TS2411: Property 'f
     }
     
     class A { foo: number; }
+              ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
     interface I10 {
         [x: string]: A;
         foo: string | number;
@@ -139,6 +145,8 @@ unionSubtypeIfEveryConstituentTypeIsSubtype.ts(129,5): error TS2411: Property 'f
     }
     
     class A2<T> { foo: T; }
+                  ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
     interface I11 {
         [x: string]: A2<number>;
         foo: string | number;
@@ -152,6 +160,8 @@ unionSubtypeIfEveryConstituentTypeIsSubtype.ts(129,5): error TS2411: Property 'f
     
     interface I12 {
         [x: string]: (x) => number;
+                      ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         foo: string | number;
         ~~~
 !!! error TS2411: Property 'foo' of type 'string | number' is not assignable to 'string' index type '(x: any) => number'.
@@ -198,6 +208,8 @@ unionSubtypeIfEveryConstituentTypeIsSubtype.ts(129,5): error TS2411: Property 'f
     
     
     class c { baz: string }
+              ~~~
+!!! error TS2564: Property 'baz' has no initializer and is not definitely assigned in the constructor.
     module c {
         export var bar = 1;
     }

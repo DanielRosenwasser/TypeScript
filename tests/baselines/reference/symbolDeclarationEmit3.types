@@ -39,4 +39,5 @@ class C {
 >toPrimitive : unique symbol
 >            : ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 }

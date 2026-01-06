@@ -28,8 +28,8 @@ function a() {
 >       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 
     function b() {
 >b : () => void
@@ -44,16 +44,16 @@ function a() {
 >       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
         }
         use(x);
 >use(x) : any
 >       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
     }
   }
   use(x)
@@ -69,6 +69,6 @@ use(x)
 >       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 

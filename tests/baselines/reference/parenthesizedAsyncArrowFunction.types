@@ -11,5 +11,7 @@ let foo = (async bar => bar);
 >async bar => bar : (bar: any) => Promise<any>
 >                 : ^   ^^^^^^^^^^^^^^^^^^^^^^
 >bar : any
+>    : ^^^
 >bar : any
+>    : ^^^
 

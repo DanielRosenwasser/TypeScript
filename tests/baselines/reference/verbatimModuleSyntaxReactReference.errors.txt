@@ -1,0 +1,16 @@
+index.tsx(3,22): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+index.tsx(3,33): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+
+
+==== react.d.ts (0 errors) ====
+    declare module 'react';
+    
+==== index.tsx (2 errors) ====
+    import React from 'react';
+    
+    export const build = <div>hello </div>;
+                         ~~~~~
+!!! error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+                                    ~~~~~~
+!!! error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+    

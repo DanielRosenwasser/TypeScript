@@ -1,112 +1,329 @@
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(2,12): error TS2564: Property 'a' has no initializer and is not definitely assigned in the constructor.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(6,12): error TS2564: Property 'b' has no initializer and is not definitely assigned in the constructor.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(10,12): error TS2564: Property 'c' has no initializer and is not definitely assigned in the constructor.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(35,12): error TS2454: Variable 'a1' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(35,12): error TS2365: Operator '<' cannot be applied to types '{ fn(): Base; }' and 'new () => Base'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(35,17): error TS2454: Variable 'b1' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(36,12): error TS2454: Variable 'a2' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(36,12): error TS2365: Operator '<' cannot be applied to types '{ fn(a: number, b: string): void; }' and '{ fn(a: string): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(36,17): error TS2454: Variable 'b2' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(37,12): error TS2454: Variable 'a3' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(37,12): error TS2365: Operator '<' cannot be applied to types '{ fn(a: Base, b: string): void; }' and '{ fn(a: Derived, b: Base): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(37,17): error TS2454: Variable 'b3' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(38,12): error TS2454: Variable 'a4' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(38,12): error TS2365: Operator '<' cannot be applied to types '{ fn(): Base; }' and '{ fn(): C; }'.
-comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(39,12): error TS2365: Operator '<' cannot be applied to types '{ fn(a?: Base): void; }' and '{ fn(a?: C): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(38,17): error TS2454: Variable 'b4' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(39,12): error TS2454: Variable 'a5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(39,17): error TS2454: Variable 'b5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(40,12): error TS2454: Variable 'a6' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(40,12): error TS2365: Operator '<' cannot be applied to types '{ fn(...a: Base[]): void; }' and '{ fn(...a: C[]): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(40,17): error TS2454: Variable 'b6' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(41,12): error TS2454: Variable 'a7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(41,17): error TS2454: Variable 'b7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(43,12): error TS2454: Variable 'b1' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(43,12): error TS2365: Operator '<' cannot be applied to types 'new () => Base' and '{ fn(): Base; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(43,17): error TS2454: Variable 'a1' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(44,12): error TS2454: Variable 'b2' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(44,12): error TS2365: Operator '<' cannot be applied to types '{ fn(a: string): void; }' and '{ fn(a: number, b: string): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(44,17): error TS2454: Variable 'a2' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(45,12): error TS2454: Variable 'b3' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(45,12): error TS2365: Operator '<' cannot be applied to types '{ fn(a: Derived, b: Base): void; }' and '{ fn(a: Base, b: string): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(45,17): error TS2454: Variable 'a3' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(46,12): error TS2454: Variable 'b4' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(46,12): error TS2365: Operator '<' cannot be applied to types '{ fn(): C; }' and '{ fn(): Base; }'.
-comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(47,12): error TS2365: Operator '<' cannot be applied to types '{ fn(a?: C): void; }' and '{ fn(a?: Base): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(46,17): error TS2454: Variable 'a4' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(47,12): error TS2454: Variable 'b5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(47,17): error TS2454: Variable 'a5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(48,12): error TS2454: Variable 'b6' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(48,12): error TS2365: Operator '<' cannot be applied to types '{ fn(...a: C[]): void; }' and '{ fn(...a: Base[]): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(48,17): error TS2454: Variable 'a6' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(49,12): error TS2454: Variable 'b7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(49,17): error TS2454: Variable 'a7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(52,12): error TS2454: Variable 'a1' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(52,12): error TS2365: Operator '>' cannot be applied to types '{ fn(): Base; }' and 'new () => Base'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(52,17): error TS2454: Variable 'b1' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(53,12): error TS2454: Variable 'a2' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(53,12): error TS2365: Operator '>' cannot be applied to types '{ fn(a: number, b: string): void; }' and '{ fn(a: string): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(53,17): error TS2454: Variable 'b2' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(54,12): error TS2454: Variable 'a3' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(54,12): error TS2365: Operator '>' cannot be applied to types '{ fn(a: Base, b: string): void; }' and '{ fn(a: Derived, b: Base): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(54,17): error TS2454: Variable 'b3' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(55,12): error TS2454: Variable 'a4' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(55,12): error TS2365: Operator '>' cannot be applied to types '{ fn(): Base; }' and '{ fn(): C; }'.
-comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(56,12): error TS2365: Operator '>' cannot be applied to types '{ fn(a?: Base): void; }' and '{ fn(a?: C): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(55,17): error TS2454: Variable 'b4' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(56,12): error TS2454: Variable 'a5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(56,17): error TS2454: Variable 'b5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(57,12): error TS2454: Variable 'a6' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(57,12): error TS2365: Operator '>' cannot be applied to types '{ fn(...a: Base[]): void; }' and '{ fn(...a: C[]): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(57,17): error TS2454: Variable 'b6' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(58,12): error TS2454: Variable 'a7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(58,17): error TS2454: Variable 'b7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(60,12): error TS2454: Variable 'b1' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(60,12): error TS2365: Operator '>' cannot be applied to types 'new () => Base' and '{ fn(): Base; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(60,17): error TS2454: Variable 'a1' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(61,12): error TS2454: Variable 'b2' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(61,12): error TS2365: Operator '>' cannot be applied to types '{ fn(a: string): void; }' and '{ fn(a: number, b: string): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(61,17): error TS2454: Variable 'a2' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(62,12): error TS2454: Variable 'b3' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(62,12): error TS2365: Operator '>' cannot be applied to types '{ fn(a: Derived, b: Base): void; }' and '{ fn(a: Base, b: string): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(62,17): error TS2454: Variable 'a3' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(63,12): error TS2454: Variable 'b4' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(63,12): error TS2365: Operator '>' cannot be applied to types '{ fn(): C; }' and '{ fn(): Base; }'.
-comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(64,12): error TS2365: Operator '>' cannot be applied to types '{ fn(a?: C): void; }' and '{ fn(a?: Base): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(63,17): error TS2454: Variable 'a4' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(64,12): error TS2454: Variable 'b5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(64,17): error TS2454: Variable 'a5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(65,12): error TS2454: Variable 'b6' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(65,12): error TS2365: Operator '>' cannot be applied to types '{ fn(...a: C[]): void; }' and '{ fn(...a: Base[]): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(65,17): error TS2454: Variable 'a6' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(66,12): error TS2454: Variable 'b7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(66,17): error TS2454: Variable 'a7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(69,12): error TS2454: Variable 'a1' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(69,12): error TS2365: Operator '<=' cannot be applied to types '{ fn(): Base; }' and 'new () => Base'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(69,18): error TS2454: Variable 'b1' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(70,12): error TS2454: Variable 'a2' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(70,12): error TS2365: Operator '<=' cannot be applied to types '{ fn(a: number, b: string): void; }' and '{ fn(a: string): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(70,18): error TS2454: Variable 'b2' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(71,12): error TS2454: Variable 'a3' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(71,12): error TS2365: Operator '<=' cannot be applied to types '{ fn(a: Base, b: string): void; }' and '{ fn(a: Derived, b: Base): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(71,18): error TS2454: Variable 'b3' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(72,12): error TS2454: Variable 'a4' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(72,12): error TS2365: Operator '<=' cannot be applied to types '{ fn(): Base; }' and '{ fn(): C; }'.
-comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(73,12): error TS2365: Operator '<=' cannot be applied to types '{ fn(a?: Base): void; }' and '{ fn(a?: C): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(72,18): error TS2454: Variable 'b4' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(73,12): error TS2454: Variable 'a5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(73,18): error TS2454: Variable 'b5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(74,12): error TS2454: Variable 'a6' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(74,12): error TS2365: Operator '<=' cannot be applied to types '{ fn(...a: Base[]): void; }' and '{ fn(...a: C[]): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(74,18): error TS2454: Variable 'b6' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(75,12): error TS2454: Variable 'a7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(75,18): error TS2454: Variable 'b7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(77,12): error TS2454: Variable 'b1' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(77,12): error TS2365: Operator '<=' cannot be applied to types 'new () => Base' and '{ fn(): Base; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(77,18): error TS2454: Variable 'a1' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(78,12): error TS2454: Variable 'b2' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(78,12): error TS2365: Operator '<=' cannot be applied to types '{ fn(a: string): void; }' and '{ fn(a: number, b: string): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(78,18): error TS2454: Variable 'a2' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(79,12): error TS2454: Variable 'b3' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(79,12): error TS2365: Operator '<=' cannot be applied to types '{ fn(a: Derived, b: Base): void; }' and '{ fn(a: Base, b: string): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(79,18): error TS2454: Variable 'a3' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(80,12): error TS2454: Variable 'b4' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(80,12): error TS2365: Operator '<=' cannot be applied to types '{ fn(): C; }' and '{ fn(): Base; }'.
-comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(81,12): error TS2365: Operator '<=' cannot be applied to types '{ fn(a?: C): void; }' and '{ fn(a?: Base): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(80,18): error TS2454: Variable 'a4' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(81,12): error TS2454: Variable 'b5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(81,18): error TS2454: Variable 'a5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(82,12): error TS2454: Variable 'b6' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(82,12): error TS2365: Operator '<=' cannot be applied to types '{ fn(...a: C[]): void; }' and '{ fn(...a: Base[]): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(82,18): error TS2454: Variable 'a6' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(83,12): error TS2454: Variable 'b7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(83,18): error TS2454: Variable 'a7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(86,12): error TS2454: Variable 'a1' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(86,12): error TS2365: Operator '>=' cannot be applied to types '{ fn(): Base; }' and 'new () => Base'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(86,18): error TS2454: Variable 'b1' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(87,12): error TS2454: Variable 'a2' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(87,12): error TS2365: Operator '>=' cannot be applied to types '{ fn(a: number, b: string): void; }' and '{ fn(a: string): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(87,18): error TS2454: Variable 'b2' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(88,12): error TS2454: Variable 'a3' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(88,12): error TS2365: Operator '>=' cannot be applied to types '{ fn(a: Base, b: string): void; }' and '{ fn(a: Derived, b: Base): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(88,18): error TS2454: Variable 'b3' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(89,12): error TS2454: Variable 'a4' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(89,12): error TS2365: Operator '>=' cannot be applied to types '{ fn(): Base; }' and '{ fn(): C; }'.
-comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(90,12): error TS2365: Operator '>=' cannot be applied to types '{ fn(a?: Base): void; }' and '{ fn(a?: C): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(89,18): error TS2454: Variable 'b4' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(90,12): error TS2454: Variable 'a5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(90,18): error TS2454: Variable 'b5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(91,12): error TS2454: Variable 'a6' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(91,12): error TS2365: Operator '>=' cannot be applied to types '{ fn(...a: Base[]): void; }' and '{ fn(...a: C[]): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(91,18): error TS2454: Variable 'b6' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(92,12): error TS2454: Variable 'a7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(92,18): error TS2454: Variable 'b7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(94,12): error TS2454: Variable 'b1' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(94,12): error TS2365: Operator '>=' cannot be applied to types 'new () => Base' and '{ fn(): Base; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(94,18): error TS2454: Variable 'a1' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(95,12): error TS2454: Variable 'b2' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(95,12): error TS2365: Operator '>=' cannot be applied to types '{ fn(a: string): void; }' and '{ fn(a: number, b: string): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(95,18): error TS2454: Variable 'a2' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(96,12): error TS2454: Variable 'b3' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(96,12): error TS2365: Operator '>=' cannot be applied to types '{ fn(a: Derived, b: Base): void; }' and '{ fn(a: Base, b: string): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(96,18): error TS2454: Variable 'a3' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(97,12): error TS2454: Variable 'b4' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(97,12): error TS2365: Operator '>=' cannot be applied to types '{ fn(): C; }' and '{ fn(): Base; }'.
-comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(98,12): error TS2365: Operator '>=' cannot be applied to types '{ fn(a?: C): void; }' and '{ fn(a?: Base): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(97,18): error TS2454: Variable 'a4' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(98,12): error TS2454: Variable 'b5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(98,18): error TS2454: Variable 'a5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(99,12): error TS2454: Variable 'b6' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(99,12): error TS2365: Operator '>=' cannot be applied to types '{ fn(...a: C[]): void; }' and '{ fn(...a: Base[]): void; }'.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(99,18): error TS2454: Variable 'a6' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(100,12): error TS2454: Variable 'b7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(100,18): error TS2454: Variable 'a7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(103,12): error TS2454: Variable 'a1' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(103,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(): Base; }' and 'new () => Base' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(103,18): error TS2454: Variable 'b1' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(104,12): error TS2454: Variable 'a2' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(104,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a: number, b: string): void; }' and '{ fn(a: string): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(104,18): error TS2454: Variable 'b2' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(105,12): error TS2454: Variable 'a3' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(105,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a: Base, b: string): void; }' and '{ fn(a: Derived, b: Base): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(105,18): error TS2454: Variable 'b3' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(106,12): error TS2454: Variable 'a4' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(106,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(): Base; }' and '{ fn(): C; }' have no overlap.
-comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(107,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a?: Base): void; }' and '{ fn(a?: C): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(106,18): error TS2454: Variable 'b4' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(107,12): error TS2454: Variable 'a5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(107,18): error TS2454: Variable 'b5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(108,12): error TS2454: Variable 'a6' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(108,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(...a: Base[]): void; }' and '{ fn(...a: C[]): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(108,18): error TS2454: Variable 'b6' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(109,12): error TS2454: Variable 'a7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(109,18): error TS2454: Variable 'b7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(111,12): error TS2454: Variable 'b1' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(111,12): error TS2367: This comparison appears to be unintentional because the types 'new () => Base' and '{ fn(): Base; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(111,18): error TS2454: Variable 'a1' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(112,12): error TS2454: Variable 'b2' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(112,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a: string): void; }' and '{ fn(a: number, b: string): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(112,18): error TS2454: Variable 'a2' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(113,12): error TS2454: Variable 'b3' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(113,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a: Derived, b: Base): void; }' and '{ fn(a: Base, b: string): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(113,18): error TS2454: Variable 'a3' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(114,12): error TS2454: Variable 'b4' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(114,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(): C; }' and '{ fn(): Base; }' have no overlap.
-comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(115,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a?: C): void; }' and '{ fn(a?: Base): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(114,18): error TS2454: Variable 'a4' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(115,12): error TS2454: Variable 'b5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(115,18): error TS2454: Variable 'a5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(116,12): error TS2454: Variable 'b6' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(116,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(...a: C[]): void; }' and '{ fn(...a: Base[]): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(116,18): error TS2454: Variable 'a6' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(117,12): error TS2454: Variable 'b7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(117,18): error TS2454: Variable 'a7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(120,12): error TS2454: Variable 'a1' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(120,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(): Base; }' and 'new () => Base' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(120,18): error TS2454: Variable 'b1' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(121,12): error TS2454: Variable 'a2' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(121,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a: number, b: string): void; }' and '{ fn(a: string): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(121,18): error TS2454: Variable 'b2' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(122,12): error TS2454: Variable 'a3' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(122,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a: Base, b: string): void; }' and '{ fn(a: Derived, b: Base): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(122,18): error TS2454: Variable 'b3' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(123,12): error TS2454: Variable 'a4' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(123,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(): Base; }' and '{ fn(): C; }' have no overlap.
-comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(124,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a?: Base): void; }' and '{ fn(a?: C): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(123,18): error TS2454: Variable 'b4' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(124,12): error TS2454: Variable 'a5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(124,18): error TS2454: Variable 'b5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(125,12): error TS2454: Variable 'a6' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(125,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(...a: Base[]): void; }' and '{ fn(...a: C[]): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(125,18): error TS2454: Variable 'b6' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(126,12): error TS2454: Variable 'a7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(126,18): error TS2454: Variable 'b7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(128,12): error TS2454: Variable 'b1' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(128,12): error TS2367: This comparison appears to be unintentional because the types 'new () => Base' and '{ fn(): Base; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(128,18): error TS2454: Variable 'a1' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(129,12): error TS2454: Variable 'b2' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(129,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a: string): void; }' and '{ fn(a: number, b: string): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(129,18): error TS2454: Variable 'a2' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(130,12): error TS2454: Variable 'b3' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(130,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a: Derived, b: Base): void; }' and '{ fn(a: Base, b: string): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(130,18): error TS2454: Variable 'a3' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(131,12): error TS2454: Variable 'b4' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(131,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(): C; }' and '{ fn(): Base; }' have no overlap.
-comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(132,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a?: C): void; }' and '{ fn(a?: Base): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(131,18): error TS2454: Variable 'a4' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(132,12): error TS2454: Variable 'b5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(132,18): error TS2454: Variable 'a5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(133,12): error TS2454: Variable 'b6' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(133,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(...a: C[]): void; }' and '{ fn(...a: Base[]): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(133,18): error TS2454: Variable 'a6' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(134,12): error TS2454: Variable 'b7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(134,18): error TS2454: Variable 'a7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(137,12): error TS2454: Variable 'a1' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(137,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(): Base; }' and 'new () => Base' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(137,19): error TS2454: Variable 'b1' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(138,12): error TS2454: Variable 'a2' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(138,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a: number, b: string): void; }' and '{ fn(a: string): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(138,19): error TS2454: Variable 'b2' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(139,12): error TS2454: Variable 'a3' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(139,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a: Base, b: string): void; }' and '{ fn(a: Derived, b: Base): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(139,19): error TS2454: Variable 'b3' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(140,12): error TS2454: Variable 'a4' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(140,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(): Base; }' and '{ fn(): C; }' have no overlap.
-comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(141,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a?: Base): void; }' and '{ fn(a?: C): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(140,19): error TS2454: Variable 'b4' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(141,12): error TS2454: Variable 'a5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(141,19): error TS2454: Variable 'b5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(142,12): error TS2454: Variable 'a6' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(142,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(...a: Base[]): void; }' and '{ fn(...a: C[]): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(142,19): error TS2454: Variable 'b6' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(143,12): error TS2454: Variable 'a7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(143,19): error TS2454: Variable 'b7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(145,12): error TS2454: Variable 'b1' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(145,12): error TS2367: This comparison appears to be unintentional because the types 'new () => Base' and '{ fn(): Base; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(145,19): error TS2454: Variable 'a1' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(146,12): error TS2454: Variable 'b2' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(146,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a: string): void; }' and '{ fn(a: number, b: string): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(146,19): error TS2454: Variable 'a2' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(147,12): error TS2454: Variable 'b3' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(147,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a: Derived, b: Base): void; }' and '{ fn(a: Base, b: string): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(147,19): error TS2454: Variable 'a3' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(148,12): error TS2454: Variable 'b4' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(148,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(): C; }' and '{ fn(): Base; }' have no overlap.
-comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(149,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a?: C): void; }' and '{ fn(a?: Base): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(148,19): error TS2454: Variable 'a4' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(149,12): error TS2454: Variable 'b5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(149,19): error TS2454: Variable 'a5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(150,12): error TS2454: Variable 'b6' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(150,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(...a: C[]): void; }' and '{ fn(...a: Base[]): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(150,19): error TS2454: Variable 'a6' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(151,12): error TS2454: Variable 'b7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(151,19): error TS2454: Variable 'a7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(154,12): error TS2454: Variable 'a1' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(154,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(): Base; }' and 'new () => Base' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(154,19): error TS2454: Variable 'b1' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(155,12): error TS2454: Variable 'a2' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(155,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a: number, b: string): void; }' and '{ fn(a: string): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(155,19): error TS2454: Variable 'b2' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(156,12): error TS2454: Variable 'a3' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(156,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a: Base, b: string): void; }' and '{ fn(a: Derived, b: Base): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(156,19): error TS2454: Variable 'b3' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(157,12): error TS2454: Variable 'a4' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(157,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(): Base; }' and '{ fn(): C; }' have no overlap.
-comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(158,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a?: Base): void; }' and '{ fn(a?: C): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(157,19): error TS2454: Variable 'b4' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(158,12): error TS2454: Variable 'a5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(158,19): error TS2454: Variable 'b5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(159,12): error TS2454: Variable 'a6' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(159,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(...a: Base[]): void; }' and '{ fn(...a: C[]): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(159,19): error TS2454: Variable 'b6' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(160,12): error TS2454: Variable 'a7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(160,19): error TS2454: Variable 'b7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(162,12): error TS2454: Variable 'b1' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(162,12): error TS2367: This comparison appears to be unintentional because the types 'new () => Base' and '{ fn(): Base; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(162,19): error TS2454: Variable 'a1' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(163,12): error TS2454: Variable 'b2' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(163,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a: string): void; }' and '{ fn(a: number, b: string): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(163,19): error TS2454: Variable 'a2' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(164,12): error TS2454: Variable 'b3' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(164,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a: Derived, b: Base): void; }' and '{ fn(a: Base, b: string): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(164,19): error TS2454: Variable 'a3' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(165,12): error TS2454: Variable 'b4' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(165,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(): C; }' and '{ fn(): Base; }' have no overlap.
-comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(166,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(a?: C): void; }' and '{ fn(a?: Base): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(165,19): error TS2454: Variable 'a4' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(166,12): error TS2454: Variable 'b5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(166,19): error TS2454: Variable 'a5' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(167,12): error TS2454: Variable 'b6' is used before being assigned.
 comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(167,12): error TS2367: This comparison appears to be unintentional because the types '{ fn(...a: C[]): void; }' and '{ fn(...a: Base[]): void; }' have no overlap.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(167,19): error TS2454: Variable 'a6' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(168,12): error TS2454: Variable 'b7' is used before being assigned.
+comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(168,19): error TS2454: Variable 'a7' is used before being assigned.
 
 
-==== comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts (96 errors) ====
+==== comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts (307 errors) ====
     class Base {
         public a: string;
+               ~
+!!! error TS2564: Property 'a' has no initializer and is not definitely assigned in the constructor.
     }
     
     class Derived extends Base {
         public b: string;
+               ~
+!!! error TS2564: Property 'b' has no initializer and is not definitely assigned in the constructor.
     }
     
     class C {
         public c: string;
+               ~
+!!! error TS2564: Property 'c' has no initializer and is not definitely assigned in the constructor.
     }
     
     var a1: { fn(): Base };
@@ -132,328 +349,744 @@ comparisonOperatorWithNoRelationshipObjectsOnCallSignature.ts(167,12): error TS2
     
     // operator <
     var r1a1 = a1 < b1;
+               ~~
+!!! error TS2454: Variable 'a1' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '<' cannot be applied to types '{ fn(): Base; }' and 'new () => Base'.
+                    ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
     var r1a2 = a2 < b2;
+               ~~
+!!! error TS2454: Variable 'a2' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '<' cannot be applied to types '{ fn(a: number, b: string): void; }' and '{ fn(a: string): void; }'.
+                    ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
     var r1a3 = a3 < b3;
+               ~~
+!!! error TS2454: Variable 'a3' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '<' cannot be applied to types '{ fn(a: Base, b: string): void; }' and '{ fn(a: Derived, b: Base): void; }'.
+                    ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
     var r1a4 = a4 < b4;
+               ~~
+!!! error TS2454: Variable 'a4' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '<' cannot be applied to types '{ fn(): Base; }' and '{ fn(): C; }'.
+                    ~~
+!!! error TS2454: Variable 'b4' is used before being assigned.
     var r1a5 = a5 < b5;
-               ~~~~~~~
-!!! error TS2365: Operator '<' cannot be applied to types '{ fn(a?: Base): void; }' and '{ fn(a?: C): void; }'.
+               ~~
+!!! error TS2454: Variable 'a5' is used before being assigned.
+                    ~~
+!!! error TS2454: Variable 'b5' is used before being assigned.
     var r1a6 = a6 < b6;
+               ~~
+!!! error TS2454: Variable 'a6' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '<' cannot be applied to types '{ fn(...a: Base[]): void; }' and '{ fn(...a: C[]): void; }'.
+                    ~~
+!!! error TS2454: Variable 'b6' is used before being assigned.
     var r1a7 = a7 < b7;
+               ~~
+!!! error TS2454: Variable 'a7' is used before being assigned.
+                    ~~
+!!! error TS2454: Variable 'b7' is used before being assigned.
     
     var r1b1 = b1 < a1;
+               ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '<' cannot be applied to types 'new () => Base' and '{ fn(): Base; }'.
+                    ~~
+!!! error TS2454: Variable 'a1' is used before being assigned.
     var r1b2 = b2 < a2;
+               ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '<' cannot be applied to types '{ fn(a: string): void; }' and '{ fn(a: number, b: string): void; }'.
+                    ~~
+!!! error TS2454: Variable 'a2' is used before being assigned.
     var r1b3 = b3 < a3;
+               ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '<' cannot be applied to types '{ fn(a: Derived, b: Base): void; }' and '{ fn(a: Base, b: string): void; }'.
+                    ~~
+!!! error TS2454: Variable 'a3' is used before being assigned.
     var r1b4 = b4 < a4;
+               ~~
+!!! error TS2454: Variable 'b4' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '<' cannot be applied to types '{ fn(): C; }' and '{ fn(): Base; }'.
+                    ~~
+!!! error TS2454: Variable 'a4' is used before being assigned.
     var r1b5 = b5 < a5;
-               ~~~~~~~
-!!! error TS2365: Operator '<' cannot be applied to types '{ fn(a?: C): void; }' and '{ fn(a?: Base): void; }'.
+               ~~
+!!! error TS2454: Variable 'b5' is used before being assigned.
+                    ~~
+!!! error TS2454: Variable 'a5' is used before being assigned.
     var r1b6 = b6 < a6;
+               ~~
+!!! error TS2454: Variable 'b6' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '<' cannot be applied to types '{ fn(...a: C[]): void; }' and '{ fn(...a: Base[]): void; }'.
+                    ~~
+!!! error TS2454: Variable 'a6' is used before being assigned.
     var r1b7 = b7 < a7;
+               ~~
+!!! error TS2454: Variable 'b7' is used before being assigned.
+                    ~~
+!!! error TS2454: Variable 'a7' is used before being assigned.
     
     // operator >
     var r2a1 = a1 > b1;
+               ~~
+!!! error TS2454: Variable 'a1' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '>' cannot be applied to types '{ fn(): Base; }' and 'new () => Base'.
+                    ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
     var r2a2 = a2 > b2;
+               ~~
+!!! error TS2454: Variable 'a2' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '>' cannot be applied to types '{ fn(a: number, b: string): void; }' and '{ fn(a: string): void; }'.
+                    ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
     var r2a3 = a3 > b3;
+               ~~
+!!! error TS2454: Variable 'a3' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '>' cannot be applied to types '{ fn(a: Base, b: string): void; }' and '{ fn(a: Derived, b: Base): void; }'.
+                    ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
     var r2a4 = a4 > b4;
+               ~~
+!!! error TS2454: Variable 'a4' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '>' cannot be applied to types '{ fn(): Base; }' and '{ fn(): C; }'.
+                    ~~
+!!! error TS2454: Variable 'b4' is used before being assigned.
     var r2a5 = a5 > b5;
-               ~~~~~~~
-!!! error TS2365: Operator '>' cannot be applied to types '{ fn(a?: Base): void; }' and '{ fn(a?: C): void; }'.
+               ~~
+!!! error TS2454: Variable 'a5' is used before being assigned.
+                    ~~
+!!! error TS2454: Variable 'b5' is used before being assigned.
     var r2a6 = a6 > b6;
+               ~~
+!!! error TS2454: Variable 'a6' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '>' cannot be applied to types '{ fn(...a: Base[]): void; }' and '{ fn(...a: C[]): void; }'.
+                    ~~
+!!! error TS2454: Variable 'b6' is used before being assigned.
     var r2a7 = a7 > b7;
+               ~~
+!!! error TS2454: Variable 'a7' is used before being assigned.
+                    ~~
+!!! error TS2454: Variable 'b7' is used before being assigned.
     
     var r2b1 = b1 > a1;
+               ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '>' cannot be applied to types 'new () => Base' and '{ fn(): Base; }'.
+                    ~~
+!!! error TS2454: Variable 'a1' is used before being assigned.
     var r2b2 = b2 > a2;
+               ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '>' cannot be applied to types '{ fn(a: string): void; }' and '{ fn(a: number, b: string): void; }'.
+                    ~~
+!!! error TS2454: Variable 'a2' is used before being assigned.
     var r2b3 = b3 > a3;
+               ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '>' cannot be applied to types '{ fn(a: Derived, b: Base): void; }' and '{ fn(a: Base, b: string): void; }'.
+                    ~~
+!!! error TS2454: Variable 'a3' is used before being assigned.
     var r2b4 = b4 > a4;
+               ~~
+!!! error TS2454: Variable 'b4' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '>' cannot be applied to types '{ fn(): C; }' and '{ fn(): Base; }'.
+                    ~~
+!!! error TS2454: Variable 'a4' is used before being assigned.
     var r2b5 = b5 > a5;
-               ~~~~~~~
-!!! error TS2365: Operator '>' cannot be applied to types '{ fn(a?: C): void; }' and '{ fn(a?: Base): void; }'.
+               ~~
+!!! error TS2454: Variable 'b5' is used before being assigned.
+                    ~~
+!!! error TS2454: Variable 'a5' is used before being assigned.
     var r2b6 = b6 > a6;
+               ~~
+!!! error TS2454: Variable 'b6' is used before being assigned.
                ~~~~~~~
 !!! error TS2365: Operator '>' cannot be applied to types '{ fn(...a: C[]): void; }' and '{ fn(...a: Base[]): void; }'.
+                    ~~
+!!! error TS2454: Variable 'a6' is used before being assigned.
     var r2b7 = b7 > a7;
+               ~~
+!!! error TS2454: Variable 'b7' is used before being assigned.
+                    ~~
+!!! error TS2454: Variable 'a7' is used before being assigned.
     
     // operator <=
     var r3a1 = a1 <= b1;
+               ~~
+!!! error TS2454: Variable 'a1' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '<=' cannot be applied to types '{ fn(): Base; }' and 'new () => Base'.
+                     ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
     var r3a2 = a2 <= b2;
+               ~~
+!!! error TS2454: Variable 'a2' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '<=' cannot be applied to types '{ fn(a: number, b: string): void; }' and '{ fn(a: string): void; }'.
+                     ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
     var r3a3 = a3 <= b3;
+               ~~
+!!! error TS2454: Variable 'a3' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '<=' cannot be applied to types '{ fn(a: Base, b: string): void; }' and '{ fn(a: Derived, b: Base): void; }'.
+                     ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
     var r3a4 = a4 <= b4;
+               ~~
+!!! error TS2454: Variable 'a4' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '<=' cannot be applied to types '{ fn(): Base; }' and '{ fn(): C; }'.
+                     ~~
+!!! error TS2454: Variable 'b4' is used before being assigned.
     var r3a5 = a5 <= b5;
-               ~~~~~~~~
-!!! error TS2365: Operator '<=' cannot be applied to types '{ fn(a?: Base): void; }' and '{ fn(a?: C): void; }'.
+               ~~
+!!! error TS2454: Variable 'a5' is used before being assigned.
+                     ~~
+!!! error TS2454: Variable 'b5' is used before being assigned.
     var r3a6 = a6 <= b6;
+               ~~
+!!! error TS2454: Variable 'a6' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '<=' cannot be applied to types '{ fn(...a: Base[]): void; }' and '{ fn(...a: C[]): void; }'.
+                     ~~
+!!! error TS2454: Variable 'b6' is used before being assigned.
     var r3a7 = a7 <= b7;
+               ~~
+!!! error TS2454: Variable 'a7' is used before being assigned.
+                     ~~
+!!! error TS2454: Variable 'b7' is used before being assigned.
     
     var r3b1 = b1 <= a1;
+               ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '<=' cannot be applied to types 'new () => Base' and '{ fn(): Base; }'.
+                     ~~
+!!! error TS2454: Variable 'a1' is used before being assigned.
     var r3b2 = b2 <= a2;
+               ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '<=' cannot be applied to types '{ fn(a: string): void; }' and '{ fn(a: number, b: string): void; }'.
+                     ~~
+!!! error TS2454: Variable 'a2' is used before being assigned.
     var r3b3 = b3 <= a3;
+               ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '<=' cannot be applied to types '{ fn(a: Derived, b: Base): void; }' and '{ fn(a: Base, b: string): void; }'.
+                     ~~
+!!! error TS2454: Variable 'a3' is used before being assigned.
     var r3b4 = b4 <= a4;
+               ~~
+!!! error TS2454: Variable 'b4' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '<=' cannot be applied to types '{ fn(): C; }' and '{ fn(): Base; }'.
+                     ~~
+!!! error TS2454: Variable 'a4' is used before being assigned.
     var r3b5 = b5 <= a5;
-               ~~~~~~~~
-!!! error TS2365: Operator '<=' cannot be applied to types '{ fn(a?: C): void; }' and '{ fn(a?: Base): void; }'.
+               ~~
+!!! error TS2454: Variable 'b5' is used before being assigned.
+                     ~~
+!!! error TS2454: Variable 'a5' is used before being assigned.
     var r3b6 = b6 <= a6;
+               ~~
+!!! error TS2454: Variable 'b6' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '<=' cannot be applied to types '{ fn(...a: C[]): void; }' and '{ fn(...a: Base[]): void; }'.
+                     ~~
+!!! error TS2454: Variable 'a6' is used before being assigned.
     var r3b7 = b7 <= a7;
+               ~~
+!!! error TS2454: Variable 'b7' is used before being assigned.
+                     ~~
+!!! error TS2454: Variable 'a7' is used before being assigned.
     
     // operator >=
     var r4a1 = a1 >= b1;
+               ~~
+!!! error TS2454: Variable 'a1' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '>=' cannot be applied to types '{ fn(): Base; }' and 'new () => Base'.
+                     ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
     var r4a2 = a2 >= b2;
+               ~~
+!!! error TS2454: Variable 'a2' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '>=' cannot be applied to types '{ fn(a: number, b: string): void; }' and '{ fn(a: string): void; }'.
+                     ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
     var r4a3 = a3 >= b3;
+               ~~
+!!! error TS2454: Variable 'a3' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '>=' cannot be applied to types '{ fn(a: Base, b: string): void; }' and '{ fn(a: Derived, b: Base): void; }'.
+                     ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
     var r4a4 = a4 >= b4;
+               ~~
+!!! error TS2454: Variable 'a4' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '>=' cannot be applied to types '{ fn(): Base; }' and '{ fn(): C; }'.
+                     ~~
+!!! error TS2454: Variable 'b4' is used before being assigned.
     var r4a5 = a5 >= b5;
-               ~~~~~~~~
-!!! error TS2365: Operator '>=' cannot be applied to types '{ fn(a?: Base): void; }' and '{ fn(a?: C): void; }'.
+               ~~
+!!! error TS2454: Variable 'a5' is used before being assigned.
+                     ~~
+!!! error TS2454: Variable 'b5' is used before being assigned.
     var r4a6 = a6 >= b6;
+               ~~
+!!! error TS2454: Variable 'a6' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '>=' cannot be applied to types '{ fn(...a: Base[]): void; }' and '{ fn(...a: C[]): void; }'.
+                     ~~
+!!! error TS2454: Variable 'b6' is used before being assigned.
     var r4a7 = a7 >= b7;
+               ~~
+!!! error TS2454: Variable 'a7' is used before being assigned.
+                     ~~
+!!! error TS2454: Variable 'b7' is used before being assigned.
     
     var r4b1 = b1 >= a1;
+               ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '>=' cannot be applied to types 'new () => Base' and '{ fn(): Base; }'.
+                     ~~
+!!! error TS2454: Variable 'a1' is used before being assigned.
     var r4b2 = b2 >= a2;
+               ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '>=' cannot be applied to types '{ fn(a: string): void; }' and '{ fn(a: number, b: string): void; }'.
+                     ~~
+!!! error TS2454: Variable 'a2' is used before being assigned.
     var r4b3 = b3 >= a3;
+               ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '>=' cannot be applied to types '{ fn(a: Derived, b: Base): void; }' and '{ fn(a: Base, b: string): void; }'.
+                     ~~
+!!! error TS2454: Variable 'a3' is used before being assigned.
     var r4b4 = b4 >= a4;
+               ~~
+!!! error TS2454: Variable 'b4' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '>=' cannot be applied to types '{ fn(): C; }' and '{ fn(): Base; }'.
+                     ~~
+!!! error TS2454: Variable 'a4' is used before being assigned.
     var r4b5 = b5 >= a5;
-               ~~~~~~~~
-!!! error TS2365: Operator '>=' cannot be applied to types '{ fn(a?: C): void; }' and '{ fn(a?: Base): void; }'.
+               ~~
+!!! error TS2454: Variable 'b5' is used before being assigned.
+                     ~~
+!!! error TS2454: Variable 'a5' is used before being assigned.
     var r4b6 = b6 >= a6;
+               ~~
+!!! error TS2454: Variable 'b6' is used before being assigned.
                ~~~~~~~~
 !!! error TS2365: Operator '>=' cannot be applied to types '{ fn(...a: C[]): void; }' and '{ fn(...a: Base[]): void; }'.
+                     ~~
+!!! error TS2454: Variable 'a6' is used before being assigned.
     var r4b7 = b7 >= a7;
+               ~~
+!!! error TS2454: Variable 'b7' is used before being assigned.
+                     ~~
+!!! error TS2454: Variable 'a7' is used before being assigned.
     
     // operator ==
     var r5a1 = a1 == b1;
+               ~~
+!!! error TS2454: Variable 'a1' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(): Base; }' and 'new () => Base' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
     var r5a2 = a2 == b2;
+               ~~
+!!! error TS2454: Variable 'a2' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a: number, b: string): void; }' and '{ fn(a: string): void; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
     var r5a3 = a3 == b3;
+               ~~
+!!! error TS2454: Variable 'a3' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a: Base, b: string): void; }' and '{ fn(a: Derived, b: Base): void; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
     var r5a4 = a4 == b4;
+               ~~
+!!! error TS2454: Variable 'a4' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(): Base; }' and '{ fn(): C; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'b4' is used before being assigned.
     var r5a5 = a5 == b5;
-               ~~~~~~~~
-!!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a?: Base): void; }' and '{ fn(a?: C): void; }' have no overlap.
+               ~~
+!!! error TS2454: Variable 'a5' is used before being assigned.
+                     ~~
+!!! error TS2454: Variable 'b5' is used before being assigned.
     var r5a6 = a6 == b6;
+               ~~
+!!! error TS2454: Variable 'a6' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(...a: Base[]): void; }' and '{ fn(...a: C[]): void; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'b6' is used before being assigned.
     var r5a7 = a7 == b7;
+               ~~
+!!! error TS2454: Variable 'a7' is used before being assigned.
+                     ~~
+!!! error TS2454: Variable 'b7' is used before being assigned.
     
     var r5b1 = b1 == a1;
+               ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types 'new () => Base' and '{ fn(): Base; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'a1' is used before being assigned.
     var r5b2 = b2 == a2;
+               ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a: string): void; }' and '{ fn(a: number, b: string): void; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'a2' is used before being assigned.
     var r5b3 = b3 == a3;
+               ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a: Derived, b: Base): void; }' and '{ fn(a: Base, b: string): void; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'a3' is used before being assigned.
     var r5b4 = b4 == a4;
+               ~~
+!!! error TS2454: Variable 'b4' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(): C; }' and '{ fn(): Base; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'a4' is used before being assigned.
     var r5b5 = b5 == a5;
-               ~~~~~~~~
-!!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a?: C): void; }' and '{ fn(a?: Base): void; }' have no overlap.
+               ~~
+!!! error TS2454: Variable 'b5' is used before being assigned.
+                     ~~
+!!! error TS2454: Variable 'a5' is used before being assigned.
     var r5b6 = b6 == a6;
+               ~~
+!!! error TS2454: Variable 'b6' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(...a: C[]): void; }' and '{ fn(...a: Base[]): void; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'a6' is used before being assigned.
     var r5b7 = b7 == a7;
+               ~~
+!!! error TS2454: Variable 'b7' is used before being assigned.
+                     ~~
+!!! error TS2454: Variable 'a7' is used before being assigned.
     
     // operator !=
     var r6a1 = a1 != b1;
+               ~~
+!!! error TS2454: Variable 'a1' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(): Base; }' and 'new () => Base' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
     var r6a2 = a2 != b2;
+               ~~
+!!! error TS2454: Variable 'a2' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a: number, b: string): void; }' and '{ fn(a: string): void; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
     var r6a3 = a3 != b3;
+               ~~
+!!! error TS2454: Variable 'a3' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a: Base, b: string): void; }' and '{ fn(a: Derived, b: Base): void; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
     var r6a4 = a4 != b4;
+               ~~
+!!! error TS2454: Variable 'a4' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(): Base; }' and '{ fn(): C; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'b4' is used before being assigned.
     var r6a5 = a5 != b5;
-               ~~~~~~~~
-!!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a?: Base): void; }' and '{ fn(a?: C): void; }' have no overlap.
+               ~~
+!!! error TS2454: Variable 'a5' is used before being assigned.
+                     ~~
+!!! error TS2454: Variable 'b5' is used before being assigned.
     var r6a6 = a6 != b6;
+               ~~
+!!! error TS2454: Variable 'a6' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(...a: Base[]): void; }' and '{ fn(...a: C[]): void; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'b6' is used before being assigned.
     var r6a7 = a7 != b7;
+               ~~
+!!! error TS2454: Variable 'a7' is used before being assigned.
+                     ~~
+!!! error TS2454: Variable 'b7' is used before being assigned.
     
     var r6b1 = b1 != a1;
+               ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types 'new () => Base' and '{ fn(): Base; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'a1' is used before being assigned.
     var r6b2 = b2 != a2;
+               ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a: string): void; }' and '{ fn(a: number, b: string): void; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'a2' is used before being assigned.
     var r6b3 = b3 != a3;
+               ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a: Derived, b: Base): void; }' and '{ fn(a: Base, b: string): void; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'a3' is used before being assigned.
     var r6b4 = b4 != a4;
+               ~~
+!!! error TS2454: Variable 'b4' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(): C; }' and '{ fn(): Base; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'a4' is used before being assigned.
     var r6b5 = b5 != a5;
-               ~~~~~~~~
-!!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a?: C): void; }' and '{ fn(a?: Base): void; }' have no overlap.
+               ~~
+!!! error TS2454: Variable 'b5' is used before being assigned.
+                     ~~
+!!! error TS2454: Variable 'a5' is used before being assigned.
     var r6b6 = b6 != a6;
+               ~~
+!!! error TS2454: Variable 'b6' is used before being assigned.
                ~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(...a: C[]): void; }' and '{ fn(...a: Base[]): void; }' have no overlap.
+                     ~~
+!!! error TS2454: Variable 'a6' is used before being assigned.
     var r6b7 = b7 != a7;
+               ~~
+!!! error TS2454: Variable 'b7' is used before being assigned.
+                     ~~
+!!! error TS2454: Variable 'a7' is used before being assigned.
     
     // operator ===
     var r7a1 = a1 === b1;
+               ~~
+!!! error TS2454: Variable 'a1' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(): Base; }' and 'new () => Base' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
     var r7a2 = a2 === b2;
+               ~~
+!!! error TS2454: Variable 'a2' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a: number, b: string): void; }' and '{ fn(a: string): void; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
     var r7a3 = a3 === b3;
+               ~~
+!!! error TS2454: Variable 'a3' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a: Base, b: string): void; }' and '{ fn(a: Derived, b: Base): void; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
     var r7a4 = a4 === b4;
+               ~~
+!!! error TS2454: Variable 'a4' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(): Base; }' and '{ fn(): C; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'b4' is used before being assigned.
     var r7a5 = a5 === b5;
-               ~~~~~~~~~
-!!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a?: Base): void; }' and '{ fn(a?: C): void; }' have no overlap.
+               ~~
+!!! error TS2454: Variable 'a5' is used before being assigned.
+                      ~~
+!!! error TS2454: Variable 'b5' is used before being assigned.
     var r7a6 = a6 === b6;
+               ~~
+!!! error TS2454: Variable 'a6' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(...a: Base[]): void; }' and '{ fn(...a: C[]): void; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'b6' is used before being assigned.
     var r7a7 = a7 === b7;
+               ~~
+!!! error TS2454: Variable 'a7' is used before being assigned.
+                      ~~
+!!! error TS2454: Variable 'b7' is used before being assigned.
     
     var r7b1 = b1 === a1;
+               ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types 'new () => Base' and '{ fn(): Base; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'a1' is used before being assigned.
     var r7b2 = b2 === a2;
+               ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a: string): void; }' and '{ fn(a: number, b: string): void; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'a2' is used before being assigned.
     var r7b3 = b3 === a3;
+               ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a: Derived, b: Base): void; }' and '{ fn(a: Base, b: string): void; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'a3' is used before being assigned.
     var r7b4 = b4 === a4;
+               ~~
+!!! error TS2454: Variable 'b4' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(): C; }' and '{ fn(): Base; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'a4' is used before being assigned.
     var r7b5 = b5 === a5;
-               ~~~~~~~~~
-!!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a?: C): void; }' and '{ fn(a?: Base): void; }' have no overlap.
+               ~~
+!!! error TS2454: Variable 'b5' is used before being assigned.
+                      ~~
+!!! error TS2454: Variable 'a5' is used before being assigned.
     var r7b6 = b6 === a6;
+               ~~
+!!! error TS2454: Variable 'b6' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(...a: C[]): void; }' and '{ fn(...a: Base[]): void; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'a6' is used before being assigned.
     var r7b7 = b7 === a7;
+               ~~
+!!! error TS2454: Variable 'b7' is used before being assigned.
+                      ~~
+!!! error TS2454: Variable 'a7' is used before being assigned.
     
     // operator !==
     var r8a1 = a1 !== b1;
+               ~~
+!!! error TS2454: Variable 'a1' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(): Base; }' and 'new () => Base' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
     var r8a2 = a2 !== b2;
+               ~~
+!!! error TS2454: Variable 'a2' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a: number, b: string): void; }' and '{ fn(a: string): void; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
     var r8a3 = a3 !== b3;
+               ~~
+!!! error TS2454: Variable 'a3' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a: Base, b: string): void; }' and '{ fn(a: Derived, b: Base): void; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
     var r8a4 = a4 !== b4;
+               ~~
+!!! error TS2454: Variable 'a4' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(): Base; }' and '{ fn(): C; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'b4' is used before being assigned.
     var r8a5 = a5 !== b5;
-               ~~~~~~~~~
-!!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a?: Base): void; }' and '{ fn(a?: C): void; }' have no overlap.
+               ~~
+!!! error TS2454: Variable 'a5' is used before being assigned.
+                      ~~
+!!! error TS2454: Variable 'b5' is used before being assigned.
     var r8a6 = a6 !== b6;
+               ~~
+!!! error TS2454: Variable 'a6' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(...a: Base[]): void; }' and '{ fn(...a: C[]): void; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'b6' is used before being assigned.
     var r8a7 = a7 !== b7;
+               ~~
+!!! error TS2454: Variable 'a7' is used before being assigned.
+                      ~~
+!!! error TS2454: Variable 'b7' is used before being assigned.
     
     var r8b1 = b1 !== a1;
+               ~~
+!!! error TS2454: Variable 'b1' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types 'new () => Base' and '{ fn(): Base; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'a1' is used before being assigned.
     var r8b2 = b2 !== a2;
+               ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a: string): void; }' and '{ fn(a: number, b: string): void; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'a2' is used before being assigned.
     var r8b3 = b3 !== a3;
+               ~~
+!!! error TS2454: Variable 'b3' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a: Derived, b: Base): void; }' and '{ fn(a: Base, b: string): void; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'a3' is used before being assigned.
     var r8b4 = b4 !== a4;
+               ~~
+!!! error TS2454: Variable 'b4' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(): C; }' and '{ fn(): Base; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'a4' is used before being assigned.
     var r8b5 = b5 !== a5;
-               ~~~~~~~~~
-!!! error TS2367: This comparison appears to be unintentional because the types '{ fn(a?: C): void; }' and '{ fn(a?: Base): void; }' have no overlap.
+               ~~
+!!! error TS2454: Variable 'b5' is used before being assigned.
+                      ~~
+!!! error TS2454: Variable 'a5' is used before being assigned.
     var r8b6 = b6 !== a6;
+               ~~
+!!! error TS2454: Variable 'b6' is used before being assigned.
                ~~~~~~~~~
 !!! error TS2367: This comparison appears to be unintentional because the types '{ fn(...a: C[]): void; }' and '{ fn(...a: Base[]): void; }' have no overlap.
+                      ~~
+!!! error TS2454: Variable 'a6' is used before being assigned.
     var r8b7 = b7 !== a7;
+               ~~
+!!! error TS2454: Variable 'b7' is used before being assigned.
+                      ~~
+!!! error TS2454: Variable 'a7' is used before being assigned.

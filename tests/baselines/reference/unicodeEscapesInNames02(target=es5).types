@@ -28,8 +28,8 @@ if (Math.random()) {
 }
 else {
     \u{102A7} = "hallo";
->u : any
->  : ^^^
+>u : undefined
+>  : ^^^^^^^^^
 >102 : 102
 >    : ^^^
 >A7 : string
@@ -49,8 +49,8 @@ class Foo {
 >    : ^^^
 >A7 : string
 >   : ^^^^^^
->string : any
->       : ^^^
+>string : undefined
+>       : ^^^^^^^^^
 
     constructor() {
 >constructor() : any
@@ -65,8 +65,8 @@ class Foo {
 >     : ^^^^^^^^^
 > : any
 > : ^^^
->u : any
->  : ^^^
+>u : undefined
+>  : ^^^^^^^^^
 >102 : 102
 >    : ^^^
 >A7 : string

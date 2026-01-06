@@ -41,6 +41,7 @@ var c: { (): string; (x): string };
 >c : { (): string; (x: any): string; }
 >  : ^^^^^^      ^^^ ^^^^^^^^      ^^^
 >x : any
+>  : ^^^
 
 var r1 = foo((x) => x);
 >r1 : (x: string) => string

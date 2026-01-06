@@ -2,11 +2,14 @@
 
 === ES5For-of14.ts ===
 for (const v of []) {
->v : any
->[] : undefined[]
->   : ^^^^^^^^^^^
+>v : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     var x = v;
->x : any
->v : any
+>x : never
+>  : ^^^^^
+>v : never
+>  : ^^^^^
 }

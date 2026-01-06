@@ -17,6 +17,7 @@ class C {
 
     constructor(x) { }
 >x : any
+>  : ^^^
 }
 
 class D<T> {
@@ -33,6 +34,7 @@ class D<T> {
 
     constructor(x) { }
 >x : any
+>  : ^^^
 }
 
 var f: {

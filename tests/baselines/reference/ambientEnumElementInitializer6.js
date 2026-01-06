@@ -8,3 +8,4 @@ declare module M {
 }
 
 //// [ambientEnumElementInitializer6.js]
+"use strict";

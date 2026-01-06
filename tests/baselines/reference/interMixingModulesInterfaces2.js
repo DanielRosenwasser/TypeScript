@@ -18,6 +18,7 @@ module A {
 var x: A.B = null;
 
 //// [interMixingModulesInterfaces2.js]
+"use strict";
 var A;
 (function (A) {
     var B;

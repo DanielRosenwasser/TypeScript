@@ -7,6 +7,7 @@ var foo = (dummy) => { };
 >(dummy) => { } : (dummy: any) => void
 >               : ^     ^^^^^^^^^^^^^^
 >dummy : any
+>      : ^^^
 
 function test()
 >test : () => void
@@ -24,6 +25,7 @@ function test()
 >function () { return this; } : () => any
 >                             : ^^^^^^^^^
 >this : any
+>     : ^^^
 
     );
 }

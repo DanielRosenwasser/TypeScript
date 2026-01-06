@@ -35,15 +35,15 @@ if (typeof strOrNum != "string") {
 >         : ^^^^^^^^
 
     var r1 = strOrNum; // string | number
->r1 : number
->   : ^^^^^^
->strOrNum : number
->         : ^^^^^^
+>r1 : string | number
+>   : ^^^^^^^^^^^^^^^
+>strOrNum : string | number
+>         : ^^^^^^^^^^^^^^^
 }
 else {
     var r1 = strOrNum; // string | number
->r1 : number
->   : ^^^^^^
+>r1 : string | number
+>   : ^^^^^^^^^^^^^^^
 >strOrNum : string
 >         : ^^^^^^
 }
@@ -59,15 +59,15 @@ if (typeof strOrBool != "boolean") {
 >          : ^^^^^^^^^
 
     var r2 = strOrBool; // string | boolean
->r2 : string
->   : ^^^^^^
->strOrBool : string
->          : ^^^^^^
+>r2 : string | boolean
+>   : ^^^^^^^^^^^^^^^^
+>strOrBool : string | boolean
+>          : ^^^^^^^^^^^^^^^^
 }
 else {
     var r2 = strOrBool; // string | boolean
->r2 : string
->   : ^^^^^^
+>r2 : string | boolean
+>   : ^^^^^^^^^^^^^^^^
 >strOrBool : boolean
 >          : ^^^^^^^
 }
@@ -83,15 +83,15 @@ if (typeof numOrBool != "number") {
 >         : ^^^^^^^^
 
     var r3 = numOrBool; // number | boolean
->r3 : boolean
->   : ^^^^^^^
->numOrBool : boolean
->          : ^^^^^^^
+>r3 : number | boolean
+>   : ^^^^^^^^^^^^^^^^
+>numOrBool : number | boolean
+>          : ^^^^^^^^^^^^^^^^
 }
 else {
     var r3 = numOrBool; // number | boolean
->r3 : boolean
->   : ^^^^^^^
+>r3 : number | boolean
+>   : ^^^^^^^^^^^^^^^^
 >numOrBool : number
 >          : ^^^^^^
 }
@@ -107,15 +107,15 @@ if (typeof strOrC != "Object") {
 >         : ^^^^^^^^
 
     var r4 = strOrC; // string | C
->r4 : string
->   : ^^^^^^
->strOrC : string
->       : ^^^^^^
+>r4 : string | C
+>   : ^^^^^^^^^^
+>strOrC : string | C
+>       : ^^^^^^^^^^
 }
 else {
     var r4 = strOrC; // string | C
->r4 : string
->   : ^^^^^^
+>r4 : string | C
+>   : ^^^^^^^^^^
 >strOrC : C
 >       : ^
 }

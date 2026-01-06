@@ -9,6 +9,7 @@ var s: string = b;
 
 
 //// [unionTypeWithRecursiveSubtypeReduction3.js]
+"use strict";
 var a27;
 var b;
 var s = b;

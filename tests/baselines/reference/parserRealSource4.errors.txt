@@ -1,8 +1,59 @@
 parserRealSource4.ts(4,21): error TS6053: File 'typescript.ts' not found.
+parserRealSource4.ts(19,13): error TS2322: Type 'undefined' is not assignable to type 'Function'.
+parserRealSource4.ts(25,26): error TS7006: Parameter 'data' implicitly has an 'any' type.
+parserRealSource4.ts(26,34): error TS7006: Parameter 'data' implicitly has an 'any' type.
+parserRealSource4.ts(27,29): error TS7006: Parameter 'v' implicitly has an 'any' type.
+parserRealSource4.ts(27,32): error TS7006: Parameter 'c' implicitly has an 'any' type.
+parserRealSource4.ts(27,45): error TS7006: Parameter 'context' implicitly has an 'any' type.
+parserRealSource4.ts(28,31): error TS7006: Parameter 'v' implicitly has an 'any' type.
+parserRealSource4.ts(28,34): error TS7006: Parameter 'c' implicitly has an 'any' type.
+parserRealSource4.ts(28,49): error TS7006: Parameter 'context' implicitly has an 'any' type.
+parserRealSource4.ts(29,30): error TS7006: Parameter 'v' implicitly has an 'any' type.
+parserRealSource4.ts(29,33): error TS7006: Parameter 'c' implicitly has an 'any' type.
+parserRealSource4.ts(29,48): error TS7006: Parameter 'context' implicitly has an 'any' type.
+parserRealSource4.ts(48,33): error TS7006: Parameter 'data' implicitly has an 'any' type.
+parserRealSource4.ts(57,41): error TS7006: Parameter 'data' implicitly has an 'any' type.
+parserRealSource4.ts(67,36): error TS7006: Parameter 'v' implicitly has an 'any' type.
+parserRealSource4.ts(67,39): error TS7006: Parameter 'c' implicitly has an 'any' type.
+parserRealSource4.ts(67,52): error TS7006: Parameter 'context' implicitly has an 'any' type.
+parserRealSource4.ts(76,38): error TS7006: Parameter 'v' implicitly has an 'any' type.
+parserRealSource4.ts(76,41): error TS7006: Parameter 'c' implicitly has an 'any' type.
+parserRealSource4.ts(76,56): error TS7006: Parameter 'context' implicitly has an 'any' type.
+parserRealSource4.ts(88,37): error TS7006: Parameter 'v' implicitly has an 'any' type.
+parserRealSource4.ts(88,40): error TS7006: Parameter 'c' implicitly has an 'any' type.
+parserRealSource4.ts(88,55): error TS7006: Parameter 'context' implicitly has an 'any' type.
+parserRealSource4.ts(127,33): error TS7006: Parameter 'data' implicitly has an 'any' type.
+parserRealSource4.ts(136,41): error TS7006: Parameter 'data' implicitly has an 'any' type.
+parserRealSource4.ts(145,36): error TS7006: Parameter 'v' implicitly has an 'any' type.
+parserRealSource4.ts(145,39): error TS7006: Parameter 'c' implicitly has an 'any' type.
+parserRealSource4.ts(145,52): error TS7006: Parameter 'context' implicitly has an 'any' type.
+parserRealSource4.ts(150,38): error TS7006: Parameter 'v' implicitly has an 'any' type.
+parserRealSource4.ts(150,41): error TS7006: Parameter 'c' implicitly has an 'any' type.
+parserRealSource4.ts(150,56): error TS7006: Parameter 'context' implicitly has an 'any' type.
+parserRealSource4.ts(154,37): error TS7006: Parameter 'v' implicitly has an 'any' type.
+parserRealSource4.ts(154,40): error TS7006: Parameter 'c' implicitly has an 'any' type.
+parserRealSource4.ts(154,55): error TS7006: Parameter 'context' implicitly has an 'any' type.
+parserRealSource4.ts(188,16): error TS2564: Property 'next' has no initializer and is not definitely assigned in the constructor.
+parserRealSource4.ts(190,22): error TS7006: Parameter 'key' implicitly has an 'any' type.
+parserRealSource4.ts(190,34): error TS7006: Parameter 'data' implicitly has an 'any' type.
+parserRealSource4.ts(195,28): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type 'typeof HashEntry'.
 parserRealSource4.ts(195,38): error TS1011: An element access expression should take an argument.
+parserRealSource4.ts(197,59): error TS7006: Parameter 'key' implicitly has an 'any' type.
+parserRealSource4.ts(198,39): error TS7006: Parameter 'key1' implicitly has an 'any' type.
+parserRealSource4.ts(198,45): error TS7006: Parameter 'key2' implicitly has an 'any' type.
+parserRealSource4.ts(204,20): error TS7006: Parameter 'key' implicitly has an 'any' type.
+parserRealSource4.ts(204,25): error TS7006: Parameter 'data' implicitly has an 'any' type.
+parserRealSource4.ts(221,23): error TS7006: Parameter 'key' implicitly has an 'any' type.
+parserRealSource4.ts(226,17): error TS2322: Type 'null' is not assignable to type 'HashEntry'.
+parserRealSource4.ts(247,23): error TS7006: Parameter 'key' implicitly has an 'any' type.
+parserRealSource4.ts(265,23): error TS7006: Parameter 'key' implicitly has an 'any' type.
+parserRealSource4.ts(282,20): error TS7006: Parameter 'key' implicitly has an 'any' type.
+parserRealSource4.ts(282,25): error TS7006: Parameter 'data' implicitly has an 'any' type.
+parserRealSource4.ts(288,13): error TS2322: Type 'any' is not assignable to type 'never'.
+parserRealSource4.ts(289,13): error TS2322: Type 'any' is not assignable to type 'never'.
 
 
-==== parserRealSource4.ts (2 errors) ====
+==== parserRealSource4.ts (53 errors) ====
     // Copyright (c) Microsoft. All rights reserved. Licensed under the Apache License, Version 2.0. 
     // See LICENSE.txt in the project root for complete license information.
     
@@ -24,16 +75,40 @@ parserRealSource4.ts(195,38): error TS1011: An element access expression should 
             constructor () {
                 // initialize the 'constructor' field
                 this["constructor"] = undefined;
+                ~~~~~~~~~~~~~~~~~~~
+!!! error TS2322: Type 'undefined' is not assignable to type 'Function'.
             }
         }
     
         export interface IHashTable {
             getAllKeys(): string[];
             add(key: string, data): boolean;
+                             ~~~~
+!!! error TS7006: Parameter 'data' implicitly has an 'any' type.
             addOrUpdate(key: string, data): boolean;
+                                     ~~~~
+!!! error TS7006: Parameter 'data' implicitly has an 'any' type.
             map(fn: (k: string, v, c) => void , context): void;
+                                ~
+!!! error TS7006: Parameter 'v' implicitly has an 'any' type.
+                                   ~
+!!! error TS7006: Parameter 'c' implicitly has an 'any' type.
+                                                ~~~~~~~
+!!! error TS7006: Parameter 'context' implicitly has an 'any' type.
             every(fn: (k: string, v, c) => boolean, context): boolean;
+                                  ~
+!!! error TS7006: Parameter 'v' implicitly has an 'any' type.
+                                     ~
+!!! error TS7006: Parameter 'c' implicitly has an 'any' type.
+                                                    ~~~~~~~
+!!! error TS7006: Parameter 'context' implicitly has an 'any' type.
             some(fn: (k: string, v, c) => boolean, context): boolean;
+                                 ~
+!!! error TS7006: Parameter 'v' implicitly has an 'any' type.
+                                    ~
+!!! error TS7006: Parameter 'c' implicitly has an 'any' type.
+                                                   ~~~~~~~
+!!! error TS7006: Parameter 'context' implicitly has an 'any' type.
             count(): number;
             lookup(key: string): any;
         }
@@ -53,6 +128,8 @@ parserRealSource4.ts(195,38): error TS1011: An element access expression should 
             }
     
             public add(key: string, data): boolean {
+                                    ~~~~
+!!! error TS7006: Parameter 'data' implicitly has an 'any' type.
                 if (this.table[key] != undefined) {
                     return false;
                 }
@@ -62,6 +139,8 @@ parserRealSource4.ts(195,38): error TS1011: An element access expression should 
             }
     
             public addOrUpdate(key: string, data): boolean {
+                                            ~~~~
+!!! error TS7006: Parameter 'data' implicitly has an 'any' type.
                 if (this.table[key] != undefined) {
                     this.table[key] = data;
                     return false;
@@ -72,6 +151,12 @@ parserRealSource4.ts(195,38): error TS1011: An element access expression should 
             }
     
             public map(fn: (k: string, v, c) => void , context) {
+                                       ~
+!!! error TS7006: Parameter 'v' implicitly has an 'any' type.
+                                          ~
+!!! error TS7006: Parameter 'c' implicitly has an 'any' type.
+                                                       ~~~~~~~
+!!! error TS7006: Parameter 'context' implicitly has an 'any' type.
                 for (var k in this.table) {
                     var data = this.table[k];
                     if (data != undefined) {
@@ -81,6 +166,12 @@ parserRealSource4.ts(195,38): error TS1011: An element access expression should 
             }
     
             public every(fn: (k: string, v, c) => boolean, context) {
+                                         ~
+!!! error TS7006: Parameter 'v' implicitly has an 'any' type.
+                                            ~
+!!! error TS7006: Parameter 'c' implicitly has an 'any' type.
+                                                           ~~~~~~~
+!!! error TS7006: Parameter 'context' implicitly has an 'any' type.
                 for (var k in this.table) {
                     var data = this.table[k];
                     if (data != undefined) {
@@ -93,6 +184,12 @@ parserRealSource4.ts(195,38): error TS1011: An element access expression should 
             }
     
             public some(fn: (k: string, v, c) => boolean, context) {
+                                        ~
+!!! error TS7006: Parameter 'v' implicitly has an 'any' type.
+                                           ~
+!!! error TS7006: Parameter 'c' implicitly has an 'any' type.
+                                                          ~~~~~~~
+!!! error TS7006: Parameter 'context' implicitly has an 'any' type.
                 for (var k in this.table) {
                     var data = this.table[k];
                     if (data != undefined) {
@@ -132,6 +229,8 @@ parserRealSource4.ts(195,38): error TS1011: An element access expression should 
             }
     
             public add(key: string, data): boolean {
+                                    ~~~~
+!!! error TS7006: Parameter 'data' implicitly has an 'any' type.
                 if (this.insertPrimary) {
                     return this.primaryTable.add(key, data);
                 }
@@ -141,6 +240,8 @@ parserRealSource4.ts(195,38): error TS1011: An element access expression should 
             }
     
             public addOrUpdate(key: string, data): boolean {
+                                            ~~~~
+!!! error TS7006: Parameter 'data' implicitly has an 'any' type.
                 if (this.insertPrimary) {
                     return this.primaryTable.addOrUpdate(key, data);
                 }
@@ -150,15 +251,33 @@ parserRealSource4.ts(195,38): error TS1011: An element access expression should 
             }
     
             public map(fn: (k: string, v, c) => void , context) {
+                                       ~
+!!! error TS7006: Parameter 'v' implicitly has an 'any' type.
+                                          ~
+!!! error TS7006: Parameter 'c' implicitly has an 'any' type.
+                                                       ~~~~~~~
+!!! error TS7006: Parameter 'context' implicitly has an 'any' type.
                 this.primaryTable.map(fn, context);
                 this.secondaryTable.map(fn, context);
             }
     
             public every(fn: (k: string, v, c) => boolean, context) {
+                                         ~
+!!! error TS7006: Parameter 'v' implicitly has an 'any' type.
+                                            ~
+!!! error TS7006: Parameter 'c' implicitly has an 'any' type.
+                                                           ~~~~~~~
+!!! error TS7006: Parameter 'context' implicitly has an 'any' type.
                 return this.primaryTable.every(fn, context) && this.secondaryTable.every(fn, context);
             }
     
             public some(fn: (k: string, v, c) => boolean, context) {
+                                        ~
+!!! error TS7006: Parameter 'v' implicitly has an 'any' type.
+                                           ~
+!!! error TS7006: Parameter 'c' implicitly has an 'any' type.
+                                                          ~~~~~~~
+!!! error TS7006: Parameter 'context' implicitly has an 'any' type.
                 return this.primaryTable.some(fn, context) || this.secondaryTable.some(fn, context);
             }
     
@@ -193,24 +312,42 @@ parserRealSource4.ts(195,38): error TS1011: An element access expression should 
     
         export class HashEntry {
             public next: HashEntry;
+                   ~~~~
+!!! error TS2564: Property 'next' has no initializer and is not definitely assigned in the constructor.
     
             constructor (public key, public data) { }
+                         ~~~~~~~~~~
+!!! error TS7006: Parameter 'key' implicitly has an 'any' type.
+                                     ~~~~~~~~~~~
+!!! error TS7006: Parameter 'data' implicitly has an 'any' type.
         }
     
         export class HashTable {
             public itemCount: number = 0;
             public table = new HashEntry[];
+                               ~~~~~~~~~~~
+!!! error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type 'typeof HashEntry'.
                                          
 !!! error TS1011: An element access expression should take an argument.
     
             constructor (public size: number, public hashFn: (key) =>number,
+                                                              ~~~
+!!! error TS7006: Parameter 'key' implicitly has an 'any' type.
                         public equalsFn: (key1, key2) =>boolean) {
+                                          ~~~~
+!!! error TS7006: Parameter 'key1' implicitly has an 'any' type.
+                                                ~~~~
+!!! error TS7006: Parameter 'key2' implicitly has an 'any' type.
                 for (var i: number = 0; i < this.size; i++) {
                     this.table[i] = null;
                 }
             }
     
             public add(key, data): boolean {
+                       ~~~
+!!! error TS7006: Parameter 'key' implicitly has an 'any' type.
+                            ~~~~
+!!! error TS7006: Parameter 'data' implicitly has an 'any' type.
                 var current: HashEntry;
                 var entry: HashEntry = new HashEntry(key, data);
                 var val: number = this.hashFn(key);
@@ -228,11 +365,15 @@ parserRealSource4.ts(195,38): error TS1011: An element access expression should 
             }
     
             public remove(key) {
+                          ~~~
+!!! error TS7006: Parameter 'key' implicitly has an 'any' type.
                 var current: HashEntry;
                 var val: number = this.hashFn(key);
                 val = val % this.size;
                 var result = null;
                 var prevEntry: HashEntry = null;
+                    ~~~~~~~~~
+!!! error TS2322: Type 'null' is not assignable to type 'HashEntry'.
     
                 for (current = this.table[val]; current != null ; current = current.next) {
                     if (this.equalsFn(key, current.key)) {
@@ -254,6 +395,8 @@ parserRealSource4.ts(195,38): error TS1011: An element access expression should 
             public count(): number { return this.itemCount; }
     
             public lookup(key) {
+                          ~~~
+!!! error TS7006: Parameter 'key' implicitly has an 'any' type.
                 var current: HashEntry;
                 var val: number = this.hashFn(key);
                 val = val % this.size;
@@ -272,6 +415,8 @@ parserRealSource4.ts(195,38): error TS1011: An element access expression should 
             private values = [];
     
             public lookup(key, findValue?: boolean) {
+                          ~~~
+!!! error TS7006: Parameter 'key' implicitly has an 'any' type.
                 var searchArray = this.keys;
                 if (findValue) {
                     searchArray = this.values;
@@ -289,13 +434,21 @@ parserRealSource4.ts(195,38): error TS1011: An element access expression should 
             }
     
             public add(key, data): boolean {
+                       ~~~
+!!! error TS7006: Parameter 'key' implicitly has an 'any' type.
+                            ~~~~
+!!! error TS7006: Parameter 'data' implicitly has an 'any' type.
                 var lookupData = this.lookup(key);
                 if (lookupData) {
                     return false;
                 }
     
                 this.keys[this.keys.length] = key;
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS2322: Type 'any' is not assignable to type 'never'.
                 this.values[this.values.length] = data;
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS2322: Type 'any' is not assignable to type 'never'.
     
                 return true;
             }

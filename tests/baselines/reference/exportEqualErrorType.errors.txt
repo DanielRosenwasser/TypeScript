@@ -1,3 +1,7 @@
+exportEqualErrorType_0.ts(3,10): error TS7006: Parameter 'res' implicitly has an 'any' type.
+exportEqualErrorType_0.ts(3,15): error TS7006: Parameter 'req' implicitly has an 'any' type.
+exportEqualErrorType_0.ts(3,20): error TS7006: Parameter 'next' implicitly has an 'any' type.
+exportEqualErrorType_0.ts(13,10): error TS2454: Variable 'server' is used before being assigned.
 exportEqualErrorType_1.ts(3,23): error TS2339: Property 'static' does not exist on type '{ (): connectExport; foo: Date; }'.
 
 
@@ -8,10 +12,16 @@ exportEqualErrorType_1.ts(3,23): error TS2339: Property 'static' does not exist 
                           ~~~~~~
 !!! error TS2339: Property 'static' does not exist on type '{ (): connectExport; foo: Date; }'.
     
-==== exportEqualErrorType_0.ts (0 errors) ====
+==== exportEqualErrorType_0.ts (4 errors) ====
     module server {
         export interface connectModule {
             (res, req, next): void;
+             ~~~
+!!! error TS7006: Parameter 'res' implicitly has an 'any' type.
+                  ~~~
+!!! error TS7006: Parameter 'req' implicitly has an 'any' type.
+                       ~~~~
+!!! error TS7006: Parameter 'next' implicitly has an 'any' type.
         }
         export interface connectExport {
             use: (mod: connectModule) => connectExport;
@@ -22,4 +32,6 @@ exportEqualErrorType_1.ts(3,23): error TS2339: Property 'static' does not exist 
         foo: Date;
     };
     export = server;
+             ~~~~~~
+!!! error TS2454: Variable 'server' is used before being assigned.
      

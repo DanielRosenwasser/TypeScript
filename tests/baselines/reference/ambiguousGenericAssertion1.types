@@ -36,8 +36,8 @@ var r3 = <<T>(x: T) => T>f; // ambiguous, appears to the parser as a << operatio
 >    : ^^^^^^
 > : any
 > : ^^^
->T : any
->  : ^^^
+>T : undefined
+>  : ^^^^^^^^^
 >(x : any
 >   : ^^^
 >x : any
@@ -46,8 +46,8 @@ var r3 = <<T>(x: T) => T>f; // ambiguous, appears to the parser as a << operatio
 >  : ^^^
 >T>f : boolean
 >    : ^^^^^^^
->T : any
->  : ^^^
+>T : undefined
+>  : ^^^^^^^^^
 >f : <T>(x: T) => T
 >  : ^ ^^ ^^ ^^^^^ 
 

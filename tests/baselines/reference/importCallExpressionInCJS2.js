@@ -29,6 +29,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.backup = backup;
 function backup() { return "backup"; }
 //// [2.js]
+"use strict";
 async function compute(promise) {
     let j = await promise;
     if (!j) {

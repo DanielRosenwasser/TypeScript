@@ -13,6 +13,7 @@ var Outer = function O() {
 >this.y = 2 : 2
 >           : ^
 >this.y : any
+>       : ^^^
 >this : this
 >     : ^^^^
 >y : any
@@ -39,6 +40,7 @@ Outer.Inner = class I {
 >this.x = 1 : 1
 >           : ^
 >this.x : any
+>       : ^^^
 >this : this
 >     : ^^^^
 >x : any

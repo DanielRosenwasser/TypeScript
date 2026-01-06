@@ -6,57 +6,71 @@ declare function use(a: any);
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >a : any
+>  : ^^^
 
 function foo0(x) {
 >foo0 : (x: any) => void
 >     : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     for (let x of []) {
->x : any
->[] : undefined[]
->   : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         var v = x;
->v : any
->x : any
+>v : never
+>  : ^^^^^
+>x : never
+>  : ^^^^^
 
         (function() { return x + v });
->(function() { return x + v }) : () => any
->                              : ^^^^^^^^^
->function() { return x + v } : () => any
->                            : ^^^^^^^^^
->x + v : any
->x : any
->v : any
+>(function() { return x + v }) : () => number
+>                              : ^^^^^^^^^^^^
+>function() { return x + v } : () => number
+>                            : ^^^^^^^^^^^^
+>x + v : number
+>      : ^^^^^^
+>x : never
+>  : ^^^^^
+>v : never
+>  : ^^^^^
 
         (() => x + v);
->(() => x + v) : () => any
->              : ^^^^^^^^^
->() => x + v : () => any
->            : ^^^^^^^^^
->x + v : any
->x : any
->v : any
+>(() => x + v) : () => number
+>              : ^^^^^^^^^^^^
+>() => x + v : () => number
+>            : ^^^^^^^^^^^^
+>x + v : number
+>      : ^^^^^^
+>x : never
+>  : ^^^^^
+>v : never
+>  : ^^^^^
     }
 
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
->v : any
+>v : never
+>  : ^^^^^
 }
 
 function foo0_1(x) {
 >foo0_1 : (x: any) => void
 >       : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     for (let x in []) {
 >x : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         var v = x;
 >v : string
@@ -91,6 +105,7 @@ function foo0_1(x) {
 
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >v : string
@@ -101,6 +116,7 @@ function foo1(x) {
 >foo1 : (x: any) => void
 >     : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     for (let x = 0; x < 1; ++x) {
 >x : number
@@ -151,6 +167,7 @@ function foo1(x) {
 
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >v : number
@@ -161,6 +178,7 @@ function foo2(x) {
 >foo2 : (x: any) => void
 >     : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     while (1 === 1) {
 >1 === 1 : boolean
@@ -209,6 +227,7 @@ function foo2(x) {
     
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >v : number
@@ -219,13 +238,16 @@ function foo3(x) {
 >foo3 : (x: any) => void
 >     : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     do {
         let x;
 >x : any
+>  : ^^^
 
         var v;
 >v : any
+>  : ^^^
 
         (function() { return x + v });
 >(function() { return x + v }) : () => any
@@ -233,8 +255,11 @@ function foo3(x) {
 >function() { return x + v } : () => any
 >                            : ^^^^^^^^^
 >x + v : any
->x : any
+>      : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >v : any
+>  : ^^^
 
         (() => x + v);
 >(() => x + v) : () => any
@@ -242,8 +267,11 @@ function foo3(x) {
 >() => x + v : () => any
 >            : ^^^^^^^^^
 >x + v : any
->x : any
+>      : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >v : any
+>  : ^^^
 
     } while (1 === 1);
 >1 === 1 : boolean
@@ -255,15 +283,18 @@ function foo3(x) {
     
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
->v : any
+>v : undefined
+>  : ^^^^^^^^^
 }
 
 function foo4(x) {
 >foo4 : (x: any) => void
 >     : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     for (let y = 0; y < 1; ++y) {
 >y : number
@@ -320,6 +351,7 @@ function foo4(x) {
     
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >v : number
@@ -330,6 +362,7 @@ function foo5(x) {
 >foo5 : (x: any) => void
 >     : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     for (let x = 0, y = 1; x < 1; ++x) {
 >x : number
@@ -392,6 +425,7 @@ function foo5(x) {
     
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >v : number
@@ -403,6 +437,7 @@ function foo6(x) {
 >foo6 : (x: any) => void
 >     : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     while (1 === 1) {
 >1 === 1 : boolean
@@ -414,11 +449,15 @@ function foo6(x) {
 
         let x, y;
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 
         var v = x;
->v : any
->x : any
+>v : undefined
+>  : ^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
 
         (function() { return x + y + v });
 >(function() { return x + y + v }) : () => any
@@ -426,10 +465,15 @@ function foo6(x) {
 >function() { return x + y + v } : () => any
 >                                : ^^^^^^^^^
 >x + y + v : any
+>          : ^^^
 >x + y : any
->x : any
->y : any
->v : any
+>      : ^^^
+>x : undefined
+>  : ^^^^^^^^^
+>y : undefined
+>  : ^^^^^^^^^
+>v : undefined
+>  : ^^^^^^^^^
 
         (() => x + y + v);
 >(() => x + y + v) : () => any
@@ -437,32 +481,44 @@ function foo6(x) {
 >() => x + y + v : () => any
 >                : ^^^^^^^^^
 >x + y + v : any
+>          : ^^^
 >x + y : any
->x : any
->y : any
->v : any
+>      : ^^^
+>x : undefined
+>  : ^^^^^^^^^
+>y : undefined
+>  : ^^^^^^^^^
+>v : undefined
+>  : ^^^^^^^^^
     }
     
     use(v)
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
->v : any
+>v : undefined
+>  : ^^^^^^^^^
 }
 
 function foo7(x) {
 >foo7 : (x: any) => void
 >     : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     do {
         let x, y;
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 
         var v = x;
->v : any
->x : any
+>v : undefined
+>  : ^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
 
         (function() { return x + y + v });
 >(function() { return x + y + v }) : () => any
@@ -470,10 +526,15 @@ function foo7(x) {
 >function() { return x + y + v } : () => any
 >                                : ^^^^^^^^^
 >x + y + v : any
+>          : ^^^
 >x + y : any
->x : any
->y : any
->v : any
+>      : ^^^
+>x : undefined
+>  : ^^^^^^^^^
+>y : undefined
+>  : ^^^^^^^^^
+>v : undefined
+>  : ^^^^^^^^^
 
         (() => x + y + v);
 >(() => x + y + v) : () => any
@@ -481,10 +542,15 @@ function foo7(x) {
 >() => x + y + v : () => any
 >                : ^^^^^^^^^
 >x + y + v : any
+>          : ^^^
 >x + y : any
->x : any
->y : any
->v : any
+>      : ^^^
+>x : undefined
+>  : ^^^^^^^^^
+>y : undefined
+>  : ^^^^^^^^^
+>v : undefined
+>  : ^^^^^^^^^
 
     } while (1 === 1);
 >1 === 1 : boolean
@@ -496,9 +562,11 @@ function foo7(x) {
     
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
->v : any
+>v : undefined
+>  : ^^^^^^^^^
 }
 
 
@@ -506,6 +574,7 @@ function foo8(x) {
 >foo8 : (x: any) => void
 >     : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     for (let y = 0; y < 1; ++y) {
 >y : number
@@ -570,6 +639,7 @@ function foo8(x) {
     
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >v : number
@@ -580,52 +650,65 @@ function foo0_c(x) {
 >foo0_c : (x: any) => void
 >       : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     for (const x of []) {
->x : any
->[] : undefined[]
->   : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         var v = x;
->v : any
->x : any
+>v : never
+>  : ^^^^^
+>x : never
+>  : ^^^^^
 
         (function() { return x + v });
->(function() { return x + v }) : () => any
->                              : ^^^^^^^^^
->function() { return x + v } : () => any
->                            : ^^^^^^^^^
->x + v : any
->x : any
->v : any
+>(function() { return x + v }) : () => number
+>                              : ^^^^^^^^^^^^
+>function() { return x + v } : () => number
+>                            : ^^^^^^^^^^^^
+>x + v : number
+>      : ^^^^^^
+>x : never
+>  : ^^^^^
+>v : never
+>  : ^^^^^
 
         (() => x + v);
->(() => x + v) : () => any
->              : ^^^^^^^^^
->() => x + v : () => any
->            : ^^^^^^^^^
->x + v : any
->x : any
->v : any
+>(() => x + v) : () => number
+>              : ^^^^^^^^^^^^
+>() => x + v : () => number
+>            : ^^^^^^^^^^^^
+>x + v : number
+>      : ^^^^^^
+>x : never
+>  : ^^^^^
+>v : never
+>  : ^^^^^
     }
 
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
->v : any
+>v : never
+>  : ^^^^^
 }
 
 function foo0_1_c(x) {
 >foo0_1_c : (x: any) => void
 >         : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     for (const x in []) {
 >x : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         var v = x;
 >v : string
@@ -660,6 +743,7 @@ function foo0_1_c(x) {
 
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >v : string
@@ -670,6 +754,7 @@ function foo1_c(x) {
 >foo1_c : (x: any) => void
 >       : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     for (const x = 0; x < 1;) {
 >x : 0
@@ -716,6 +801,7 @@ function foo1_c(x) {
 
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >v : number
@@ -726,6 +812,7 @@ function foo2_c(x) {
 >foo2_c : (x: any) => void
 >       : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     while (1 === 1) {
 >1 === 1 : boolean
@@ -774,6 +861,7 @@ function foo2_c(x) {
     
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >v : number
@@ -784,6 +872,7 @@ function foo3_c(x) {
 >foo3_c : (x: any) => void
 >       : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     do {
         const x = 1;
@@ -794,6 +883,7 @@ function foo3_c(x) {
 
         var v;
 >v : any
+>  : ^^^
 
         (function() { return x + v });
 >(function() { return x + v }) : () => any
@@ -801,9 +891,11 @@ function foo3_c(x) {
 >function() { return x + v } : () => any
 >                            : ^^^^^^^^^
 >x + v : any
+>      : ^^^
 >x : 1
 >  : ^
 >v : any
+>  : ^^^
 
         (() => x + v);
 >(() => x + v) : () => any
@@ -811,9 +903,11 @@ function foo3_c(x) {
 >() => x + v : () => any
 >            : ^^^^^^^^^
 >x + v : any
+>      : ^^^
 >x : 1
 >  : ^
 >v : any
+>  : ^^^
 
     } while (1 === 1);
 >1 === 1 : boolean
@@ -825,15 +919,18 @@ function foo3_c(x) {
     
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
->v : any
+>v : undefined
+>  : ^^^^^^^^^
 }
 
 function foo4_c(x) {
 >foo4_c : (x: any) => void
 >       : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     for (const y = 0; y < 1;) {
 >y : 0
@@ -886,6 +983,7 @@ function foo4_c(x) {
     
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >v : number
@@ -896,6 +994,7 @@ function foo5_c(x) {
 >foo5_c : (x: any) => void
 >       : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     for (const x = 0, y = 1; x < 1;) {
 >x : 0
@@ -954,6 +1053,7 @@ function foo5_c(x) {
     
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >v : number
@@ -965,6 +1065,7 @@ function foo6_c(x) {
 >foo6_c : (x: any) => void
 >       : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     while (1 === 1) {
 >1 === 1 : boolean
@@ -1025,6 +1126,7 @@ function foo6_c(x) {
     
     use(v)
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >v : number
@@ -1035,6 +1137,7 @@ function foo7_c(x) {
 >foo7_c : (x: any) => void
 >       : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     do {
         const x = 1, y = 1;
@@ -1095,6 +1198,7 @@ function foo7_c(x) {
     
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >v : number
@@ -1106,6 +1210,7 @@ function foo8_c(x) {
 >foo8_c : (x: any) => void
 >       : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     for (const y = 0; y < 1;) {
 >y : 0
@@ -1166,6 +1271,7 @@ function foo8_c(x) {
     
     use(v);
 >use(v) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >v : number

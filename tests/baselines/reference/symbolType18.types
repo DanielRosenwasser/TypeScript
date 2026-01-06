@@ -3,6 +3,7 @@
 === symbolType18.ts ===
 interface Foo { prop }
 >prop : any
+>     : ^^^
 
 var x: symbol | Foo;
 >x : symbol | Foo
@@ -28,6 +29,6 @@ if (typeof x === "object") {
 }
 else {
     x;
->x : symbol
->  : ^^^^^^
+>x : symbol | Foo
+>  : ^^^^^^^^^^^^
 }

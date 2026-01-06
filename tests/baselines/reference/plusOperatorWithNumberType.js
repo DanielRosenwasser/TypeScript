@@ -44,6 +44,7 @@ var ResultIsNumber11 = +(NUMBER + NUMBER);
 +objA.a, M.n;
 
 //// [plusOperatorWithNumberType.js]
+"use strict";
 // + operator on number type
 var NUMBER;
 var NUMBER1 = [1, 2];

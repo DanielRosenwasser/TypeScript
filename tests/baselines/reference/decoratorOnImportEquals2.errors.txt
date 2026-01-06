@@ -1,3 +1,4 @@
+decoratorOnImportEquals2_0.ts(1,12): error TS7005: Variable 'X' implicitly has an 'any' type.
 decoratorOnImportEquals2_1.ts(1,1): error TS1206: Decorators are not valid here.
 
 
@@ -8,6 +9,8 @@ decoratorOnImportEquals2_1.ts(1,1): error TS1206: Decorators are not valid here.
     import lib = require('./decoratorOnImportEquals2_0');
     
     declare function dec<T>(target: T): T;
-==== decoratorOnImportEquals2_0.ts (0 errors) ====
+==== decoratorOnImportEquals2_0.ts (1 errors) ====
     export var X;
+               ~
+!!! error TS7005: Variable 'X' implicitly has an 'any' type.
     

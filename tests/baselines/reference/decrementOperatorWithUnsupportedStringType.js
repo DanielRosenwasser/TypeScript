@@ -68,6 +68,7 @@ M.n--;
 objA.a--, M.n--;
 
 //// [decrementOperatorWithUnsupportedStringType.js]
+"use strict";
 // -- operator on string type
 var STRING;
 var STRING1 = ["", ""];

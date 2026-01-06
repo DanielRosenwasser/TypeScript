@@ -1,7 +1,8 @@
 0.js(14,20): error TS8024: JSDoc '@param' tag has name 's', but there is no parameter with that name.
+0.js(16,45): error TS7006: Parameter 'untyped' implicitly has an 'any' type.
 
 
-==== 0.js (1 errors) ====
+==== 0.js (2 errors) ====
     // @ts-check
     /**
      * @param {number=} n
@@ -20,4 +21,6 @@
 !!! error TS8024: JSDoc '@param' tag has name 's', but there is no parameter with that name.
      */
     var one = function (s) { }, two = function (untyped) { };
+                                                ~~~~~~~
+!!! error TS7006: Parameter 'untyped' implicitly has an 'any' type.
     

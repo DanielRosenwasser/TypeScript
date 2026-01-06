@@ -36,6 +36,6 @@ class C {
 >             : ^ ^^^      ^^^^^^^^^
 >methodName : string
 >           : ^^^^^^
->v : string
->  : ^^^^^^
+>v : string | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 }

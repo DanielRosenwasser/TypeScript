@@ -22,8 +22,8 @@ class T<T> {
 >  : ^^^^^^^^^^^^^^^
 
     constructor(n?: T) { }
->n : T
->  : ^
+>n : T | undefined
+>  : ^^^^^^^^^^^^^
 }
 
 var anyCtor: {

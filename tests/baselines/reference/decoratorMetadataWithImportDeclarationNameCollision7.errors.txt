@@ -1,3 +1,4 @@
+service.ts(2,24): error TS7006: Parameter 'target' implicitly has an 'any' type.
 service.ts(7,9): error TS2702: 'db' only refers to a type, but is being used as a namespace here.
 service.ts(9,21): error TS2702: 'db' only refers to a type, but is being used as a namespace here.
 
@@ -8,9 +9,11 @@ service.ts(9,21): error TS2702: 'db' only refers to a type, but is being used as
         }
     }
     
-==== service.ts (2 errors) ====
+==== service.ts (3 errors) ====
     import db from './db';
     function someDecorator(target) {
+                           ~~~~~~
+!!! error TS7006: Parameter 'target' implicitly has an 'any' type.
         return target;
     }
     @someDecorator

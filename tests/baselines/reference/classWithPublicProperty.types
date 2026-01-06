@@ -7,6 +7,7 @@ class C {
 
     public x;
 >x : any
+>  : ^^^
 
     public a = '';
 >a : string
@@ -36,6 +37,7 @@ class C {
 
     public static e;
 >e : any
+>  : ^^^
 
     public static f() { return '' }
 >f : () => string
@@ -65,6 +67,7 @@ var r1: string = c.x;
 >r1 : string
 >   : ^^^^^^
 >c.x : any
+>    : ^^^
 >c : C
 >  : ^
 >x : any
@@ -118,6 +121,7 @@ var r6: string = C.e;
 >r6 : string
 >   : ^^^^^^
 >C.e : any
+>    : ^^^
 >C : typeof C
 >  : ^^^^^^^^
 >e : any

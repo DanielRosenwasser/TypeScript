@@ -17,6 +17,7 @@ function returnDynamicLoad(path: string) {
 }
 
 //// [importCallExpressionDeclarationEmit1.js]
+"use strict";
 Promise.resolve(`${getSpecifier()}`).then(s => require(s));
 var p0 = Promise.resolve(`${`${directory}\\${moduleFile}`}`).then(s => require(s));
 var p1 = Promise.resolve(`${getSpecifier()}`).then(s => require(s));

@@ -6,3 +6,4 @@ module M {
 }
 
 //// [ambientExternalModuleInsideNonAmbient.js]
+"use strict";

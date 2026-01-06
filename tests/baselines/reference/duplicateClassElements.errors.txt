@@ -1,22 +1,27 @@
+duplicateClassElements.ts(2,12): error TS7008: Member 'a' implicitly has an 'any' type.
 duplicateClassElements.ts(3,12): error TS2300: Duplicate identifier 'a'.
 duplicateClassElements.ts(4,12): error TS2393: Duplicate function implementation.
 duplicateClassElements.ts(6,12): error TS2393: Duplicate function implementation.
 duplicateClassElements.ts(8,12): error TS2300: Duplicate identifier 'x'.
+duplicateClassElements.ts(8,12): error TS7008: Member 'x' implicitly has an 'any' type.
 duplicateClassElements.ts(9,9): error TS2300: Duplicate identifier 'x'.
 duplicateClassElements.ts(12,9): error TS2300: Duplicate identifier 'x'.
 duplicateClassElements.ts(21,12): error TS2300: Duplicate identifier 'z'.
 duplicateClassElements.ts(23,9): error TS2300: Duplicate identifier 'z'.
 duplicateClassElements.ts(26,9): error TS2300: Duplicate identifier 'z'.
 duplicateClassElements.ts(34,12): error TS2300: Duplicate identifier 'x2'.
+duplicateClassElements.ts(34,12): error TS2564: Property 'x2' has no initializer and is not definitely assigned in the constructor.
 duplicateClassElements.ts(34,12): error TS2717: Subsequent property declarations must have the same type.  Property 'x2' must be of type 'number', but here has type 'any'.
 duplicateClassElements.ts(36,9): error TS2300: Duplicate identifier 'z2'.
 duplicateClassElements.ts(39,9): error TS2300: Duplicate identifier 'z2'.
 duplicateClassElements.ts(41,12): error TS2300: Duplicate identifier 'z2'.
 
 
-==== duplicateClassElements.ts (14 errors) ====
+==== duplicateClassElements.ts (17 errors) ====
     class a {
         public a;
+               ~
+!!! error TS7008: Member 'a' implicitly has an 'any' type.
         public a;
                ~
 !!! error TS2300: Duplicate identifier 'a'.
@@ -31,6 +36,8 @@ duplicateClassElements.ts(41,12): error TS2300: Duplicate identifier 'z2'.
         public x;
                ~
 !!! error TS2300: Duplicate identifier 'x'.
+               ~
+!!! error TS7008: Member 'x' implicitly has an 'any' type.
         get x() {
             ~
 !!! error TS2300: Duplicate identifier 'x'.
@@ -69,6 +76,8 @@ duplicateClassElements.ts(41,12): error TS2300: Duplicate identifier 'z2'.
         public x2;
                ~~
 !!! error TS2300: Duplicate identifier 'x2'.
+               ~~
+!!! error TS2564: Property 'x2' has no initializer and is not definitely assigned in the constructor.
                ~~
 !!! error TS2717: Subsequent property declarations must have the same type.  Property 'x2' must be of type 'number', but here has type 'any'.
 !!! related TS6203 duplicateClassElements.ts:29:9: 'x2' was also declared here.

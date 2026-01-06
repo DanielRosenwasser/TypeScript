@@ -100,22 +100,22 @@ module WinJS {
         public then(success?: ValueCallback, error?: ErrorCallback, progress?: ProgressCallback): Promise;
 >then : (success?: ValueCallback, error?: ErrorCallback, progress?: ProgressCallback) => Promise
 >     : ^       ^^^             ^^     ^^^             ^^        ^^^                ^^^^^       
->success : ValueCallback
->        : ^^^^^^^^^^^^^
->error : ErrorCallback
->      : ^^^^^^^^^^^^^
->progress : ProgressCallback
->         : ^^^^^^^^^^^^^^^^
+>success : ValueCallback | undefined
+>        : ^^^^^^^^^^^^^^^^^^^^^^^^^
+>error : ErrorCallback | undefined
+>      : ^^^^^^^^^^^^^^^^^^^^^^^^^
+>progress : ProgressCallback | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
         public done(success?: ValueCallback, error?: ErrorCallback, progress?: ProgressCallback): void;
 >done : (success?: ValueCallback, error?: ErrorCallback, progress?: ProgressCallback) => void
 >     : ^       ^^^             ^^     ^^^             ^^        ^^^                ^^^^^    
->success : ValueCallback
->        : ^^^^^^^^^^^^^
->error : ErrorCallback
->      : ^^^^^^^^^^^^^
->progress : ProgressCallback
->         : ^^^^^^^^^^^^^^^^
+>success : ValueCallback | undefined
+>        : ^^^^^^^^^^^^^^^^^^^^^^^^^
+>error : ErrorCallback | undefined
+>      : ^^^^^^^^^^^^^^^^^^^^^^^^^
+>progress : ProgressCallback | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
         public cancel(): void;
 >cancel : () => void
@@ -145,72 +145,72 @@ module WinJS {
         public then<U>(success?: (value: V) => TPromise<U>, error?: (err: any) => TPromise<U>, progress?: ProgressCallback): TPromise<U>;
 >then : { <U>(success?: (value: V) => TPromise<U>, error?: (err: any) => TPromise<U>, progress?: ProgressCallback): TPromise<U>; <U_1>(success?: (value: V) => TPromise<U_1>, error?: (err: any) => U_1, progress?: ProgressCallback): TPromise<U_1>; <U_1>(success?: (value: V) => U_1, error?: (err: any) => TPromise<U_1>, progress?: ProgressCallback): TPromise<U_1>; <U_1>(success?: (value: V) => U_1, error?: (err: any) => U_1, progress?: ProgressCallback): TPromise<U_1>; }
 >     : ^^^ ^^       ^^^                         ^^     ^^^                         ^^        ^^^                ^^^           ^^^^^^^^       ^^^                           ^^     ^^^                 ^^        ^^^                ^^^             ^^^^^^^^       ^^^                 ^^     ^^^                           ^^        ^^^                ^^^             ^^^^^^^^       ^^^                 ^^     ^^^                 ^^        ^^^                ^^^             ^^^
->success : (value: V) => TPromise<U>
->        : ^     ^^ ^^^^^           
+>success : ((value: V) => TPromise<U>) | undefined
+>        : ^^     ^^ ^^^^^           ^^^^^^^^^^^^^
 >value : V
 >      : ^
->error : (err: any) => TPromise<U>
->      : ^   ^^   ^^^^^           
+>error : ((err: any) => TPromise<U>) | undefined
+>      : ^^   ^^   ^^^^^           ^^^^^^^^^^^^^
 >err : any
 >    : ^^^
->progress : ProgressCallback
->         : ^^^^^^^^^^^^^^^^
+>progress : ProgressCallback | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
         public then<U>(success?: (value: V) => TPromise<U>, error?: (err: any) => U, progress?: ProgressCallback): TPromise<U>;
 >then : { <U_1>(success?: (value: V) => TPromise<U_1>, error?: (err: any) => TPromise<U_1>, progress?: ProgressCallback): TPromise<U_1>; <U>(success?: (value: V) => TPromise<U>, error?: (err: any) => U, progress?: ProgressCallback): TPromise<U>; <U_1>(success?: (value: V) => U_1, error?: (err: any) => TPromise<U_1>, progress?: ProgressCallback): TPromise<U_1>; <U_1>(success?: (value: V) => U_1, error?: (err: any) => U_1, progress?: ProgressCallback): TPromise<U_1>; }
 >     : ^^^^^^^^       ^^^                           ^^     ^^^                           ^^        ^^^                ^^^             ^^^ ^^       ^^^                         ^^     ^^^               ^^        ^^^                ^^^           ^^^^^^^^       ^^^                 ^^     ^^^                           ^^        ^^^                ^^^             ^^^^^^^^       ^^^                 ^^     ^^^                 ^^        ^^^                ^^^             ^^^
->success : (value: V) => TPromise<U>
->        : ^     ^^ ^^^^^           
+>success : ((value: V) => TPromise<U>) | undefined
+>        : ^^     ^^ ^^^^^           ^^^^^^^^^^^^^
 >value : V
 >      : ^
->error : (err: any) => U
->      : ^   ^^   ^^^^^ 
+>error : ((err: any) => U) | undefined
+>      : ^^   ^^   ^^^^^ ^^^^^^^^^^^^^
 >err : any
 >    : ^^^
->progress : ProgressCallback
->         : ^^^^^^^^^^^^^^^^
+>progress : ProgressCallback | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
         public then<U>(success?: (value: V) => U, error?: (err: any) => TPromise<U>, progress?: ProgressCallback): TPromise<U>;
 >then : { <U_1>(success?: (value: V) => TPromise<U_1>, error?: (err: any) => TPromise<U_1>, progress?: ProgressCallback): TPromise<U_1>; <U_1>(success?: (value: V) => TPromise<U_1>, error?: (err: any) => U_1, progress?: ProgressCallback): TPromise<U_1>; <U>(success?: (value: V) => U, error?: (err: any) => TPromise<U>, progress?: ProgressCallback): TPromise<U>; <U_1>(success?: (value: V) => U_1, error?: (err: any) => U_1, progress?: ProgressCallback): TPromise<U_1>; }
 >     : ^^^^^^^^       ^^^                           ^^     ^^^                           ^^        ^^^                ^^^             ^^^^^^^^       ^^^                           ^^     ^^^                 ^^        ^^^                ^^^             ^^^ ^^       ^^^               ^^     ^^^                         ^^        ^^^                ^^^           ^^^^^^^^       ^^^                 ^^     ^^^                 ^^        ^^^                ^^^             ^^^
->success : (value: V) => U
->        : ^     ^^ ^^^^^ 
+>success : ((value: V) => U) | undefined
+>        : ^^     ^^ ^^^^^ ^^^^^^^^^^^^^
 >value : V
 >      : ^
->error : (err: any) => TPromise<U>
->      : ^   ^^   ^^^^^           
+>error : ((err: any) => TPromise<U>) | undefined
+>      : ^^   ^^   ^^^^^           ^^^^^^^^^^^^^
 >err : any
 >    : ^^^
->progress : ProgressCallback
->         : ^^^^^^^^^^^^^^^^
+>progress : ProgressCallback | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
         public then<U>(success?: (value: V) => U, error?: (err: any) => U, progress?: ProgressCallback): TPromise<U>;
 >then : { <U_1>(success?: (value: V) => TPromise<U_1>, error?: (err: any) => TPromise<U_1>, progress?: ProgressCallback): TPromise<U_1>; <U_1>(success?: (value: V) => TPromise<U_1>, error?: (err: any) => U_1, progress?: ProgressCallback): TPromise<U_1>; <U_1>(success?: (value: V) => U_1, error?: (err: any) => TPromise<U_1>, progress?: ProgressCallback): TPromise<U_1>; <U>(success?: (value: V) => U, error?: (err: any) => U, progress?: ProgressCallback): TPromise<U>; }
 >     : ^^^^^^^^       ^^^                           ^^     ^^^                           ^^        ^^^                ^^^             ^^^^^^^^       ^^^                           ^^     ^^^                 ^^        ^^^                ^^^             ^^^^^^^^       ^^^                 ^^     ^^^                           ^^        ^^^                ^^^             ^^^ ^^       ^^^               ^^     ^^^               ^^        ^^^                ^^^           ^^^
->success : (value: V) => U
->        : ^     ^^ ^^^^^ 
+>success : ((value: V) => U) | undefined
+>        : ^^     ^^ ^^^^^ ^^^^^^^^^^^^^
 >value : V
 >      : ^
->error : (err: any) => U
->      : ^   ^^   ^^^^^ 
+>error : ((err: any) => U) | undefined
+>      : ^^   ^^   ^^^^^ ^^^^^^^^^^^^^
 >err : any
 >    : ^^^
->progress : ProgressCallback
->         : ^^^^^^^^^^^^^^^^
+>progress : ProgressCallback | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
         public done(success?: (value: V) => void, error?: (err: any) => any, progress?: ProgressCallback): void;
 >done : (success?: (value: V) => void, error?: (err: any) => any, progress?: ProgressCallback) => void
 >     : ^       ^^^                  ^^     ^^^                 ^^        ^^^                ^^^^^    
->success : (value: V) => void
->        : ^     ^^ ^^^^^    
+>success : ((value: V) => void) | undefined
+>        : ^^     ^^ ^^^^^    ^^^^^^^^^^^^^
 >value : V
 >      : ^
->error : (err: any) => any
->      : ^   ^^   ^^^^^   
+>error : ((err: any) => any) | undefined
+>      : ^^   ^^   ^^^^^   ^^^^^^^^^^^^^
 >err : any
 >    : ^^^
->progress : ProgressCallback
->         : ^^^^^^^^^^^^^^^^
+>progress : ProgressCallback | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
         public cancel(): void;
 >cancel : () => void
@@ -249,32 +249,32 @@ module WinJS {
 
     export interface IXHROptions {
         type?: string;
->type : string
->     : ^^^^^^
+>type : string | undefined
+>     : ^^^^^^^^^^^^^^^^^^
 
         url?: string;
->url : string
->    : ^^^^^^
+>url : string | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 
         user?: string;
->user : string
->     : ^^^^^^
+>user : string | undefined
+>     : ^^^^^^^^^^^^^^^^^^
 
         password?: string;
->password : string
->         : ^^^^^^
+>password : string | undefined
+>         : ^^^^^^^^^^^^^^^^^^
 
         responseType?: string;
->responseType : string
->             : ^^^^^^
+>responseType : string | undefined
+>             : ^^^^^^^^^^^^^^^^^^
 
         headers?: any;
 >headers : any
 >        : ^^^
 
         customRequestInitializer?: (req: any) => void;
->customRequestInitializer : (req: any) => void
->                         : ^   ^^   ^^^^^    
+>customRequestInitializer : ((req: any) => void) | undefined
+>                         : ^^   ^^   ^^^^^    ^^^^^^^^^^^^^
 >req : any
 >    : ^^^
 
@@ -296,18 +296,18 @@ module Services {
 >              : ^^^       ^^      ^^    ^^^      ^^^      ^^^       ^^      ^^    ^^^      ^^        ^^^       ^^^      ^^^
 >service : string
 >        : ^^^^^^
->path : string
->     : ^^^^^^
+>path : string | undefined
+>     : ^^^^^^^^^^^^^^^^^^
 
         getRequestUrl(service: string, path?: string, absolute?: boolean): string;
 >getRequestUrl : { (service: string, path?: string): string; (service: string, path?: string, absolute?: boolean): string; }
 >              : ^^^       ^^      ^^    ^^^      ^^^      ^^^       ^^      ^^    ^^^      ^^        ^^^       ^^^      ^^^
 >service : string
 >        : ^^^^^^
->path : string
->     : ^^^^^^
->absolute : boolean
->         : ^^^^^^^
+>path : string | undefined
+>     : ^^^^^^^^^^^^^^^^^^
+>absolute : boolean | undefined
+>         : ^^^^^^^^^^^^^^^^^^^
 
         /**
          * Wraps the call into WinJS.XHR to allow for mocking and telemetry. Use this instead

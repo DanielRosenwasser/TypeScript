@@ -1,7 +1,18 @@
+targetTypeTest1.ts(14,16): error TS7006: Parameter 'x' implicitly has an 'any' type.
+targetTypeTest1.ts(14,19): error TS7006: Parameter 'y' implicitly has an 'any' type.
+targetTypeTest1.ts(15,5): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+targetTypeTest1.ts(16,5): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
 targetTypeTest1.ts(19,18): error TS2384: Overload signatures must all be ambient or non-ambient.
+targetTypeTest1.ts(21,14): error TS7006: Parameter 'a' implicitly has an 'any' type.
+targetTypeTest1.ts(21,16): error TS7006: Parameter 'b' implicitly has an 'any' type.
+targetTypeTest1.ts(48,13): error TS7005: Variable 'z' implicitly has an 'any' type.
+targetTypeTest1.ts(60,12): error TS7006: Parameter 'a' implicitly has an 'any' type.
+targetTypeTest1.ts(60,14): error TS7006: Parameter 'b' implicitly has an 'any' type.
+targetTypeTest1.ts(61,2): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+targetTypeTest1.ts(62,2): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
 
 
-==== targetTypeTest1.ts (1 errors) ====
+==== targetTypeTest1.ts (12 errors) ====
     declare class Point
     {
           constructor(x: number, y: number);
@@ -16,8 +27,16 @@ targetTypeTest1.ts(19,18): error TS2384: Overload signatures must all be ambient
     // Because Point is a constructor function, this is inferred
     // to be Point and return type is inferred to be void
     function Point(x, y) {
+                   ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
+                      ~
+!!! error TS7006: Parameter 'y' implicitly has an 'any' type.
         this.x = x;
+        ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
         this.y = y;
+        ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
     }
     
     declare function EF1(a:number, b:number):number;
@@ -25,6 +44,10 @@ targetTypeTest1.ts(19,18): error TS2384: Overload signatures must all be ambient
 !!! error TS2384: Overload signatures must all be ambient or non-ambient.
     
     function EF1(a,b) { return a+b; }
+                 ~
+!!! error TS7006: Parameter 'a' implicitly has an 'any' type.
+                   ~
+!!! error TS7006: Parameter 'b' implicitly has an 'any' type.
     
     var x = EF1(1,2);
     
@@ -52,6 +75,8 @@ targetTypeTest1.ts(19,18): error TS2384: Overload signatures must all be ambient
     };
     
     declare var z;
+                ~
+!!! error TS7005: Variable 'z' implicitly has an 'any' type.
     z = function(a: number) {
         a
     }
@@ -64,8 +89,16 @@ targetTypeTest1.ts(19,18): error TS2384: Overload signatures must all be ambient
     } 
     
     function C(a,b) {
+               ~
+!!! error TS7006: Parameter 'a' implicitly has an 'any' type.
+                 ~
+!!! error TS7006: Parameter 'b' implicitly has an 'any' type.
     	this.a=a;
+    	~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
     	this.b=b;
+    	~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
     }
     
     C.prototype = 

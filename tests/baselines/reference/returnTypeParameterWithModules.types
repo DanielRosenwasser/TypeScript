@@ -9,13 +9,17 @@ module M1 {
 >reduce : <A>(ar: any, f: any, e?: any) => Array<A>
 >       : ^ ^^  ^^^^^^^ ^^^^^^^ ^^^^^^^^^^^        
 >ar : any
+>   : ^^^
 >f : any
+>  : ^^^
 >e : any
+>  : ^^^
 
         return Array.prototype.reduce.apply(ar, e ? [f, e] : [f]);
->Array.prototype.reduce.apply(ar, e ? [f, e] : [f]) : any
->Array.prototype.reduce.apply : (this: Function, thisArg: any, argArray?: any) => any
->                             : ^    ^^        ^^       ^^   ^^        ^^^   ^^^^^   
+>Array.prototype.reduce.apply(ar, e ? [f, e] : [f]) : unknown
+>                                                   : ^^^^^^^
+>Array.prototype.reduce.apply : { <T, R>(this: (this: T) => R, thisArg: T): R; <T, A_1 extends any[], R>(this: (this: T, ...args: A_1) => R, thisArg: T, args: A_1): R; }
+>                             : ^^^ ^^ ^^    ^^              ^^       ^^ ^^^ ^^^ ^^^^^^^^^^^^^^     ^^ ^^    ^^                            ^^       ^^ ^^    ^^   ^^^ ^^^
 >Array.prototype.reduce : { (callbackfn: (previousValue: any, currentValue: any, currentIndex: number, array: any[]) => any): any; (callbackfn: (previousValue: any, currentValue: any, currentIndex: number, array: any[]) => any, initialValue: any): any; <U>(callbackfn: (previousValue: U, currentValue: any, currentIndex: number, array: any[]) => U, initialValue: U): U; }
 >                       : ^^^          ^^^             ^^^^^^^            ^^^^^^^            ^^      ^^     ^^^^^^^^^^^^^^^^^^^^^^^^          ^^^             ^^^^^^^            ^^^^^^^            ^^      ^^     ^^^^^^^^^^^^^^^^^            ^^^^^^^^^^^^^^ ^^          ^^^             ^^^^^            ^^^^^^^            ^^      ^^     ^^^^^^^^^^^^^^^            ^^^^^^^^^^
 >Array.prototype : any[]
@@ -26,19 +30,24 @@ module M1 {
 >          : ^^^^^
 >reduce : { (callbackfn: (previousValue: any, currentValue: any, currentIndex: number, array: any[]) => any): any; (callbackfn: (previousValue: any, currentValue: any, currentIndex: number, array: any[]) => any, initialValue: any): any; <U>(callbackfn: (previousValue: U, currentValue: any, currentIndex: number, array: any[]) => U, initialValue: U): U; }
 >       : ^^^          ^^^             ^^^^^^^            ^^^^^^^            ^^      ^^     ^^^^^^^^^^^^^^^^^^^^^^^^          ^^^             ^^^^^^^            ^^^^^^^            ^^      ^^     ^^^^^^^^^^^^^^^^^            ^^^^^^^^^^^^^^ ^^          ^^^             ^^^^^            ^^^^^^^            ^^      ^^     ^^^^^^^^^^^^^^^            ^^^^^^^^^^
->apply : (this: Function, thisArg: any, argArray?: any) => any
->      : ^    ^^        ^^       ^^   ^^        ^^^   ^^^^^   
+>apply : { <T, R>(this: (this: T) => R, thisArg: T): R; <T, A_1 extends any[], R>(this: (this: T, ...args: A_1) => R, thisArg: T, args: A_1): R; }
+>      : ^^^ ^^ ^^    ^^              ^^       ^^ ^^^ ^^^ ^^^^^^^^^^^^^^     ^^ ^^    ^^                            ^^       ^^ ^^    ^^   ^^^ ^^^
 >ar : any
->e ? [f, e] : [f] : any[]
->                 : ^^^^^
+>   : ^^^
+>e ? [f, e] : [f] : [any, any] | [any]
+>                 : ^^^^^^^^^^^^^^^^^^
 >e : any
->[f, e] : any[]
->       : ^^^^^
+>  : ^^^
+>[f, e] : [any, any]
+>       : ^^^^^^^^^^
 >f : any
+>  : ^^^
 >e : any
->[f] : any[]
+>  : ^^^
+>[f] : [any]
 >    : ^^^^^
 >f : any
+>  : ^^^
 
     };
 };

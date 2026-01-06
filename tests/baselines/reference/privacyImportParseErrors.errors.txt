@@ -1,6 +1,8 @@
 privacyImportParseErrors.ts(22,5): error TS2668: 'export' modifier cannot be applied to ambient modules and module augmentations since they are always visible.
 privacyImportParseErrors.ts(22,27): error TS2435: Ambient modules cannot be nested in other modules or namespaces.
+privacyImportParseErrors.ts(23,25): error TS7010: 'f1', which lacks return-type annotation, implicitly has an 'any' return type.
 privacyImportParseErrors.ts(30,20): error TS2435: Ambient modules cannot be nested in other modules or namespaces.
+privacyImportParseErrors.ts(31,25): error TS7010: 'f1', which lacks return-type annotation, implicitly has an 'any' return type.
 privacyImportParseErrors.ts(59,37): error TS1147: Import declarations in a namespace cannot reference a module.
 privacyImportParseErrors.ts(59,37): error TS2307: Cannot find module 'm1_M3_public' or its corresponding type declarations.
 privacyImportParseErrors.ts(69,37): error TS1147: Import declarations in a namespace cannot reference a module.
@@ -9,7 +11,9 @@ privacyImportParseErrors.ts(81,43): error TS1147: Import declarations in a names
 privacyImportParseErrors.ts(82,43): error TS1147: Import declarations in a namespace cannot reference a module.
 privacyImportParseErrors.ts(106,5): error TS2668: 'export' modifier cannot be applied to ambient modules and module augmentations since they are always visible.
 privacyImportParseErrors.ts(106,27): error TS2435: Ambient modules cannot be nested in other modules or namespaces.
+privacyImportParseErrors.ts(107,25): error TS7010: 'f1', which lacks return-type annotation, implicitly has an 'any' return type.
 privacyImportParseErrors.ts(114,20): error TS2435: Ambient modules cannot be nested in other modules or namespaces.
+privacyImportParseErrors.ts(115,25): error TS7010: 'f1', which lacks return-type annotation, implicitly has an 'any' return type.
 privacyImportParseErrors.ts(143,37): error TS1147: Import declarations in a namespace cannot reference a module.
 privacyImportParseErrors.ts(143,37): error TS2307: Cannot find module 'm2_M3_public' or its corresponding type declarations.
 privacyImportParseErrors.ts(153,37): error TS1147: Import declarations in a namespace cannot reference a module.
@@ -18,8 +22,10 @@ privacyImportParseErrors.ts(166,43): error TS1147: Import declarations in a name
 privacyImportParseErrors.ts(167,43): error TS1147: Import declarations in a namespace cannot reference a module.
 privacyImportParseErrors.ts(180,1): error TS2668: 'export' modifier cannot be applied to ambient modules and module augmentations since they are always visible.
 privacyImportParseErrors.ts(180,23): error TS2664: Invalid module name in augmentation, module 'glo_M2_public' cannot be found.
+privacyImportParseErrors.ts(181,21): error TS7010: 'f1', which lacks return-type annotation, implicitly has an 'any' return type.
 privacyImportParseErrors.ts(198,1): error TS2668: 'export' modifier cannot be applied to ambient modules and module augmentations since they are always visible.
 privacyImportParseErrors.ts(198,23): error TS2664: Invalid module name in augmentation, module 'glo_M4_private' cannot be found.
+privacyImportParseErrors.ts(199,21): error TS7010: 'f1', which lacks return-type annotation, implicitly has an 'any' return type.
 privacyImportParseErrors.ts(218,34): error TS2307: Cannot find module 'glo_M2_public' or its corresponding type declarations.
 privacyImportParseErrors.ts(238,34): error TS2307: Cannot find module 'glo_M4_private' or its corresponding type declarations.
 privacyImportParseErrors.ts(251,40): error TS2307: Cannot find module 'glo_M2_public' or its corresponding type declarations.
@@ -55,7 +61,7 @@ privacyImportParseErrors.ts(350,25): error TS1147: Import declarations in a name
 privacyImportParseErrors.ts(353,29): error TS1147: Import declarations in a namespace cannot reference a module.
 
 
-==== privacyImportParseErrors.ts (55 errors) ====
+==== privacyImportParseErrors.ts (61 errors) ====
     export module m1 {
         export module m1_M1_public {
             export class c1 {
@@ -83,6 +89,8 @@ privacyImportParseErrors.ts(353,29): error TS1147: Import declarations in a name
                               ~~~~~~~~~~~~~~
 !!! error TS2435: Ambient modules cannot be nested in other modules or namespaces.
             export function f1();
+                            ~~
+!!! error TS7010: 'f1', which lacks return-type annotation, implicitly has an 'any' return type.
             export class c1 {
             }
             export var v1: { new (): c1; };
@@ -93,6 +101,8 @@ privacyImportParseErrors.ts(353,29): error TS1147: Import declarations in a name
                        ~~~~~~~~~~~~~~~
 !!! error TS2435: Ambient modules cannot be nested in other modules or namespaces.
             export function f1();
+                            ~~
+!!! error TS7010: 'f1', which lacks return-type annotation, implicitly has an 'any' return type.
             export class c1 {
             }
             export var v1: { new (): c1; };
@@ -185,6 +195,8 @@ privacyImportParseErrors.ts(353,29): error TS1147: Import declarations in a name
                               ~~~~~~~~~~~~~~
 !!! error TS2435: Ambient modules cannot be nested in other modules or namespaces.
             export function f1();
+                            ~~
+!!! error TS7010: 'f1', which lacks return-type annotation, implicitly has an 'any' return type.
             export class c1 {
             }
             export var v1: { new (): c1; };
@@ -195,6 +207,8 @@ privacyImportParseErrors.ts(353,29): error TS1147: Import declarations in a name
                        ~~~~~~~~~~~~~~~
 !!! error TS2435: Ambient modules cannot be nested in other modules or namespaces.
             export function f1();
+                            ~~
+!!! error TS7010: 'f1', which lacks return-type annotation, implicitly has an 'any' return type.
             export class c1 {
             }
             export var v1: { new (): c1; };
@@ -277,6 +291,8 @@ privacyImportParseErrors.ts(353,29): error TS1147: Import declarations in a name
                           ~~~~~~~~~~~~~~~
 !!! error TS2664: Invalid module name in augmentation, module 'glo_M2_public' cannot be found.
         export function f1();
+                        ~~
+!!! error TS7010: 'f1', which lacks return-type annotation, implicitly has an 'any' return type.
         export class c1 {
         }
         export var v1: { new (): c1; };
@@ -299,6 +315,8 @@ privacyImportParseErrors.ts(353,29): error TS1147: Import declarations in a name
                           ~~~~~~~~~~~~~~~~
 !!! error TS2664: Invalid module name in augmentation, module 'glo_M4_private' cannot be found.
         export function f1();
+                        ~~
+!!! error TS7010: 'f1', which lacks return-type annotation, implicitly has an 'any' return type.
         export class c1 {
         }
         export var v1: { new (): c1; };

@@ -1,5 +1,9 @@
+stringIndexerConstrainsPropertyDeclarations2.ts(13,5): error TS2564: Property 'a' has no initializer and is not definitely assigned in the constructor.
+stringIndexerConstrainsPropertyDeclarations2.ts(14,5): error TS2564: Property 'b' has no initializer and is not definitely assigned in the constructor.
 stringIndexerConstrainsPropertyDeclarations2.ts(15,5): error TS2411: Property 'c' of type 'number' is not assignable to 'string' index type 'A'.
+stringIndexerConstrainsPropertyDeclarations2.ts(15,5): error TS2564: Property 'c' has no initializer and is not definitely assigned in the constructor.
 stringIndexerConstrainsPropertyDeclarations2.ts(16,5): error TS2411: Property 'd' of type 'string' is not assignable to 'string' index type 'A'.
+stringIndexerConstrainsPropertyDeclarations2.ts(16,5): error TS2564: Property 'd' has no initializer and is not definitely assigned in the constructor.
 stringIndexerConstrainsPropertyDeclarations2.ts(23,5): error TS2411: Property 'c' of type 'number' is not assignable to 'string' index type 'A'.
 stringIndexerConstrainsPropertyDeclarations2.ts(24,5): error TS2411: Property 'd' of type 'string' is not assignable to 'string' index type 'A'.
 stringIndexerConstrainsPropertyDeclarations2.ts(31,5): error TS2411: Property 'c' of type 'number' is not assignable to 'string' index type 'A'.
@@ -8,7 +12,7 @@ stringIndexerConstrainsPropertyDeclarations2.ts(37,8): error TS2741: Property 'f
 stringIndexerConstrainsPropertyDeclarations2.ts(38,8): error TS2741: Property 'foo' is missing in type 'typeof B' but required in type 'A'.
 
 
-==== stringIndexerConstrainsPropertyDeclarations2.ts (8 errors) ====
+==== stringIndexerConstrainsPropertyDeclarations2.ts (12 errors) ====
     // String indexer providing a constraint of a user defined type
     
     class A {
@@ -22,13 +26,21 @@ stringIndexerConstrainsPropertyDeclarations2.ts(38,8): error TS2741: Property 'f
     class Foo {
         [x: string]: A;
         a: A; // ok
+        ~
+!!! error TS2564: Property 'a' has no initializer and is not definitely assigned in the constructor.
         b: B; // ok
+        ~
+!!! error TS2564: Property 'b' has no initializer and is not definitely assigned in the constructor.
         c: number; // error
         ~
 !!! error TS2411: Property 'c' of type 'number' is not assignable to 'string' index type 'A'.
+        ~
+!!! error TS2564: Property 'c' has no initializer and is not definitely assigned in the constructor.
         d: string; // error
         ~
 !!! error TS2411: Property 'd' of type 'string' is not assignable to 'string' index type 'A'.
+        ~
+!!! error TS2564: Property 'd' has no initializer and is not definitely assigned in the constructor.
     }
     
     interface Foo2 {

@@ -27,6 +27,7 @@ var Obj3: Obj3type;
 
 
 //// [file.jsx]
+"use strict";
 var Obj1;
 <Obj1 x={10}/>; // OK
 var Obj2;

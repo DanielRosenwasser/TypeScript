@@ -44,3 +44,4 @@ declare module linq {
 
 
 //// [missingTypeArguments3.js]
+"use strict";

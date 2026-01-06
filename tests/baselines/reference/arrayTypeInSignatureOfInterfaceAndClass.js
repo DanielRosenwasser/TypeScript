@@ -28,3 +28,4 @@ declare module Data {
 }
 
 //// [arrayTypeInSignatureOfInterfaceAndClass.js]
+"use strict";

@@ -57,6 +57,7 @@ M.n++;
 objA.a++, M.n++;
 
 //// [incrementOperatorWithUnsupportedBooleanType.js]
+"use strict";
 // ++ operator on boolean type
 var BOOLEAN;
 function foo() { return true; }

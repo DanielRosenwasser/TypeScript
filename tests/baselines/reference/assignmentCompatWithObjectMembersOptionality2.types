@@ -33,8 +33,8 @@ module TargetHasOptional {
     // targets
     interface C {
         opt?: Base
->opt : Base
->    : ^^^^
+>opt : Base | undefined
+>    : ^^^^^^^^^^^^^^^^
     }
     var c: C;
 >c : C
@@ -43,8 +43,8 @@ module TargetHasOptional {
     var a: { opt?: Base; }
 >a : { opt?: Base; }
 >  : ^^^^^^^^    ^^^
->opt : Base
->    : ^^^^
+>opt : Base | undefined
+>    : ^^^^^^^^^^^^^^^^
 
     var b: typeof a = { opt: new Base() }
 >b : { opt?: Base; }
@@ -73,8 +73,8 @@ module TargetHasOptional {
     }
     interface F {
         other?: Derived;
->other : Derived
->      : ^^^^^^^
+>other : Derived | undefined
+>      : ^^^^^^^^^^^^^^^^^^^
     }
     var d: D;
 >d : D
@@ -230,13 +230,13 @@ module SourceHasOptional {
     // sources
     interface D {
         other?: Base;
->other : Base
->      : ^^^^
+>other : Base | undefined
+>      : ^^^^^^^^^^^^^^^^
     }
     interface E {
         other?: Derived;
->other : Derived
->      : ^^^^^^^
+>other : Derived | undefined
+>      : ^^^^^^^^^^^^^^^^^^^
     }
     interface F {
         other: Derived;

@@ -3,6 +3,7 @@
 === index.tsx ===
 declare const React: any;
 >React : any
+>      : ^^^
 
 export function Foo() {
 >Foo : () => any
@@ -10,7 +11,8 @@ export function Foo() {
 
     // No error; "const" is lowercase and therefore intrinsic.
     return <const T extends/>
-><const T extends/> : error
+><const T extends/> : any
+>                   : ^^^
 >const : any
 >      : ^^^
 >T : true

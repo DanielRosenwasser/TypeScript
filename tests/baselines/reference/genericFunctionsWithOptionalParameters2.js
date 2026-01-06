@@ -14,6 +14,7 @@ utils.fold(null, null, null); // error: Unable to invoke type with no call signa
 
 
 //// [genericFunctionsWithOptionalParameters2.js]
+"use strict";
 var utils;
 utils.fold(); // error
 utils.fold(null); // no error

@@ -15,6 +15,7 @@ var fun: () => I<number>;
 numberI = fun();
 
 //// [typeofSimple.js]
+"use strict";
 var v = 3;
 var v2;
 var v3 = v2; // Not assignment compatible

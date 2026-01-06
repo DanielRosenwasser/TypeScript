@@ -1,3 +1,5 @@
+error TS2318: Cannot find global type 'CallableFunction'.
+error TS2318: Cannot find global type 'NewableFunction'.
 file.tsx(9,15): error TS2769: No overload matches this call.
   Overload 1 of 3, '(): Element', gave the following error.
     Type '{ a: number; }' is not assignable to type 'IntrinsicAttributes'.
@@ -17,6 +19,8 @@ file.tsx(10,15): error TS2769: No overload matches this call.
       Property 'a' is missing in type '{ b: number; } & { "ignore-prop": true; }' but required in type '{ b: unknown; a: unknown; }'.
 
 
+!!! error TS2318: Cannot find global type 'CallableFunction'.
+!!! error TS2318: Cannot find global type 'NewableFunction'.
 ==== file.tsx (2 errors) ====
     import React = require('react')
     

@@ -1,8 +1,9 @@
 overloadsWithinClasses.ts(3,12): error TS2393: Duplicate function implementation.
 overloadsWithinClasses.ts(5,12): error TS2393: Duplicate function implementation.
+overloadsWithinClasses.ts(11,12): error TS7010: 'fnOverload', which lacks return-type annotation, implicitly has an 'any' return type.
 
 
-==== overloadsWithinClasses.ts (2 errors) ====
+==== overloadsWithinClasses.ts (3 errors) ====
     class foo {
      
         static fnOverload( ) {}
@@ -18,6 +19,8 @@ overloadsWithinClasses.ts(5,12): error TS2393: Duplicate function implementation
     class bar {
      
         static fnOverload( );
+               ~~~~~~~~~~
+!!! error TS7010: 'fnOverload', which lacks return-type annotation, implicitly has an 'any' return type.
      
         static fnOverload(foo?: string){ } // no error
      

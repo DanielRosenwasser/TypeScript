@@ -7,6 +7,7 @@ var r = x2[0]; // string
 r = 0; //error
 
 //// [indexIntoArraySubclass.js]
+"use strict";
 var x2;
 var r = x2[0]; // string
 r = 0; //error

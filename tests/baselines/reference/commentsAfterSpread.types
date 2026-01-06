@@ -7,14 +7,19 @@ const identity = (a) => a;
 >(a) => a : (a: any) => any
 >         : ^ ^^^^^^^^^^^^^
 >a : any
+>  : ^^^
 >a : any
+>  : ^^^
 
 const a = {
 >a : any
+>  : ^^^
 >{  .../*#__PURE__*/identity({    b: 1  })} : any
+>                                           : ^^^
 
   .../*#__PURE__*/identity({
 >identity({    b: 1  }) : any
+>                       : ^^^
 >identity : (a: any) => any
 >         : ^ ^^^^^^^^^^^^^
 >{    b: 1  } : { b: number; }
@@ -31,11 +36,14 @@ const a = {
 
 const b = {
 >b : any
+>  : ^^^
 >{  ...  /*#__PURE__*/identity({    b: 1  })} : any
+>                                             : ^^^
 
   ...
   /*#__PURE__*/identity({
 >identity({    b: 1  }) : any
+>                       : ^^^
 >identity : (a: any) => any
 >         : ^ ^^^^^^^^^^^^^
 >{    b: 1  } : { b: number; }
@@ -52,12 +60,15 @@ const b = {
 
 const c = {
 >c : any
+>  : ^^^
 >{  ...  /*#__PURE__*/  identity({    b: 1  })} : any
+>                                               : ^^^
 
   ...
   /*#__PURE__*/
   identity({
 >identity({    b: 1  }) : any
+>                       : ^^^
 >identity : (a: any) => any
 >         : ^ ^^^^^^^^^^^^^
 >{    b: 1  } : { b: number; }
@@ -74,11 +85,14 @@ const c = {
 
 const d = {
 >d : any
+>  : ^^^
 >{  .../*#__PURE__*/  identity({    b: 1  })} : any
+>                                             : ^^^
 
   .../*#__PURE__*/
   identity({
 >identity({    b: 1  }) : any
+>                       : ^^^
 >identity : (a: any) => any
 >         : ^ ^^^^^^^^^^^^^
 >{    b: 1  } : { b: number; }
@@ -107,6 +121,7 @@ function e (.../* comment e */args) {
 >[.../* comment eab */args] : any[]
 >                           : ^^^^^
 >.../* comment eab */args : any
+>                         : ^^^
 >args : any[]
 >     : ^^^^^
 
@@ -125,6 +140,7 @@ function f (
 
   first,
 >first : any
+>      : ^^^
 
   .../* comment f */rest
 >rest : any[]
@@ -146,6 +162,7 @@ function g (
 
   first,
 >first : any
+>      : ^^^
 
   .../* comment g */
   rest
@@ -161,6 +178,7 @@ function g (
 >[.../* comment gab */    rest  ] : any[]
 >                                 : ^^^^^
 >.../* comment gab */    rest : any
+>                             : ^^^
 
     rest
 >rest : any[]
@@ -198,6 +216,7 @@ const i = (
 
   first, .../* comment i */rest
 >first : any
+>      : ^^^
 >rest : any[]
 >     : ^^^^^
 
@@ -217,6 +236,7 @@ const j = (
 
   first,
 >first : any
+>      : ^^^
 
   .../* comment j */
   rest

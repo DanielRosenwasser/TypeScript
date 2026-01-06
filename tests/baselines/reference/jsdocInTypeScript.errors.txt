@@ -1,18 +1,25 @@
+jsdocInTypeScript.ts(6,5): error TS2564: Property 'prop' has no initializer and is not definitely assigned in the constructor.
 jsdocInTypeScript.ts(16,23): error TS2304: Cannot find name 'MyType'.
 jsdocInTypeScript.ts(23,33): error TS2362: The left-hand side of an arithmetic operation must be of type 'any', 'number', 'bigint' or an enum type.
 jsdocInTypeScript.ts(25,3): error TS2345: Argument of type 'number' is not assignable to parameter of type 'boolean'.
 jsdocInTypeScript.ts(25,15): error TS2339: Property 'length' does not exist on type 'number'.
 jsdocInTypeScript.ts(30,3): error TS2339: Property 'x' does not exist on type '{}'.
 jsdocInTypeScript.ts(42,12): error TS2503: Cannot find namespace 'N'.
+jsdocInTypeScript.ts(48,21): error TS7006: Parameter 'a' implicitly has an 'any' type.
+jsdocInTypeScript.ts(48,24): error TS7006: Parameter 'b' implicitly has an 'any' type.
+jsdocInTypeScript.ts(52,1): error TS7053: Element implicitly has an 'any' type because expression of type '""' can't be used to index type '{}'.
+  Property '' does not exist on type '{}'.
 
 
-==== jsdocInTypeScript.ts (6 errors) ====
+==== jsdocInTypeScript.ts (10 errors) ====
     // JSDoc typedef tags are not bound TypeScript files.
     /** @typedef {function} T */
     declare const x: T;
     
     class T {
         prop: number;
+        ~~~~
+!!! error TS2564: Property 'prop' has no initializer and is not definitely assigned in the constructor.
     }
     
     x.prop;
@@ -67,10 +74,17 @@ jsdocInTypeScript.ts(42,12): error TS2503: Cannot find namespace 'N'.
      * @type {{foo: (function(string, string): string)}}
      */
     const obj = { foo: (a, b) => a + b };
+                        ~
+!!! error TS7006: Parameter 'a' implicitly has an 'any' type.
+                           ~
+!!! error TS7006: Parameter 'b' implicitly has an 'any' type.
     
     /** @enum {string} */
     var E = {};
     E[""];
+    ~~~~~
+!!! error TS7053: Element implicitly has an 'any' type because expression of type '""' can't be used to index type '{}'.
+!!! error TS7053:   Property '' does not exist on type '{}'.
     
     // make sure import types in JSDoc are not resolved
     /** @type {import("should-not-be-resolved").Type} */

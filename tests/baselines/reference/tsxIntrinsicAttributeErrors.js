@@ -33,5 +33,6 @@ var E: I;
 
 
 //// [tsxIntrinsicAttributeErrors.jsx]
+"use strict";
 var E;
 <E x={10}/>;

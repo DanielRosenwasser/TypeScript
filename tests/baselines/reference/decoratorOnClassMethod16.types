@@ -3,6 +3,7 @@
 === decoratorOnClassMethod16.ts ===
 declare var decorator: any;
 >decorator : any
+>          : ^^^
 
 class Foo {
 >Foo : Foo
@@ -10,9 +11,11 @@ class Foo {
 
     private prop
 >prop : any
+>     : ^^^
 
     @decorator
 >decorator : any
+>          : ^^^
 
     foo() {
 >foo : () => number

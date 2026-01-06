@@ -11,5 +11,6 @@ export class Logger {
 
      public
 >public : any
+>       : ^^^
 }
 

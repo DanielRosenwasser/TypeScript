@@ -67,6 +67,7 @@ var resultIsStringOrBoolean3 = typeof condString ? exprString1 : exprBoolean1; /
 var resultIsStringOrBoolean4 = condString.toUpperCase ? exprString1 : exprBoolean1; // union
 
 //// [conditionalOperatorConditoinIsStringType.js]
+"use strict";
 //Cond ? Expr1 : Expr2,  Cond is of string type, Expr1 and Expr2 have the same type
 var condString;
 var exprAny1;

@@ -8,6 +8,7 @@ function f({} = a, [] = a, { p: {} = a} = a) {
 }
 
 //// [declarationEmitBindingPatterns.js]
+"use strict";
 var k = function (_a) {
     var _b = _a.x, z = _b === void 0 ? 'y' : _b;
 };
@@ -21,7 +22,7 @@ function f(_a, _b, _c) {
 
 //// [declarationEmitBindingPatterns.d.ts]
 declare const k: ({ x: z }: {
-    x?: string;
+    x?: string | undefined;
 }) => void;
 declare var a: any;
 declare function f({}?: any, []?: any, { p: {} }?: any): void;

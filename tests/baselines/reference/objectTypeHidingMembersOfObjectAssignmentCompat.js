@@ -24,6 +24,7 @@ o = a; // error
 a = o; // ok
 
 //// [objectTypeHidingMembersOfObjectAssignmentCompat.js]
+"use strict";
 var i;
 var o;
 o = i; // error

@@ -1,13 +1,16 @@
 nullishCoalescingOperatorInParameterInitializer.2.ts(3,7): error TS2373: Parameter 'b' cannot reference identifier 'a' declared after it.
+nullishCoalescingOperatorInParameterInitializer.2.ts(3,7): error TS2722: Cannot invoke an object which is possibly 'undefined'.
 nullishCoalescingOperatorInParameterInitializer.2.ts(6,23): error TS2373: Parameter 'd' cannot reference identifier 'x' declared after it.
 
 
-==== nullishCoalescingOperatorInParameterInitializer.2.ts (2 errors) ====
+==== nullishCoalescingOperatorInParameterInitializer.2.ts (3 errors) ====
     // https://github.com/microsoft/TypeScript/issues/36295
     const a = (): string | undefined => undefined;
     ((b = a() ?? "d") => { var a; })();
           ~
 !!! error TS2373: Parameter 'b' cannot reference identifier 'a' declared after it.
+          ~
+!!! error TS2722: Cannot invoke an object which is possibly 'undefined'.
     
     const x = "";
     ((b = a() ?? "d", d = x) => { var x; })();

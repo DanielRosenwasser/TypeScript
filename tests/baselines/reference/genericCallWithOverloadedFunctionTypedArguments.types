@@ -65,10 +65,12 @@ module NonGenericParameter {
 >             : ^^^ ^^       ^^^       ^^^ ^^      ^^^      ^^^
 >foo4 : (cb: typeof a) => { (x: boolean): boolean; (x: string): string; }
 >     : ^  ^^        ^^^^^^^^ ^^       ^^^       ^^^ ^^      ^^^      ^^^
->x => x : (x: any) => any
->       : ^ ^^^^^^^^^^^^^
->x : any
->x : any
+>x => x : (x: string | boolean) => string | boolean
+>       : ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>x : string | boolean
+>  : ^^^^^^^^^^^^^^^^
+>x : string | boolean
+>  : ^^^^^^^^^^^^^^^^
 }
 
 module GenericParameter {
@@ -91,16 +93,18 @@ module GenericParameter {
     }
 
     var r5 = foo5(x => x); // any => string (+1 overload) [inferences are made for T, but lambda not contextually typed]. T is any
->r5 : { (x: any): string; (x: number): any; }
->   : ^^^ ^^^^^^^^      ^^^ ^^      ^^^^^^^^^
->foo5(x => x) : { (x: any): string; (x: number): any; }
->             : ^^^ ^^^^^^^^      ^^^ ^^      ^^^^^^^^^
+>r5 : { (x: unknown): string; (x: number): unknown; }
+>   : ^^^ ^^^^^^^^^^^^      ^^^ ^^      ^^^^^^^^^^^^^
+>foo5(x => x) : { (x: unknown): string; (x: number): unknown; }
+>             : ^^^ ^^^^^^^^^^^^      ^^^ ^^      ^^^^^^^^^^^^^
 >foo5 : <T>(cb: { (x: T): string; (x: number): T; }) => { (x: T): string; (x: number): T; }
 >     : ^ ^^  ^^                                   ^^^^^^^^ ^^ ^^^      ^^^ ^^      ^^^ ^^^
->x => x : (x: any) => any
->       : ^ ^^^^^^^^^^^^^
->x : any
->x : any
+>x => x : (x: unknown) => unknown
+>       : ^ ^^^^^^^^^^^^^^^^^^^^^
+>x : unknown
+>  : ^^^^^^^
+>x : unknown
+>  : ^^^^^^^
 
     var a: { <T>(x: T): string; <T>(x: number): T; }
 >a : { <T>(x: T): string; <T>(x: number): T; }
@@ -129,8 +133,8 @@ module GenericParameter {
 >  : ^
 >x : T
 >  : ^
->y : T
->  : ^
+>y : T | undefined
+>  : ^^^^^^^^^^^^^
 
         return cb;
 >cb : { (x: T): string; (x: T, y?: T): string; }
@@ -138,16 +142,18 @@ module GenericParameter {
     }
 
     var r8 = foo6(x => x); // any => string (+1 overload) [inferences are made for T, but lambda not contextually typed]. T is any
->r8 : { (x: any): string; (x: any, y?: any): string; }
->   : ^^^ ^^^^^^^^      ^^^ ^^^^^^^ ^^^^^^^^^      ^^^
->foo6(x => x) : { (x: any): string; (x: any, y?: any): string; }
->             : ^^^ ^^^^^^^^      ^^^ ^^^^^^^ ^^^^^^^^^      ^^^
+>r8 : { (x: unknown): string; (x: unknown, y?: unknown): string; }
+>   : ^^^ ^^^^^^^^^^^^      ^^^ ^^^^^^^^^^^ ^^^^^^^^^^^^^      ^^^
+>foo6(x => x) : { (x: unknown): string; (x: unknown, y?: unknown): string; }
+>             : ^^^ ^^^^^^^^^^^^      ^^^ ^^^^^^^^^^^ ^^^^^^^^^^^^^      ^^^
 >foo6 : <T>(cb: { (x: T): string; (x: T, y?: T): string; }) => { (x: T): string; (x: T, y?: T): string; }
 >     : ^ ^^  ^^                                          ^^^^^^^^ ^^ ^^^      ^^^ ^^ ^^ ^^^ ^^^      ^^^
->x => x : (x: any) => any
->       : ^ ^^^^^^^^^^^^^
->x : any
->x : any
+>x => x : (x: unknown) => unknown
+>       : ^ ^^^^^^^^^^^^^^^^^^^^^
+>x : unknown
+>  : ^^^^^^^
+>x : unknown
+>  : ^^^^^^^
 
     var r9 = foo6(<T>(x: T) => ''); // any => string (+1 overload)
 >r9 : { (x: unknown): string; (x: unknown, y?: unknown): string; }
@@ -174,8 +180,8 @@ module GenericParameter {
 >                       : ^ ^^ ^^ ^^ ^^^ ^^^^^^^^^^^
 >x : T
 >  : ^
->y : T
->  : ^
+>y : T | undefined
+>  : ^^^^^^^^^^^^^
 >'' : ""
 >   : ^^
 
@@ -190,8 +196,8 @@ module GenericParameter {
 >  : ^
 >x : T
 >  : ^
->y : T
->  : ^
+>y : T | undefined
+>  : ^^^^^^^^^^^^^
 
         return cb;
 >cb : { (x: T): string; (x: T, y?: T): string; }
@@ -199,24 +205,26 @@ module GenericParameter {
     }
 
     var r12 = foo7(1, (x) => x); // any => string (+1 overload) [inferences are made for T, but lambda not contextually typed]
->r12 : { (x: any): string; (x: any, y?: any): string; }
->    : ^^^ ^^^^^^^^      ^^^ ^^^^^^^ ^^^^^^^^^      ^^^
->foo7(1, (x) => x) : { (x: any): string; (x: any, y?: any): string; }
->                  : ^^^ ^^^^^^^^      ^^^ ^^^^^^^ ^^^^^^^^^      ^^^
+>r12 : { (x: number): string; (x: number, y?: number | undefined): string; }
+>    : ^^^ ^^^^^^^^^^^      ^^^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^^^^^      ^^^
+>foo7(1, (x) => x) : { (x: number): string; (x: number, y?: number | undefined): string; }
+>                  : ^^^ ^^^^^^^^^^^      ^^^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^^^^^      ^^^
 >foo7 : <T>(x: T, cb: { (x: T): string; (x: T, y?: T): string; }) => { (x: T): string; (x: T, y?: T): string; }
 >     : ^ ^^ ^^ ^^  ^^                                          ^^^^^^^^ ^^ ^^^      ^^^ ^^ ^^ ^^^ ^^^      ^^^
 >1 : 1
 >  : ^
->(x) => x : (x: any) => any
->         : ^ ^^^^^^^^^^^^^
->x : any
->x : any
+>(x) => x : (x: number) => number
+>         : ^ ^^^^^^^^^^^^^^^^^^^
+>x : number
+>  : ^^^^^^
+>x : number
+>  : ^^^^^^
 
     var r13 = foo7(1, <T>(x: T) => ''); // any => string (+1 overload) [inferences are made for T, but lambda not contextually typed]
->r13 : { (x: unknown): string; (x: unknown, y?: unknown): string; }
->    : ^^^ ^^^^^^^^^^^^      ^^^ ^^^^^^^^^^^ ^^^^^^^^^^^^^      ^^^
->foo7(1, <T>(x: T) => '') : { (x: unknown): string; (x: unknown, y?: unknown): string; }
->                         : ^^^ ^^^^^^^^^^^^      ^^^ ^^^^^^^^^^^ ^^^^^^^^^^^^^      ^^^
+>r13 : { (x: 1): string; (x: 1, y?: 1 | undefined): string; }
+>    : ^^^ ^^^^^^      ^^^ ^^^^^ ^^^^^^^^^^^^^^^^^^^      ^^^
+>foo7(1, <T>(x: T) => '') : { (x: 1): string; (x: 1, y?: 1 | undefined): string; }
+>                         : ^^^ ^^^^^^      ^^^ ^^^^^ ^^^^^^^^^^^^^^^^^^^      ^^^
 >foo7 : <T>(x: T, cb: { (x: T): string; (x: T, y?: T): string; }) => { (x: T): string; (x: T, y?: T): string; }
 >     : ^ ^^ ^^ ^^  ^^                                          ^^^^^^^^ ^^ ^^^      ^^^ ^^ ^^ ^^^ ^^^      ^^^
 >1 : 1
@@ -237,10 +245,10 @@ module GenericParameter {
 >  : ^^^^^^
 
     var r14 = foo7(1, a); // any => string (+1 overload) [inferences are made for T, but lambda not contextually typed]
->r14 : { (x: unknown): string; (x: unknown, y?: unknown): string; }
->    : ^^^ ^^^^^^^^^^^^      ^^^ ^^^^^^^^^^^ ^^^^^^^^^^^^^      ^^^
->foo7(1, a) : { (x: unknown): string; (x: unknown, y?: unknown): string; }
->           : ^^^ ^^^^^^^^^^^^      ^^^ ^^^^^^^^^^^ ^^^^^^^^^^^^^      ^^^
+>r14 : { (x: 1): string; (x: 1, y?: 1 | undefined): string; }
+>    : ^^^ ^^^^^^      ^^^ ^^^^^ ^^^^^^^^^^^^^^^^^^^      ^^^
+>foo7(1, a) : { (x: 1): string; (x: 1, y?: 1 | undefined): string; }
+>           : ^^^ ^^^^^^      ^^^ ^^^^^ ^^^^^^^^^^^^^^^^^^^      ^^^
 >foo7 : <T>(x: T, cb: { (x: T): string; (x: T, y?: T): string; }) => { (x: T): string; (x: T, y?: T): string; }
 >     : ^ ^^ ^^ ^^  ^^                                          ^^^^^^^^ ^^ ^^^      ^^^ ^^ ^^ ^^^ ^^^      ^^^
 >1 : 1

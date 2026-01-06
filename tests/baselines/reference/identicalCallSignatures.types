@@ -6,9 +6,11 @@
 interface I {
     (x): number;
 >x : any
+>  : ^^^
 
     (x: any): number;
 >x : any
+>  : ^^^
 
     <T>(x: T): T;
 >x : T
@@ -35,9 +37,11 @@ var a: {
 
     (x): number;
 >x : any
+>  : ^^^
 
     (x: any): number;
 >x : any
+>  : ^^^
 
     <T>(x: T): T;
 >x : T

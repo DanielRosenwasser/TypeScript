@@ -78,6 +78,7 @@ strOrNum = unionWithRestParameter4("hello", "world");
 
 
 //// [unionTypeCallSignatures.js]
+"use strict";
 var numOrDate;
 var strOrBoolean;
 var strOrNum;

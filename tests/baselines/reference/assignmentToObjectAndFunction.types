@@ -69,8 +69,8 @@ module bar {
 >      : ^       ^^      ^^        ^^^      ^^^^^^^^^
 >thisArg : string
 >        : ^^^^^^
->argArray : string
->         : ^^^^^^
+>argArray : string | undefined
+>         : ^^^^^^^^^^^^^^^^^^
 }
 
 var goodFundule2: Function = bar; // ok

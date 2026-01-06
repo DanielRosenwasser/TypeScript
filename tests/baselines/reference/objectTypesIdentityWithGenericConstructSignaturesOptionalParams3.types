@@ -23,16 +23,16 @@ class C<T, U> {
     constructor(x: T, y?: U) { return null; }
 >x : T
 >  : ^
->y : U
->  : ^
+>y : U | undefined
+>  : ^^^^^^^^^^^^^
 }
 
 interface I<T, U> {
     new(x: T, y?: U): B<T, U>;
 >x : T
 >  : ^
->y : U
->  : ^
+>y : U | undefined
+>  : ^^^^^^^^^^^^^
 }
 
 interface I2 {
@@ -48,8 +48,8 @@ var a: { new <T, U>(x: T, y?: U): B<T, U> };
 >  : ^^^^^ ^^ ^^ ^^ ^^ ^^^ ^^^^^       
 >x : T
 >  : ^
->y : U
->  : ^
+>y : U | undefined
+>  : ^^^^^^^^^^^^^
 
 var b = { new<T, U>(x: T, y: U) { return new C<T, U>(x, y); } }; // not a construct signature, function called new
 >b : { "new"<T, U>(x: T, y: U): C<T, U>; }
@@ -87,6 +87,7 @@ function foo1b(x: any) { }
 >foo1b : { (x: B<string, number>): any; (x: B<string, number>): any; }
 >      : ^^^ ^^                 ^^^^^^^^^ ^^                 ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo1c(x: C<string, number>);
 >foo1c : { (x: C<string, number>): any; (x: C<string, number>): any; }
@@ -104,6 +105,7 @@ function foo1c(x: any) { }
 >foo1c : { (x: C<string, number>): any; (x: C<string, number>): any; }
 >      : ^^^ ^^                 ^^^^^^^^^ ^^                 ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo2(x: I<string, number>);
 >foo2 : { (x: I<string, number>): any; (x: I<string, number>): any; }
@@ -121,6 +123,7 @@ function foo2(x: any) { }
 >foo2 : { (x: I<string, number>): any; (x: I<string, number>): any; }
 >     : ^^^ ^^                 ^^^^^^^^^ ^^                 ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo3(x: typeof a);
 >foo3 : { (x: typeof a): any; (x: typeof a): any; }
@@ -142,6 +145,7 @@ function foo3(x: any) { }
 >foo3 : { (x: typeof a): any; (x: typeof a): any; }
 >     : ^^^ ^^        ^^^^^^^^^ ^^        ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo4(x: typeof b);
 >foo4 : { (x: typeof b): any; (x: typeof b): any; }
@@ -163,6 +167,7 @@ function foo4(x: any) { }
 >foo4 : { (x: typeof b): any; (x: typeof b): any; }
 >     : ^^^ ^^        ^^^^^^^^^ ^^        ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo8(x: B<string, number>);
 >foo8 : { (x: B<string, number>): any; (x: I<string, number>): any; }
@@ -180,6 +185,7 @@ function foo8(x: any) { }
 >foo8 : { (x: B<string, number>): any; (x: I<string, number>): any; }
 >     : ^^^ ^^                 ^^^^^^^^^ ^^                 ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo9(x: B<string, number>);
 >foo9 : { (x: B<string, number>): any; (x: C<string, number>): any; }
@@ -197,6 +203,7 @@ function foo9(x: any) { }
 >foo9 : { (x: B<string, number>): any; (x: C<string, number>): any; }
 >     : ^^^ ^^                 ^^^^^^^^^ ^^                 ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo10(x: B<string, number>);
 >foo10 : { (x: B<string, number>): any; (x: typeof a): any; }
@@ -216,6 +223,7 @@ function foo10(x: any) { }
 >foo10 : { (x: B<string, number>): any; (x: typeof a): any; }
 >      : ^^^ ^^                 ^^^^^^^^^ ^^        ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo11(x: B<string, number>);
 >foo11 : { (x: B<string, number>): any; (x: typeof b): any; }
@@ -235,6 +243,7 @@ function foo11(x: any) { }
 >foo11 : { (x: B<string, number>): any; (x: typeof b): any; }
 >      : ^^^ ^^                 ^^^^^^^^^ ^^        ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo12(x: I<string, number>);
 >foo12 : { (x: I<string, number>): any; (x: C<string, number>): any; }
@@ -252,6 +261,7 @@ function foo12(x: any) { }
 >foo12 : { (x: I<string, number>): any; (x: C<string, number>): any; }
 >      : ^^^ ^^                 ^^^^^^^^^ ^^                 ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo12b(x: I2);
 >foo12b : { (x: I2): any; (x: C<string, number>): any; }
@@ -269,6 +279,7 @@ function foo12b(x: any) { }
 >foo12b : { (x: I2): any; (x: C<string, number>): any; }
 >       : ^^^ ^^  ^^^^^^^^^ ^^                 ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo13(x: I<string, number>);
 >foo13 : { (x: I<string, number>): any; (x: typeof a): any; }
@@ -288,6 +299,7 @@ function foo13(x: any) { }
 >foo13 : { (x: I<string, number>): any; (x: typeof a): any; }
 >      : ^^^ ^^                 ^^^^^^^^^ ^^        ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo14(x: I<string, number>);
 >foo14 : { (x: I<string, number>): any; (x: typeof b): any; }
@@ -307,4 +319,5 @@ function foo14(x: any) { }
 >foo14 : { (x: I<string, number>): any; (x: typeof b): any; }
 >      : ^^^ ^^                 ^^^^^^^^^ ^^        ^^^^^^^^^
 >x : any
+>  : ^^^
 

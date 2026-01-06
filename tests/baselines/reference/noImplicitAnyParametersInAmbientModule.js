@@ -48,3 +48,4 @@ declare module D_M {
 }
 
 //// [noImplicitAnyParametersInAmbientModule.js]
+"use strict";

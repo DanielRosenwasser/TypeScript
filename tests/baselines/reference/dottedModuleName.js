@@ -22,6 +22,7 @@ module M.N {
 
 
 //// [dottedModuleName.js]
+"use strict";
 var M;
 (function (M) {
     var N;

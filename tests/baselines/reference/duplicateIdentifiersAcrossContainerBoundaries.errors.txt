@@ -2,9 +2,10 @@ duplicateIdentifiersAcrossContainerBoundaries.ts(9,21): error TS2814: Function w
 duplicateIdentifiersAcrossContainerBoundaries.ts(12,18): error TS2813: Class declaration cannot implement overload list for 'f'.
 duplicateIdentifiersAcrossContainerBoundaries.ts(37,12): error TS2300: Duplicate identifier 'x'.
 duplicateIdentifiersAcrossContainerBoundaries.ts(41,16): error TS2300: Duplicate identifier 'x'.
+duplicateIdentifiersAcrossContainerBoundaries.ts(50,21): error TS7010: 'F', which lacks return-type annotation, implicitly has an 'any' return type.
 
 
-==== duplicateIdentifiersAcrossContainerBoundaries.ts (4 errors) ====
+==== duplicateIdentifiersAcrossContainerBoundaries.ts (5 errors) ====
     module M {
         export interface I { }
     }
@@ -65,5 +66,7 @@ duplicateIdentifiersAcrossContainerBoundaries.ts(41,16): error TS2300: Duplicate
     }
     declare module N {
         export function F(); // no error because function is ambient
+                        ~
+!!! error TS7010: 'F', which lacks return-type annotation, implicitly has an 'any' return type.
     }
     

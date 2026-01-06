@@ -17,3 +17,4 @@ declare module M {
 
 
 //// [externSyntax.js]
+"use strict";

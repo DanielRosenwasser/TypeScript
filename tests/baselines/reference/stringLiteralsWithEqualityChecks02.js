@@ -26,6 +26,7 @@ b = "bar" != y;
 
 
 //// [stringLiteralsWithEqualityChecks02.js]
+"use strict";
 var x;
 var y;
 var b;

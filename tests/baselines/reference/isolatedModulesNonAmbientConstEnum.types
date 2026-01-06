@@ -21,4 +21,5 @@ var e = E.X;
 
 export var x;
 >x : any
+>  : ^^^
 

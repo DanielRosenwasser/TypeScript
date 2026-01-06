@@ -1,14 +1,20 @@
 unusedLocalsAndParameters.ts(4,12): error TS6133: 'a' is declared but its value is never read.
+unusedLocalsAndParameters.ts(4,12): error TS7006: Parameter 'a' implicitly has an 'any' type.
 unusedLocalsAndParameters.ts(9,22): error TS6133: 'a' is declared but its value is never read.
+unusedLocalsAndParameters.ts(9,22): error TS7006: Parameter 'a' implicitly has an 'any' type.
 unusedLocalsAndParameters.ts(15,5): error TS6133: 'farrow' is declared but its value is never read.
 unusedLocalsAndParameters.ts(15,15): error TS6133: 'a' is declared but its value is never read.
+unusedLocalsAndParameters.ts(15,15): error TS7006: Parameter 'a' implicitly has an 'any' type.
 unusedLocalsAndParameters.ts(18,7): error TS6196: 'C' is declared but never used.
 unusedLocalsAndParameters.ts(20,12): error TS6133: 'a' is declared but its value is never read.
+unusedLocalsAndParameters.ts(20,12): error TS7006: Parameter 'a' implicitly has an 'any' type.
 unusedLocalsAndParameters.ts(23,11): error TS6133: 'v' is declared but its value is never read.
 unusedLocalsAndParameters.ts(27,5): error TS6133: 'E' is declared but its value is never read.
 unusedLocalsAndParameters.ts(29,12): error TS6133: 'a' is declared but its value is never read.
+unusedLocalsAndParameters.ts(29,12): error TS7006: Parameter 'a' implicitly has an 'any' type.
 unusedLocalsAndParameters.ts(32,11): error TS6133: 'v' is declared but its value is never read.
 unusedLocalsAndParameters.ts(38,12): error TS6133: 'a' is declared but its value is never read.
+unusedLocalsAndParameters.ts(38,12): error TS7006: Parameter 'a' implicitly has an 'any' type.
 unusedLocalsAndParameters.ts(41,11): error TS6133: 'v' is declared but its value is never read.
 unusedLocalsAndParameters.ts(48,10): error TS6133: 'i' is declared but its value is never read.
 unusedLocalsAndParameters.ts(52,10): error TS6133: 'i' is declared but its value is never read.
@@ -21,17 +27,20 @@ unusedLocalsAndParameters.ts(79,11): error TS6133: 'N' is declared but its value
 unusedLocalsAndParameters.ts(80,9): error TS6133: 'x' is declared but its value is never read.
 unusedLocalsAndParameters.ts(83,13): error TS2304: Cannot find name 'y'.
 unusedLocalsAndParameters.ts(83,14): error TS1005: ',' expected.
+unusedLocalsAndParameters.ts(84,5): error TS7031: Binding element 'z' implicitly has an 'any' type.
 unusedLocalsAndParameters.ts(84,6): error TS1005: ',' expected.
 unusedLocalsAndParameters.ts(85,1): error TS1109: Expression expected.
 
 
-==== unusedLocalsAndParameters.ts (25 errors) ====
+==== unusedLocalsAndParameters.ts (32 errors) ====
     export { };
     
     // function declaration paramter
     function f(a) {
                ~
 !!! error TS6133: 'a' is declared but its value is never read.
+               ~
+!!! error TS7006: Parameter 'a' implicitly has an 'any' type.
     }
     f(0);
     
@@ -39,6 +48,8 @@ unusedLocalsAndParameters.ts(85,1): error TS1109: Expression expected.
     var fexp = function (a) {
                          ~
 !!! error TS6133: 'a' is declared but its value is never read.
+                         ~
+!!! error TS7006: Parameter 'a' implicitly has an 'any' type.
     };
     
     fexp(0);
@@ -49,6 +60,8 @@ unusedLocalsAndParameters.ts(85,1): error TS1109: Expression expected.
 !!! error TS6133: 'farrow' is declared but its value is never read.
                   ~
 !!! error TS6133: 'a' is declared but its value is never read.
+                  ~
+!!! error TS7006: Parameter 'a' implicitly has an 'any' type.
     };
     
     class C {
@@ -58,6 +71,8 @@ unusedLocalsAndParameters.ts(85,1): error TS1109: Expression expected.
         method(a) {
                ~
 !!! error TS6133: 'a' is declared but its value is never read.
+               ~
+!!! error TS7006: Parameter 'a' implicitly has an 'any' type.
         }
         // Accessor declaration paramter
         set x(v: number) {
@@ -73,6 +88,8 @@ unusedLocalsAndParameters.ts(85,1): error TS1109: Expression expected.
         method(a) {
                ~
 !!! error TS6133: 'a' is declared but its value is never read.
+               ~
+!!! error TS7006: Parameter 'a' implicitly has an 'any' type.
         }
         // Accessor declaration paramter
         set x(v: number) {
@@ -86,6 +103,8 @@ unusedLocalsAndParameters.ts(85,1): error TS1109: Expression expected.
         method(a) {
                ~
 !!! error TS6133: 'a' is declared but its value is never read.
+               ~
+!!! error TS7006: Parameter 'a' implicitly has an 'any' type.
         },
         // Accessor declaration paramter
         set x(v: number) {
@@ -156,6 +175,8 @@ unusedLocalsAndParameters.ts(85,1): error TS1109: Expression expected.
                  ~
 !!! error TS1005: ',' expected.
         z(x);
+        ~
+!!! error TS7031: Binding element 'z' implicitly has an 'any' type.
          ~
 !!! error TS1005: ',' expected.
     }

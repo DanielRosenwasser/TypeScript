@@ -8,6 +8,7 @@ declare module "foo" {
    namespace M {}
    var M;
 >M : any
+>  : ^^^
 
    export = M;
 >M : any
@@ -20,4 +21,5 @@ declare module "bar" {
 
     module "foo" {}
 >"foo" : any
+>      : ^^^
 }

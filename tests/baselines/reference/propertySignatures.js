@@ -23,6 +23,7 @@ test.bar = 2;
 
 
 //// [propertySignatures.js]
+"use strict";
 // Should be error - duplicate identifiers
 var foo1;
 // Should be OK

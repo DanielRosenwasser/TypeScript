@@ -221,10 +221,12 @@ function multiply(a: number, b: number, c?: number, d?, e?) {
 >  : ^^^^^^
 >b : number
 >  : ^^^^^^
->c : number
->  : ^^^^^^
+>c : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >d : any
+>  : ^^^
 >e : any
+>  : ^^^
 }
 /** fn f1 with number
 * @param { string} b about b
@@ -246,10 +248,13 @@ function f1(aOrb, opt?) {
 >f1 : { (a: number): any; (b: string): any; }
 >   : ^^^ ^^      ^^^^^^^^^ ^^      ^^^^^^^^^
 >aOrb : any
+>     : ^^^
 >opt : any
+>    : ^^^
 
     return aOrb;
 >aOrb : any
+>     : ^^^
 }
 /** This is subtract function
 @param { a
@@ -266,14 +271,14 @@ function subtract(a: number, b: number, c?: () => string, d?: () => string, e?: 
 >  : ^^^^^^
 >b : number
 >  : ^^^^^^
->c : () => string
->  : ^^^^^^      
->d : () => string
->  : ^^^^^^      
->e : () => string
->  : ^^^^^^      
->f : () => string
->  : ^^^^^^      
+>c : (() => string) | undefined
+>  : ^^^^^^^      ^^^^^^^^^^^^^
+>d : (() => string) | undefined
+>  : ^^^^^^^      ^^^^^^^^^^^^^
+>e : (() => string) | undefined
+>  : ^^^^^^^      ^^^^^^^^^^^^^
+>f : (() => string) | undefined
+>  : ^^^^^^^      ^^^^^^^^^^^^^
 }
 /** this is square function
 @paramTag { number } a this is input number of paramTag

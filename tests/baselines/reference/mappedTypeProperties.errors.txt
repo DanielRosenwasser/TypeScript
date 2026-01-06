@@ -2,7 +2,9 @@ mappedTypeProperties.ts(3,5): error TS7061: A mapped type may not declare proper
 mappedTypeProperties.ts(9,5): error TS7061: A mapped type may not declare properties or methods.
 mappedTypeProperties.ts(14,5): error TS7061: A mapped type may not declare properties or methods.
 mappedTypeProperties.ts(18,5): error TS7061: A mapped type may not declare properties or methods.
+mappedTypeProperties.ts(21,22): error TS7039: Mapped object type implicitly has an 'any' template type.
 mappedTypeProperties.ts(23,5): error TS7061: A mapped type may not declare properties or methods.
+mappedTypeProperties.ts(25,23): error TS7039: Mapped object type implicitly has an 'any' template type.
 mappedTypeProperties.ts(27,5): error TS7061: A mapped type may not declare properties or methods.
 mappedTypeProperties.ts(31,5): error TS7061: A mapped type may not declare properties or methods.
 mappedTypeProperties.ts(34,5): error TS7061: A mapped type may not declare properties or methods.
@@ -18,7 +20,7 @@ mappedTypeProperties.ts(40,11): error TS2322: Type 'string' is not assignable to
 mappedTypeProperties.ts(40,17): error TS2363: The right-hand side of an arithmetic operation must be of type 'any', 'number', 'bigint' or an enum type.
 
 
-==== mappedTypeProperties.ts (18 errors) ====
+==== mappedTypeProperties.ts (20 errors) ====
     export type PlaceType = 'openSky' | 'roofed' | 'garage'
     type Before = {
         model: 'hour' | 'day';
@@ -48,17 +50,27 @@ mappedTypeProperties.ts(40,17): error TS2363: The right-hand side of an arithmet
     }
     
     type AfterImplicit = {
+                         ~
         [placeType in PlaceType]
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
         model: 'hour' | 'day';
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~
         ~~~~~
 !!! error TS7061: A mapped type may not declare properties or methods.
     }
+    ~
+!!! error TS7039: Mapped object type implicitly has an 'any' template type.
     type AfterImplicitQ = {
+                          ~
         [placeType in PlaceType]?
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
         model: 'hour' | 'day'
+    ~~~~~~~~~~~~~~~~~~~~~~~~~
         ~~~~~
 !!! error TS7061: A mapped type may not declare properties or methods.
     }
+    ~
+!!! error TS7039: Mapped object type implicitly has an 'any' template type.
     
     interface I {
         [P in PlaceType]: any

@@ -1,12 +1,12 @@
-noImplicitReturnsWithoutReturnExpression.ts(2,5): error TS7030: Not all code paths return a value.
-noImplicitReturnsWithoutReturnExpression.ts(22,9): error TS7030: Not all code paths return a value.
+noImplicitReturnsWithoutReturnExpression.ts(2,5): error TS2322: Type 'undefined' is not assignable to type 'number'.
+noImplicitReturnsWithoutReturnExpression.ts(17,37): error TS7006: Parameter 'x' implicitly has an 'any' type.
 
 
 ==== noImplicitReturnsWithoutReturnExpression.ts (2 errors) ====
     function isMissingReturnExpression(): number {
         return;
         ~~~~~~
-!!! error TS7030: Not all code paths return a value.
+!!! error TS2322: Type 'undefined' is not assignable to type 'number'.
     }
     
     function isMissingReturnExpression2(): any {
@@ -22,13 +22,13 @@ noImplicitReturnsWithoutReturnExpression.ts(22,9): error TS7030: Not all code pa
     }
     
     function isMissingReturnExpression5(x) {
+                                        ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         if (x) {
             return 0;
         }
         else {
             return;
-            ~~~~~~
-!!! error TS7030: Not all code paths return a value.
         }
     }
     

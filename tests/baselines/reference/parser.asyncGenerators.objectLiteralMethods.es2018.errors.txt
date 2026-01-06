@@ -4,12 +4,18 @@ asyncGeneratorSetAccessorIsError.ts(2,17): error TS1005: '(' expected.
 awaitInParameterInitializerIsError.ts(2,19): error TS2524: 'await' expressions cannot be used in a parameter initializer.
 awaitMissingValueIsError.ts(3,14): error TS1109: Expression expected.
 awaitParameterIsError.ts(2,15): error TS1359: Identifier expected. 'await' is a reserved word that cannot be used here.
+awaitParameterIsError.ts(2,15): error TS7006: Parameter 'await' implicitly has an 'any' type.
 nestedFunctionDeclarationNamedAwaitIsError.ts(3,18): error TS1359: Identifier expected. 'await' is a reserved word that cannot be used here.
-nestedFunctionDeclarationNamedYieldIsError.ts(3,18): error TS1359: Identifier expected. 'yield' is a reserved word that cannot be used here.
+nestedFunctionDeclarationNamedYieldIsError.ts(3,18): error TS1212: Identifier expected. 'yield' is a reserved word in strict mode.
 nestedFunctionExpressionNamedAwaitIsError.ts(3,28): error TS1359: Identifier expected. 'await' is a reserved word that cannot be used here.
-nestedFunctionExpressionNamedYieldIsError.ts(3,28): error TS1359: Identifier expected. 'yield' is a reserved word that cannot be used here.
+nestedFunctionExpressionNamedYieldIsError.ts(3,28): error TS1212: Identifier expected. 'yield' is a reserved word in strict mode.
+yieldAsTypeIsOk.ts(1,11): error TS1212: Identifier expected. 'yield' is a reserved word in strict mode.
+yieldAsTypeIsOk.ts(4,16): error TS1212: Identifier expected. 'yield' is a reserved word in strict mode.
+yieldInNestedComputedPropertyIsOk.ts(3,22): error TS7057: 'yield' expression implicitly results in an 'any' type because its containing generator lacks a return-type annotation.
 yieldInParameterInitializerIsError.ts(2,19): error TS2523: 'yield' expressions cannot be used in a parameter initializer.
-yieldParameterIsError.ts(2,15): error TS1359: Identifier expected. 'yield' is a reserved word that cannot be used here.
+yieldInParameterInitializerIsError.ts(2,19): error TS7057: 'yield' expression implicitly results in an 'any' type because its containing generator lacks a return-type annotation.
+yieldParameterIsError.ts(2,15): error TS1212: Identifier expected. 'yield' is a reserved word in strict mode.
+yieldParameterIsError.ts(2,15): error TS7006: Parameter 'yield' implicitly has an 'any' type.
 yieldStarMissingValueIsError.ts(3,16): error TS1109: Expression expected.
 
 
@@ -28,18 +34,22 @@ yieldStarMissingValueIsError.ts(3,16): error TS1109: Expression expected.
         async * yield() {
         }
     };
-==== awaitParameterIsError.ts (1 errors) ====
+==== awaitParameterIsError.ts (2 errors) ====
     const o4 = {
         async * f(await) {
                   ~~~~~
 !!! error TS1359: Identifier expected. 'await' is a reserved word that cannot be used here.
+                  ~~~~~
+!!! error TS7006: Parameter 'await' implicitly has an 'any' type.
         }
     };
-==== yieldParameterIsError.ts (1 errors) ====
+==== yieldParameterIsError.ts (2 errors) ====
     const o5 = {
         async * f(yield) {
                   ~~~~~
-!!! error TS1359: Identifier expected. 'yield' is a reserved word that cannot be used here.
+!!! error TS1212: Identifier expected. 'yield' is a reserved word in strict mode.
+                  ~~~~~
+!!! error TS7006: Parameter 'yield' implicitly has an 'any' type.
         }
     };
 ==== awaitInParameterInitializerIsError.ts (1 errors) ====
@@ -49,11 +59,13 @@ yieldStarMissingValueIsError.ts(3,16): error TS1109: Expression expected.
 !!! error TS2524: 'await' expressions cannot be used in a parameter initializer.
         }
     };
-==== yieldInParameterInitializerIsError.ts (1 errors) ====
+==== yieldInParameterInitializerIsError.ts (2 errors) ====
     const o7 = {
         async * f(a = yield) {
                       ~~~~~
 !!! error TS2523: 'yield' expressions cannot be used in a parameter initializer.
+                      ~~~~~
+!!! error TS7057: 'yield' expression implicitly results in an 'any' type because its containing generator lacks a return-type annotation.
         }
     };
 ==== nestedAsyncGeneratorIsOk.ts (0 errors) ====
@@ -68,7 +80,7 @@ yieldStarMissingValueIsError.ts(3,16): error TS1109: Expression expected.
         async * f() {
             function yield() {
                      ~~~~~
-!!! error TS1359: Identifier expected. 'yield' is a reserved word that cannot be used here.
+!!! error TS1212: Identifier expected. 'yield' is a reserved word in strict mode.
             }
         }
     };
@@ -77,7 +89,7 @@ yieldStarMissingValueIsError.ts(3,16): error TS1109: Expression expected.
         async * f() {
             const x = function yield() {
                                ~~~~~
-!!! error TS1359: Identifier expected. 'yield' is a reserved word that cannot be used here.
+!!! error TS1212: Identifier expected. 'yield' is a reserved word in strict mode.
             };
         }
     };
@@ -146,17 +158,23 @@ yieldStarMissingValueIsError.ts(3,16): error TS1109: Expression expected.
             let x: await;
         }
     };
-==== yieldAsTypeIsOk.ts (0 errors) ====
+==== yieldAsTypeIsOk.ts (2 errors) ====
     interface yield {}
+              ~~~~~
+!!! error TS1212: Identifier expected. 'yield' is a reserved word in strict mode.
     const o20 = {
         async * f() {
             let x: yield;
+                   ~~~~~
+!!! error TS1212: Identifier expected. 'yield' is a reserved word in strict mode.
         }
     };
-==== yieldInNestedComputedPropertyIsOk.ts (0 errors) ====
+==== yieldInNestedComputedPropertyIsOk.ts (1 errors) ====
     const o21 = {
         async * f() {
             const x = { [yield]: 1 };
+                         ~~~~~
+!!! error TS7057: 'yield' expression implicitly results in an 'any' type because its containing generator lacks a return-type annotation.
         }
     };
 ==== asyncGeneratorGetAccessorIsError.ts (1 errors) ====

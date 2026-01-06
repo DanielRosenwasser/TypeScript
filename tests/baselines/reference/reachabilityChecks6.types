@@ -13,8 +13,8 @@ function f0(x) {
 }
 
 function f1(x) {
->f1 : (x: any) => number
->   : ^ ^^^^^^^^^^^^^^^^
+>f1 : (x: any) => 1 | undefined
+>   : ^ ^^^^^^^^^^^^^^^^^^^^^^^
 >x : any
 >  : ^^^
 
@@ -85,8 +85,8 @@ function f3_1 (x) {
 }
 
 function f4(x) {
->f4 : (x: any) => number
->   : ^ ^^^^^^^^^^^^^^^^
+>f4 : (x: any) => 1 | undefined
+>   : ^ ^^^^^^^^^^^^^^^^^^^^^^^
 >x : any
 >  : ^^^
 
@@ -101,14 +101,14 @@ function f4(x) {
         }
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
     }
 }
 
 function f5(x) {
->f5 : (x: any) => 1 | 2
->   : ^ ^^^^^^^^^^^^^^^
+>f5 : (x: any) => 1 | 2 | undefined
+>   : ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >x : any
 >  : ^^^
 
@@ -123,8 +123,8 @@ function f5(x) {
         }
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
         return 2;
 >2 : 2
@@ -133,8 +133,8 @@ function f5(x) {
 }
 
 function f6(x) {
->f6 : (x: any) => number
->   : ^ ^^^^^^^^^^^^^^^^
+>f6 : (x: any) => 1 | undefined
+>   : ^ ^^^^^^^^^^^^^^^^^^^^^^^
 >x : any
 >  : ^^^
 
@@ -157,8 +157,8 @@ function f6(x) {
         }
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
     }
 }
 
@@ -186,8 +186,8 @@ function f7(x) {
         }
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
         return 1;
 >1 : 1
@@ -196,8 +196,8 @@ function f7(x) {
 }
 
 function f8(x) {
->f8 : (x: any) => number
->   : ^ ^^^^^^^^^^^^^^^^
+>f8 : (x: any) => 1 | undefined
+>   : ^ ^^^^^^^^^^^^^^^^^^^^^^^
 >x : any
 >  : ^^^
 
@@ -219,8 +219,8 @@ function f8(x) {
         }
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
         return 1;
 >1 : 1
@@ -229,8 +229,8 @@ function f8(x) {
 }
 
 function f9(x) {
->f9 : (x: any) => number
->   : ^ ^^^^^^^^^^^^^^^^
+>f9 : (x: any) => 1 | undefined
+>   : ^ ^^^^^^^^^^^^^^^^^^^^^^^
 >x : any
 >  : ^^^
 
@@ -245,8 +245,8 @@ function f9(x) {
         }
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
         return 1;
 >1 : 1
@@ -273,8 +273,8 @@ function f10(x) {
 >     : ^^^^
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
         return 1;
 >1 : 1
@@ -283,8 +283,8 @@ function f10(x) {
 }
 
 function f11(x) {
->f11 : (x: any) => number
->    : ^ ^^^^^^^^^^^^^^^^
+>f11 : (x: any) => 1 | undefined
+>    : ^ ^^^^^^^^^^^^^^^^^^^^^^^
 >x : any
 >  : ^^^
 
@@ -314,8 +314,8 @@ function f11(x) {
 >     : ^^^^
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
         return 1;
 >1 : 1

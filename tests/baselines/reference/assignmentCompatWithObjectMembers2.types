@@ -27,14 +27,14 @@ var t: T;
 interface S2 { foo: string; bar?: string }
 >foo : string
 >    : ^^^^^^
->bar : string
->    : ^^^^^^
+>bar : string | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 
 interface T2 { foo: string; baz?: string }
 >foo : string
 >    : ^^^^^^
->baz : string
->    : ^^^^^^
+>baz : string | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 
 var s2: S2;
 >s2 : S2
@@ -49,16 +49,16 @@ var a: { foo: string; bar?: string }
 >  : ^^^^^^^      ^^^^^^^^      ^^^
 >foo : string
 >    : ^^^^^^
->bar : string
->    : ^^^^^^
+>bar : string | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 
 var b: { foo: string; baz?: string }
 >b : { foo: string; baz?: string; }
 >  : ^^^^^^^      ^^^^^^^^      ^^^
 >foo : string
 >    : ^^^^^^
->baz : string
->    : ^^^^^^
+>baz : string | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 
 var a2 = { foo: '' };
 >a2 : { foo: string; }

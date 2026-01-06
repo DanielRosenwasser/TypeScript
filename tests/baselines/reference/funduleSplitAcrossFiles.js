@@ -10,8 +10,10 @@ module D {
 D.y;
 
 //// [funduleSplitAcrossFiles_function.js]
+"use strict";
 function D() { }
 //// [funduleSplitAcrossFiles_module.js]
+"use strict";
 var D;
 (function (D) {
     D.y = "hi";

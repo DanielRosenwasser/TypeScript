@@ -8,11 +8,13 @@ var mini = require('./minimatch')
 >require('./minimatch') : typeof mini
 >                       : ^^^^^^^^^^^
 >require : any
+>        : ^^^
 >'./minimatch' : "./minimatch"
 >              : ^^^^^^^^^^^^^
 
 mini.M.defaults()
 >mini.M.defaults() : any
+>                  : ^^^
 >mini.M.defaults : (def: any) => any
 >                : ^   ^^^^^^^^^^^^^
 >mini.M : typeof M
@@ -59,9 +61,11 @@ mini.filter()
 === types.d.ts ===
 declare var require: any;
 >require : any
+>        : ^^^
 
 declare var module: any;
 >module : any
+>       : ^^^
 
 === minimatch.js ===
 /// <reference path='./types.d.ts'/>
@@ -127,14 +131,17 @@ M.defaults = function (def) {
 >function (def) {    return def} : (def: any) => any
 >                                : ^   ^^^^^^^^^^^^^
 >def : any
+>    : ^^^
 
     return def
 >def : any
+>    : ^^^
 }
 M.prototype.m = function () {
 >M.prototype.m = function () {} : () => void
 >                               : ^^^^^^^^^^
 >M.prototype.m : any
+>              : ^^^
 >M.prototype : any
 >            : ^^^
 >M : typeof M

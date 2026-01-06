@@ -15,6 +15,7 @@ class C {
 
     constructor(x) { }
 >x : any
+>  : ^^^
 
     static foo(x: number);
 >foo : { (x: number): any; (x: C): any; }
@@ -32,11 +33,13 @@ class C {
 >foo : { (x: number): any; (x: C): any; }
 >    : ^^^ ^^      ^^^^^^^^^ ^^ ^^^^^^^^^
 >x : any
+>  : ^^^
 
     static bar(x) { }
 >bar : (x: any) => void
 >    : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 }
 
 class D extends C {

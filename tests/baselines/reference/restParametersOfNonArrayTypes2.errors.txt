@@ -1,12 +1,20 @@
 restParametersOfNonArrayTypes2.ts(9,11): error TS1014: A rest parameter must be last in a parameter list.
+restParametersOfNonArrayTypes2.ts(16,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+restParametersOfNonArrayTypes2.ts(17,5): error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
 restParametersOfNonArrayTypes2.ts(17,9): error TS1014: A rest parameter must be last in a parameter list.
+restParametersOfNonArrayTypes2.ts(21,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+restParametersOfNonArrayTypes2.ts(22,5): error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
 restParametersOfNonArrayTypes2.ts(27,21): error TS1014: A rest parameter must be last in a parameter list.
 restParametersOfNonArrayTypes2.ts(36,11): error TS1014: A rest parameter must be last in a parameter list.
+restParametersOfNonArrayTypes2.ts(43,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+restParametersOfNonArrayTypes2.ts(44,5): error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
 restParametersOfNonArrayTypes2.ts(44,9): error TS1014: A rest parameter must be last in a parameter list.
+restParametersOfNonArrayTypes2.ts(48,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+restParametersOfNonArrayTypes2.ts(49,5): error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
 restParametersOfNonArrayTypes2.ts(54,21): error TS1014: A rest parameter must be last in a parameter list.
 
 
-==== restParametersOfNonArrayTypes2.ts (6 errors) ====
+==== restParametersOfNonArrayTypes2.ts (14 errors) ====
     // Rest parameters must be an array type if they have a type annotation, 
     // user defined subtypes of array do not count, all of these are errors
     
@@ -25,14 +33,22 @@ restParametersOfNonArrayTypes2.ts(54,21): error TS1014: A rest parameter must be
     
     interface I {
         (...x: MyThing);
+        ~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         foo(...x: MyThing, ...y: MyThing);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
             ~~~
 !!! error TS1014: A rest parameter must be last in a parameter list.
     }
     
     var a: {
         (...x: MyThing);
+        ~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         foo(...x: MyThing);
+        ~~~~~~~~~~~~~~~~~~~
+!!! error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
     }
     
     var b = {
@@ -58,14 +74,22 @@ restParametersOfNonArrayTypes2.ts(54,21): error TS1014: A rest parameter must be
     
     interface I2 {
         (...x: MyThing2<string>);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         foo(...x: MyThing2<string>, ...y: MyThing2<string>);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
             ~~~
 !!! error TS1014: A rest parameter must be last in a parameter list.
     }
     
     var a2: {
         (...x: MyThing2<string>);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         foo(...x: MyThing2<string>);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
     }
     
     var b2 = {

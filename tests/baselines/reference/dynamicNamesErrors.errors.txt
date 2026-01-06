@@ -2,12 +2,14 @@ dynamicNamesErrors.ts(19,5): error TS2717: Subsequent property declarations must
 dynamicNamesErrors.ts(24,1): error TS2322: Type 'T2' is not assignable to type 'T1'.
   Types of property '[c0]' are incompatible.
     Type 'string' is not assignable to type 'number'.
+dynamicNamesErrors.ts(24,6): error TS2454: Variable 't2' is used before being assigned.
 dynamicNamesErrors.ts(25,1): error TS2322: Type 'T1' is not assignable to type 'T2'.
   Types of property '[c0]' are incompatible.
     Type 'number' is not assignable to type 'string'.
+dynamicNamesErrors.ts(43,5): error TS2564: Property '[x]' has no initializer and is not definitely assigned in the constructor.
 
 
-==== dynamicNamesErrors.ts (3 errors) ====
+==== dynamicNamesErrors.ts (5 errors) ====
     const c0 = "1";
     const c1 = 1;
     
@@ -39,6 +41,8 @@ dynamicNamesErrors.ts(25,1): error TS2322: Type 'T1' is not assignable to type '
 !!! error TS2322: Type 'T2' is not assignable to type 'T1'.
 !!! error TS2322:   Types of property '[c0]' are incompatible.
 !!! error TS2322:     Type 'string' is not assignable to type 'number'.
+         ~~
+!!! error TS2454: Variable 't2' is used before being assigned.
     t2 = t1;
     ~~
 !!! error TS2322: Type 'T1' is not assignable to type 'T2'.
@@ -62,6 +66,8 @@ dynamicNamesErrors.ts(25,1): error TS2322: Type 'T1' is not assignable to type '
         static set [w](value: number) { }
     
         [x]: number;
+        ~~~
+!!! error TS2564: Property '[x]' has no initializer and is not definitely assigned in the constructor.
         [y](): number { return 0; }
         get [z](): number { return 0; }
         set [w](value: number) { }

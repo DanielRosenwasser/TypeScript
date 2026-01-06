@@ -19,14 +19,16 @@ class foo {
         function bar(foo?: string) { return "foo" };
 >bar : { (): string; (s: string): any; }
 >    : ^^^^^^      ^^^ ^^      ^^^^^^^^^
->foo : string
->    : ^^^^^^
+>foo : string | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 >"foo" : "foo"
 >      : ^^^^^
 
         var test = bar("test");
 >test : any
+>     : ^^^
 >bar("test") : any
+>            : ^^^
 >bar : { (): string; (s: string): any; }
 >    : ^^^^^^      ^^^ ^^      ^^^^^^^^^
 >"test" : "test"
@@ -42,9 +44,11 @@ class foo {
 
         goo = bar("test");
 >goo = bar("test") : any
+>                  : ^^^
 >goo : string
 >    : ^^^^^^
 >bar("test") : any
+>            : ^^^
 >bar : { (): string; (s: string): any; }
 >    : ^^^^^^      ^^^ ^^      ^^^^^^^^^
 >"test" : "test"

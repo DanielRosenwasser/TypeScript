@@ -38,6 +38,7 @@ var ResultIsNumber7 = -A.foo();
 -M.n;
 
 //// [negateOperatorWithBooleanType.js]
+"use strict";
 // - operator on boolean type
 var BOOLEAN;
 function foo() { return true; }

@@ -1,5 +1,8 @@
 //// [tests/cases/conformance/functions/functionOverloadErrors.ts] ////
 
+=== Performance Stats ===
+Type Count: 100 -> 1,000
+
 === functionOverloadErrors.ts ===
 //Function overload signature with initializer
 function fn1(x = 3);

@@ -1,9 +1,10 @@
+classAbstractInheritance1.ts(8,14): error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
 classAbstractInheritance1.ts(13,7): error TS2515: Non-abstract class 'CC' does not implement inherited abstract member foo from class 'AA'.
 classAbstractInheritance1.ts(15,7): error TS2515: Non-abstract class 'DD' does not implement inherited abstract member foo from class 'BB'.
 classAbstractInheritance1.ts(19,7): error TS2515: Non-abstract class 'FF' does not implement inherited abstract member foo from class 'CC'.
 
 
-==== classAbstractInheritance1.ts (3 errors) ====
+==== classAbstractInheritance1.ts (4 errors) ====
     abstract class A {}
     
     abstract class B extends A {}
@@ -12,6 +13,8 @@ classAbstractInheritance1.ts(19,7): error TS2515: Non-abstract class 'FF' does n
     
     abstract class AA {
         abstract foo();
+                 ~~~
+!!! error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
     }
     
     abstract class BB extends AA {}

@@ -20,3 +20,4 @@ declare module Module {
 
 
 //// [recursiveBaseCheck.js]
+"use strict";

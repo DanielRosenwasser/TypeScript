@@ -19,12 +19,14 @@ function build() {
     const arr = [];
 >arr : any[]
 >    : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -32,7 +34,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -42,7 +46,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -50,7 +56,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -60,7 +68,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -68,7 +78,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -78,7 +90,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -86,7 +100,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -96,7 +112,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -104,7 +122,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -114,7 +134,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -122,7 +144,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -132,7 +156,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -140,7 +166,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -150,7 +178,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -158,7 +188,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -168,7 +200,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -176,7 +210,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -186,7 +222,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -194,7 +232,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -204,7 +244,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -212,7 +254,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -222,7 +266,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -230,7 +276,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -240,7 +288,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -248,7 +298,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -258,7 +310,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -266,7 +320,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -276,7 +332,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -284,7 +342,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -294,7 +354,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -302,7 +364,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -312,7 +376,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -320,7 +386,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -330,7 +398,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -338,7 +408,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -348,7 +420,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -356,7 +430,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -366,7 +442,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -374,7 +452,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -384,7 +464,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -392,7 +474,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -402,7 +486,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -410,7 +496,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -420,7 +508,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -428,7 +518,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -438,7 +530,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -446,7 +540,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -456,7 +552,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -464,7 +562,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -474,7 +574,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -482,7 +584,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -492,7 +596,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -500,7 +606,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -510,7 +618,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -518,7 +628,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -528,7 +640,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -536,7 +650,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -546,7 +662,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -554,7 +672,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -564,7 +684,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -572,7 +694,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -582,7 +706,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -590,7 +716,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -600,7 +728,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -608,7 +738,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -618,7 +750,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -626,7 +760,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -636,7 +772,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -644,7 +782,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -654,7 +794,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -662,7 +804,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -672,7 +816,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -680,7 +826,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -690,7 +838,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -698,7 +848,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -708,7 +860,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -716,7 +870,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -726,7 +882,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -734,7 +892,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -744,7 +904,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -752,7 +914,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -762,7 +926,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -770,7 +936,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -780,7 +948,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -788,7 +958,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -798,7 +970,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -806,7 +980,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -816,7 +992,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -824,7 +1002,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -834,7 +1014,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -842,7 +1024,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -852,7 +1036,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -860,7 +1046,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -870,7 +1058,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -878,7 +1068,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -888,7 +1080,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -896,7 +1090,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -906,7 +1102,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -914,7 +1112,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -924,7 +1124,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -932,7 +1134,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -942,7 +1146,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -950,7 +1156,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -960,7 +1168,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -968,7 +1178,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -978,7 +1190,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -986,7 +1200,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -996,7 +1212,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1004,7 +1222,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1014,7 +1234,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1022,7 +1244,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1032,7 +1256,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1040,7 +1266,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1050,7 +1278,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1058,7 +1288,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1068,7 +1300,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1076,7 +1310,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1086,7 +1322,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1094,7 +1332,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1104,7 +1344,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1112,7 +1354,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1122,7 +1366,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1130,7 +1376,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1140,7 +1388,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1148,7 +1398,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1158,7 +1410,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1166,7 +1420,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1176,7 +1432,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1184,7 +1442,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1194,7 +1454,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1202,7 +1464,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1212,7 +1476,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1220,7 +1486,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1230,7 +1498,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1238,7 +1508,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1248,7 +1520,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1256,7 +1530,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1266,7 +1542,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1274,7 +1552,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1284,7 +1564,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1292,7 +1574,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1302,7 +1586,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1310,7 +1596,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1320,7 +1608,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1328,7 +1618,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1338,7 +1630,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1346,7 +1640,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1356,7 +1652,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1364,7 +1662,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1374,7 +1674,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1382,7 +1684,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1392,7 +1696,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1400,7 +1706,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1410,7 +1718,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1418,7 +1728,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1428,7 +1740,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1436,7 +1750,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1446,7 +1762,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1454,7 +1772,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1464,7 +1784,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1472,7 +1794,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1482,7 +1806,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1490,7 +1816,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1500,7 +1828,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1508,7 +1838,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1518,7 +1850,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1526,7 +1860,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1536,7 +1872,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1544,7 +1882,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1554,7 +1894,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1562,7 +1904,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1572,7 +1916,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1580,7 +1926,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1590,7 +1938,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1598,7 +1948,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1608,7 +1960,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1616,7 +1970,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1626,7 +1982,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1634,7 +1992,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1644,7 +2004,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1652,7 +2014,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1662,7 +2026,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1670,7 +2036,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1680,7 +2048,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1688,7 +2058,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1698,7 +2070,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1706,7 +2080,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1716,7 +2092,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1724,7 +2102,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1734,7 +2114,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1742,7 +2124,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1752,7 +2136,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1760,7 +2146,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1770,7 +2158,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1778,7 +2168,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1788,7 +2180,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1796,7 +2190,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1806,7 +2202,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1814,7 +2212,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1824,7 +2224,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1832,7 +2234,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1842,7 +2246,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1850,7 +2256,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1860,7 +2268,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1868,7 +2278,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1878,7 +2290,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1886,7 +2300,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1896,7 +2312,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1904,7 +2322,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1914,7 +2334,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1922,7 +2344,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1932,7 +2356,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1940,7 +2366,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1950,7 +2378,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1958,7 +2388,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1968,7 +2400,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1976,7 +2410,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -1986,7 +2422,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -1994,7 +2432,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2004,7 +2444,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2012,7 +2454,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2022,7 +2466,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2030,7 +2476,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2040,7 +2488,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2048,7 +2498,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2058,7 +2510,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2066,7 +2520,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2076,7 +2532,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2084,7 +2542,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2094,7 +2554,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2102,7 +2564,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2112,7 +2576,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2120,7 +2586,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2130,7 +2598,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2138,7 +2608,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2148,7 +2620,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2156,7 +2630,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2166,7 +2642,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2174,7 +2652,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2184,7 +2664,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2192,7 +2674,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2202,7 +2686,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2210,7 +2696,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2220,7 +2708,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2228,7 +2718,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2238,7 +2730,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2246,7 +2740,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2256,7 +2752,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2264,7 +2762,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2274,7 +2774,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2282,7 +2784,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2292,7 +2796,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2300,7 +2806,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2310,7 +2818,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2318,7 +2828,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2328,7 +2840,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2336,7 +2850,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2346,7 +2862,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2354,7 +2872,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2364,7 +2884,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2372,7 +2894,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2382,7 +2906,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2390,7 +2916,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2400,7 +2928,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2408,7 +2938,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2418,7 +2950,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2426,7 +2960,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2436,7 +2972,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2444,7 +2982,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2454,7 +2994,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2462,7 +3004,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2472,7 +3016,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2480,7 +3026,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2490,7 +3038,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2498,7 +3048,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2508,7 +3060,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2516,7 +3070,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2526,7 +3082,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2534,7 +3092,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2544,7 +3104,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2552,7 +3114,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2562,7 +3126,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2570,7 +3136,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2580,7 +3148,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2588,7 +3158,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2598,7 +3170,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2606,7 +3180,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2616,7 +3192,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2624,7 +3202,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2634,7 +3214,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2642,7 +3224,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2652,7 +3236,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2660,7 +3246,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2670,7 +3258,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2678,7 +3268,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2688,7 +3280,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2696,7 +3290,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2706,7 +3302,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2714,7 +3312,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2724,7 +3324,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2732,7 +3334,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2742,7 +3346,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2750,7 +3356,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2760,7 +3368,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2768,7 +3378,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2778,7 +3390,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2786,7 +3400,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2796,7 +3412,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2804,7 +3422,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2814,7 +3434,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2822,7 +3444,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2832,7 +3456,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2840,7 +3466,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2850,7 +3478,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2858,7 +3488,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2868,7 +3500,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2876,7 +3510,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2886,7 +3522,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2894,7 +3532,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2904,7 +3544,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2912,7 +3554,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2922,7 +3566,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2930,7 +3576,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2940,7 +3588,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2948,7 +3598,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2958,7 +3610,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2966,7 +3620,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2976,7 +3632,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -2984,7 +3642,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -2994,7 +3654,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3002,7 +3664,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3012,7 +3676,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3020,7 +3686,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3030,7 +3698,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3038,7 +3708,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3048,7 +3720,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3056,7 +3730,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3066,7 +3742,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3074,7 +3752,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3084,7 +3764,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3092,7 +3774,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3102,7 +3786,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3110,7 +3796,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3120,7 +3808,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3128,7 +3818,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3138,7 +3830,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3146,7 +3840,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3156,7 +3852,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3164,7 +3862,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3174,7 +3874,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3182,7 +3884,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3192,7 +3896,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3200,7 +3906,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3210,7 +3918,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3218,7 +3928,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3228,7 +3940,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3236,7 +3950,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3246,7 +3962,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3254,7 +3972,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3264,7 +3984,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3272,7 +3994,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3282,7 +4006,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3290,7 +4016,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3300,7 +4028,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3308,7 +4038,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3318,7 +4050,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3326,7 +4060,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3336,7 +4072,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3344,7 +4082,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3354,7 +4094,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3362,7 +4104,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3372,7 +4116,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3380,7 +4126,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3390,7 +4138,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3398,7 +4148,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3408,7 +4160,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3416,7 +4170,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3426,7 +4182,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3434,7 +4192,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3444,7 +4204,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3452,7 +4214,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3462,7 +4226,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3470,7 +4236,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3480,7 +4248,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3488,7 +4258,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3498,7 +4270,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3506,7 +4280,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3516,7 +4292,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3524,7 +4302,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3534,7 +4314,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3542,7 +4324,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3552,7 +4336,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3560,7 +4346,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3570,7 +4358,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3578,7 +4368,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3588,7 +4380,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3596,7 +4390,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3606,7 +4402,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3614,7 +4412,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3624,7 +4424,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3632,7 +4434,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3642,7 +4446,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3650,7 +4456,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3660,7 +4468,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3668,7 +4478,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3678,7 +4490,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3686,7 +4500,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3696,7 +4512,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3704,7 +4522,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3714,7 +4534,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3722,7 +4544,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3732,7 +4556,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3740,7 +4566,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3750,7 +4578,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3758,7 +4588,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3768,7 +4600,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3776,7 +4610,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3786,7 +4622,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3794,7 +4632,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3804,7 +4644,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3812,7 +4654,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3822,7 +4666,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3830,7 +4676,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3840,7 +4688,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3848,7 +4698,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3858,7 +4710,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3866,7 +4720,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3876,7 +4732,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3884,7 +4742,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3894,7 +4754,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3902,7 +4764,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3912,7 +4776,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3920,7 +4786,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3930,7 +4798,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3938,7 +4808,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3948,7 +4820,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3956,7 +4830,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3966,7 +4842,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3974,7 +4852,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -3984,7 +4864,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -3992,7 +4874,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4002,7 +4886,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4010,7 +4896,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4020,7 +4908,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4028,7 +4918,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4038,7 +4930,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4046,7 +4940,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4056,7 +4952,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4064,7 +4962,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4074,7 +4974,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4082,7 +4984,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4092,7 +4996,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4100,7 +5006,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4110,7 +5018,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4118,7 +5028,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4128,7 +5040,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4136,7 +5050,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4146,7 +5062,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4154,7 +5072,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4164,7 +5084,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4172,7 +5094,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4182,7 +5106,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4190,7 +5116,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4200,7 +5128,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4208,7 +5138,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4218,7 +5150,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4226,7 +5160,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4236,7 +5172,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4244,7 +5182,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4254,7 +5194,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4262,7 +5204,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4272,7 +5216,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4280,7 +5226,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4290,7 +5238,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4298,7 +5248,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4308,7 +5260,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4316,7 +5270,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4326,7 +5282,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4334,7 +5292,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4344,7 +5304,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4352,7 +5314,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4362,7 +5326,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4370,7 +5336,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4380,7 +5348,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4388,7 +5358,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4398,7 +5370,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4406,7 +5380,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4416,7 +5392,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4424,7 +5402,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4434,7 +5414,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4442,7 +5424,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4452,7 +5436,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4460,7 +5446,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4470,7 +5458,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4478,7 +5468,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4488,7 +5480,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4496,7 +5490,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4506,7 +5502,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4514,7 +5512,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4524,7 +5524,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4532,7 +5534,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4542,7 +5546,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4550,7 +5556,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4560,7 +5568,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4568,7 +5578,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4578,7 +5590,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4586,7 +5600,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4596,7 +5612,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4604,7 +5622,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4614,7 +5634,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4622,7 +5644,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4632,7 +5656,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4640,7 +5666,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4650,7 +5678,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4658,7 +5688,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4668,7 +5700,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4676,7 +5710,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4686,7 +5722,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4694,7 +5732,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4704,7 +5744,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4712,7 +5754,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4722,7 +5766,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4730,7 +5776,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4740,7 +5788,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4748,7 +5798,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4758,7 +5810,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4766,7 +5820,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4776,7 +5832,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4784,7 +5842,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4794,7 +5854,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4802,7 +5864,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4812,7 +5876,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4820,7 +5886,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4830,7 +5898,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4838,7 +5908,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4848,7 +5920,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4856,7 +5930,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4866,7 +5942,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4874,7 +5952,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4884,7 +5964,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4892,7 +5974,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4902,7 +5986,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4910,7 +5996,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4920,7 +6008,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4928,7 +6018,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4938,7 +6030,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4946,7 +6040,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4956,7 +6052,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4964,7 +6062,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4974,7 +6074,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -4982,7 +6084,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -4992,7 +6096,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5000,7 +6106,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5010,7 +6118,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5018,7 +6128,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5028,7 +6140,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5036,7 +6150,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5046,7 +6162,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5054,7 +6172,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5064,7 +6184,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5072,7 +6194,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5082,7 +6206,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5090,7 +6216,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5100,7 +6228,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5108,7 +6238,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5118,7 +6250,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5126,7 +6260,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5136,7 +6272,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5144,7 +6282,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5154,7 +6294,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5162,7 +6304,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5172,7 +6316,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5180,7 +6326,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5190,7 +6338,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5198,7 +6348,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5208,7 +6360,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5216,7 +6370,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5226,7 +6382,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5234,7 +6392,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5244,7 +6404,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5252,7 +6414,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5262,7 +6426,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5270,7 +6436,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5280,7 +6448,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5288,7 +6458,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5298,7 +6470,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5306,7 +6480,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5316,7 +6492,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5324,7 +6502,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5334,7 +6514,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5342,7 +6524,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5352,7 +6536,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5360,7 +6546,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5370,7 +6558,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5378,7 +6568,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5388,7 +6580,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5396,7 +6590,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5406,7 +6602,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5414,7 +6612,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5424,7 +6624,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5432,7 +6634,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5442,7 +6646,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5450,7 +6656,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5460,7 +6668,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5468,7 +6678,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number
@@ -5478,7 +6690,9 @@ function build() {
 
     arr[i++] = arr[i] + 1;
 >arr[i++] = arr[i] + 1 : any
+>                      : ^^^
 >arr[i++] : any
+>         : ^^^
 >arr : any[]
 >    : ^^^^^
 >i++ : number
@@ -5486,7 +6700,9 @@ function build() {
 >i : number
 >  : ^^^^^^
 >arr[i] + 1 : any
+>           : ^^^
 >arr[i] : any
+>       : ^^^
 >arr : any[]
 >    : ^^^^^
 >i : number

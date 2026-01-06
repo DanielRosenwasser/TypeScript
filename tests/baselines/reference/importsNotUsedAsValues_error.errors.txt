@@ -1,6 +1,13 @@
 error TS5102: Option 'importsNotUsedAsValues' has been removed. Please remove it from your configuration.
   Use 'verbatimModuleSyntax' instead.
+/b.ts(4,13): error TS2454: Variable 'a' is used before being assigned.
+/b.ts(4,16): error TS2454: Variable 'b' is used before being assigned.
+/c.ts(4,13): error TS2454: Variable 'a' is used before being assigned.
+/c.ts(4,16): error TS2454: Variable 'b' is used before being assigned.
+/d.ts(4,16): error TS2454: Variable 'b' is used before being assigned.
 /e.ts(1,1): error TS6192: All imports in import declaration are unused.
+/g.ts(4,13): error TS2454: Variable 'c' is used before being assigned.
+/g.ts(4,16): error TS2454: Variable 'd' is used before being assigned.
 
 
 !!! error TS5102: Option 'importsNotUsedAsValues' has been removed. Please remove it from your configuration.
@@ -11,23 +18,33 @@ error TS5102: Option 'importsNotUsedAsValues' has been removed. Please remove it
     export type B = {};
     export const enum C { One, Two }
     
-==== /b.ts (0 errors) ====
+==== /b.ts (2 errors) ====
     import { A, B } from './a'; // Error
     let a: A;
     let b: B;
     console.log(a, b);
+                ~
+!!! error TS2454: Variable 'a' is used before being assigned.
+                   ~
+!!! error TS2454: Variable 'b' is used before being assigned.
     
-==== /c.ts (0 errors) ====
+==== /c.ts (2 errors) ====
     import Default, * as named from './a'; // Error
     let a: Default;
     let b: named.B;
     console.log(a, b);
+                ~
+!!! error TS2454: Variable 'a' is used before being assigned.
+                   ~
+!!! error TS2454: Variable 'b' is used before being assigned.
     
-==== /d.ts (0 errors) ====
+==== /d.ts (1 errors) ====
     import Default, { A } from './a';
     const a = A;
     let b: Default;
     console.log(a, b);
+                   ~
+!!! error TS2454: Variable 'b' is used before being assigned.
     
 ==== /e.ts (1 errors) ====
     import { A, B } from './a'; // noUnusedLocals error only
@@ -42,11 +59,15 @@ error TS5102: Option 'importsNotUsedAsValues' has been removed. Please remove it
     let d: D.Two = C.Two;
     console.log(c, d);
     
-==== /g.ts (0 errors) ====
+==== /g.ts (2 errors) ====
     import { C } from './a';
     let c: C;
     let d: C.Two;
     console.log(c, d);
+                ~
+!!! error TS2454: Variable 'c' is used before being assigned.
+                   ~
+!!! error TS2454: Variable 'd' is used before being assigned.
     
 ==== /h.ts (0 errors) ====
     class H {}

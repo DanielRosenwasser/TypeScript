@@ -74,8 +74,8 @@ arr.collect = function (fn) {
     var res = [];
 >res : any[]
 >    : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     for (var i = 0; i < this.length; ++i) {
 >i : number

@@ -1,4 +1,5 @@
 types.asyncGenerators.es2018.2.ts(2,12): error TS2504: Type '{}' must have a '[Symbol.asyncIterator]()' method that returns an async iterator.
+types.asyncGenerators.es2018.2.ts(4,18): error TS7023: 'inferReturnType2' implicitly has return type 'any' because it does not have a return type annotation and is referenced directly or indirectly in one of its return expressions.
 types.asyncGenerators.es2018.2.ts(8,12): error TS2504: Type 'Promise<number[]>' must have a '[Symbol.asyncIterator]()' method that returns an async iterator.
 types.asyncGenerators.es2018.2.ts(10,7): error TS2322: Type '() => AsyncGenerator<string, void, any>' is not assignable to type '() => AsyncIterableIterator<number>'.
   Call signature return types 'AsyncGenerator<string, void, any>' and 'AsyncIterableIterator<number>' are incompatible.
@@ -89,13 +90,15 @@ types.asyncGenerators.es2018.2.ts(70,42): error TS2322: Type 'AsyncGenerator<num
 types.asyncGenerators.es2018.2.ts(74,12): error TS2504: Type '{}' must have a '[Symbol.asyncIterator]()' method that returns an async iterator.
 
 
-==== types.asyncGenerators.es2018.2.ts (24 errors) ====
+==== types.asyncGenerators.es2018.2.ts (25 errors) ====
     async function * inferReturnType1() {
         yield* {};
                ~~
 !!! error TS2504: Type '{}' must have a '[Symbol.asyncIterator]()' method that returns an async iterator.
     }
     async function * inferReturnType2() {
+                     ~~~~~~~~~~~~~~~~
+!!! error TS7023: 'inferReturnType2' implicitly has return type 'any' because it does not have a return type annotation and is referenced directly or indirectly in one of its return expressions.
         yield* inferReturnType2();
     }
     async function * inferReturnType3() {

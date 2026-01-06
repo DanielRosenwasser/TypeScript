@@ -12,6 +12,7 @@ interface PromiseConstructor {
 >hasInstance : unique symbol
 >            : ^^^^^^^^^^^^^
 >value : any
+>      : ^^^
 }
 
 interface SetConstructor {
@@ -25,6 +26,7 @@ interface SetConstructor {
 >hasInstance : unique symbol
 >            : ^^^^^^^^^^^^^
 >value : any
+>      : ^^^
 }
 
 function f1(s: Set<string> | Set<number>) {
@@ -219,13 +221,15 @@ class A {
 
         T extends (abstract new (...args: any) => infer U) ? U :
 >args : any
+>     : ^^^
 
         never
     ) {
         return Function.prototype[Symbol.hasInstance].call(this, value);
->Function.prototype[Symbol.hasInstance].call(this, value) : any
->Function.prototype[Symbol.hasInstance].call : (this: Function, thisArg: any, ...argArray: any[]) => any
->                                            : ^    ^^        ^^       ^^   ^^^^^        ^^     ^^^^^   
+>Function.prototype[Symbol.hasInstance].call(this, value) : boolean
+>                                                         : ^^^^^^^
+>Function.prototype[Symbol.hasInstance].call : <T_1, A extends any[], R>(this: (this: T_1, ...args: A) => R, thisArg: T_1, ...args: A) => R
+>                                            : ^^^^^^ ^^^^^^^^^     ^^ ^^    ^^                            ^^       ^^   ^^^^^    ^^ ^^^^^ 
 >Function.prototype[Symbol.hasInstance] : (value: any) => boolean
 >                                       : ^     ^^   ^^^^^       
 >Function.prototype : Function
@@ -240,8 +244,8 @@ class A {
 >       : ^^^^^^^^^^^^^^^^^
 >hasInstance : unique symbol
 >            : ^^^^^^^^^^^^^
->call : (this: Function, thisArg: any, ...argArray: any[]) => any
->     : ^    ^^        ^^       ^^   ^^^^^        ^^     ^^^^^   
+>call : <T_1, A extends any[], R>(this: (this: T_1, ...args: A) => R, thisArg: T_1, ...args: A) => R
+>     : ^^^^^^ ^^^^^^^^^     ^^ ^^    ^^                            ^^       ^^   ^^^^^    ^^ ^^^^^ 
 >this : T
 >     : ^
 >value : unknown

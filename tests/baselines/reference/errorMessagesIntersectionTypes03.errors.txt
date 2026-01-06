@@ -1,22 +1,34 @@
+errorMessagesIntersectionTypes03.ts(2,5): error TS7008: Member 'a' implicitly has an 'any' type.
+errorMessagesIntersectionTypes03.ts(6,5): error TS7008: Member 'b' implicitly has an 'any' type.
 errorMessagesIntersectionTypes03.ts(17,5): error TS2322: Type 'A & B' is not assignable to type 'T'.
   'T' could be instantiated with an arbitrary type which could be unrelated to 'A & B'.
+errorMessagesIntersectionTypes03.ts(17,9): error TS2454: Variable 'a_and_b' is used before being assigned.
 errorMessagesIntersectionTypes03.ts(18,5): error TS2322: Type 'A & B' is not assignable to type 'U'.
   'A & B' is assignable to the constraint of type 'U', but 'U' could be instantiated with a different subtype of constraint 'A'.
+errorMessagesIntersectionTypes03.ts(18,9): error TS2454: Variable 'a_and_b' is used before being assigned.
 errorMessagesIntersectionTypes03.ts(19,5): error TS2322: Type 'A & B' is not assignable to type 'V'.
   'A & B' is assignable to the constraint of type 'V', but 'V' could be instantiated with a different subtype of constraint 'A'.
+errorMessagesIntersectionTypes03.ts(19,9): error TS2454: Variable 'a_and_b' is used before being assigned.
+errorMessagesIntersectionTypes03.ts(21,9): error TS2454: Variable 't_and_b' is used before being assigned.
 errorMessagesIntersectionTypes03.ts(22,5): error TS2322: Type 'T & B' is not assignable to type 'U'.
   'U' could be instantiated with an arbitrary type which could be unrelated to 'T & B'.
+errorMessagesIntersectionTypes03.ts(22,9): error TS2454: Variable 't_and_b' is used before being assigned.
 errorMessagesIntersectionTypes03.ts(23,5): error TS2322: Type 'T & B' is not assignable to type 'V'.
   'V' could be instantiated with an arbitrary type which could be unrelated to 'T & B'.
+errorMessagesIntersectionTypes03.ts(23,9): error TS2454: Variable 't_and_b' is used before being assigned.
 
 
-==== errorMessagesIntersectionTypes03.ts (5 errors) ====
+==== errorMessagesIntersectionTypes03.ts (13 errors) ====
     interface A {
         a;
+        ~
+!!! error TS7008: Member 'a' implicitly has an 'any' type.
     }
     
     interface B {
         b;
+        ~
+!!! error TS7008: Member 'b' implicitly has an 'any' type.
     }
     
     function f<T, U extends A, V extends U>(): void {
@@ -31,22 +43,34 @@ errorMessagesIntersectionTypes03.ts(23,5): error TS2322: Type 'T & B' is not ass
         ~
 !!! error TS2322: Type 'A & B' is not assignable to type 'T'.
 !!! error TS2322:   'T' could be instantiated with an arbitrary type which could be unrelated to 'A & B'.
+            ~~~~~~~
+!!! error TS2454: Variable 'a_and_b' is used before being assigned.
         u = a_and_b;
         ~
 !!! error TS2322: Type 'A & B' is not assignable to type 'U'.
 !!! error TS2322:   'A & B' is assignable to the constraint of type 'U', but 'U' could be instantiated with a different subtype of constraint 'A'.
+            ~~~~~~~
+!!! error TS2454: Variable 'a_and_b' is used before being assigned.
         v = a_and_b;
         ~
 !!! error TS2322: Type 'A & B' is not assignable to type 'V'.
 !!! error TS2322:   'A & B' is assignable to the constraint of type 'V', but 'V' could be instantiated with a different subtype of constraint 'A'.
+            ~~~~~~~
+!!! error TS2454: Variable 'a_and_b' is used before being assigned.
     
         t = t_and_b;
+            ~~~~~~~
+!!! error TS2454: Variable 't_and_b' is used before being assigned.
         u = t_and_b;
         ~
 !!! error TS2322: Type 'T & B' is not assignable to type 'U'.
 !!! error TS2322:   'U' could be instantiated with an arbitrary type which could be unrelated to 'T & B'.
+            ~~~~~~~
+!!! error TS2454: Variable 't_and_b' is used before being assigned.
         v = t_and_b;
         ~
 !!! error TS2322: Type 'T & B' is not assignable to type 'V'.
 !!! error TS2322:   'V' could be instantiated with an arbitrary type which could be unrelated to 'T & B'.
+            ~~~~~~~
+!!! error TS2454: Variable 't_and_b' is used before being assigned.
     }

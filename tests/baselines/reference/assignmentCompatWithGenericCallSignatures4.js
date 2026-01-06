@@ -16,6 +16,7 @@ y = x
 
 
 //// [assignmentCompatWithGenericCallSignatures4.js]
+"use strict";
 // some complex cases of assignment compat of generic signatures.
 var x;
 var y;

@@ -34,6 +34,7 @@ commonMissingSemicolons.ts(25,1): error TS1435: Unknown keyword or identifier. D
 commonMissingSemicolons.ts(25,1): error TS2304: Cannot find name 'functiond'.
 commonMissingSemicolons.ts(25,11): error TS2304: Cannot find name 'myFunction2'.
 commonMissingSemicolons.ts(25,25): error TS1005: ';' expected.
+commonMissingSemicolons.ts(26,9): error TS7010: '(Missing)', which lacks return-type annotation, implicitly has an 'any' return type.
 commonMissingSemicolons.ts(26,10): error TS1359: Identifier expected. 'function' is a reserved word that cannot be used here.
 commonMissingSemicolons.ts(26,18): error TS1003: Identifier expected.
 commonMissingSemicolons.ts(27,1): error TS2304: Cannot find name 'functionMyFunction'.
@@ -70,13 +71,17 @@ commonMissingSemicolons.ts(60,3): error TS1068: Unexpected token. A constructor,
 commonMissingSemicolons.ts(61,1): error TS1128: Declaration or statement expected.
 commonMissingSemicolons.ts(65,3): error TS1068: Unexpected token. A constructor, method, accessor, or property was expected.
 commonMissingSemicolons.ts(66,1): error TS1128: Declaration or statement expected.
+commonMissingSemicolons.ts(69,11): error TS7053: Element implicitly has an 'any' type because expression of type '"b"' can't be used to index type 'Number'.
+  Property 'b' does not exist on type 'Number'.
 commonMissingSemicolons.ts(70,11): error TS1005: ';' expected.
 commonMissingSemicolons.ts(71,1): error TS1128: Declaration or statement expected.
+commonMissingSemicolons.ts(74,11): error TS7053: Element implicitly has an 'any' type because expression of type '"b"' can't be used to index type 'Number'.
+  Property 'b' does not exist on type 'Number'.
 commonMissingSemicolons.ts(75,11): error TS1005: ';' expected.
 commonMissingSemicolons.ts(78,1): error TS1128: Declaration or statement expected.
 
 
-==== commonMissingSemicolons.ts (76 errors) ====
+==== commonMissingSemicolons.ts (79 errors) ====
     async function myAsyncFunction1() {}
     asynd function myAsyncFunction2() {}
     ~~~~~
@@ -178,6 +183,8 @@ commonMissingSemicolons.ts(78,1): error TS1128: Declaration or statement expecte
                             ~
 !!! error TS1005: ';' expected.
     function function() { }
+            
+!!! error TS7010: '(Missing)', which lacks return-type annotation, implicitly has an 'any' return type.
              ~~~~~~~~
 !!! error TS1359: Identifier expected. 'function' is a reserved word that cannot be used here.
                      ~
@@ -293,7 +300,11 @@ commonMissingSemicolons.ts(78,1): error TS1128: Declaration or statement expecte
     
     class NoSemicolonClassD {
       ['a'] = 0
+              ~
       ['b']() {}
+    ~~~~~~~
+!!! error TS7053: Element implicitly has an 'any' type because expression of type '"b"' can't be used to index type 'Number'.
+!!! error TS7053:   Property 'b' does not exist on type 'Number'.
               ~
 !!! error TS1005: ';' expected.
     }
@@ -302,7 +313,11 @@ commonMissingSemicolons.ts(78,1): error TS1128: Declaration or statement expecte
      
     class NoSemicolonClassE {
       ['a'] = 0
+              ~
       ['b']() {
+    ~~~~~~~
+!!! error TS7053: Element implicitly has an 'any' type because expression of type '"b"' can't be used to index type 'Number'.
+!!! error TS7053:   Property 'b' does not exist on type 'Number'.
               ~
 !!! error TS1005: ';' expected.
         c: true

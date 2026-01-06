@@ -7,3 +7,4 @@ module A {
 }
 
 //// [unusedNamespaceInModule.js]
+"use strict";

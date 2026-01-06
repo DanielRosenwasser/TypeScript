@@ -252,42 +252,8 @@ Info seq  [hh:mm:ss:mss] response:
           "line": 19,
           "offset": 22
         },
-        "displayString": "type FooHandler2 = (eventName?: string | undefined, eventName2?: string) => any",
+        "displayString": "type FooHandler2 = (eventName?: string | undefined, eventName2?: string | undefined) => any",
         "documentation": "- What, another one?",
-        "tags": []
-      }
-    }
-Info seq  [hh:mm:ss:mss] request:
-    {
-      "seq": 4,
-      "type": "request",
-      "arguments": {
-        "file": "/tests/cases/fourslash/server/jsdocCallbackTag.js",
-        "line": 9,
-        "offset": 16
-      },
-      "command": "quickinfo"
-    }
-Info seq  [hh:mm:ss:mss] response:
-    {
-      "seq": 0,
-      "type": "response",
-      "command": "quickinfo",
-      "request_seq": 4,
-      "success": true,
-      "body": {
-        "kind": "type",
-        "kindModifiers": "",
-        "start": {
-          "line": 9,
-          "offset": 11
-        },
-        "end": {
-          "line": 9,
-          "offset": 21
-        },
-        "displayString": "type FooHandler = (eventName: string, eventName2: number | string, eventName3: any) => number",
-        "documentation": "- A kind of magic",
         "tags": []
       }
     }

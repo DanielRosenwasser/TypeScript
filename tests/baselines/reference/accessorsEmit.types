@@ -28,7 +28,8 @@ class Test2 {
 >      : ^^^^^
 
     get Property() {
->Property : any
+>Property : null
+>         : ^^^^
 
         var x = 1;
 >x : number

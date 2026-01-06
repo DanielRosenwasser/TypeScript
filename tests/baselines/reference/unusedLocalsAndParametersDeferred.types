@@ -21,6 +21,7 @@ function f(a) {
 >f : (a: any) => void
 >  : ^ ^^^^^^^^^^^^^^
 >a : any
+>  : ^^^
 
     defered(() => {
 >defered(() => {        a;    }) : void
@@ -32,6 +33,7 @@ function f(a) {
 
         a;
 >a : any
+>  : ^^^
 
     });
 }
@@ -50,6 +52,7 @@ var fexp = function (a) {
 >function (a) {    defered(() => {        a;    });} : (a: any) => void
 >                                                    : ^ ^^^^^^^^^^^^^^
 >a : any
+>  : ^^^
 
     defered(() => {
 >defered(() => {        a;    }) : void
@@ -61,6 +64,7 @@ var fexp = function (a) {
 
         a;
 >a : any
+>  : ^^^
 
     });
 };
@@ -79,6 +83,7 @@ var farrow = (a) => {
 >(a) => {    defered(() => {        a;    });} : (a: any) => void
 >                                              : ^ ^^^^^^^^^^^^^^
 >a : any
+>  : ^^^
 
     defered(() => {
 >defered(() => {        a;    }) : void
@@ -90,6 +95,7 @@ var farrow = (a) => {
 
         a;
 >a : any
+>  : ^^^
 
     });
 };
@@ -103,6 +109,7 @@ farrow(2);
 
 let prop1;
 >prop1 : any
+>      : ^^^
 
 class C {
 >C : C
@@ -113,6 +120,7 @@ class C {
 >method : (a: any) => void
 >       : ^ ^^^^^^^^^^^^^^
 >a : any
+>  : ^^^
 
         defered(() => {
 >defered(() => {            a;        }) : void
@@ -124,6 +132,7 @@ class C {
 
             a;
 >a : any
+>  : ^^^
 
         });
     }
@@ -160,7 +169,8 @@ class C {
 >                           : ^^^^^^^^^^
 
         prop1;
->prop1 : any
+>prop1 : undefined
+>      : ^^^^^^^^^
 
     });
 }
@@ -173,6 +183,7 @@ new C();
 
 let prop2;
 >prop2 : any
+>      : ^^^
 
 var E = class {
 >E : typeof E
@@ -185,6 +196,7 @@ var E = class {
 >method : (a: any) => void
 >       : ^ ^^^^^^^^^^^^^^
 >a : any
+>  : ^^^
 
         defered(() => {
 >defered(() => {            a;        }) : void
@@ -196,6 +208,7 @@ var E = class {
 
             a;
 >a : any
+>  : ^^^
 
         });
     }
@@ -232,7 +245,8 @@ var E = class {
 >                           : ^^^^^^^^^^
 
         prop2;
->prop2 : any
+>prop2 : undefined
+>      : ^^^^^^^^^
 
     });
 }
@@ -255,6 +269,7 @@ var o = {
 >method : (a: any) => void
 >       : ^ ^^^^^^^^^^^^^^
 >a : any
+>  : ^^^
 
         defered(() => {
 >defered(() => {            a;        }) : void
@@ -266,6 +281,7 @@ var o = {
 
             a;
 >a : any
+>  : ^^^
 
         });
     },
@@ -302,7 +318,8 @@ var o = {
 >                           : ^^^^^^^^^^
 
         prop1;
->prop1 : any
+>prop1 : undefined
+>      : ^^^^^^^^^
 
     })
 };
@@ -449,7 +466,8 @@ try {
     });
 }
 catch (e) {
->e : any
+>e : unknown
+>  : ^^^^^^^
 
     const c = 1;
 >c : 1
@@ -501,6 +519,7 @@ namespace N {
 
     var x;
 >x : any
+>  : ^^^
 
     defered(() => {
 >defered(() => {        x;    }) : void
@@ -512,6 +531,7 @@ namespace N {
 
         x;
 >x : any
+>  : ^^^
 
     });
 }

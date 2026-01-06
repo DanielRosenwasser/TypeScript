@@ -54,6 +54,7 @@ Output::
 
 
 //// [/home/src/workspaces/projects/project2/class2.js]
+"use strict";
 var class2 = /** @class */ (function () {
     function class2() {
     }

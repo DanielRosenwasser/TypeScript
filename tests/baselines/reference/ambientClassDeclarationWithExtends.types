@@ -17,11 +17,13 @@ declare class C {
 
     public foo;
 >foo : any
+>    : ^^^
 }
 namespace D { var x; }
 >D : typeof D
 >  : ^^^^^^^^
 >x : any
+>  : ^^^
 
 declare class D extends C { }
 >D : D
@@ -44,11 +46,13 @@ declare class E {
 
     public bar;
 >bar : any
+>    : ^^^
 }
 namespace F { var y; }
 >F : typeof F
 >  : ^^^^^^^^
 >y : any
+>  : ^^^
 
 === ambientClassDeclarationExtends_file2.ts ===
 declare class F extends E { }

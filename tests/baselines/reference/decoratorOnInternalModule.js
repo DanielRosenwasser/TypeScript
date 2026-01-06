@@ -9,3 +9,4 @@ module M {
 }
 
 //// [decoratorOnInternalModule.js]
+"use strict";

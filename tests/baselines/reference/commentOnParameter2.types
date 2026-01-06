@@ -8,11 +8,13 @@ function commentedParameters(
 /* Parameter a */
 a /* End of parameter a */
 >a : any
+>  : ^^^
 
 /* Parameter b */
 ,
 b
 >b : any
+>  : ^^^
 
 /* End of parameter b */
 ){}

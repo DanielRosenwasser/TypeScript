@@ -44,10 +44,12 @@ Output::
 
 
 //// [/home/src/projects/a/rootFolder/project/Static/scripts/Javascript.js]
+"use strict";
 var zz = 10;
 
 
 //// [/home/src/projects/a/rootFolder/project/Static/scripts/TypeScript.js]
+"use strict";
 var z = 10;
 
 
@@ -130,6 +132,7 @@ Output::
 
 //// [/home/src/projects/a/rootFolder/project/Static/scripts/Javascript.js] file written with same contents
 //// [/home/src/projects/a/rootFolder/project/Static/scripts/TypeScript.js]
+"use strict";
 var zz30 = 100;
 
 

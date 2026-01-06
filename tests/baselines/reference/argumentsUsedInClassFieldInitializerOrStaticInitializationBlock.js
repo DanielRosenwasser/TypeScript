@@ -32,6 +32,7 @@ function C() {
 }
 
 //// [argumentsUsedInClassFieldInitializerOrStaticInitializationBlock.js]
+"use strict";
 function A() {
     return /** @class */ (function () {
         function T() {

@@ -62,13 +62,17 @@
 /other4.ts(7,33): error TS2339: Property 'ImportInterface' does not exist on type 'Promise<{ default: typeof import("/node_modules/pkg/import"); }>'.
 /other4.ts(9,34): error TS1340: Module 'pkg' does not refer to a type, but is used as a type here. Did you mean 'typeof import('pkg')'?
 /other4.ts(9,48): error TS1005: '{' expected.
+/other4.ts(9,48): error TS7005: Variable 'Attribute1' implicitly has an 'any' type.
 /other4.ts(9,58): error TS1005: ',' expected.
 /other4.ts(9,59): error TS1134: Variable declaration expected.
+/other4.ts(9,60): error TS7005: Variable 'RequireInterface' implicitly has an 'any' type.
 /other4.ts(9,76): error TS1005: ',' expected.
 /other4.ts(10,34): error TS1340: Module 'pkg' does not refer to a type, but is used as a type here. Did you mean 'typeof import('pkg')'?
 /other4.ts(10,48): error TS1005: '{' expected.
+/other4.ts(10,48): error TS7005: Variable 'Attribute2' implicitly has an 'any' type.
 /other4.ts(10,58): error TS1005: ',' expected.
 /other4.ts(10,59): error TS1134: Variable declaration expected.
+/other4.ts(10,60): error TS7005: Variable 'ImportInterface' implicitly has an 'any' type.
 /other4.ts(10,75): error TS1005: ',' expected.
 /other5.ts(2,29): error TS1464: Type import attributes should have exactly one key - 'resolution-mode' - with value 'import' or 'require'.
 /other5.ts(3,29): error TS1464: Type import attributes should have exactly one key - 'resolution-mode' - with value 'import' or 'require'.
@@ -239,7 +243,7 @@
                                                                                                      ~
 !!! error TS1005: ',' expected.
     
-==== /other4.ts (18 errors) ====
+==== /other4.ts (22 errors) ====
     // Indirected attribute objecty-thing - not allowed
     type Attribute1 = { with: {"resolution-mode": "require"} };
     type Attribute2 = { with: {"resolution-mode": "import"} };
@@ -274,10 +278,14 @@
                                                    ~~~~~~~~~~
 !!! error TS1005: '{' expected.
 !!! related TS1007 /other4.ts:9:48: The parser expected to find a '}' to match the '{' token here.
+                                                   ~~~~~~~~~~
+!!! error TS7005: Variable 'Attribute1' implicitly has an 'any' type.
                                                              ~
 !!! error TS1005: ',' expected.
                                                               ~
 !!! error TS1134: Variable declaration expected.
+                                                               ~~~~~~~~~~~~~~~~
+!!! error TS7005: Variable 'RequireInterface' implicitly has an 'any' type.
                                                                                ~
 !!! error TS1005: ',' expected.
     export const b = (null as any as import("pkg", Attribute2).ImportInterface);
@@ -286,10 +294,14 @@
                                                    ~~~~~~~~~~
 !!! error TS1005: '{' expected.
 !!! related TS1007 /other4.ts:10:48: The parser expected to find a '}' to match the '{' token here.
+                                                   ~~~~~~~~~~
+!!! error TS7005: Variable 'Attribute2' implicitly has an 'any' type.
                                                              ~
 !!! error TS1005: ',' expected.
                                                               ~
 !!! error TS1134: Variable declaration expected.
+                                                               ~~~~~~~~~~~~~~~
+!!! error TS7005: Variable 'ImportInterface' implicitly has an 'any' type.
                                                                               ~
 !!! error TS1005: ',' expected.
     

@@ -1,17 +1,33 @@
+underscoreTest1_underscoreTests.ts(3,13): error TS7005: Variable '$' implicitly has an 'any' type.
 underscoreTest1_underscoreTests.ts(26,3): error TS2769: No overload matches this call.
-  Overload 1 of 2, '(list: (string | number | boolean)[], iterator?: Iterator_<string | number | boolean, boolean>, context?: any): boolean', gave the following error.
-    Argument of type '<T>(value: T) => T' is not assignable to parameter of type 'Iterator_<string | number | boolean, boolean>'.
-      Type 'string | number | boolean' is not assignable to type 'boolean'.
-        Type 'string' is not assignable to type 'boolean'.
-  Overload 2 of 2, '(list: Dictionary<unknown>, iterator?: Iterator_<unknown, boolean>, context?: any): boolean', gave the following error.
-    Argument of type '(string | number | boolean)[]' is not assignable to parameter of type 'Dictionary<unknown>'.
-      Index signature for type 'string' is missing in type '(string | number | boolean)[]'.
+  Overload 1 of 2, '(list: (string | number | boolean | null)[], iterator?: Iterator_<string | number | boolean | null, boolean> | undefined, context?: any): boolean', gave the following error.
+    Argument of type '<T>(value: T) => T' is not assignable to parameter of type 'Iterator_<string | number | boolean | null, boolean>'.
+      Type 'string | number | boolean | null' is not assignable to type 'boolean'.
+        Type 'null' is not assignable to type 'boolean'.
+  Overload 2 of 2, '(list: Dictionary<unknown>, iterator?: Iterator_<unknown, boolean> | undefined, context?: any): boolean', gave the following error.
+    Argument of type '(string | number | boolean | null)[]' is not assignable to parameter of type 'Dictionary<unknown>'.
+      Index signature for type 'string' is missing in type '(string | number | boolean | null)[]'.
+underscoreTest1_underscoreTests.ts(91,22): error TS7006: Parameter 'greeting' implicitly has an 'any' type.
+underscoreTest1_underscoreTests.ts(91,59): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+underscoreTest1_underscoreTests.ts(105,27): error TS7024: Function implicitly has return type 'any' because it does not have a return type annotation and is referenced directly or indirectly in one of its return expressions.
+underscoreTest1_underscoreTests.ts(105,37): error TS7006: Parameter 'n' implicitly has an 'any' type.
+underscoreTest1_underscoreTests.ts(129,27): error TS2454: Variable 'notes' is used before being assigned.
+underscoreTest1_underscoreTests.ts(130,8): error TS2454: Variable 'notes' is used before being assigned.
+underscoreTest1_underscoreTests.ts(132,23): error TS7006: Parameter 'name' implicitly has an 'any' type.
+underscoreTest1_underscoreTests.ts(136,23): error TS7006: Parameter 'name' implicitly has an 'any' type.
+underscoreTest1_underscoreTests.ts(137,25): error TS7006: Parameter 'statement' implicitly has an 'any' type.
+underscoreTest1_underscoreTests.ts(202,7): error TS2345: Argument of type 'undefined' is not assignable to parameter of type 'number'.
+underscoreTest1_underscoreTests.ts(217,5): error TS7034: Variable 'genie' implicitly has type 'any' in some locations where its type cannot be determined.
+underscoreTest1_underscoreTests.ts(219,27): error TS7005: Variable 'genie' implicitly has an 'any' type.
+underscoreTest1_underscoreTests.ts(224,27): error TS7006: Parameter 'string' implicitly has an 'any' type.
 
 
-==== underscoreTest1_underscoreTests.ts (1 errors) ====
+==== underscoreTest1_underscoreTests.ts (15 errors) ====
     /// <reference path="underscoreTest1_underscore.ts" />
     
     declare var $;
+                ~
+!!! error TS7005: Variable '$' implicitly has an 'any' type.
     declare function alert(x: string): void;
     
     _.each([1, 2, 3], (num) => alert(num.toString()));
@@ -37,13 +53,13 @@ underscoreTest1_underscoreTests.ts(26,3): error TS2769: No overload matches this
     _.all([true, 1, null, 'yes'], _.identity);
       ~~~
 !!! error TS2769: No overload matches this call.
-!!! error TS2769:   Overload 1 of 2, '(list: (string | number | boolean)[], iterator?: Iterator_<string | number | boolean, boolean>, context?: any): boolean', gave the following error.
-!!! error TS2769:     Argument of type '<T>(value: T) => T' is not assignable to parameter of type 'Iterator_<string | number | boolean, boolean>'.
-!!! error TS2769:       Type 'string | number | boolean' is not assignable to type 'boolean'.
-!!! error TS2769:         Type 'string' is not assignable to type 'boolean'.
-!!! error TS2769:   Overload 2 of 2, '(list: Dictionary<unknown>, iterator?: Iterator_<unknown, boolean>, context?: any): boolean', gave the following error.
-!!! error TS2769:     Argument of type '(string | number | boolean)[]' is not assignable to parameter of type 'Dictionary<unknown>'.
-!!! error TS2769:       Index signature for type 'string' is missing in type '(string | number | boolean)[]'.
+!!! error TS2769:   Overload 1 of 2, '(list: (string | number | boolean | null)[], iterator?: Iterator_<string | number | boolean | null, boolean> | undefined, context?: any): boolean', gave the following error.
+!!! error TS2769:     Argument of type '<T>(value: T) => T' is not assignable to parameter of type 'Iterator_<string | number | boolean | null, boolean>'.
+!!! error TS2769:       Type 'string | number | boolean | null' is not assignable to type 'boolean'.
+!!! error TS2769:         Type 'null' is not assignable to type 'boolean'.
+!!! error TS2769:   Overload 2 of 2, '(list: Dictionary<unknown>, iterator?: Iterator_<unknown, boolean> | undefined, context?: any): boolean', gave the following error.
+!!! error TS2769:     Argument of type '(string | number | boolean | null)[]' is not assignable to parameter of type 'Dictionary<unknown>'.
+!!! error TS2769:       Index signature for type 'string' is missing in type '(string | number | boolean | null)[]'.
     
     _.any([null, 0, 'yes', false]);
     
@@ -109,6 +125,10 @@ underscoreTest1_underscoreTests.ts(26,3): error TS2769: No overload matches this
     ///////////////////////////////////////////////////////////////////////////////////////
     
     var func = function (greeting) { return greeting + ': ' + this.name };
+                         ~~~~~~~~
+!!! error TS7006: Parameter 'greeting' implicitly has an 'any' type.
+                                                              ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
     // need a second var otherwise typescript thinks func signature is the above func type,
     // instead of the newly returned _bind => func type.
     var func2 = _.bind(func, { name: 'moe' }, 'hi');
@@ -123,6 +143,10 @@ underscoreTest1_underscoreTests.ts(26,3): error TS2769: No overload matches this
     $('#underscore_button').bind('click', buttonView.onClick);
     
     var fibonacci = _.memoize(function (n) {
+                              ~~~~~~~~
+!!! error TS7024: Function implicitly has return type 'any' because it does not have a return type annotation and is referenced directly or indirectly in one of its return expressions.
+                                        ~
+!!! error TS7006: Parameter 'n' implicitly has an 'any' type.
         return n < 2 ? n : fibonacci(n - 1) + fibonacci(n - 2);
     });
     
@@ -147,14 +171,24 @@ underscoreTest1_underscoreTests.ts(26,3): error TS2769: No overload matches this
     var notes: any[];
     var render = () => alert("rendering...");
     var renderNotes = _.after(notes.length, render);
+                              ~~~~~
+!!! error TS2454: Variable 'notes' is used before being assigned.
     _.each(notes, (note) => note.asyncSave({ success: renderNotes }));
+           ~~~~~
+!!! error TS2454: Variable 'notes' is used before being assigned.
     
     var hello = function (name) { return "hello: " + name; };
+                          ~~~~
+!!! error TS7006: Parameter 'name' implicitly has an 'any' type.
     hello = _.wrap(hello, (func, arg) => { return "before, " + func(arg) + ", after"; });
     hello("moe");
     
     var greet = function (name) { return "hi: " + name; };
+                          ~~~~
+!!! error TS7006: Parameter 'name' implicitly has an 'any' type.
     var exclaim = function (statement) { return statement + "!"; };
+                            ~~~~~~~~~
+!!! error TS7006: Parameter 'statement' implicitly has an 'any' type.
     var welcome = _.compose(exclaim, greet);
     welcome('moe');
     
@@ -220,6 +254,8 @@ underscoreTest1_underscoreTests.ts(26,3): error TS2769: No overload matches this
     
     _.isNaN(NaN);
     isNaN(undefined);
+          ~~~~~~~~~
+!!! error TS2345: Argument of type 'undefined' is not assignable to parameter of type 'number'.
     _.isNaN(undefined);
     
     _.isNull(null);
@@ -235,13 +271,19 @@ underscoreTest1_underscoreTests.ts(26,3): error TS2769: No overload matches this
     moe2 === _.identity(moe);
     
     var genie;
+        ~~~~~
+!!! error TS7034: Variable 'genie' implicitly has type 'any' in some locations where its type cannot be determined.
     
     _.times(3, function (n) { genie.grantWishNumber(n); });
+                              ~~~~~
+!!! error TS7005: Variable 'genie' implicitly has an 'any' type.
     
     _.random(0, 100);
     
     _.mixin({
         capitalize: function (string) {
+                              ~~~~~~
+!!! error TS7006: Parameter 'string' implicitly has an 'any' type.
             return string.charAt(0).toUpperCase() + string.substring(1).toLowerCase();
         }
     });

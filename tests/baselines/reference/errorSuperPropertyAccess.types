@@ -240,8 +240,8 @@ class SomeDerived1 extends SomeBase {
     }
 
     get a() {
->a : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
 
         var x = super.publicMember;
 >x : number
@@ -258,16 +258,16 @@ class SomeDerived1 extends SomeBase {
 >          : ^^^^^^^^^
     }
     set a(n) {
->a : any
->  : ^^^
->n : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
+>n : undefined
+>  : ^^^^^^^^^
 
         n = super.publicMember;
 >n = super.publicMember : number
 >                       : ^^^^^^
->n : any
->  : ^^^
+>n : undefined
+>  : ^^^^^^^^^
 >super.publicMember : number
 >                   : ^^^^^^
 >super : SomeBase
@@ -361,8 +361,8 @@ class SomeDerived2 extends SomeBase {
     }
 
     get a() {
->a : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
 
         var x = super.privateMember;
 >x : number
@@ -379,16 +379,16 @@ class SomeDerived2 extends SomeBase {
 >          : ^^^^^^^^^
     }
     set a(n) {
->a : any
->  : ^^^
->n : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
+>n : undefined
+>  : ^^^^^^^^^
 
         n = super.privateMember;
 >n = super.privateMember : number
 >                        : ^^^^^^
->n : any
->  : ^^^
+>n : undefined
+>  : ^^^^^^^^^
 >super.privateMember : number
 >                    : ^^^^^^
 >super : SomeBase

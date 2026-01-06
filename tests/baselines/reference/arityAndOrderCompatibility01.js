@@ -39,6 +39,7 @@ var o3: [string, number] = y;
 
 
 //// [arityAndOrderCompatibility01.js]
+"use strict";
 var x;
 var y;
 var z;

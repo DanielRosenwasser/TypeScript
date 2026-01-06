@@ -19,10 +19,10 @@ import Obj from "./assignment";
 >    : ^^^^^^^^^^^^^^^^
 
 export const Obj = void Obj;
->Obj : any
->    : ^^^
+>Obj : undefined
+>    : ^^^^^^^^^
 >void Obj : undefined
 >         : ^^^^^^^^^
->Obj : any
->    : ^^^
+>Obj : undefined
+>    : ^^^^^^^^^
 

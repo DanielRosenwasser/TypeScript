@@ -9,6 +9,7 @@ foo = bar; // error
 bar = foo; // error
 
 //// [callConstructAssignment.js]
+"use strict";
 var foo;
 var bar;
 foo = bar; // error

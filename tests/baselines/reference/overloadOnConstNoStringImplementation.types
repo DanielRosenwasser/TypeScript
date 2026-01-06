@@ -29,6 +29,7 @@ function x2(a: number, cb: (x: any) => number) {
 >cb : (x: any) => number
 >   : ^ ^^   ^^^^^      
 >x : any
+>  : ^^^
 
     cb('hi');
 >cb('hi') : number
@@ -81,6 +82,7 @@ var cb: (number) => number = (x: number) => 1;
 >cb : (number: any) => number
 >   : ^      ^^^^^^^^^^      
 >number : any
+>       : ^^^
 >(x: number) => 1 : (x: number) => number
 >                 : ^ ^^      ^^^^^^^^^^^
 >x : number
@@ -90,6 +92,7 @@ var cb: (number) => number = (x: number) => 1;
 
 x2(1, cb); // error
 >x2(1, cb) : any
+>          : ^^^
 >x2 : { (a: number, cb: (x: "hi") => number): any; (a: number, cb: (x: "bye") => number): any; }
 >   : ^^^ ^^      ^^  ^^                   ^^^^^^^^^ ^^      ^^  ^^                    ^^^^^^^^^
 >1 : 1
@@ -99,6 +102,7 @@ x2(1, cb); // error
 
 x2(1, (x: 'hi') => 1); // error
 >x2(1, (x: 'hi') => 1) : any
+>                      : ^^^
 >x2 : { (a: number, cb: (x: "hi") => number): any; (a: number, cb: (x: "bye") => number): any; }
 >   : ^^^ ^^      ^^  ^^                   ^^^^^^^^^ ^^      ^^  ^^                    ^^^^^^^^^
 >1 : 1
@@ -112,6 +116,7 @@ x2(1, (x: 'hi') => 1); // error
 
 x2(1, (x: string) => 1);
 >x2(1, (x: string) => 1) : any
+>                        : ^^^
 >x2 : { (a: number, cb: (x: "hi") => number): any; (a: number, cb: (x: "bye") => number): any; }
 >   : ^^^ ^^      ^^  ^^                   ^^^^^^^^^ ^^      ^^  ^^                    ^^^^^^^^^
 >1 : 1

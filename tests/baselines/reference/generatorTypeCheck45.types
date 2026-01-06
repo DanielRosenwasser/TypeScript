@@ -16,8 +16,8 @@ declare function foo<T, U>(x: T, fun: () => Iterator<(x: T) => U>, fun2: (y: U) 
 >  : ^
 
 foo("", function* () { yield x => x.length }, p => undefined); // T is fixed, should be string
->foo("", function* () { yield x => x.length }, p => undefined) : string
->                                                              : ^^^^^^
+>foo("", function* () { yield x => x.length }, p => undefined) : ""
+>                                                              : ^^
 >foo : <T, U>(x: T, fun: () => Iterator<(x: T) => U>, fun2: (y: U) => T) => T
 >    : ^ ^^ ^^ ^^ ^^   ^^                           ^^    ^^           ^^^^^ 
 >"" : ""
@@ -25,6 +25,7 @@ foo("", function* () { yield x => x.length }, p => undefined); // T is fixed, sh
 >function* () { yield x => x.length } : () => Generator<(x: string) => number, void, any>
 >                                     : ^^^^^^^^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >yield x => x.length : any
+>                    : ^^^
 >x => x.length : (x: string) => number
 >              : ^ ^^^^^^^^^^^^^^^^^^^
 >x : string
@@ -35,8 +36,8 @@ foo("", function* () { yield x => x.length }, p => undefined); // T is fixed, sh
 >  : ^^^^^^
 >length : number
 >       : ^^^^^^
->p => undefined : (p: number) => any
->               : ^ ^^^^^^^^^^^^^^^^
+>p => undefined : (p: number) => undefined
+>               : ^ ^^^^^^^^^^^^^^^^^^^^^^
 >p : number
 >  : ^^^^^^
 >undefined : undefined

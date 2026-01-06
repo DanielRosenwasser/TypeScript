@@ -6,10 +6,10 @@ function foo0() {
 >     : ^^^^^^^^^^
 
     let a = x;
->a : any
->  : ^^^
->x : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
 
     let x;
 >x : any
@@ -21,12 +21,12 @@ function foo1() {
 >     : ^^^^^^^^^^
 
     let a = () => x;
->a : () => any
+>a : () => undefined
+>  : ^^^^^^^^^^^^^^^
+>() => x : () => undefined
+>        : ^^^^^^^^^^^^^^^
+>x : undefined
 >  : ^^^^^^^^^
->() => x : () => any
->        : ^^^^^^^^^
->x : any
->  : ^^^
 
     let x;
 >x : any
@@ -38,12 +38,12 @@ function foo2() {
 >     : ^^^^^^^^^^
 
     let a = function () { return x; }
->a : () => any
+>a : () => undefined
+>  : ^^^^^^^^^^^^^^^
+>function () { return x; } : () => undefined
+>                          : ^^^^^^^^^^^^^^^
+>x : undefined
 >  : ^^^^^^^^^
->function () { return x; } : () => any
->                          : ^^^^^^^^^
->x : any
->  : ^^^
 
     let x;
 >x : any
@@ -59,10 +59,10 @@ function foo3() {
 >  : ^
 
         m() { return x;}
->m : () => any
+>m : () => undefined
+>  : ^^^^^^^^^^^^^^^
+>x : undefined
 >  : ^^^^^^^^^
->x : any
->  : ^^^
     }
     let x;
 >x : any
@@ -80,10 +80,10 @@ function foo4() {
 >                                      : ^^^^^^^^
 
         m() { return x; }
->m : () => any
+>m : () => undefined
+>  : ^^^^^^^^^^^^^^^
+>x : undefined
 >  : ^^^^^^^^^
->x : any
->  : ^^^
 
     };
     let x;
@@ -117,12 +117,12 @@ function foo6() {
 >     : ^^^^^^^^^^
 
     function f() {
->f : () => any
->  : ^^^^^^^^^
+>f : () => undefined
+>  : ^^^^^^^^^^^^^^^
 
         return x;
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
     }
     let x;
 >x : any
@@ -138,10 +138,10 @@ function foo7() {
 >  : ^
 
         a = x;
->a : any
->  : ^^^
->x : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
     }
     let x;
 >x : any
@@ -159,10 +159,10 @@ function foo8() {
 >                           : ^^^^^^^^
 
         a = x;
->a : any
->  : ^^^
->x : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
     }
     let x;
 >x : any
@@ -180,10 +180,10 @@ function foo9() {
 >                                  : ^^^^^^^^
 
         static a = x;
->a : any
->  : ^^^
->x : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
     }
     let x;
 >x : any
@@ -199,10 +199,10 @@ function foo10() {
 >  : ^
 
         static a = x;
->a : any
->  : ^^^
->x : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
     }
     let x;
 >x : any
@@ -224,10 +224,10 @@ function foo11() {
 >                                          : ^^^^^^^^
 
             static a = x;
->a : any
->  : ^^^
->x : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
         }
     }
     let x;
@@ -255,16 +255,16 @@ function foo12() {
 
             constructor() {
                 this.a = x;
->this.a = x : any
->           : ^^^
+>this.a = x : undefined
+>           : ^^^^^^^^^
 >this.a : any
 >       : ^^^
 >this : this
 >     : ^^^^
 >a : any
 >  : ^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
             }
         }
     }
@@ -278,16 +278,16 @@ function foo13() {
 >      : ^^^^^^^^^^
 
     let a = {
->a : { readonly a: any; }
->  : ^^^^^^^^^^^^^^^^^^^^
->{        get a() { return x }     } : { readonly a: any; }
->                                    : ^^^^^^^^^^^^^^^^^^^^
+>a : { readonly a: undefined; }
+>  : ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>{        get a() { return x }     } : { readonly a: undefined; }
+>                                    : ^^^^^^^^^^^^^^^^^^^^^^^^^^
 
         get a() { return x } 
->a : any
->  : ^^^
->x : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
     }
     let x
 >x : any
@@ -299,16 +299,16 @@ function foo14() {
 >      : ^^^^^^^^^^
 
     let a = {
->a : { a: any; }
->  : ^^^^^^^^^^^
->{        a: x     } : { a: any; }
->                    : ^^^^^^^^^^^
+>a : { a: undefined; }
+>  : ^^^^^^^^^^^^^^^^^
+>{        a: x     } : { a: undefined; }
+>                    : ^^^^^^^^^^^^^^^^^
 
         a: x 
->a : any
->  : ^^^
->x : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
     }
     let x
 >x : any

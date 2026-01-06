@@ -11,6 +11,7 @@ declare module outer {
 
 
 //// [moduleOuterQualification.js]
+"use strict";
 
 
 //// [moduleOuterQualification.d.ts]

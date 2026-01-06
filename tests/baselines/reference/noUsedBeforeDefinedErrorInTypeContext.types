@@ -11,6 +11,7 @@ interface IThing<T> {
 
 var foo = {
 >foo : any
+>    : ^^^
 >{    one: {} as IThing<typeof foo>,} : { one: IThing<typeof foo>; }
 >                                     : ^^^^^^^                  ^^^
 
@@ -22,6 +23,7 @@ var foo = {
 >{} : {}
 >   : ^^
 >foo : any
+>    : ^^^
 }
 
 let baz = {
@@ -38,10 +40,12 @@ let baz = {
 >{} : {}
 >   : ^^
 >bar : any
+>    : ^^^
 }
 
 let bar = {
 >bar : any
+>    : ^^^
 >{    three: {} as IThing<typeof bar>,} : { three: IThing<typeof bar>; }
 >                                       : ^^^^^^^^^                  ^^^
 
@@ -53,10 +57,12 @@ let bar = {
 >{} : {}
 >   : ^^
 >bar : any
+>    : ^^^
 }
 
 const qwe = {
 >qwe : any
+>    : ^^^
 >{    four: {} as IThing<typeof qwe>,} : { four: IThing<typeof qwe>; }
 >                                      : ^^^^^^^^                  ^^^
 
@@ -68,5 +74,6 @@ const qwe = {
 >{} : {}
 >   : ^^
 >qwe : any
+>    : ^^^
 }
 

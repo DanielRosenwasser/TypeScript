@@ -12,6 +12,7 @@ var v = {
 }
 
 //// [computedPropertyNames5_ES6.js]
+"use strict";
 var b;
 var v = {
     [b]: 0,

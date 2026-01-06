@@ -1,3 +1,5 @@
+derivedClassSuperProperties.ts(4,17): error TS7006: Parameter 'a' implicitly has an 'any' type.
+derivedClassSuperProperties.ts(6,22): error TS7006: Parameter 'param' implicitly has an 'any' type.
 derivedClassSuperProperties.ts(11,5): error TS2376: A 'super' call must be the first statement in the constructor to refer to 'super' or 'this' when a derived class contains initialized properties, parameter properties, or private identifiers.
 derivedClassSuperProperties.ts(12,9): error TS17011: 'super' must be called before accessing a property of 'super' in the constructor of a derived class.
 derivedClassSuperProperties.ts(19,5): error TS2376: A 'super' call must be the first statement in the constructor to refer to 'super' or 'this' when a derived class contains initialized properties, parameter properties, or private identifiers.
@@ -17,22 +19,33 @@ derivedClassSuperProperties.ts(92,19): error TS17009: 'super' must be called bef
 derivedClassSuperProperties.ts(101,5): error TS2376: A 'super' call must be the first statement in the constructor to refer to 'super' or 'this' when a derived class contains initialized properties, parameter properties, or private identifiers.
 derivedClassSuperProperties.ts(103,23): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
 derivedClassSuperProperties.ts(115,23): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
+derivedClassSuperProperties.ts(127,20): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+derivedClassSuperProperties.ts(136,38): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+derivedClassSuperProperties.ts(147,20): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
 derivedClassSuperProperties.ts(162,5): error TS2376: A 'super' call must be the first statement in the constructor to refer to 'super' or 'this' when a derived class contains initialized properties, parameter properties, or private identifiers.
 derivedClassSuperProperties.ts(163,9): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
 derivedClassSuperProperties.ts(195,5): error TS2376: A 'super' call must be the first statement in the constructor to refer to 'super' or 'this' when a derived class contains initialized properties, parameter properties, or private identifiers.
 derivedClassSuperProperties.ts(196,34): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
 derivedClassSuperProperties.ts(230,5): error TS2376: A 'super' call must be the first statement in the constructor to refer to 'super' or 'this' when a derived class contains initialized properties, parameter properties, or private identifiers.
 derivedClassSuperProperties.ts(231,35): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
+derivedClassSuperProperties.ts(272,22): error TS2551: Property '_prop' does not exist on type '{ prop: boolean; }'. Did you mean 'prop'?
 derivedClassSuperProperties.ts(281,5): error TS2376: A 'super' call must be the first statement in the constructor to refer to 'super' or 'this' when a derived class contains initialized properties, parameter properties, or private identifiers.
 derivedClassSuperProperties.ts(284,18): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
+derivedClassSuperProperties.ts(287,17): error TS7032: Property '[this.propName]' implicitly has type 'any', because its set accessor lacks a parameter type annotation.
 derivedClassSuperProperties.ts(287,18): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
+derivedClassSuperProperties.ts(287,33): error TS7006: Parameter 'param' implicitly has an 'any' type.
 derivedClassSuperProperties.ts(313,5): error TS2376: A 'super' call must be the first statement in the constructor to refer to 'super' or 'this' when a derived class contains initialized properties, parameter properties, or private identifiers.
 derivedClassSuperProperties.ts(315,19): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
 derivedClassSuperProperties.ts(323,5): error TS2376: A 'super' call must be the first statement in the constructor to refer to 'super' or 'this' when a derived class contains initialized properties, parameter properties, or private identifiers.
 derivedClassSuperProperties.ts(325,14): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
+derivedClassSuperProperties.ts(343,5): error TS7034: Variable 'a' implicitly has type 'any' in some locations where its type cannot be determined.
+derivedClassSuperProperties.ts(343,8): error TS7034: Variable 'b' implicitly has type 'any' in some locations where its type cannot be determined.
 derivedClassSuperProperties.ts(349,17): error TS2401: A 'super' call must be a root-level statement within a constructor of a derived class that contains initialized properties, parameter properties, or private identifiers.
+derivedClassSuperProperties.ts(355,17): error TS7005: Variable 'a' implicitly has an 'any' type.
 derivedClassSuperProperties.ts(355,20): error TS1345: An expression of type 'void' cannot be tested for truthiness.
 derivedClassSuperProperties.ts(355,20): error TS2401: A 'super' call must be a root-level statement within a constructor of a derived class that contains initialized properties, parameter properties, or private identifiers.
+derivedClassSuperProperties.ts(361,17): error TS7005: Variable 'a' implicitly has an 'any' type.
+derivedClassSuperProperties.ts(361,20): error TS7005: Variable 'b' implicitly has an 'any' type.
 derivedClassSuperProperties.ts(361,23): error TS2401: A 'super' call must be a root-level statement within a constructor of a derived class that contains initialized properties, parameter properties, or private identifiers.
 derivedClassSuperProperties.ts(367,21): error TS2401: A 'super' call must be a root-level statement within a constructor of a derived class that contains initialized properties, parameter properties, or private identifiers.
 derivedClassSuperProperties.ts(373,29): error TS2401: A 'super' call must be a root-level statement within a constructor of a derived class that contains initialized properties, parameter properties, or private identifiers.
@@ -46,13 +59,17 @@ derivedClassSuperProperties.ts(391,17): error TS2401: A 'super' call must be a r
 derivedClassSuperProperties.ts(397,21): error TS2401: A 'super' call must be a root-level statement within a constructor of a derived class that contains initialized properties, parameter properties, or private identifiers.
 
 
-==== derivedClassSuperProperties.ts (46 errors) ====
+==== derivedClassSuperProperties.ts (59 errors) ====
     declare const decorate: any;
     
     class Base {
         constructor(a?) { }
+                    ~~
+!!! error TS7006: Parameter 'a' implicitly has an 'any' type.
     
         receivesAnything(param?) { }
+                         ~~~~~~
+!!! error TS7006: Parameter 'param' implicitly has an 'any' type.
     }
     
     class Derived1 extends Base {
@@ -212,6 +229,9 @@ derivedClassSuperProperties.ts(397,21): error TS2401: A 'super' call must be a r
         constructor() {
             function declaration() {
                 return this;
+                       ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+!!! related TS2738 derivedClassSuperProperties.ts:126:18: An outer value of 'this' is shadowed by this container.
             }
             super();
         }
@@ -221,6 +241,9 @@ derivedClassSuperProperties.ts(397,21): error TS2401: A 'super' call must be a r
         prop = true;
         constructor() {
             function declaration(param = this) {
+                                         ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+!!! related TS2738 derivedClassSuperProperties.ts:136:18: An outer value of 'this' is shadowed by this container.
                 return param;
             }
             super();
@@ -232,6 +255,9 @@ derivedClassSuperProperties.ts(397,21): error TS2401: A 'super' call must be a r
         constructor() {
             (function () {
                 return this;
+                       ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+!!! related TS2738 derivedClassSuperProperties.ts:146:10: An outer value of 'this' is shadowed by this container.
             })();
             super();
         }
@@ -369,6 +395,9 @@ derivedClassSuperProperties.ts(397,21): error TS2401: A 'super' call must be a r
                 },
                 set prop(param) {
                     this._prop = param;
+                         ~~~~~
+!!! error TS2551: Property '_prop' does not exist on type '{ prop: boolean; }'. Did you mean 'prop'?
+!!! related TS2728 derivedClassSuperProperties.ts:268:17: 'prop' is declared here.
                 }
             };
             super();
@@ -388,8 +417,12 @@ derivedClassSuperProperties.ts(397,21): error TS2401: A 'super' call must be a r
                     return true;
                 },
                 set [this.propName](param) {
+                    ~~~~~~~~~~~~~~~
+!!! error TS7032: Property '[this.propName]' implicitly has type 'any', because its set accessor lacks a parameter type annotation.
                      ~~~~
 !!! error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
+                                    ~~~~~
+!!! error TS7006: Parameter 'param' implicitly has an 'any' type.
                     this._prop = param;
                 }
             };
@@ -454,6 +487,10 @@ derivedClassSuperProperties.ts(397,21): error TS2401: A 'super' call must be a r
     }
     
     let a, b;
+        ~
+!!! error TS7034: Variable 'a' implicitly has type 'any' in some locations where its type cannot be determined.
+           ~
+!!! error TS7034: Variable 'b' implicitly has type 'any' in some locations where its type cannot be determined.
     
     const DerivedWithLoops = [
         class extends Base {
@@ -468,6 +505,8 @@ derivedClassSuperProperties.ts(397,21): error TS2401: A 'super' call must be a r
             prop = true;
             constructor() {
                 for(a; super();) {}
+                    ~
+!!! error TS7005: Variable 'a' implicitly has an 'any' type.
                        ~~~~~~~
 !!! error TS1345: An expression of type 'void' cannot be tested for truthiness.
                        ~~~~~~~
@@ -478,6 +517,10 @@ derivedClassSuperProperties.ts(397,21): error TS2401: A 'super' call must be a r
             prop = true;
             constructor() {
                 for(a; b; super()) {}
+                    ~
+!!! error TS7005: Variable 'a' implicitly has an 'any' type.
+                       ~
+!!! error TS7005: Variable 'b' implicitly has an 'any' type.
                           ~~~~~~~
 !!! error TS2401: A 'super' call must be a root-level statement within a constructor of a derived class that contains initialized properties, parameter properties, or private identifiers.
             }

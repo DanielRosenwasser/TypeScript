@@ -11,6 +11,7 @@ const async = { doSomething: _ => {} };
 >_ => {} : (_: any) => void
 >        : ^ ^^^^^^^^^^^^^^
 >_ : any
+>  : ^^^
 
 async.doSomething(
 >async.doSomething(	/***/	() => {}) : void

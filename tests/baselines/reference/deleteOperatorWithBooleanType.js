@@ -41,6 +41,7 @@ delete objA.a;
 delete M.n;
 
 //// [deleteOperatorWithBooleanType.js]
+"use strict";
 // delete  operator on boolean type
 var BOOLEAN;
 function foo() { return true; }

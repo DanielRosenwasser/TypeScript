@@ -11,6 +11,7 @@ function setFunc(v){}
 >setFunc : (v: any) => void
 >        : ^ ^^^^^^^^^^^^^^
 >v : any
+>  : ^^^
 
 Object.defineProperty({}, "0", <PropertyDescriptor>({
 >Object.defineProperty({}, "0", <PropertyDescriptor>({          get: getFunc,          set: setFunc,          configurable: true      })) : {}

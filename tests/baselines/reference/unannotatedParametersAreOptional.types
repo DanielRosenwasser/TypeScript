@@ -5,6 +5,7 @@ function f(x) {}
 >f : (x: any) => void
 >  : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
 f(); // Always been ok
 >f() : void
@@ -20,6 +21,7 @@ class C {
 >m : (x: any) => void
 >  : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
   p = x => {}
 >p : (x: any) => void
@@ -27,11 +29,13 @@ class C {
 >x => {} : (x: any) => void
 >        : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
   m(x) {}
 >m : (x: any) => void
 >  : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 }
 
 C.m();       // Always been ok
@@ -78,6 +82,7 @@ const obj = {
 >m : (x: any) => void
 >  : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
   p: x => {}
 >p : (x: any) => void
@@ -85,6 +90,7 @@ const obj = {
 >x => {} : (x: any) => void
 >        : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
 };
 

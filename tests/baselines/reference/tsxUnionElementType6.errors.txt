@@ -1,3 +1,5 @@
+error TS2318: Cannot find global type 'CallableFunction'.
+error TS2318: Cannot find global type 'NewableFunction'.
 file.tsx(18,23): error TS2322: Type '{ x: true; }' is not assignable to type 'IntrinsicAttributes'.
   Property 'x' does not exist on type 'IntrinsicAttributes'.
 file.tsx(19,27): error TS2322: Type 'string' is not assignable to type 'boolean'.
@@ -5,6 +7,8 @@ file.tsx(20,10): error TS2741: Property 'x' is missing in type '{}' but required
 file.tsx(21,10): error TS2741: Property 'x' is missing in type '{ "data-prop": true; }' but required in type '{ x: boolean; }'.
 
 
+!!! error TS2318: Cannot find global type 'CallableFunction'.
+!!! error TS2318: Cannot find global type 'NewableFunction'.
 ==== file.tsx (4 errors) ====
     import React = require('react');
     

@@ -4,11 +4,12 @@
 interface Base {
     baseProp;
 >baseProp : any
+>         : ^^^
 }
 interface Derived extends Base {
     toBase?(): Base;
->toBase : () => Base
->       : ^^^^^^    
+>toBase : (() => Base) | undefined
+>       : ^^^^^^^    ^^^^^^^^^^^^^
 }
 
 var derived: Derived;
@@ -40,12 +41,12 @@ var result = foo(derived, d => d.toBase());
 >  : ^^^^^^^
 >d.toBase() : Base
 >           : ^^^^
->d.toBase : () => Base
->         : ^^^^^^    
+>d.toBase : (() => Base) | undefined
+>         : ^^^^^^^    ^^^^^^^^^^^^^
 >d : Derived
 >  : ^^^^^^^
->toBase : () => Base
->       : ^^^^^^    
+>toBase : (() => Base) | undefined
+>       : ^^^^^^^    ^^^^^^^^^^^^^
 
 // bar should type check just like foo.
 // result2 should have the same type as result
@@ -84,10 +85,10 @@ var result2 = bar(derived, d => d.toBase());
 >  : ^^^^^^^
 >d.toBase() : Base
 >           : ^^^^
->d.toBase : () => Base
->         : ^^^^^^    
+>d.toBase : (() => Base) | undefined
+>         : ^^^^^^^    ^^^^^^^^^^^^^
 >d : Derived
 >  : ^^^^^^^
->toBase : () => Base
->       : ^^^^^^    
+>toBase : (() => Base) | undefined
+>       : ^^^^^^^    ^^^^^^^^^^^^^
 

@@ -16,8 +16,8 @@ class bar {
 >   : ^^
 
   public g() { return {a: <bar>null, b: undefined, c: void 4 }; }
->g : () => { a: bar; b: any; c: any; }
->  : ^^^^^^^^^^^   ^^^^^^^^^^^^^^^^^^^
+>g : () => { a: bar; b: undefined; c: undefined; }
+>  : ^^^^^^^^^^^   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >{a: <bar>null, b: undefined, c: void 4 } : { a: bar; b: undefined; c: undefined; }
 >                                         : ^^^^^   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >a : bar
@@ -36,13 +36,14 @@ class bar {
 >  : ^
 
   public h(x = 4, y = null, z = '') { x++; }
->h : (x?: number, y?: any, z?: string) => void
->  : ^ ^^^^^^^^^^^ ^^^^^^^^ ^^^^^^^^^^^^^^^^^^
+>h : (x?: number, y?: null, z?: string) => void
+>  : ^ ^^^^^^^^^^^ ^^^^^^^^^ ^^^^^^^^^^^^^^^^^^
 >x : number
 >  : ^^^^^^
 >4 : 4
 >  : ^
->y : any
+>y : null
+>  : ^^^^
 >z : string
 >  : ^^^^^^
 >'' : ""

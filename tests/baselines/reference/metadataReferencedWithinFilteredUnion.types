@@ -27,8 +27,8 @@ export class Class2 {
 >         : ^      ^^   ^^           ^^      ^^^^^^^^^
 
     get prop(): Class1 | undefined {
->prop : Class1
->     : ^^^^^^
+>prop : Class1 | undefined
+>     : ^^^^^^^^^^^^^^^^^^
 
         return undefined;
 >undefined : undefined

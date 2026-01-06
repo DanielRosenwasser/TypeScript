@@ -90,6 +90,7 @@ var aa = {
 >biz : Symbol(biz, Decl(throwInEnclosingStatements.ts, 40, 10))
 
         throw this;
+>this : Symbol(aa, Decl(throwInEnclosingStatements.ts, 39, 8))
     }
 }
 

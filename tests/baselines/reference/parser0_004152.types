@@ -12,8 +12,8 @@ export class Game {
 >                       : ^^^
 >DisplayPosition : any
 >                : ^^^
->[ : undefined[]
->  : ^^^^^^^^^^^
+>[ : never[]
+>  : ^^^^^^^
 >3 : any
 >  : ^^^
 >3 : any

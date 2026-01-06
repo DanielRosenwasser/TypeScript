@@ -1,9 +1,11 @@
+variableDeclaratorResolvedDuringContextualTyping.ts(28,16): error TS7010: 'addEventListener', which lacks return-type annotation, implicitly has an 'any' return type.
+variableDeclaratorResolvedDuringContextualTyping.ts(106,13): error TS2564: Property 'requestService' has no initializer and is not definitely assigned in the constructor.
 variableDeclaratorResolvedDuringContextualTyping.ts(115,29): error TS2304: Cannot find name 'IUploadResult'.
 variableDeclaratorResolvedDuringContextualTyping.ts(116,32): error TS2339: Property 'jsonToStat' does not exist on type 'FileService'.
 variableDeclaratorResolvedDuringContextualTyping.ts(116,43): error TS2304: Cannot find name 'newFilePath'.
 
 
-==== variableDeclaratorResolvedDuringContextualTyping.ts (3 errors) ====
+==== variableDeclaratorResolvedDuringContextualTyping.ts (5 errors) ====
     module WinJS {
         export interface ValueCallback {
             (value: any): any;
@@ -32,6 +34,8 @@ variableDeclaratorResolvedDuringContextualTyping.ts(116,43): error TS2304: Canno
             static wrapError(error: any): Promise;
             static is(value: any): boolean;
             static addEventListener(type: string, fn: EventCallback);
+                   ~~~~~~~~~~~~~~~~
+!!! error TS7010: 'addEventListener', which lacks return-type annotation, implicitly has an 'any' return type.
     
             public then(success?: ValueCallback, error?: ErrorCallback, progress?: ProgressCallback): Promise;
             public done(success?: ValueCallback, error?: ErrorCallback, progress?: ProgressCallback): void;
@@ -110,6 +114,8 @@ variableDeclaratorResolvedDuringContextualTyping.ts(116,43): error TS2304: Canno
     
     class FileService {
         private requestService: Services.IRequestService;
+                ~~~~~~~~~~~~~~
+!!! error TS2564: Property 'requestService' has no initializer and is not definitely assigned in the constructor.
         public uploadData(): WinJS.TPromise<Files.IUploadResult> {
             var path = "";
             return this.requestService.makeRequest({

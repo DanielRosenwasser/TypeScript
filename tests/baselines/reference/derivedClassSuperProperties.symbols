@@ -591,6 +591,7 @@ class DerivedWithObjectAccessors extends Base {
 >param : Symbol(param, Decl(derivedClassSuperProperties.ts, 270, 21))
 
                 this._prop = param;
+>this : Symbol(obj, Decl(derivedClassSuperProperties.ts, 266, 19))
 >param : Symbol(param, Decl(derivedClassSuperProperties.ts, 270, 21))
             }
         };
@@ -629,6 +630,9 @@ class DerivedWithObjectAccessorsUsingThisInKeys extends Base {
 >param : Symbol(param, Decl(derivedClassSuperProperties.ts, 286, 32))
 
                 this._prop = param;
+>this._prop : Symbol(_prop, Decl(derivedClassSuperProperties.ts, 281, 21))
+>this : Symbol(obj, Decl(derivedClassSuperProperties.ts, 281, 19))
+>_prop : Symbol(_prop, Decl(derivedClassSuperProperties.ts, 281, 21))
 >param : Symbol(param, Decl(derivedClassSuperProperties.ts, 286, 32))
             }
         };
@@ -655,12 +659,19 @@ class DerivedWithObjectAccessorsUsingThisInBodies extends Base {
 >prop : Symbol(prop, Decl(derivedClassSuperProperties.ts, 298, 26), Decl(derivedClassSuperProperties.ts, 301, 14))
 
                 return this._prop;
+>this._prop : Symbol(_prop, Decl(derivedClassSuperProperties.ts, 297, 21))
+>this : Symbol(obj, Decl(derivedClassSuperProperties.ts, 297, 19))
+>_prop : Symbol(_prop, Decl(derivedClassSuperProperties.ts, 297, 21))
+
             },
             set prop(param) {
 >prop : Symbol(prop, Decl(derivedClassSuperProperties.ts, 298, 26), Decl(derivedClassSuperProperties.ts, 301, 14))
 >param : Symbol(param, Decl(derivedClassSuperProperties.ts, 302, 21))
 
                 this._prop = param;
+>this._prop : Symbol(_prop, Decl(derivedClassSuperProperties.ts, 297, 21))
+>this : Symbol(obj, Decl(derivedClassSuperProperties.ts, 297, 19))
+>_prop : Symbol(_prop, Decl(derivedClassSuperProperties.ts, 297, 21))
 >param : Symbol(param, Decl(derivedClassSuperProperties.ts, 302, 21))
             }
         };
@@ -730,6 +741,8 @@ class DerivedWithObjectMethod extends Base {
 >getProp : Symbol(getProp, Decl(derivedClassSuperProperties.ts, 333, 21))
 
                 return this;
+>this : Symbol(obj, Decl(derivedClassSuperProperties.ts, 333, 19))
+
             },
         };
         super();

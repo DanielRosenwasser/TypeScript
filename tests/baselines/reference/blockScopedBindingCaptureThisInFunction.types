@@ -16,7 +16,9 @@
 
         this.helloWorld();
 >this.helloWorld() : any
+>                  : ^^^
 >this.helloWorld : any
+>                : ^^^
 >this : any
 >     : ^^^
 >helloWorld : any

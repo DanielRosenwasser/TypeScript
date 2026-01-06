@@ -282,14 +282,14 @@
 >       : ^^^^^^
 >i < len : boolean
 >        : ^^^^^^^
->i : any
->  : ^^^
->len : any
->    : ^^^
+>i : number
+>  : ^^^^^^
+>len : number
+>    : ^^^^^^
 >i++ : number
 >    : ^^^^^^
->i : any
->  : ^^^
+>i : number
+>  : ^^^^^^
 
                 initializeProperties(constructor.prototype, arguments[i]);
 >initializeProperties(constructor.prototype, arguments[i]) : any
@@ -306,8 +306,8 @@
 >             : ^^^
 >arguments : IArguments
 >          : ^^^^^^^^^^
->i : any
->  : ^^^
+>i : number
+>  : ^^^^^^
             }
             return constructor;
 >constructor : any

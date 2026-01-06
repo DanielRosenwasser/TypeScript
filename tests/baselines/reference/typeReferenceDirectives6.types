@@ -27,5 +27,6 @@ declare let $: { x: number }
 === /types/lib/index.d.ts ===
 interface $ { x }
 >x : any
+>  : ^^^
 
 

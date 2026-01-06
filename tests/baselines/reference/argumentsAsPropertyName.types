@@ -15,6 +15,7 @@ declare function use(s: any);
 >use : (s: any) => any
 >    : ^ ^^   ^^^^^^^^
 >s : any
+>  : ^^^
 
 function myFunction(myType: MyType) {
 >myFunction : (myType: MyType) => void
@@ -40,6 +41,7 @@ function myFunction(myType: MyType) {
 
         use(myType.arguments[i]);
 >use(myType.arguments[i]) : any
+>                         : ^^^
 >use : (s: any) => any
 >    : ^ ^^   ^^^^^^^^
 >myType.arguments[i] : string
@@ -80,6 +82,7 @@ function myFunction(myType: MyType) {
 >j : number
 >  : ^^^^^^
 >use(x) : any
+>       : ^^^
 >use : (s: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x : 5

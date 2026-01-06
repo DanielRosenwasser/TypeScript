@@ -5,6 +5,7 @@ declare function alert(message?: any): void;
 >alert : { (message?: any): void; (message?: any): void; }
 >      : ^^^       ^^^   ^^^    ^^^       ^^^   ^^^    ^^^
 >message : any
+>        : ^^^
 
 var x = {
 >x : { doStuff: (callback: any) => () => any; }
@@ -18,6 +19,7 @@ var x = {
 >(callback) => () => {        var _this = 2;        return callback(this);    } : (callback: any) => () => any
 >                                                                               : ^        ^^^^^^^^^^^^^^^^^^^
 >callback : any
+>         : ^^^
 >() => {        var _this = 2;        return callback(this);    } : () => any
 >                                                                 : ^^^^^^^^^
 
@@ -29,7 +31,9 @@ var x = {
 
         return callback(this);
 >callback(this) : any
+>               : ^^^
 >callback : any
+>         : ^^^
 >this : typeof globalThis
 >     : ^^^^^^^^^^^^^^^^^
     }
@@ -50,9 +54,11 @@ alert(x.doStuff(x => alert(x)));
 >x => alert(x) : (x: any) => void
 >              : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >alert(x) : void
 >         : ^^^^
 >alert : { (message?: any): void; (message?: any): void; }
 >      : ^^^       ^^^   ^^^    ^^^       ^^^   ^^^    ^^^
 >x : any
+>  : ^^^
 

@@ -3,11 +3,13 @@
 === my-component.tsx ===
 declare var React: any;
 >React : any
+>      : ^^^
 
 export function MyComponent(props: any) {
 >MyComponent : (props: any) => JSX.Element
 >            : ^     ^^   ^^^^^^^^^^^^^^^^
 >props : any
+>      : ^^^
 
     return <span>my component</span>;
 ><span>my component</span> : JSX.Element

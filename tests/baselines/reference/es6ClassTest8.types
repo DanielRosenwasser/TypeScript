@@ -5,7 +5,9 @@ function f1(x:any) {return x;}
 >f1 : (x: any) => any
 >   : ^ ^^   ^^^^^^^^
 >x : any
+>  : ^^^
 >x : any
+>  : ^^^
 
 class C {
 >C : C
@@ -14,6 +16,7 @@ class C {
     constructor() {
         var bar:any = (function() {
 >bar : any
+>    : ^^^
 >(function() {            return bar; // 'bar' should be resolvable        }) : () => any
 >                                                                             : ^^^^^^^^^
 >function() {            return bar; // 'bar' should be resolvable        } : () => any
@@ -21,17 +24,22 @@ class C {
 
             return bar; // 'bar' should be resolvable
 >bar : any
+>    : ^^^
 
         });
         var b = f1(f1(bar));
 >b : any
+>  : ^^^
 >f1(f1(bar)) : any
+>            : ^^^
 >f1 : (x: any) => any
 >   : ^ ^^   ^^^^^^^^
 >f1(bar) : any
+>        : ^^^
 >f1 : (x: any) => any
 >   : ^ ^^   ^^^^^^^^
 >bar : any
+>    : ^^^
     }
   
 }

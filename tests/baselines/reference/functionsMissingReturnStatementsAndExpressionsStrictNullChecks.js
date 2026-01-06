@@ -61,6 +61,7 @@ f(h2);
 
 
 //// [functionsMissingReturnStatementsAndExpressionsStrictNullChecks.js]
+"use strict";
 function f10() {
     // Ok, return type allows implicit return of undefined
 }

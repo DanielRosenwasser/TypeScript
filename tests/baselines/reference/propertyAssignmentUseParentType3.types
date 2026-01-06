@@ -28,8 +28,8 @@ function foo2(): any[] {
 >     : ^^^^^^^^^^^
 
     return [];
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 }
 foo2.join = "";
 >foo2.join = "" : ""

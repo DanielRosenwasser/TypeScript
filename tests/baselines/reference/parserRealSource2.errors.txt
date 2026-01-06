@@ -1,7 +1,8 @@
 parserRealSource2.ts(4,21): error TS6053: File 'typescript.ts' not found.
+parserRealSource2.ts(253,35): error TS7006: Parameter 'e' implicitly has an 'any' type.
 
 
-==== parserRealSource2.ts (1 errors) ====
+==== parserRealSource2.ts (2 errors) ====
     // Copyright (c) Microsoft. All rights reserved. Licensed under the Apache License, Version 2.0. 
     // See LICENSE.txt in the project root for complete license information.
     
@@ -257,6 +258,8 @@ parserRealSource2.ts(4,21): error TS6053: File 'typescript.ts' not found.
         export var optimizeModuleCodeGen = true;
     
         export function flagsToString(e, flags: number): string {
+                                      ~
+!!! error TS7006: Parameter 'e' implicitly has an 'any' type.
             var builder = "";
             for (var i = 1; i < (1 << 31) ; i = i << 1) {
                 if ((flags & i) != 0) {

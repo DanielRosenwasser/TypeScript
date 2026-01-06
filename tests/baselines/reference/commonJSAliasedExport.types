@@ -7,6 +7,7 @@ const { funky } = require('./commonJSAliasedExport');
 >require('./commonJSAliasedExport') : (ast: any) => any
 >                                   : ^   ^^^^^^^^^^^^^
 >require : any
+>        : ^^^
 >'./commonJSAliasedExport' : "./commonJSAliasedExport"
 >                          : ^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -33,12 +34,15 @@ const donkey = (ast) =>  ast;
 >(ast) =>  ast : (ast: any) => any
 >              : ^   ^^^^^^^^^^^^^
 >ast : any
+>    : ^^^
 >ast : any
+>    : ^^^
 
 function funky(declaration) {
 >funky : (declaration: any) => boolean
 >      : ^           ^^^^^^^^^^^^^^^^^
 >declaration : any
+>            : ^^^
 
     return false;
 >false : false

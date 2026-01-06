@@ -12,20 +12,20 @@ interface i1 {
 >   : ^^^
 
     p2?: string;
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     p3();
 >p3 : () => any
 >   : ^^^^^^^^^
 
     p4? ();
->p4 : () => any
->   : ^^^^^^^^^
+>p4 : (() => any) | undefined
+>   : ^^^^^^^^^^^^^^^^^^^^^^^
 
     p5? (): void;
->p5 : () => void
->   : ^^^^^^    
+>p5 : (() => void) | undefined
+>   : ^^^^^^^    ^^^^^^^^^^^^^
 
     p6(pa1): void;
 >p6 : (pa1: any) => void
@@ -34,8 +34,8 @@ interface i1 {
 >    : ^^^
 
     p7? (pa1, pa2): void;
->p7 : (pa1: any, pa2: any) => void
->   : ^   ^^^^^^^   ^^^^^^^^^^    
+>p7 : ((pa1: any, pa2: any) => void) | undefined
+>   : ^^   ^^^^^^^   ^^^^^^^^^^    ^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
@@ -54,8 +54,8 @@ interface i2 {
 >   : ^^^^^^
 
     (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     (...p3: any[]);
 >p3 : any[]
@@ -64,8 +64,8 @@ interface i2 {
     (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     (p6: string, ...p7: any[]);
 >p6 : string
@@ -82,8 +82,8 @@ interface i3 {
 >  : ^^^^^^
 
     new (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     new (...p3: any[]);
 >p3 : any[]
@@ -92,8 +92,8 @@ interface i3 {
     new (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     new (p6: string, ...p7: any[]);
 >p6 : string
@@ -145,8 +145,8 @@ interface i11 {
 >   : ^^^^^^
 
     (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     (...p3: any[]);
 >p3 : any[]
@@ -155,8 +155,8 @@ interface i11 {
     (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     (p6: string, ...p7: any[]);
 >p6 : string
@@ -175,8 +175,8 @@ interface i11 {
 >  : ^^^^^^
 
     new (p2?: string);
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     new (...p3: any[]);
 >p3 : any[]
@@ -185,8 +185,8 @@ interface i11 {
     new (p4: string, p5?: string);
 >p4 : string
 >   : ^^^^^^
->p5 : string
->   : ^^^^^^
+>p5 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     new (p6: string, ...p7: any[]);
 >p6 : string
@@ -222,20 +222,20 @@ interface i11 {
 >   : ^^^
 
     p2?: string;
->p2 : string
->   : ^^^^^^
+>p2 : string | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     p3();
 >p3 : () => any
 >   : ^^^^^^^^^
 
     p4? ();
->p4 : () => any
->   : ^^^^^^^^^
+>p4 : (() => any) | undefined
+>   : ^^^^^^^^^^^^^^^^^^^^^^^
 
     p5? (): void;
->p5 : () => void
->   : ^^^^^^    
+>p5 : (() => void) | undefined
+>   : ^^^^^^^    ^^^^^^^^^^^^^
 
     p6(pa1): void;
 >p6 : (pa1: any) => void
@@ -244,16 +244,16 @@ interface i11 {
 >    : ^^^
 
     p7(pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any
 >    : ^^^
 
     p7? (pa1, pa2): void;
->p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; }
->   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^
+>p7 : { (pa1: any, pa2: any): void; (pa1: any, pa2: any): void; } | undefined
+>   : ^^^   ^^^^^^^   ^^^^^^^^    ^^^   ^^^^^^^   ^^^^^^^^    ^^^^^^^^^^^^^^^
 >pa1 : any
 >    : ^^^
 >pa2 : any

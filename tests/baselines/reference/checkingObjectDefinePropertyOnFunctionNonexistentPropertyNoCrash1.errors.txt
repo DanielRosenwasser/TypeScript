@@ -1,9 +1,15 @@
+index.js(1,22): error TS7006: Parameter 'fn' implicitly has an 'any' type.
+index.js(2,30): error TS7019: Rest parameter 'args' implicitly has an 'any[]' type.
 index.js(5,21): error TS2339: Property 'fn' does not exist on type '{ (...args: any[]): void; readonly name: string; }'.
 
 
-==== index.js (1 errors) ====
+==== index.js (3 errors) ====
     export function test(fn) {
+                         ~~
+!!! error TS7006: Parameter 'fn' implicitly has an 'any' type.
       const composed = function (...args) { }
+                                 ~~~~~~~
+!!! error TS7019: Rest parameter 'args' implicitly has an 'any[]' type.
     
       Object.defineProperty(composed, 'name', {
         value: composed.fn + '_test'

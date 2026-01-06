@@ -17,6 +17,7 @@ interface String {}
 
 
 //// [mylib.js]
+"use strict";
 /// <reference no-default-lib="true"/>
 var Foo = /** @class */ (function () {
     function Foo() {

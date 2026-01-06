@@ -7,3 +7,4 @@ declare module foo {
 }
 
 //// [ambientModuleWithClassDeclarationWithExtends.js]
+"use strict";

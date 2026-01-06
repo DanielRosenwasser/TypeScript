@@ -10,11 +10,13 @@ genericTypeReferenceWithoutTypeArgument.d.ts(14,27): error TS2314: Generic type 
 genericTypeReferenceWithoutTypeArgument.d.ts(16,25): error TS2314: Generic type 'C<T>' requires 1 type argument(s).
 genericTypeReferenceWithoutTypeArgument.d.ts(22,28): error TS2339: Property 'C' does not exist on type 'typeof M'.
 genericTypeReferenceWithoutTypeArgument.d.ts(23,28): error TS2314: Generic type 'E<T>' requires 1 type argument(s).
+genericTypeReferenceWithoutTypeArgument.d.ts(25,18): error TS7010: 'h', which lacks return-type annotation, implicitly has an 'any' return type.
 genericTypeReferenceWithoutTypeArgument.d.ts(25,30): error TS2314: Generic type 'C<T>' requires 1 type argument(s).
+genericTypeReferenceWithoutTypeArgument.d.ts(26,18): error TS7010: 'i', which lacks return-type annotation, implicitly has an 'any' return type.
 genericTypeReferenceWithoutTypeArgument.d.ts(26,30): error TS2314: Generic type 'E<T>' requires 1 type argument(s).
 
 
-==== genericTypeReferenceWithoutTypeArgument.d.ts (14 errors) ====
+==== genericTypeReferenceWithoutTypeArgument.d.ts (16 errors) ====
     // it is an error to use a generic type without type arguments
     // all of these are errors 
     
@@ -64,8 +66,12 @@ genericTypeReferenceWithoutTypeArgument.d.ts(26,30): error TS2314: Generic type 
 !!! error TS2314: Generic type 'E<T>' requires 1 type argument(s).
     
     declare function h<T extends C>(x: T);
+                     ~
+!!! error TS7010: 'h', which lacks return-type annotation, implicitly has an 'any' return type.
                                  ~
 !!! error TS2314: Generic type 'C<T>' requires 1 type argument(s).
     declare function i<T extends M.E>(x: T);
+                     ~
+!!! error TS7010: 'i', which lacks return-type annotation, implicitly has an 'any' return type.
                                  ~~~
 !!! error TS2314: Generic type 'E<T>' requires 1 type argument(s).

@@ -1,8 +1,10 @@
+classAbstractClinterfaceAssignability.ts(15,5): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
+classAbstractClinterfaceAssignability.ts(20,6): error TS2454: Variable 'I' is used before being assigned.
 classAbstractClinterfaceAssignability.ts(23,1): error TS2322: Type 'typeof A' is not assignable to type 'IConstructor'.
   Cannot assign an abstract constructor type to a non-abstract constructor type.
 
 
-==== classAbstractClinterfaceAssignability.ts (1 errors) ====
+==== classAbstractClinterfaceAssignability.ts (3 errors) ====
     interface I {
         x: number;
     }
@@ -18,11 +20,15 @@ classAbstractClinterfaceAssignability.ts(23,1): error TS2322: Type 'typeof A' is
     
     abstract class A {
         x: number;
+        ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
         static y: number;
     }
     
     var AA: typeof A;
     AA = I;
+         ~
+!!! error TS2454: Variable 'I' is used before being assigned.
     
     var AAA: typeof I;
     AAA = A;

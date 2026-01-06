@@ -44,6 +44,7 @@ abc.inNone;
 
 
 //// [unionPropertyExistence.js]
+"use strict";
 var ab;
 var abc;
 x.nope();

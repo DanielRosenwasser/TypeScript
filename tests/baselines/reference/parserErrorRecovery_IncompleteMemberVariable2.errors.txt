@@ -1,8 +1,9 @@
 parserErrorRecovery_IncompleteMemberVariable2.ts(12,20): error TS2304: Cannot find name 'C'.
 parserErrorRecovery_IncompleteMemberVariable2.ts(12,22): error TS1442: Expected '=' for property initializer.
+parserErrorRecovery_IncompleteMemberVariable2.ts(12,22): error TS7008: Member '"hello"' implicitly has an 'any' type.
 
 
-==== parserErrorRecovery_IncompleteMemberVariable2.ts (2 errors) ====
+==== parserErrorRecovery_IncompleteMemberVariable2.ts (3 errors) ====
     // Interface
     interface IPoint {
         getDist(): number;
@@ -19,6 +20,8 @@ parserErrorRecovery_IncompleteMemberVariable2.ts(12,22): error TS1442: Expected 
 !!! error TS2304: Cannot find name 'C'.
                          ~~~~~~~
 !!! error TS1442: Expected '=' for property initializer.
+                         ~~~~~~~
+!!! error TS7008: Member '"hello"' implicitly has an 'any' type.
             // Constructor
             constructor (public x: number, public y: number) { }
     

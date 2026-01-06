@@ -2,16 +2,16 @@
 
 === nullAssignedToUndefined.ts ===
 var x = undefined = null; // error
->x : any
->  : ^^^
+>x : null
+>  : ^^^^
 >undefined = null : null
 >                 : ^^^^
 >undefined : any
 >          : ^^^
 
 var y: typeof undefined = null; // ok, widened
->y : any
->  : ^^^
+>y : undefined
+>  : ^^^^^^^^^
 >undefined : undefined
 >          : ^^^^^^^^^
 

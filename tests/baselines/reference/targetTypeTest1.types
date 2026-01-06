@@ -150,24 +150,24 @@ Point.prototype.add = function(dx, dy) {
 >                                    : ^^^^^
 >Point : typeof Point
 >      : ^^^^^^^^^^^^
->this.x + dx : any
->            : ^^^
->this.x : any
->       : ^^^
->this : any
->     : ^^^
->x : any
->  : ^^^
+>this.x + dx : number
+>            : ^^^^^^
+>this.x : number
+>       : ^^^^^^
+>this : Point
+>     : ^^^^^
+>x : number
+>  : ^^^^^^
 >dx : number
 >   : ^^^^^^
->this.y + dy : any
->            : ^^^
->this.y : any
->       : ^^^
->this : any
->     : ^^^
->y : any
->  : ^^^
+>this.y + dy : number
+>            : ^^^^^^
+>this.y : number
+>       : ^^^^^^
+>this : Point
+>     : ^^^^^
+>y : number
+>  : ^^^^^^
 >dy : number
 >   : ^^^^^^
 
@@ -221,24 +221,24 @@ Point.prototype = {
 >                                    : ^^^^^
 >Point : typeof Point
 >      : ^^^^^^^^^^^^
->this.x + dx : any
->            : ^^^
->this.x : any
->       : ^^^
->this : any
->     : ^^^
->x : any
->  : ^^^
+>this.x + dx : number
+>            : ^^^^^^
+>this.x : number
+>       : ^^^^^^
+>this : Point
+>     : ^^^^^
+>x : number
+>  : ^^^^^^
 >dx : number
 >   : ^^^^^^
->this.y + dy : any
->            : ^^^
->this.y : any
->       : ^^^
->this : any
->     : ^^^
->y : any
->  : ^^^
+>this.y + dy : number
+>            : ^^^^^^
+>this.y : number
+>       : ^^^^^^
+>this : Point
+>     : ^^^^^
+>y : number
+>  : ^^^^^^
 >dy : number
 >   : ^^^^^^
     }
@@ -324,8 +324,8 @@ function C(a,b) {
 }
 
 C.prototype = 
->C.prototype = 	{	a:0,		b:0, 		C1M1: function(c,d) {     				return (this.a + c) + (this.b + d);			}	} : { a: number; b: number; C1M1: (c: number, d: number) => any; }
->                                                                                                      : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^
+>C.prototype = 	{	a:0,		b:0, 		C1M1: function(c,d) {     				return (this.a + c) + (this.b + d);			}	} : { a: number; b: number; C1M1: (c: number, d: number) => number; }
+>                                                                                                      : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^^^
 >C.prototype : C
 >            : ^
 >C : typeof C
@@ -334,8 +334,8 @@ C.prototype =
 >          : ^
 
 	{	a:0,
->{	a:0,		b:0, 		C1M1: function(c,d) {     				return (this.a + c) + (this.b + d);			}	} : { a: number; b: number; C1M1: (c: number, d: number) => any; }
->                                                                                       : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^
+>{	a:0,		b:0, 		C1M1: function(c,d) {     				return (this.a + c) + (this.b + d);			}	} : { a: number; b: number; C1M1: (c: number, d: number) => number; }
+>                                                                                       : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^^^
 >a : number
 >  : ^^^^^^
 >0 : 0
@@ -348,40 +348,40 @@ C.prototype =
 >  : ^
 
 		C1M1: function(c,d) {     
->C1M1 : (c: number, d: number) => any
->     : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^
->function(c,d) {     				return (this.a + c) + (this.b + d);			} : (c: number, d: number) => any
->                                                                : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^
+>C1M1 : (c: number, d: number) => number
+>     : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^
+>function(c,d) {     				return (this.a + c) + (this.b + d);			} : (c: number, d: number) => number
+>                                                                : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^
 >c : number
 >  : ^^^^^^
 >d : number
 >  : ^^^^^^
 
 				return (this.a + c) + (this.b + d);
->(this.a + c) + (this.b + d) : any
->                            : ^^^
->(this.a + c) : any
->             : ^^^
->this.a + c : any
->           : ^^^
->this.a : any
->       : ^^^
->this : any
->     : ^^^
->a : any
->  : ^^^
+>(this.a + c) + (this.b + d) : number
+>                            : ^^^^^^
+>(this.a + c) : number
+>             : ^^^^^^
+>this.a + c : number
+>           : ^^^^^^
+>this.a : number
+>       : ^^^^^^
+>this : C
+>     : ^
+>a : number
+>  : ^^^^^^
 >c : number
 >  : ^^^^^^
->(this.b + d) : any
->             : ^^^
->this.b + d : any
->           : ^^^
->this.b : any
->       : ^^^
->this : any
->     : ^^^
->b : any
->  : ^^^
+>(this.b + d) : number
+>             : ^^^^^^
+>this.b + d : number
+>           : ^^^^^^
+>this.b : number
+>       : ^^^^^^
+>this : C
+>     : ^
+>b : number
+>  : ^^^^^^
 >d : number
 >  : ^^^^^^
 			}

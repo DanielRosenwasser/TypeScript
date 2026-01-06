@@ -72,6 +72,7 @@ var a5: (x?: number, y?: number) => number;
     a5 = b.a6; // ok, same number of params
 
 //// [assignmentCompatWithCallSignaturesWithOptionalParameters.js]
+"use strict";
 // call signatures in derived types must have the same or fewer optional parameters as the base type
 var b;
 var a;

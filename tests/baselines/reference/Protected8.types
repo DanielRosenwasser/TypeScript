@@ -4,7 +4,9 @@
 interface I {
    protected
 >protected : any
+>          : ^^^
 
    p
 >p : any
+>  : ^^^
 }

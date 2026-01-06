@@ -19,6 +19,7 @@ module A.M {
 }
 
 //// [moduleSharesNameWithImportDeclarationInsideIt5.js]
+"use strict";
 var Z;
 (function (Z) {
     var M;

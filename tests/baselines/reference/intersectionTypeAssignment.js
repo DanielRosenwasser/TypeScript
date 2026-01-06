@@ -21,6 +21,7 @@ y = x;
 
 
 //// [intersectionTypeAssignment.js]
+"use strict";
 var a;
 var b;
 var x;

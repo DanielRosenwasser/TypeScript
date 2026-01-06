@@ -8,8 +8,8 @@ var a;
 var b = [];
 >b : any[]
 >  : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 var c;
 >c : any
@@ -26,18 +26,18 @@ for (a in b[c] = b[c] || [], d) {
 >     : ^^^
 >b : any[]
 >  : ^^^^^
->c : any
->  : ^^^
+>c : undefined
+>  : ^^^^^^^^^
 >b[c] || [] : any
 >           : ^^^
 >b[c] : any
 >     : ^^^
 >b : any[]
 >  : ^^^^^
->c : any
->  : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>c : undefined
+>  : ^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 >d : any
 >  : ^^^
 

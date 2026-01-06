@@ -39,10 +39,12 @@ Output::
 
 
 //// [/user/username/projects/project/commonFile1.js] Inode:: 110
+"use strict";
 var x = 1;
 
 
 //// [/user/username/projects/project/commonFile2.js] Inode:: 111
+"use strict";
 var y = 1;
 
 

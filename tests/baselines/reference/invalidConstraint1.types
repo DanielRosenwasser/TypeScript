@@ -2,8 +2,8 @@
 
 === invalidConstraint1.ts ===
 function f<T, U extends { a: T }>() {
->f : <T, U extends { a: T; }>() => any
->  : ^ ^^ ^^^^^^^^^         ^^^^^^^^^^
+>f : <T, U extends { a: T; }>() => undefined
+>  : ^ ^^ ^^^^^^^^^         ^^^^^^^^^^^^^^^^
 >a : T
 >  : ^
 
@@ -12,10 +12,10 @@ function f<T, U extends { a: T }>() {
 >          : ^^^^^^^^^
 }
 f<string, { a: number }>(); // should error
->f<string, { a: number }>() : any
->                           : ^^^
->f : <T, U extends { a: T; }>() => any
->  : ^ ^^ ^^^^^^^^^         ^^^^^^^^^^
+>f<string, { a: number }>() : undefined
+>                           : ^^^^^^^^^
+>f : <T, U extends { a: T; }>() => undefined
+>  : ^ ^^ ^^^^^^^^^         ^^^^^^^^^^^^^^^^
 >a : number
 >  : ^^^^^^
 

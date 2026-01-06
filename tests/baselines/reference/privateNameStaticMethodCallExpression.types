@@ -23,6 +23,7 @@ class AA {
 >#method2 : (a: any, ...b: any[]) => void
 >         : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^
 >a : any
+>  : ^^^
 >b : any[]
 >  : ^^^^^
 
@@ -60,6 +61,7 @@ class AA {
 
         new AA.#method();
 >new AA.#method() : any
+>                 : ^^^
 >AA.#method : () => void
 >           : ^^^^^^^^^^
 >AA : typeof AA
@@ -93,7 +95,9 @@ class AA {
 
         const b = new AA.#method2(0, ...arr, 3); //Error 
 >b : any
+>  : ^^^
 >new AA.#method2(0, ...arr, 3) : any
+>                              : ^^^
 >AA.#method2 : (a: any, ...b: any[]) => void
 >            : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^
 >AA : typeof AA
@@ -167,7 +171,9 @@ class AA {
 
         const b2 = new (AA.getClass().#method2)(0, ...arr, 3); //Error 
 >b2 : any
+>   : ^^^
 >new (AA.getClass().#method2)(0, ...arr, 3) : any
+>                                           : ^^^
 >(AA.getClass().#method2) : (a: any, ...b: any[]) => void
 >                         : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^
 >AA.getClass().#method2 : (a: any, ...b: any[]) => void

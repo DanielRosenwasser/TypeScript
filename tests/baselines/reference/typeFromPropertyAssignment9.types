@@ -1,11 +1,14 @@
 //// [tests/cases/conformance/salsa/typeFromPropertyAssignment9.ts] ////
 
+=== Performance Stats ===
+Type Count: 100 -> 1,000
+
 === a.js ===
 var my = my || {};
 >my : typeof my
 >   : ^^^^^^^^^
->my || {} : typeof my | {}
->         : ^^^^^^^^^^^^^^
+>my || {} : typeof my
+>         : ^^^^^^^^^
 >my : typeof my
 >   : ^^^^^^^^^
 >{} : {}
@@ -249,8 +252,8 @@ my.predicate.type = class {
 var min = window.min || {};
 >min : typeof min
 >    : ^^^^^^^^^^
->window.min || {} : typeof min | {}
->                 : ^^^^^^^^^^^^^^^
+>window.min || {} : typeof min
+>                 : ^^^^^^^^^^
 >window.min : typeof min
 >           : ^^^^^^^^^^
 >window : Window & typeof globalThis

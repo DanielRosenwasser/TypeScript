@@ -15,6 +15,7 @@ module B {
 
 
 //// [internalImportInstantiatedModuleMergedWithClassNotReferencingInstanceNoConflict.js]
+"use strict";
 var A = /** @class */ (function () {
     function A() {
     }

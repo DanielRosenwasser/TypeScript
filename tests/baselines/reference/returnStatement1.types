@@ -9,10 +9,13 @@ function f() {
 >function (s) {        var x = s;    } : (s: any) => void
 >                                      : ^ ^^^^^^^^^^^^^^
 >s : any
+>  : ^^^
 
         var x = s;
 >x : any
+>  : ^^^
 >s : any
+>  : ^^^
 
     };
     ("harmless extra line");

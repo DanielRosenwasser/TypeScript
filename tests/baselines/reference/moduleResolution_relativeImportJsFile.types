@@ -2,5 +2,6 @@
 
 === /src/a.ts ===
 import * as b from "./b";
->b : error
+>b : any
+>  : ^^^
 

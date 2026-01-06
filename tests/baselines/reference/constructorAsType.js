@@ -8,6 +8,7 @@ var Person2:{new() : {name:string;};};
 Person = Person2;
 
 //// [constructorAsType.js]
+"use strict";
 var Person = function () { return { name: "joe" }; };
 var Person2;
 Person = Person2;

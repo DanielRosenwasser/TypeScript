@@ -11,6 +11,7 @@ interface A {
 === /ref.d.ts ===
 interface $ { x }
 >x : any
+>  : ^^^
 
 === /types/lib/index.d.ts ===
 declare let $: { x: number }

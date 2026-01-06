@@ -57,6 +57,7 @@ M.n--;
 objA.a--, M.n--;
 
 //// [decrementOperatorWithUnsupportedBooleanType.js]
+"use strict";
 // -- operator on boolean type
 var BOOLEAN;
 function foo() { return true; }

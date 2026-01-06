@@ -49,6 +49,7 @@ NUMBER1--;
 foo()--;
 
 //// [decrementOperatorWithNumberTypeInvalidOperations.js]
+"use strict";
 // -- operator on number type
 var NUMBER;
 var NUMBER1 = [1, 2];

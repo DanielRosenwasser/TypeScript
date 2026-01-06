@@ -38,7 +38,9 @@ export const t2 = {
 
     set setter(v) {},
 >setter : any
+>       : ^^^
 >v : any
+>  : ^^^
 }
 
 export const t3 = {

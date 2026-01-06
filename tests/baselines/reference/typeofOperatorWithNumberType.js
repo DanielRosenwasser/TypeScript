@@ -60,6 +60,7 @@ z: typeof A.foo;
 z: typeof M.n;
 
 //// [typeofOperatorWithNumberType.js]
+"use strict";
 // typeof  operator on number type
 var NUMBER;
 var NUMBER1 = [1, 2];

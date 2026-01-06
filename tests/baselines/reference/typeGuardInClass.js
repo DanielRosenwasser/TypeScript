@@ -20,6 +20,7 @@ else {
 
 
 //// [typeGuardInClass.js]
+"use strict";
 var x;
 if (typeof x === "string") {
     var n = /** @class */ (function () {

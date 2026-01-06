@@ -10,8 +10,8 @@ const [, a = ''] = ''.match('') || [];
 >   : ^^
 >''.match('') || [] : RegExpMatchArray | []
 >                   : ^^^^^^^^^^^^^^^^^^^^^
->''.match('') : RegExpMatchArray
->             : ^^^^^^^^^^^^^^^^
+>''.match('') : RegExpMatchArray | null
+>             : ^^^^^^^^^^^^^^^^^^^^^^^
 >''.match : (regexp: string | RegExp) => RegExpMatchArray | null
 >         : ^      ^^               ^^^^^                       
 >'' : ""

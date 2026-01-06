@@ -132,8 +132,8 @@ try {
 >  : ^
 }
 catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
     const c11 = 0;
 >c11 : 0

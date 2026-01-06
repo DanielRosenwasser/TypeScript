@@ -14,6 +14,7 @@ module A {
 
 
 //// [ExportObjectLiteralAndObjectTypeLiteralWithAccessibleTypesInMemberTypeAnnotations.js]
+"use strict";
 var A;
 (function (A) {
     var Point = /** @class */ (function () {

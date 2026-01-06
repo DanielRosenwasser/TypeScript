@@ -4,13 +4,15 @@ objectLiteralFunctionArgContextualTyping2.ts(9,4): error TS2345: Argument of typ
 objectLiteralFunctionArgContextualTyping2.ts(10,17): error TS2353: Object literal may only specify known properties, and 'what' does not exist in type 'I2'.
 objectLiteralFunctionArgContextualTyping2.ts(11,6): error TS2322: Type '(s: any) => any' is not assignable to type '() => string'.
   Target signature provides too few arguments. Expected 1 or more, but got 0.
+objectLiteralFunctionArgContextualTyping2.ts(11,17): error TS7006: Parameter 's' implicitly has an 'any' type.
 objectLiteralFunctionArgContextualTyping2.ts(12,6): error TS2322: Type '(s: string) => string' is not assignable to type '() => string'.
   Target signature provides too few arguments. Expected 1 or more, but got 0.
 objectLiteralFunctionArgContextualTyping2.ts(13,17): error TS2322: Type '(s: any) => any' is not assignable to type '() => string'.
   Target signature provides too few arguments. Expected 1 or more, but got 0.
+objectLiteralFunctionArgContextualTyping2.ts(13,28): error TS7006: Parameter 's' implicitly has an 'any' type.
 
 
-==== objectLiteralFunctionArgContextualTyping2.ts (6 errors) ====
+==== objectLiteralFunctionArgContextualTyping2.ts (8 errors) ====
     interface I2 {
         value: string;
         doStuff: (t: string) => string;
@@ -33,6 +35,8 @@ objectLiteralFunctionArgContextualTyping2.ts(13,17): error TS2322: Type '(s: any
          ~~~~~~~~
 !!! error TS2322: Type '(s: any) => any' is not assignable to type '() => string'.
 !!! error TS2322:   Target signature provides too few arguments. Expected 1 or more, but got 0.
+                    ~
+!!! error TS7006: Parameter 's' implicitly has an 'any' type.
     f2({ toString: (s: string) => s }) 
          ~~~~~~~~
 !!! error TS2322: Type '(s: string) => string' is not assignable to type '() => string'.
@@ -41,3 +45,5 @@ objectLiteralFunctionArgContextualTyping2.ts(13,17): error TS2322: Type '(s: any
                     ~~~~~~~~
 !!! error TS2322: Type '(s: any) => any' is not assignable to type '() => string'.
 !!! error TS2322:   Target signature provides too few arguments. Expected 1 or more, but got 0.
+                               ~
+!!! error TS7006: Parameter 's' implicitly has an 'any' type.

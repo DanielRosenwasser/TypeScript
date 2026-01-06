@@ -1,0 +1,15 @@
+test.ts(3,12): error TS2564: Property 'p1' has no initializer and is not definitely assigned in the constructor.
+
+
+==== test.ts (1 errors) ====
+    var a1 = 10;
+    class c1 {
+        public p1: number;
+               ~~
+!!! error TS2564: Property 'p1' has no initializer and is not definitely assigned in the constructor.
+    }
+    
+    var instance1 = new c1();
+    function f1() {
+        return instance1;
+    }

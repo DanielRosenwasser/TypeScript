@@ -5,6 +5,7 @@ class Bar { x }
 >Bar : Bar
 >    : ^^^
 >x : any
+>  : ^^^
 
 class Foo extends Bar { y }
 >Foo : Foo
@@ -12,6 +13,7 @@ class Foo extends Bar { y }
 >Bar : Bar
 >    : ^^^
 >y : any
+>  : ^^^
 
 class FooIterator {
 >FooIterator : FooIterator

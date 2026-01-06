@@ -11,6 +11,7 @@ var v = {
 }
 
 //// [computedPropertyNames6_ES5.js]
+"use strict";
 var _a;
 var p1;
 var p2;

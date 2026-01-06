@@ -2,8 +2,8 @@
 
 === generatorTypeCheck55.ts ===
 function* g() {
->g : () => Generator<any, void, unknown>
->  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>g : () => Generator<undefined, void, unknown>
+>  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     var x = class C extends (yield) {};
 >x : typeof C
@@ -13,5 +13,7 @@ function* g() {
 >C : typeof C
 >  : ^^^^^^^^
 >(yield) : any
+>        : ^^^
 >yield : any
+>      : ^^^
 }

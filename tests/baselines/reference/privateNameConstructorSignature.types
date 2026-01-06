@@ -12,6 +12,7 @@ class C {
 
     #x;
 >#x : any
+>   : ^^^
 
     static test() {
 >test : () => void
@@ -21,6 +22,7 @@ class C {
 >new C().#x = 10 : 10
 >                : ^^
 >new C().#x : any
+>           : ^^^
 >new C() : C
 >        : ^
 >C : typeof C

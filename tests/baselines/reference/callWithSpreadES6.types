@@ -84,6 +84,7 @@ foo(1, 2, ...a, "abc");
 
 obj.foo(1, 2, "abc");
 >obj.foo(1, 2, "abc") : any
+>                     : ^^^
 >obj.foo : (x: number, y: number, ...z: string[]) => any
 >        : ^ ^^      ^^ ^^      ^^^^^ ^^        ^^^^^^^^
 >obj : X
@@ -99,6 +100,7 @@ obj.foo(1, 2, "abc");
 
 obj.foo(1, 2, ...a);
 >obj.foo(1, 2, ...a) : any
+>                    : ^^^
 >obj.foo : (x: number, y: number, ...z: string[]) => any
 >        : ^ ^^      ^^ ^^      ^^^^^ ^^        ^^^^^^^^
 >obj : X
@@ -116,6 +118,7 @@ obj.foo(1, 2, ...a);
 
 obj.foo(1, 2, ...a, "abc");
 >obj.foo(1, 2, ...a, "abc") : any
+>                           : ^^^
 >obj.foo : (x: number, y: number, ...z: string[]) => any
 >        : ^ ^^      ^^ ^^      ^^^^^ ^^        ^^^^^^^^
 >obj : X
@@ -135,6 +138,7 @@ obj.foo(1, 2, ...a, "abc");
 
 (obj.foo)(1, 2, "abc");
 >(obj.foo)(1, 2, "abc") : any
+>                       : ^^^
 >(obj.foo) : (x: number, y: number, ...z: string[]) => any
 >          : ^ ^^      ^^ ^^      ^^^^^ ^^        ^^^^^^^^
 >obj.foo : (x: number, y: number, ...z: string[]) => any
@@ -152,6 +156,7 @@ obj.foo(1, 2, ...a, "abc");
 
 (obj.foo)(1, 2, ...a);
 >(obj.foo)(1, 2, ...a) : any
+>                      : ^^^
 >(obj.foo) : (x: number, y: number, ...z: string[]) => any
 >          : ^ ^^      ^^ ^^      ^^^^^ ^^        ^^^^^^^^
 >obj.foo : (x: number, y: number, ...z: string[]) => any
@@ -171,6 +176,7 @@ obj.foo(1, 2, ...a, "abc");
 
 (obj.foo)(1, 2, ...a, "abc");
 >(obj.foo)(1, 2, ...a, "abc") : any
+>                             : ^^^
 >(obj.foo) : (x: number, y: number, ...z: string[]) => any
 >          : ^ ^^      ^^ ^^      ^^^^^ ^^        ^^^^^^^^
 >obj.foo : (x: number, y: number, ...z: string[]) => any
@@ -192,6 +198,7 @@ obj.foo(1, 2, ...a, "abc");
 
 xa[1].foo(1, 2, "abc");
 >xa[1].foo(1, 2, "abc") : any
+>                       : ^^^
 >xa[1].foo : (x: number, y: number, ...z: string[]) => any
 >          : ^ ^^      ^^ ^^      ^^^^^ ^^        ^^^^^^^^
 >xa[1] : X
@@ -211,6 +218,7 @@ xa[1].foo(1, 2, "abc");
 
 xa[1].foo(1, 2, ...a);
 >xa[1].foo(1, 2, ...a) : any
+>                      : ^^^
 >xa[1].foo : (x: number, y: number, ...z: string[]) => any
 >          : ^ ^^      ^^ ^^      ^^^^^ ^^        ^^^^^^^^
 >xa[1] : X
@@ -232,6 +240,7 @@ xa[1].foo(1, 2, ...a);
 
 xa[1].foo(1, 2, ...a, "abc");
 >xa[1].foo(1, 2, ...a, "abc") : any
+>                             : ^^^
 >xa[1].foo : (x: number, y: number, ...z: string[]) => any
 >          : ^ ^^      ^^ ^^      ^^^^^ ^^        ^^^^^^^^
 >xa[1] : X
@@ -255,6 +264,7 @@ xa[1].foo(1, 2, ...a, "abc");
 
 (<Function>xa[1].foo)(...[1, 2, "abc"]);
 >(<Function>xa[1].foo)(...[1, 2, "abc"]) : any
+>                                        : ^^^
 >(<Function>xa[1].foo) : Function
 >                      : ^^^^^^^^
 ><Function>xa[1].foo : Function

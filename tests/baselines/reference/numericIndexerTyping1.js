@@ -15,6 +15,7 @@ var i2: I2;
 var r2: string = i2[1]; // error: numeric indexer returns the type of the string indexer
 
 //// [numericIndexerTyping1.js]
+"use strict";
 var i;
 var r = i[1]; // error: numeric indexer returns the type of the string indexer
 var i2;

@@ -16,4 +16,5 @@ var x = 1;
 /// <reference path="ref.ts"/>
 export var y;
 >y : any
+>  : ^^^
 

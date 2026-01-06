@@ -1867,8 +1867,8 @@ module TypeScript {
         constructor (public actualText: string, public hasEscapeSequence?: boolean) {
 >actualText : string
 >           : ^^^^^^
->hasEscapeSequence : boolean
->                  : ^^^^^^^
+>hasEscapeSequence : boolean | undefined
+>                  : ^^^^^^^^^^^^^^^^^^^
 
             super(NodeType.Name);
 >super(NodeType.Name) : void
@@ -1893,8 +1893,8 @@ module TypeScript {
 >        : ^          ^^      ^^                 ^^^       ^^^^^^^^^
 >actualText : string
 >           : ^^^^^^
->hasEscapeSequence : boolean
->                  : ^^^^^^^
+>hasEscapeSequence : boolean | undefined
+>                  : ^^^^^^^^^^^^^^^^^^^
         }
 
         public setText(actualText: string, hasEscapeSequence?: boolean) {
@@ -1902,8 +1902,8 @@ module TypeScript {
 >        : ^          ^^      ^^                 ^^^       ^^^^^^^^^
 >actualText : string
 >           : ^^^^^^
->hasEscapeSequence : boolean
->                  : ^^^^^^^
+>hasEscapeSequence : boolean | undefined
+>                  : ^^^^^^^^^^^^^^^^^^^
 
             this.actualText = actualText;
 >this.actualText = actualText : string
@@ -1918,8 +1918,8 @@ module TypeScript {
 >           : ^^^^^^
 
             if (hasEscapeSequence) {
->hasEscapeSequence : boolean
->                  : ^^^^^^^
+>hasEscapeSequence : boolean | undefined
+>                  : ^^^^^^^^^^^^^^^^^^^
 
                 this.text = AST.getResolvedIdentifierName(actualText);
 >this.text = AST.getResolvedIdentifierName(actualText) : string
@@ -5633,8 +5633,8 @@ module TypeScript {
         constructor (public value: number, public hasEmptyFraction?: boolean) {
 >value : number
 >      : ^^^^^^
->hasEmptyFraction : boolean
->                 : ^^^^^^^
+>hasEmptyFraction : boolean | undefined
+>                 : ^^^^^^^^^^^^^^^^^^^
 
             super(NodeType.NumberLit);
 >super(NodeType.NumberLit) : void
@@ -5781,12 +5781,12 @@ module TypeScript {
 >         : ^     ^^^      ^^^^^      
 
             if (this.hasEmptyFraction)
->this.hasEmptyFraction : boolean
->                      : ^^^^^^^
+>this.hasEmptyFraction : boolean | undefined
+>                      : ^^^^^^^^^^^^^^^^^^^
 >this : this
 >     : ^^^^
->hasEmptyFraction : boolean
->                 : ^^^^^^^
+>hasEmptyFraction : boolean | undefined
+>                 : ^^^^^^^^^^^^^^^^^^^
 
                 emitter.writeToOutput(".0");
 >emitter.writeToOutput(".0") : any
@@ -5878,12 +5878,12 @@ module TypeScript {
 >         : ^^^^^^      
             }
             else if (this.hasEmptyFraction) {
->this.hasEmptyFraction : boolean
->                      : ^^^^^^^
+>this.hasEmptyFraction : boolean | undefined
+>                      : ^^^^^^^^^^^^^^^^^^^
 >this : this
 >     : ^^^^
->hasEmptyFraction : boolean
->                 : ^^^^^^^
+>hasEmptyFraction : boolean | undefined
+>                 : ^^^^^^^^^^^^^^^^^^^
 
                 return this.value.toString() + ".0";
 >this.value.toString() + ".0" : string
@@ -6591,8 +6591,8 @@ module TypeScript {
         public getAliasName(aliasAST?: AST = this.alias) : string {
 >getAliasName : (aliasAST?: AST) => string
 >             : ^        ^^^   ^^^^^      
->aliasAST : AST
->         : ^^^
+>aliasAST : AST | undefined
+>         : ^^^^^^^^^^^^^^^
 >this.alias : AST
 >           : ^^^
 >this : this
@@ -7262,8 +7262,8 @@ module TypeScript {
         public freeVariables: Symbol[] = [];
 >freeVariables : Symbol[]
 >              : ^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         public unitIndex = -1;
 >unitIndex : number
@@ -7290,8 +7290,8 @@ module TypeScript {
         public innerStaticFuncs: FuncDecl[] = [];
 >innerStaticFuncs : FuncDecl[]
 >                 : ^^^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         public isTargetTypedAsMethod = false;
 >isTargetTypedAsMethod : boolean
@@ -7324,8 +7324,8 @@ module TypeScript {
         public returnStatementsWithExpressions: ReturnStatement[] = [];
 >returnStatementsWithExpressions : ReturnStatement[]
 >                                : ^^^^^^^^^^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         public scopeType: Type = null; // Type of the FuncDecl, before target typing
 >scopeType : Type
@@ -8413,8 +8413,8 @@ module TypeScript {
         public referencedFiles: IFileReference[] = [];
 >referencedFiles : IFileReference[]
 >                : ^^^^^^^^^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         public requiresGlobal = false;
 >requiresGlobal : boolean
@@ -8571,8 +8571,8 @@ module TypeScript {
 >             : ^^^^^^^^^^^^^
 
             if (!this.isDeclareFile && !this.isResident && this.bod) {
->!this.isDeclareFile && !this.isResident && this.bod : ASTList
->                                                    : ^^^^^^^
+>!this.isDeclareFile && !this.isResident && this.bod : false | ASTList
+>                                                    : ^^^^^^^^^^^^^^^
 >!this.isDeclareFile && !this.isResident : boolean
 >                                        : ^^^^^^^
 >!this.isDeclareFile : boolean
@@ -9049,8 +9049,8 @@ module TypeScript {
         public amdDependencies: string[] = [];
 >amdDependencies : string[]
 >                : ^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         public vars: ASTList;
 >vars : ASTList
@@ -14659,8 +14659,8 @@ module TypeScript {
 >                                  : ^^^
 >condBlock.addSuccessor : any
 >                       : ^^^
->condBlock : BasicBlock
->          : ^^^^^^^^^^
+>condBlock : any
+>          : ^^^
 >addSuccessor : any
 >             : ^^^
 >afterLoop : any

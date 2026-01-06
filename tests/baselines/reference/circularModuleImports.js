@@ -13,3 +13,4 @@ module M
 
 
 //// [circularModuleImports.js]
+"use strict";

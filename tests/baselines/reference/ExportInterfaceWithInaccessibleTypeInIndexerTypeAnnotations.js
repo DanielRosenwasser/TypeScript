@@ -18,3 +18,4 @@ module A {
 
 
 //// [ExportInterfaceWithInaccessibleTypeInIndexerTypeAnnotations.js]
+"use strict";

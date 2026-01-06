@@ -25,6 +25,7 @@ switch (y) {
 
 
 //// [stringLiteralsWithSwitchStatements04.js]
+"use strict";
 var x;
 var y;
 switch (y) {

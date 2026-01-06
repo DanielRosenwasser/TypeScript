@@ -3,8 +3,8 @@
 === noImplicitReturnsInAsync2.ts ===
 // Should be an error, Promise<number>, currently retorted correctly 
 async function test3(isError: boolean = true) {
->test3 : (isError?: boolean) => Promise<number>
->      : ^       ^^^       ^^^^^^^^^^^^^^^^^^^^
+>test3 : (isError?: boolean) => Promise<6 | undefined>
+>      : ^       ^^^       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >isError : boolean
 >        : ^^^^^^^
 >true : true
@@ -26,8 +26,8 @@ async function test3(isError: boolean = true) {
 
 // Should not be an error, Promise<any>, currently **not** working
 async function test4(isError: boolean = true) {  
->test4 : (isError?: boolean) => Promise<any>
->      : ^       ^^^       ^^^^^^^^^^^^^^^^^
+>test4 : (isError?: boolean) => Promise<undefined>
+>      : ^       ^^^       ^^^^^^^^^^^^^^^^^^^^^^^
 >isError : boolean
 >        : ^^^^^^^
 >true : true

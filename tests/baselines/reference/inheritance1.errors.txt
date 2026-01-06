@@ -2,19 +2,31 @@ inheritance1.ts(14,7): error TS2420: Class 'ImageBase' incorrectly implements in
   Property 'select' is missing in type 'Control' but required in type 'SelectableControl'.
 inheritance1.ts(18,7): error TS2420: Class 'Locations' incorrectly implements interface 'SelectableControl'.
   Property 'state' is missing in type 'Locations' but required in type 'SelectableControl'.
+inheritance1.ts(28,6): error TS2454: Variable 'b' is used before being assigned.
+inheritance1.ts(29,5): error TS2454: Variable 'b' is used before being assigned.
 inheritance1.ts(31,1): error TS2741: Property 'select' is missing in type 'Control' but required in type 'Button'.
+inheritance1.ts(34,6): error TS2454: Variable 't' is used before being assigned.
+inheritance1.ts(35,5): error TS2454: Variable 't' is used before being assigned.
 inheritance1.ts(37,1): error TS2741: Property 'select' is missing in type 'Control' but required in type 'TextBox'.
 inheritance1.ts(40,1): error TS2741: Property 'select' is missing in type 'Control' but required in type 'SelectableControl'.
+inheritance1.ts(40,6): error TS2454: Variable 'i' is used before being assigned.
+inheritance1.ts(41,5): error TS2454: Variable 'i' is used before being assigned.
 inheritance1.ts(46,1): error TS2741: Property 'select' is missing in type 'Control' but required in type 'SelectableControl'.
+inheritance1.ts(46,6): error TS2454: Variable 'i1' is used before being assigned.
+inheritance1.ts(47,5): error TS2454: Variable 'i1' is used before being assigned.
 inheritance1.ts(52,1): error TS2741: Property 'state' is missing in type 'Locations' but required in type 'SelectableControl'.
+inheritance1.ts(52,6): error TS2454: Variable 'l' is used before being assigned.
 inheritance1.ts(53,1): error TS2741: Property 'state' is missing in type 'Locations' but required in type 'Control'.
+inheritance1.ts(53,5): error TS2454: Variable 'l' is used before being assigned.
 inheritance1.ts(55,1): error TS2741: Property 'select' is missing in type 'Control' but required in type 'Locations'.
 inheritance1.ts(58,1): error TS2741: Property 'state' is missing in type 'Locations1' but required in type 'SelectableControl'.
+inheritance1.ts(58,6): error TS2454: Variable 'l1' is used before being assigned.
 inheritance1.ts(59,1): error TS2741: Property 'state' is missing in type 'Locations1' but required in type 'Control'.
+inheritance1.ts(59,5): error TS2454: Variable 'l1' is used before being assigned.
 inheritance1.ts(61,1): error TS2741: Property 'select' is missing in type 'Control' but required in type 'Locations1'.
 
 
-==== inheritance1.ts (12 errors) ====
+==== inheritance1.ts (24 errors) ====
     class Control {
         private state: any;
     }
@@ -51,7 +63,11 @@ inheritance1.ts(61,1): error TS2741: Property 'select' is missing in type 'Contr
     
     var b: Button;
     sc = b;
+         ~
+!!! error TS2454: Variable 'b' is used before being assigned.
     c = b;
+        ~
+!!! error TS2454: Variable 'b' is used before being assigned.
     b = sc;
     b = c;
     ~
@@ -60,7 +76,11 @@ inheritance1.ts(61,1): error TS2741: Property 'select' is missing in type 'Contr
     
     var t: TextBox;
     sc = t;
+         ~
+!!! error TS2454: Variable 't' is used before being assigned.
     c = t;
+        ~
+!!! error TS2454: Variable 't' is used before being assigned.
     t = sc;
     t = c;
     ~
@@ -72,7 +92,11 @@ inheritance1.ts(61,1): error TS2741: Property 'select' is missing in type 'Contr
     ~~
 !!! error TS2741: Property 'select' is missing in type 'Control' but required in type 'SelectableControl'.
 !!! related TS2728 inheritance1.ts:5:5: 'select' is declared here.
+         ~
+!!! error TS2454: Variable 'i' is used before being assigned.
     c = i;
+        ~
+!!! error TS2454: Variable 'i' is used before being assigned.
     i = sc;
     i = c;
     
@@ -81,7 +105,11 @@ inheritance1.ts(61,1): error TS2741: Property 'select' is missing in type 'Contr
     ~~
 !!! error TS2741: Property 'select' is missing in type 'Control' but required in type 'SelectableControl'.
 !!! related TS2728 inheritance1.ts:5:5: 'select' is declared here.
+         ~~
+!!! error TS2454: Variable 'i1' is used before being assigned.
     c = i1;
+        ~~
+!!! error TS2454: Variable 'i1' is used before being assigned.
     i1 = sc;
     i1 = c;
     
@@ -90,10 +118,14 @@ inheritance1.ts(61,1): error TS2741: Property 'select' is missing in type 'Contr
     ~~
 !!! error TS2741: Property 'state' is missing in type 'Locations' but required in type 'SelectableControl'.
 !!! related TS2728 inheritance1.ts:2:13: 'state' is declared here.
+         ~
+!!! error TS2454: Variable 'l' is used before being assigned.
     c = l;
     ~
 !!! error TS2741: Property 'state' is missing in type 'Locations' but required in type 'Control'.
 !!! related TS2728 inheritance1.ts:2:13: 'state' is declared here.
+        ~
+!!! error TS2454: Variable 'l' is used before being assigned.
     l = sc;
     l = c;
     ~
@@ -105,10 +137,14 @@ inheritance1.ts(61,1): error TS2741: Property 'select' is missing in type 'Contr
     ~~
 !!! error TS2741: Property 'state' is missing in type 'Locations1' but required in type 'SelectableControl'.
 !!! related TS2728 inheritance1.ts:2:13: 'state' is declared here.
+         ~~
+!!! error TS2454: Variable 'l1' is used before being assigned.
     c = l1;
     ~
 !!! error TS2741: Property 'state' is missing in type 'Locations1' but required in type 'Control'.
 !!! related TS2728 inheritance1.ts:2:13: 'state' is declared here.
+        ~~
+!!! error TS2454: Variable 'l1' is used before being assigned.
     l1 = sc;
     l1 = c;
     ~~

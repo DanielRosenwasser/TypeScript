@@ -24,6 +24,7 @@ b2 = a2; // was error
 
 
 //// [promisesWithConstraints.js]
+"use strict";
 var a;
 var b;
 a = b; // ok

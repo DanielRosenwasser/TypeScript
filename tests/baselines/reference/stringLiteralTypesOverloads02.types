@@ -146,42 +146,42 @@ const boolean = "boolean"
 >          : ^^^^^^^^^
 
 const stringOrNumber = string || number;
->stringOrNumber : "string" | "number"
->               : ^^^^^^^^^^^^^^^^^^^
->string || number : "string" | "number"
->                 : ^^^^^^^^^^^^^^^^^^^
+>stringOrNumber : "string"
+>               : ^^^^^^^^
+>string || number : "string"
+>                 : ^^^^^^^^
 >string : "string"
 >       : ^^^^^^^^
 >number : "number"
 >       : ^^^^^^^^
 
 const stringOrBoolean = string || boolean;
->stringOrBoolean : "string" | "boolean"
->                : ^^^^^^^^^^^^^^^^^^^^
->string || boolean : "string" | "boolean"
->                  : ^^^^^^^^^^^^^^^^^^^^
+>stringOrBoolean : "string"
+>                : ^^^^^^^^
+>string || boolean : "string"
+>                  : ^^^^^^^^
 >string : "string"
 >       : ^^^^^^^^
 >boolean : "boolean"
 >        : ^^^^^^^^^
 
 const booleanOrNumber = number || boolean;
->booleanOrNumber : "number" | "boolean"
->                : ^^^^^^^^^^^^^^^^^^^^
->number || boolean : "number" | "boolean"
->                  : ^^^^^^^^^^^^^^^^^^^^
+>booleanOrNumber : "number"
+>                : ^^^^^^^^
+>number || boolean : "number"
+>                  : ^^^^^^^^
 >number : "number"
 >       : ^^^^^^^^
 >boolean : "boolean"
 >        : ^^^^^^^^^
 
 const stringOrBooleanOrNumber = stringOrBoolean || number;
->stringOrBooleanOrNumber : "string" | "number" | "boolean"
->                        : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->stringOrBoolean || number : "string" | "number" | "boolean"
->                          : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->stringOrBoolean : "string" | "boolean"
->                : ^^^^^^^^^^^^^^^^^^^^
+>stringOrBooleanOrNumber : "string"
+>                        : ^^^^^^^^
+>stringOrBoolean || number : "string"
+>                          : ^^^^^^^^
+>stringOrBoolean : "string"
+>                : ^^^^^^^^
 >number : "number"
 >       : ^^^^^^^^
 
@@ -220,44 +220,44 @@ namespace Consts2 {
 >        : ^^^^^^^^^
 
     const a = getFalsyPrimitive(stringOrNumber);
->a : string | number
->  : ^^^^^^^^^^^^^^^
->getFalsyPrimitive(stringOrNumber) : string | number
->                                  : ^^^^^^^^^^^^^^^
+>a : string
+>  : ^^^^^^
+>getFalsyPrimitive(stringOrNumber) : string
+>                                  : ^^^^^^
 >getFalsyPrimitive : { (x: "string"): string; (x: "number"): number; (x: "boolean"): boolean; (x: "boolean" | "string"): boolean | string; (x: "boolean" | "number"): boolean | number; (x: "number" | "string"): number | string; (x: "number" | "string" | "boolean"): number | string | boolean; }
 >                  : ^^^ ^^        ^^^      ^^^ ^^        ^^^      ^^^ ^^         ^^^       ^^^ ^^                    ^^^                ^^^ ^^                    ^^^                ^^^ ^^                   ^^^               ^^^ ^^                               ^^^                         ^^^
->stringOrNumber : "string" | "number"
->               : ^^^^^^^^^^^^^^^^^^^
+>stringOrNumber : "string"
+>               : ^^^^^^^^
 
     const b = getFalsyPrimitive(stringOrBoolean);
->b : string | boolean
->  : ^^^^^^^^^^^^^^^^
->getFalsyPrimitive(stringOrBoolean) : string | boolean
->                                   : ^^^^^^^^^^^^^^^^
+>b : string
+>  : ^^^^^^
+>getFalsyPrimitive(stringOrBoolean) : string
+>                                   : ^^^^^^
 >getFalsyPrimitive : { (x: "string"): string; (x: "number"): number; (x: "boolean"): boolean; (x: "boolean" | "string"): boolean | string; (x: "boolean" | "number"): boolean | number; (x: "number" | "string"): number | string; (x: "number" | "string" | "boolean"): number | string | boolean; }
 >                  : ^^^ ^^        ^^^      ^^^ ^^        ^^^      ^^^ ^^         ^^^       ^^^ ^^                    ^^^                ^^^ ^^                    ^^^                ^^^ ^^                   ^^^               ^^^ ^^                               ^^^                         ^^^
->stringOrBoolean : "string" | "boolean"
->                : ^^^^^^^^^^^^^^^^^^^^
+>stringOrBoolean : "string"
+>                : ^^^^^^^^
 
     const c = getFalsyPrimitive(booleanOrNumber);
->c : number | boolean
->  : ^^^^^^^^^^^^^^^^
->getFalsyPrimitive(booleanOrNumber) : number | boolean
->                                   : ^^^^^^^^^^^^^^^^
+>c : number
+>  : ^^^^^^
+>getFalsyPrimitive(booleanOrNumber) : number
+>                                   : ^^^^^^
 >getFalsyPrimitive : { (x: "string"): string; (x: "number"): number; (x: "boolean"): boolean; (x: "boolean" | "string"): boolean | string; (x: "boolean" | "number"): boolean | number; (x: "number" | "string"): number | string; (x: "number" | "string" | "boolean"): number | string | boolean; }
 >                  : ^^^ ^^        ^^^      ^^^ ^^        ^^^      ^^^ ^^         ^^^       ^^^ ^^                    ^^^                ^^^ ^^                    ^^^                ^^^ ^^                   ^^^               ^^^ ^^                               ^^^                         ^^^
->booleanOrNumber : "number" | "boolean"
->                : ^^^^^^^^^^^^^^^^^^^^
+>booleanOrNumber : "number"
+>                : ^^^^^^^^
 
     const d = getFalsyPrimitive(stringOrBooleanOrNumber);
->d : string | number | boolean
->  : ^^^^^^^^^^^^^^^^^^^^^^^^^
->getFalsyPrimitive(stringOrBooleanOrNumber) : string | number | boolean
->                                           : ^^^^^^^^^^^^^^^^^^^^^^^^^
+>d : string
+>  : ^^^^^^
+>getFalsyPrimitive(stringOrBooleanOrNumber) : string
+>                                           : ^^^^^^
 >getFalsyPrimitive : { (x: "string"): string; (x: "number"): number; (x: "boolean"): boolean; (x: "boolean" | "string"): boolean | string; (x: "boolean" | "number"): boolean | number; (x: "number" | "string"): number | string; (x: "number" | "string" | "boolean"): number | string | boolean; }
 >                  : ^^^ ^^        ^^^      ^^^ ^^        ^^^      ^^^ ^^         ^^^       ^^^ ^^                    ^^^                ^^^ ^^                    ^^^                ^^^ ^^                   ^^^               ^^^ ^^                               ^^^                         ^^^
->stringOrBooleanOrNumber : "string" | "number" | "boolean"
->                        : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>stringOrBooleanOrNumber : "string"
+>                        : ^^^^^^^^
 }
 
 

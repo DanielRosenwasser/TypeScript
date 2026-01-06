@@ -1,12 +1,20 @@
+assignmentCompatWithObjectMembers4.ts(4,18): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
+assignmentCompatWithObjectMembers4.ts(5,34): error TS2564: Property 'bar' has no initializer and is not definitely assigned in the constructor.
+assignmentCompatWithObjectMembers4.ts(6,35): error TS2564: Property 'baz' has no initializer and is not definitely assigned in the constructor.
+assignmentCompatWithObjectMembers4.ts(8,15): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
+assignmentCompatWithObjectMembers4.ts(9,15): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
 assignmentCompatWithObjectMembers4.ts(24,5): error TS2322: Type 'T' is not assignable to type 'S'.
   Types of property 'foo' are incompatible.
     Property 'bar' is missing in type 'Derived2' but required in type 'Derived'.
+assignmentCompatWithObjectMembers4.ts(24,9): error TS2454: Variable 't' is used before being assigned.
 assignmentCompatWithObjectMembers4.ts(25,5): error TS2322: Type 'S' is not assignable to type 'T'.
   Types of property 'foo' are incompatible.
     Property 'baz' is missing in type 'Derived' but required in type 'Derived2'.
+assignmentCompatWithObjectMembers4.ts(26,9): error TS2454: Variable 's2' is used before being assigned.
 assignmentCompatWithObjectMembers4.ts(29,5): error TS2322: Type 'T2' is not assignable to type 'S2'.
   Types of property 'foo' are incompatible.
     Property 'bar' is missing in type 'Derived2' but required in type 'Derived'.
+assignmentCompatWithObjectMembers4.ts(29,10): error TS2454: Variable 't2' is used before being assigned.
 assignmentCompatWithObjectMembers4.ts(30,5): error TS2322: Type 'S2' is not assignable to type 'T2'.
   Types of property 'foo' are incompatible.
     Property 'baz' is missing in type 'Derived' but required in type 'Derived2'.
@@ -16,9 +24,11 @@ assignmentCompatWithObjectMembers4.ts(31,5): error TS2322: Type 'T' is not assig
 assignmentCompatWithObjectMembers4.ts(32,5): error TS2322: Type '{ foo: Derived2; }' is not assignable to type 'S2'.
   Types of property 'foo' are incompatible.
     Property 'bar' is missing in type 'Derived2' but required in type 'Derived'.
+assignmentCompatWithObjectMembers4.ts(32,10): error TS2454: Variable 'b' is used before being assigned.
 assignmentCompatWithObjectMembers4.ts(35,5): error TS2322: Type '{ foo: Derived2; }' is not assignable to type '{ foo: Derived; }'.
   Types of property 'foo' are incompatible.
     Property 'bar' is missing in type 'Derived2' but required in type 'Derived'.
+assignmentCompatWithObjectMembers4.ts(35,9): error TS2454: Variable 'b' is used before being assigned.
 assignmentCompatWithObjectMembers4.ts(36,5): error TS2322: Type '{ foo: Derived; }' is not assignable to type '{ foo: Derived2; }'.
   Types of property 'foo' are incompatible.
     Property 'baz' is missing in type 'Derived' but required in type 'Derived2'.
@@ -37,12 +47,22 @@ assignmentCompatWithObjectMembers4.ts(44,5): error TS2322: Type 'T2' is not assi
 assignmentCompatWithObjectMembers4.ts(45,5): error TS2322: Type 'T' is not assignable to type '{ foo: Derived; }'.
   Types of property 'foo' are incompatible.
     Property 'bar' is missing in type 'Derived2' but required in type 'Derived'.
+assignmentCompatWithObjectMembers4.ts(49,18): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
+assignmentCompatWithObjectMembers4.ts(50,34): error TS2564: Property 'bar' has no initializer and is not definitely assigned in the constructor.
+assignmentCompatWithObjectMembers4.ts(51,35): error TS2564: Property 'baz' has no initializer and is not definitely assigned in the constructor.
+assignmentCompatWithObjectMembers4.ts(53,15): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
+assignmentCompatWithObjectMembers4.ts(54,15): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
+assignmentCompatWithObjectMembers4.ts(69,9): error TS2454: Variable 't' is used before being assigned.
 assignmentCompatWithObjectMembers4.ts(70,5): error TS2322: Type 'S' is not assignable to type 'T'.
   Types of property 'foo' are incompatible.
     Property 'baz' is missing in type 'Base' but required in type 'Derived2'.
+assignmentCompatWithObjectMembers4.ts(71,9): error TS2454: Variable 's2' is used before being assigned.
+assignmentCompatWithObjectMembers4.ts(74,10): error TS2454: Variable 't2' is used before being assigned.
 assignmentCompatWithObjectMembers4.ts(75,5): error TS2322: Type 'S2' is not assignable to type 'T2'.
   Types of property 'foo' are incompatible.
     Property 'baz' is missing in type 'Base' but required in type 'Derived2'.
+assignmentCompatWithObjectMembers4.ts(77,10): error TS2454: Variable 'b' is used before being assigned.
+assignmentCompatWithObjectMembers4.ts(80,9): error TS2454: Variable 'b' is used before being assigned.
 assignmentCompatWithObjectMembers4.ts(81,5): error TS2322: Type '{ foo: Base; }' is not assignable to type '{ foo: Derived2; }'.
   Types of property 'foo' are incompatible.
     Property 'baz' is missing in type 'Base' but required in type 'Derived2'.
@@ -51,16 +71,26 @@ assignmentCompatWithObjectMembers4.ts(87,5): error TS2322: Type '{ foo: Base; }'
     Property 'baz' is missing in type 'Base' but required in type 'Derived2'.
 
 
-==== assignmentCompatWithObjectMembers4.ts (17 errors) ====
+==== assignmentCompatWithObjectMembers4.ts (37 errors) ====
     // members N and M of types S and T have the same name, same accessibility, same optionality, and N is not assignable M
     
     module OnlyDerived {
         class Base { foo: string; }
+                     ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
         class Derived extends Base { bar: string; }
+                                     ~~~
+!!! error TS2564: Property 'bar' has no initializer and is not definitely assigned in the constructor.
         class Derived2 extends Base { baz: string; }
+                                      ~~~
+!!! error TS2564: Property 'baz' has no initializer and is not definitely assigned in the constructor.
     
         class S { foo: Derived; }
+                  ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
         class T { foo: Derived2; }
+                  ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
         var s: S;
         var t: T;
     
@@ -81,6 +111,8 @@ assignmentCompatWithObjectMembers4.ts(87,5): error TS2322: Type '{ foo: Base; }'
 !!! error TS2322:   Types of property 'foo' are incompatible.
 !!! error TS2322:     Property 'bar' is missing in type 'Derived2' but required in type 'Derived'.
 !!! related TS2728 assignmentCompatWithObjectMembers4.ts:5:34: 'bar' is declared here.
+            ~
+!!! error TS2454: Variable 't' is used before being assigned.
         t = s; // error
         ~
 !!! error TS2322: Type 'S' is not assignable to type 'T'.
@@ -88,6 +120,8 @@ assignmentCompatWithObjectMembers4.ts(87,5): error TS2322: Type '{ foo: Base; }'
 !!! error TS2322:     Property 'baz' is missing in type 'Derived' but required in type 'Derived2'.
 !!! related TS2728 assignmentCompatWithObjectMembers4.ts:6:35: 'baz' is declared here.
         s = s2; // ok
+            ~~
+!!! error TS2454: Variable 's2' is used before being assigned.
         s = a2; // ok
     
         s2 = t2; // error
@@ -96,6 +130,8 @@ assignmentCompatWithObjectMembers4.ts(87,5): error TS2322: Type '{ foo: Base; }'
 !!! error TS2322:   Types of property 'foo' are incompatible.
 !!! error TS2322:     Property 'bar' is missing in type 'Derived2' but required in type 'Derived'.
 !!! related TS2728 assignmentCompatWithObjectMembers4.ts:5:34: 'bar' is declared here.
+             ~~
+!!! error TS2454: Variable 't2' is used before being assigned.
         t2 = s2; // error
         ~~
 !!! error TS2322: Type 'S2' is not assignable to type 'T2'.
@@ -114,6 +150,8 @@ assignmentCompatWithObjectMembers4.ts(87,5): error TS2322: Type '{ foo: Base; }'
 !!! error TS2322:   Types of property 'foo' are incompatible.
 !!! error TS2322:     Property 'bar' is missing in type 'Derived2' but required in type 'Derived'.
 !!! related TS2728 assignmentCompatWithObjectMembers4.ts:5:34: 'bar' is declared here.
+             ~
+!!! error TS2454: Variable 'b' is used before being assigned.
         s2 = a2; // ok
     
         a = b; // error
@@ -122,6 +160,8 @@ assignmentCompatWithObjectMembers4.ts(87,5): error TS2322: Type '{ foo: Base; }'
 !!! error TS2322:   Types of property 'foo' are incompatible.
 !!! error TS2322:     Property 'bar' is missing in type 'Derived2' but required in type 'Derived'.
 !!! related TS2728 assignmentCompatWithObjectMembers4.ts:5:34: 'bar' is declared here.
+            ~
+!!! error TS2454: Variable 'b' is used before being assigned.
         b = a; // error
         ~
 !!! error TS2322: Type '{ foo: Derived; }' is not assignable to type '{ foo: Derived2; }'.
@@ -166,11 +206,21 @@ assignmentCompatWithObjectMembers4.ts(87,5): error TS2322: Type '{ foo: Base; }'
     
     module WithBase {
         class Base { foo: string; }
+                     ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
         class Derived extends Base { bar: string; }
+                                     ~~~
+!!! error TS2564: Property 'bar' has no initializer and is not definitely assigned in the constructor.
         class Derived2 extends Base { baz: string; }
+                                      ~~~
+!!! error TS2564: Property 'baz' has no initializer and is not definitely assigned in the constructor.
     
         class S { foo: Base; }
+                  ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
         class T { foo: Derived2; }
+                  ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
         var s: S;
         var t: T;
     
@@ -186,6 +236,8 @@ assignmentCompatWithObjectMembers4.ts(87,5): error TS2322: Type '{ foo: Base; }'
         var b2 = { foo: new Derived2() };
     
         s = t; // ok
+            ~
+!!! error TS2454: Variable 't' is used before being assigned.
         t = s; // error
         ~
 !!! error TS2322: Type 'S' is not assignable to type 'T'.
@@ -193,9 +245,13 @@ assignmentCompatWithObjectMembers4.ts(87,5): error TS2322: Type '{ foo: Base; }'
 !!! error TS2322:     Property 'baz' is missing in type 'Base' but required in type 'Derived2'.
 !!! related TS2728 assignmentCompatWithObjectMembers4.ts:51:35: 'baz' is declared here.
         s = s2; // ok
+            ~~
+!!! error TS2454: Variable 's2' is used before being assigned.
         s = a2; // ok
     
         s2 = t2; // ok
+             ~~
+!!! error TS2454: Variable 't2' is used before being assigned.
         t2 = s2; // error
         ~~
 !!! error TS2322: Type 'S2' is not assignable to type 'T2'.
@@ -204,9 +260,13 @@ assignmentCompatWithObjectMembers4.ts(87,5): error TS2322: Type '{ foo: Base; }'
 !!! related TS2728 assignmentCompatWithObjectMembers4.ts:51:35: 'baz' is declared here.
         s2 = t; // ok
         s2 = b; // ok
+             ~
+!!! error TS2454: Variable 'b' is used before being assigned.
         s2 = a2; // ok
     
         a = b; // ok
+            ~
+!!! error TS2454: Variable 'b' is used before being assigned.
         b = a; // error
         ~
 !!! error TS2322: Type '{ foo: Base; }' is not assignable to type '{ foo: Derived2; }'.

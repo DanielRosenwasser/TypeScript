@@ -31,6 +31,7 @@ module m2g { export class C { foo() { } } }
 
 
 //// [augmentedTypesModules2.js]
+"use strict";
 function m2() { }
 ; // ok since the module is not instantiated
 var m2a;

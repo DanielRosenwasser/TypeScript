@@ -1,8 +1,10 @@
+classWithMultipleBaseClasses.ts(10,5): error TS7010: 'baz', which lacks return-type annotation, implicitly has an 'any' return type.
+classWithMultipleBaseClasses.ts(14,5): error TS7010: 'bat', which lacks return-type annotation, implicitly has an 'any' return type.
 classWithMultipleBaseClasses.ts(18,7): error TS2420: Class 'D' incorrectly implements interface 'I'.
   Type 'D' is missing the following properties from type 'I': foo, bar
 
 
-==== classWithMultipleBaseClasses.ts (1 errors) ====
+==== classWithMultipleBaseClasses.ts (3 errors) ====
     class A {
         foo() { }
     }
@@ -13,10 +15,14 @@ classWithMultipleBaseClasses.ts(18,7): error TS2420: Class 'D' incorrectly imple
     
     interface I {
         baz();
+        ~~~~~~
+!!! error TS7010: 'baz', which lacks return-type annotation, implicitly has an 'any' return type.
     }
     
     interface J {
         bat();
+        ~~~~~~
+!!! error TS7010: 'bat', which lacks return-type annotation, implicitly has an 'any' return type.
     }
     
     

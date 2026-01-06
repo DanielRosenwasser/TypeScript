@@ -34,6 +34,7 @@ class c1 {
 >_forEachBindingContext : { (bindingContext: IContext, fn: (bindingContext: IContext) => void): any; (bindingContextArray: Array<IContext>, fn: (bindingContext: IContext) => void): any; }
 >                       : ^^^              ^^        ^^  ^^                                  ^^^^^^^^^                   ^^               ^^  ^^                                  ^^^^^^^^^
 >context : any
+>        : ^^^
 >fn : (bindingContext: IContext) => void
 >   : ^              ^^        ^^^^^    
 >bindingContext : IContext
@@ -62,6 +63,7 @@ class c1 {
 >overloadWithArityDifference : { (bindingContext: IContext): any; (bindingContextArray: Array<IContext>, fn: (bindingContext: IContext) => void): any; }
 >                            : ^^^              ^^        ^^^^^^^^^                   ^^               ^^  ^^                                  ^^^^^^^^^
 >context : any
+>        : ^^^
 
         // Function here
     }
@@ -74,16 +76,21 @@ declare class c2 {
 >overload1 : (context: any, fn: any) => any
 >          : ^       ^^^^^^^  ^^^^^^^^^^^^^
 >context : any
+>        : ^^^
 >fn : any
+>   : ^^^
 
     private overload2(context);
 >overload2 : { (context: any): any; (context: any, fn: any): any; }
 >          : ^^^       ^^^^^^^^^^^^^^       ^^^^^^^  ^^^^^^^^^^^^^^
 >context : any
+>        : ^^^
 
     private overload2(context, fn);
 >overload2 : { (context: any): any; (context: any, fn: any): any; }
 >          : ^^^       ^^^^^^^^^^^^^^       ^^^^^^^  ^^^^^^^^^^^^^^
 >context : any
+>        : ^^^
 >fn : any
+>   : ^^^
 }

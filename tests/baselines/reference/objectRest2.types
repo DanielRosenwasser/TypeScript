@@ -8,6 +8,7 @@ declare function connectionFromArray(objects: number, args: any): {};
 >objects : number
 >        : ^^^^^^
 >args : any
+>     : ^^^
 
 function rootConnection(name: string) {
 >rootConnection : (name: string) => { resolve: (context: any, args: any) => Promise<{}>; }
@@ -25,7 +26,9 @@ function rootConnection(name: string) {
 >async (context, args) => {        const { objects } = await { objects: 12 };      return {        ...connectionFromArray(objects, args)      };    } : (context: any, args: any) => Promise<{}>
 >                                                                                                                                                     : ^       ^^^^^^^    ^^^^^^^^^^^^^^^^^^^^^
 >context : any
+>        : ^^^
 >args : any
+>     : ^^^
 
         const { objects } = await { objects: 12 };
 >objects : number
@@ -51,6 +54,7 @@ function rootConnection(name: string) {
 >objects : number
 >        : ^^^^^^
 >args : any
+>     : ^^^
 
       };
     }

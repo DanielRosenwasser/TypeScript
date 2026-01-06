@@ -14,6 +14,7 @@ var BOOLEAN2 = !b + b;
 var BOOLEAN3 =!;
 
 //// [logicalNotOperatorInvalidOperations.js]
+"use strict";
 // Unary operator !
 var b;
 // operand before !

@@ -53,6 +53,7 @@ class A2 {
 
     private a;
 >a : any
+>  : ^^^
 }
 
 class B2 extends A2 {
@@ -63,6 +64,7 @@ class B2 extends A2 {
 
     private b;
 >b : any
+>  : ^^^
 }
 
 var a1: A1;

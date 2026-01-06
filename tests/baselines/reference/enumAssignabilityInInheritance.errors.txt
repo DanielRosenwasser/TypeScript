@@ -1,8 +1,13 @@
+enumAssignabilityInInheritance.ts(55,11): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
+enumAssignabilityInInheritance.ts(61,15): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
+enumAssignabilityInInheritance.ts(67,28): error TS7006: Parameter 'x' implicitly has an 'any' type.
+enumAssignabilityInInheritance.ts(67,44): error TS7006: Parameter 'x' implicitly has an 'any' type.
+enumAssignabilityInInheritance.ts(92,12): error TS2564: Property 'baz' has no initializer and is not definitely assigned in the constructor.
 enumAssignabilityInInheritance.ts(104,5): error TS2403: Subsequent variable declarations must have the same type.  Variable 'r4' must be of type 'E', but here has type 'Object'.
 enumAssignabilityInInheritance.ts(109,5): error TS2403: Subsequent variable declarations must have the same type.  Variable 'r4' must be of type 'E', but here has type 'Object'.
 
 
-==== enumAssignabilityInInheritance.ts (2 errors) ====
+==== enumAssignabilityInInheritance.ts (7 errors) ====
     // enum is only a subtype of number, no types are subtypes of enum, all of these except the first are errors
     
     
@@ -58,18 +63,26 @@ enumAssignabilityInInheritance.ts(109,5): error TS2403: Subsequent variable decl
     var r4 = foo8(E.A);
     
     class A { foo: number; }
+              ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
     declare function foo9(x: A): A;
     declare function foo9(x: E): E;
     
     var r4 = foo9(E.A);
     
     class A2<T> { foo: T; }
+                  ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
     declare function foo10(x: A2<number>): A2<number>;
     declare function foo10(x: E): E;
     
     var r4 = foo10(E.A);
     
     declare function foo11(x: (x) => number): (x) => number;
+                               ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
+                                               ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
     declare function foo11(x: E): E;
     
     var r4 = foo11(E.A);
@@ -95,6 +108,8 @@ enumAssignabilityInInheritance.ts(109,5): error TS2403: Subsequent variable decl
     var r4 = foo14(E.A);
     
     class CC { baz: string }
+               ~~~
+!!! error TS2564: Property 'baz' has no initializer and is not definitely assigned in the constructor.
     module CC {
         export var bar = 1;
     }

@@ -1,0 +1,18 @@
+argumentsAsPropertyName2.ts(6,34): error TS2454: Variable 'i' is used before being assigned.
+
+
+==== argumentsAsPropertyName2.ts (1 errors) ====
+    // target: es5
+    
+    function foo() {
+        for (let x = 0; x < 1; ++x) {
+            let i : number;
+            [].forEach(function () { i });
+                                     ~
+!!! error TS2454: Variable 'i' is used before being assigned.
+            ({ arguments: 0 });
+            ({ arguments });
+            ({ arguments: arguments });
+        }
+    }
+    

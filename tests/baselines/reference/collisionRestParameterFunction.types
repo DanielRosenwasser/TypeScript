@@ -86,6 +86,7 @@ function f4(_i: any, ...rest) { // error
 >f4 : { (_i: number, ...rest: any[]): any; (_i: string, ...rest: any[]): any; }
 >   : ^^^  ^^      ^^^^^    ^^^^^^^^^^^^^^^^  ^^      ^^^^^    ^^^^^^^^^^^^^^^^
 >_i : any
+>   : ^^^
 >rest : any[]
 >     : ^^^^^
 }
@@ -106,6 +107,7 @@ function f4NoError(_i: any) { // no error
 >f4NoError : { (_i: number): any; (_i: string): any; }
 >          : ^^^  ^^      ^^^^^^^^^  ^^      ^^^^^^^^^
 >_i : any
+>   : ^^^
 }
 
 declare function f5(_i: number, ...rest); // no codegen no error

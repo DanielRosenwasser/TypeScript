@@ -1,9 +1,11 @@
 callOverloads1.ts(1,7): error TS2813: Class declaration cannot implement overload list for 'Foo'.
 callOverloads1.ts(9,10): error TS2391: Function implementation is missing or not immediately following the declaration.
 callOverloads1.ts(9,10): error TS2814: Function with bodies can only merge with classes that are ambient.
+callOverloads1.ts(9,10): error TS7010: 'Foo', which lacks return-type annotation, implicitly has an 'any' return type.
+callOverloads1.ts(10,10): error TS7010: 'F1', which lacks return-type annotation, implicitly has an 'any' return type.
 
 
-==== callOverloads1.ts (3 errors) ====
+==== callOverloads1.ts (5 errors) ====
     class Foo { // error
           ~~~
 !!! error TS2813: Class declaration cannot implement overload list for 'Foo'.
@@ -21,7 +23,11 @@ callOverloads1.ts(9,10): error TS2814: Function with bodies can only merge with 
              ~~~
 !!! error TS2814: Function with bodies can only merge with classes that are ambient.
 !!! related TS6506 callOverloads1.ts:1:7: Consider adding a 'declare' modifier to this class.
+             ~~~
+!!! error TS7010: 'Foo', which lacks return-type annotation, implicitly has an 'any' return type.
     function F1(s:string);
+             ~~
+!!! error TS7010: 'F1', which lacks return-type annotation, implicitly has an 'any' return type.
     function F1(a:any) { return a;}
     
     var f1 = new Foo("hey");

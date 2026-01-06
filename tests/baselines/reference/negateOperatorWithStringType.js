@@ -43,6 +43,7 @@ var ResultIsNumber12 = -STRING.charAt(0);
 -objA.a,M.n;
 
 //// [negateOperatorWithStringType.js]
+"use strict";
 // - operator on string type
 var STRING;
 var STRING1 = ["", "abc"];

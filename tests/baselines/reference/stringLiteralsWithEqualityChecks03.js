@@ -33,6 +33,7 @@ b = "bar" !== y;
 
 
 //// [stringLiteralsWithEqualityChecks03.js]
+"use strict";
 var x;
 var y;
 var b;

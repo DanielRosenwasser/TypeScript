@@ -1,3 +1,5 @@
+classWithPrivateProperty.ts(4,13): error TS7008: Member 'x' implicitly has an 'any' type.
+classWithPrivateProperty.ts(9,20): error TS7008: Member 'e' implicitly has an 'any' type.
 classWithPrivateProperty.ts(15,20): error TS2341: Property 'x' is private and only accessible within class 'C'.
 classWithPrivateProperty.ts(16,20): error TS2341: Property 'a' is private and only accessible within class 'C'.
 classWithPrivateProperty.ts(17,20): error TS2341: Property 'b' is private and only accessible within class 'C'.
@@ -8,16 +10,20 @@ classWithPrivateProperty.ts(21,20): error TS2341: Property 'f' is private and on
 classWithPrivateProperty.ts(22,20): error TS2341: Property 'g' is private and only accessible within class 'C'.
 
 
-==== classWithPrivateProperty.ts (8 errors) ====
+==== classWithPrivateProperty.ts (10 errors) ====
     // accessing any private outside the class is an error
     
     class C {
         private x;
+                ~
+!!! error TS7008: Member 'x' implicitly has an 'any' type.
         private a = '';
         private b: string = '';
         private c() { return '' }
         private d = () => '';
         private static e;
+                       ~
+!!! error TS7008: Member 'e' implicitly has an 'any' type.
         private static f() { return '' }
         private static g = () => '';
     }

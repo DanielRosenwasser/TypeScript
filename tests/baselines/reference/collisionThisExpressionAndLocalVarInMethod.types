@@ -19,6 +19,7 @@ class a {
 >(callback) => () => {                var _this = 2;                return callback(this);            } : (callback: any) => () => any
 >                                                                                                       : ^        ^^^^^^^^^^^^^^^^^^^
 >callback : any
+>         : ^^^
 >() => {                var _this = 2;                return callback(this);            } : () => any
 >                                                                                         : ^^^^^^^^^
 
@@ -30,7 +31,9 @@ class a {
 
                 return callback(this);
 >callback(this) : any
+>               : ^^^
 >callback : any
+>         : ^^^
 >this : this
 >     : ^^^^
             }
@@ -56,12 +59,15 @@ class a {
 >(callback) => () => {                return callback(this);            } : (callback: any) => () => any
 >                                                                         : ^        ^^^^^^^^^^^^^^^^^^^
 >callback : any
+>         : ^^^
 >() => {                return callback(this);            } : () => any
 >                                                           : ^^^^^^^^^
 
                 return callback(this);
 >callback(this) : any
+>               : ^^^
 >callback : any
+>         : ^^^
 >this : this
 >     : ^^^^
             }

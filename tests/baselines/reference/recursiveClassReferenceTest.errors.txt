@@ -1,11 +1,15 @@
+recursiveClassReferenceTest.ts(10,3): error TS7010: 'destroy', which lacks return-type annotation, implicitly has an 'any' return type.
 recursiveClassReferenceTest.ts(16,19): error TS2304: Cannot find name 'Element'.
+recursiveClassReferenceTest.ts(18,3): error TS7010: 'addWidget', which lacks return-type annotation, implicitly has an 'any' return type.
+recursiveClassReferenceTest.ts(21,3): error TS7010: 'focus', which lacks return-type annotation, implicitly has an 'any' return type.
 recursiveClassReferenceTest.ts(56,11): error TS2663: Cannot find name 'domNode'. Did you mean the instance member 'this.domNode'?
+recursiveClassReferenceTest.ts(67,74): error TS2322: Type 'null' is not assignable to type 'IState'.
 recursiveClassReferenceTest.ts(88,36): error TS2663: Cannot find name 'mode'. Did you mean the instance member 'this.mode'?
 recursiveClassReferenceTest.ts(95,21): error TS2345: Argument of type 'Window' is not assignable to parameter of type 'IMode'.
   Property 'getInitialState' is missing in type 'Window' but required in type 'IMode'.
 
 
-==== recursiveClassReferenceTest.ts (4 errors) ====
+==== recursiveClassReferenceTest.ts (8 errors) ====
     // Scenario 1: Test reqursive function call with "this" parameter
     // Scenario 2: Test recursive function call with cast and "this" parameter
     
@@ -16,6 +20,8 @@ recursiveClassReferenceTest.ts(95,21): error TS2345: Argument of type 'Window' i
     	export interface IWidget {
     		getDomNode(): any;
     		destroy();
+    		~~~~~~~~~~
+!!! error TS7010: 'destroy', which lacks return-type annotation, implicitly has an 'any' return type.
     		gar(runner:(widget:Sample.Thing.IWidget)=>any):any;
     	}
     
@@ -26,9 +32,13 @@ recursiveClassReferenceTest.ts(95,21): error TS2345: Argument of type 'Window' i
 !!! error TS2304: Cannot find name 'Element'.
     		
     		addWidget(widgetId:string, widget:IWidget);
+    		~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7010: 'addWidget', which lacks return-type annotation, implicitly has an 'any' return type.
     
     		
     		focus(); 
+    		~~~~~~~~
+!!! error TS7010: 'focus', which lacks return-type annotation, implicitly has an 'any' return type.
     		
     		//addWidget(widget: Sample.Thing.Widgets.IWidget);
     	}
@@ -77,6 +87,8 @@ recursiveClassReferenceTest.ts(95,21): error TS2345: Argument of type 'Window' i
     
     interface IMode { getInitialState(): IState;} 
     class AbstractMode implements IMode { public getInitialState(): IState { return null;} }
+                                                                             ~~~~~~
+!!! error TS2322: Type 'null' is not assignable to type 'IState'.
     
     interface IState {}
     

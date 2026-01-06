@@ -72,8 +72,8 @@ for (var x in e ? c : d) { }
 >  : ^^^^^^
 >e ? c : d : string
 >          : ^^^^^^
->e : any
->  : ^^^
+>e : undefined
+>  : ^^^^^^^^^
 >c : string
 >  : ^^^^^^
 >d : string
@@ -243,8 +243,8 @@ class B extends A {
 >  : ^
 
     boz() {
->boz : () => any
->    : ^^^^^^^^^
+>boz : () => null
+>    : ^^^^^^^^^^
 
         for (var x in this.biz()) { }
 >x : string

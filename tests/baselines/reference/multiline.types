@@ -8,8 +8,8 @@ Instantiation count: 2,500
 export const texts: string[] = [];
 >texts : string[]
 >      : ^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 /**
  @ts-ignore */

@@ -1,10 +1,11 @@
 genericConstraint2.ts(11,7): error TS2420: Class 'ComparableString' incorrectly implements interface 'Comparable<string>'.
   Property 'comparer' is missing in type 'ComparableString' but required in type 'Comparable<string>'.
+genericConstraint2.ts(14,19): error TS7006: Parameter 'other' implicitly has an 'any' type.
 genericConstraint2.ts(21,17): error TS2344: Type 'ComparableString' does not satisfy the constraint 'Comparable<ComparableString>'.
   Property 'comparer' is missing in type 'ComparableString' but required in type 'Comparable<ComparableString>'.
 
 
-==== genericConstraint2.ts (2 errors) ====
+==== genericConstraint2.ts (3 errors) ====
     interface Comparable<T> {
         comparer(other: T): number;
     }
@@ -23,6 +24,8 @@ genericConstraint2.ts(21,17): error TS2344: Type 'ComparableString' does not sat
         constructor(public currentValue: string) { }
     
         localeCompare(other) {
+                      ~~~~~
+!!! error TS7006: Parameter 'other' implicitly has an 'any' type.
             return 0;
         }
     }

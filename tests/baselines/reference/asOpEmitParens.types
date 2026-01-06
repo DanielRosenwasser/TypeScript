@@ -3,6 +3,7 @@
 === asOpEmitParens.ts ===
 declare var x;
 >x : any
+>  : ^^^
 
 // Must emit as (x + 1) * 3
 (x + 1 as number) * 3;
@@ -13,7 +14,9 @@ declare var x;
 >x + 1 as number : number
 >                : ^^^^^^
 >x + 1 : any
+>      : ^^^
 >x : any
+>  : ^^^
 >1 : 1
 >  : ^
 >3 : 3
@@ -22,18 +25,26 @@ declare var x;
 // Should still emit as x.y
 (x as any).y;
 >(x as any).y : any
+>             : ^^^
 >(x as any) : any
 >           : ^^^
 >x as any : any
+>         : ^^^
 >x : any
+>  : ^^^
 >y : any
 >  : ^^^
 
 // Emit as new (x())
 new (x() as any);
 >new (x() as any) : any
+>                 : ^^^
 >(x() as any) : any
+>             : ^^^
 >x() as any : any
+>           : ^^^
 >x() : any
+>    : ^^^
 >x : any
+>  : ^^^
 

@@ -1,11 +1,15 @@
+generics4.ts(1,22): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
 generics4.ts(7,1): error TS2322: Type 'C<Y>' is not assignable to type 'C<X>'.
   Type 'Y' is not assignable to type 'X'.
     The types returned by 'f()' are incompatible between these types.
       Type 'boolean' is not assignable to type 'string'.
+generics4.ts(7,5): error TS2454: Variable 'b' is used before being assigned.
 
 
-==== generics4.ts (1 errors) ====
+==== generics4.ts (3 errors) ====
     class C<T> { private x: T; }
+                         ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
     interface X { f(): string; }
     interface Y { f(): boolean; }
     var a: C<X>;
@@ -17,3 +21,5 @@ generics4.ts(7,1): error TS2322: Type 'C<Y>' is not assignable to type 'C<X>'.
 !!! error TS2322:   Type 'Y' is not assignable to type 'X'.
 !!! error TS2322:     The types returned by 'f()' are incompatible between these types.
 !!! error TS2322:       Type 'boolean' is not assignable to type 'string'.
+        ~
+!!! error TS2454: Variable 'b' is used before being assigned.

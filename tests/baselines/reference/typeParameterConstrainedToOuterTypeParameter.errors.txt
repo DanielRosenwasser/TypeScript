@@ -1,16 +1,23 @@
+typeParameterConstrainedToOuterTypeParameter.ts(2,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+typeParameterConstrainedToOuterTypeParameter.ts(6,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
 typeParameterConstrainedToOuterTypeParameter.ts(10,5): error TS2322: Type 'A<string>' is not assignable to type 'B<string>'.
   Types of parameters 'x' and 'x' are incompatible.
     Type 'U' is not assignable to type 'string[]'.
       Type 'string' is not assignable to type 'string[]'.
+typeParameterConstrainedToOuterTypeParameter.ts(10,20): error TS2454: Variable 'a' is used before being assigned.
 
 
-==== typeParameterConstrainedToOuterTypeParameter.ts (1 errors) ====
+==== typeParameterConstrainedToOuterTypeParameter.ts (4 errors) ====
     interface A<T> {
         <U extends T>(x: U[])
+        ~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
     }
     
     interface B<T> {
         <U extends T>(x: U)
+        ~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
     }
     
     var a: A<string>
@@ -20,3 +27,5 @@ typeParameterConstrainedToOuterTypeParameter.ts(10,5): error TS2322: Type 'A<str
 !!! error TS2322:   Types of parameters 'x' and 'x' are incompatible.
 !!! error TS2322:     Type 'U' is not assignable to type 'string[]'.
 !!! error TS2322:       Type 'string' is not assignable to type 'string[]'.
+                       ~
+!!! error TS2454: Variable 'a' is used before being assigned.

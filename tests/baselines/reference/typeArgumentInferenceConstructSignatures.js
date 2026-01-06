@@ -141,6 +141,7 @@ var arr: any[];
 
 
 //// [typeArgumentInferenceConstructSignatures.js]
+"use strict";
 var noParams;
 new noParams();
 new noParams();

@@ -16,6 +16,7 @@ interface String {}
 
 
 //// [declarationEmitPreservesHasNoDefaultLibDirective.js]
+"use strict";
 /// <reference no-default-lib="true"/>
 var Foo = /** @class */ (function () {
     function Foo() {

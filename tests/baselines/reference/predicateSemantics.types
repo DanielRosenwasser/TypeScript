@@ -11,10 +11,10 @@ const test1 = (cond ? undefined : 32) ?? "possibly reached";
 >      : ^^^^^^^^^^^^^^^^^^^^^^^
 >(cond ? undefined : 32) ?? "possibly reached" : 32 | "possibly reached"
 >                                              : ^^^^^^^^^^^^^^^^^^^^^^^
->(cond ? undefined : 32) : 32
->                        : ^^
->cond ? undefined : 32 : 32
->                      : ^^
+>(cond ? undefined : 32) : 32 | undefined
+>                        : ^^^^^^^^^^^^^^
+>cond ? undefined : 32 : 32 | undefined
+>                      : ^^^^^^^^^^^^^^
 >cond : any
 >     : ^^^
 >undefined : undefined
@@ -30,10 +30,10 @@ const test2 = (cond ? undefined : null) ?? "always reached";
 >      : ^^^^^^^^^^^^^^^^
 >(cond ? undefined : null) ?? "always reached" : "always reached"
 >                                              : ^^^^^^^^^^^^^^^^
->(cond ? undefined : null) : null
->                          : ^^^^
->cond ? undefined : null : null
->                        : ^^^^
+>(cond ? undefined : null) : null | undefined
+>                          : ^^^^^^^^^^^^^^^^
+>cond ? undefined : null : null | undefined
+>                        : ^^^^^^^^^^^^^^^^
 >cond : any
 >     : ^^^
 >undefined : undefined
@@ -43,10 +43,10 @@ const test2 = (cond ? undefined : null) ?? "always reached";
 
 // Not OK: Both operands non-nullish
 const test3 = (cond ? 132 : 17) ?? "unreachable";
->test3 : 132 | 17 | "unreachable"
->      : ^^^^^^^^^^^^^^^^^^^^^^^^
->(cond ? 132 : 17) ?? "unreachable" : 132 | 17 | "unreachable"
->                                   : ^^^^^^^^^^^^^^^^^^^^^^^^
+>test3 : 132 | 17
+>      : ^^^^^^^^
+>(cond ? 132 : 17) ?? "unreachable" : 132 | 17
+>                                   : ^^^^^^^^
 >(cond ? 132 : 17) : 132 | 17
 >                  : ^^^^^^^^
 >cond ? 132 : 17 : 132 | 17
@@ -66,10 +66,10 @@ const test4 = (cond ? (undefined) : (17)) ?? 42;
 >      : ^^^^^^^
 >(cond ? (undefined) : (17)) ?? 42 : 17 | 42
 >                                  : ^^^^^^^
->(cond ? (undefined) : (17)) : 17
->                            : ^^
->cond ? (undefined) : (17) : 17
->                          : ^^
+>(cond ? (undefined) : (17)) : 17 | undefined
+>                            : ^^^^^^^^^^^^^^
+>cond ? (undefined) : (17) : 17 | undefined
+>                          : ^^^^^^^^^^^^^^
 >cond : any
 >     : ^^^
 >(undefined) : undefined
@@ -85,10 +85,10 @@ const test4 = (cond ? (undefined) : (17)) ?? 42;
 
 // Should be OK (special case)
 if (!!true) {
->!!true : boolean
->       : ^^^^^^^
->!true : boolean
->      : ^^^^^^^
+>!!true : true
+>       : ^^^^
+>!true : false
+>      : ^^^^^
 >true : true
 >     : ^^^^
 
@@ -132,14 +132,14 @@ const p6 = 0 > 1 ?? null;
 >  : ^
 
 const p7 = null ?? null;
->p7 : any
->   : ^^^
+>p7 : null
+>   : ^^^^
 >null ?? null : null
 >             : ^^^^
 
 const p8 = (class foo { }) && null;
->p8 : any
->   : ^^^
+>p8 : null
+>   : ^^^^
 >(class foo { }) && null : null
 >                        : ^^^^
 >(class foo { }) : typeof foo
@@ -202,8 +202,8 @@ console.log((cond || undefined) && 1 / cond);
 >        : ^^^^^^^
 >log : (...data: any[]) => void
 >    : ^^^^    ^^     ^^^^^    
->(cond || undefined) && 1 / cond : number
->                                : ^^^^^^
+>(cond || undefined) && 1 / cond : any
+>                                : ^^^
 >(cond || undefined) : any
 >                    : ^^^
 >cond || undefined : any
@@ -222,15 +222,15 @@ console.log((cond || undefined) && 1 / cond);
 function foo(this: Object | undefined) {
 >foo : (this: Object | undefined) => Object | 0
 >    : ^    ^^                  ^^^^^^^^^^^^^^^
->this : Object
->     : ^^^^^^
+>this : Object | undefined
+>     : ^^^^^^^^^^^^^^^^^^
 
     // Should be OK
     return this ?? 0;
 >this ?? 0 : 0 | Object
 >          : ^^^^^^^^^^
->this : Object
->     : ^^^^^^
+>this : Object | undefined
+>     : ^^^^^^^^^^^^^^^^^^
 >0 : 0
 >  : ^
 }
@@ -238,10 +238,10 @@ function foo(this: Object | undefined) {
 // https://github.com/microsoft/TypeScript/issues/60401
 {
   const maybe = null as true | null;
->maybe : true
->      : ^^^^
->null as true | null : true
->                    : ^^^^
+>maybe : true | null
+>      : ^^^^^^^^^^^
+>null as true | null : true | null
+>                    : ^^^^^^^^^^^
 >true : true
 >     : ^^^^
 
@@ -256,24 +256,24 @@ function foo(this: Object | undefined) {
 >  : ^^^^
 >(i++, maybe) ?? true : true
 >                     : ^^^^
->(i++, maybe) : true
->             : ^^^^
->i++, maybe : true
->           : ^^^^
+>(i++, maybe) : true | null
+>             : ^^^^^^^^^^^
+>i++, maybe : true | null
+>           : ^^^^^^^^^^^
 >i++ : number
 >    : ^^^^^^
 >i : number
 >  : ^^^^^^
->maybe : true
->      : ^^^^
+>maybe : true | null
+>      : ^^^^^^^^^^^
 >true : true
 >     : ^^^^
 
   const e = (i++, i++) ?? true; // error
->e : number | true
->  : ^^^^^^^^^^^^^
->(i++, i++) ?? true : number | true
->                   : ^^^^^^^^^^^^^
+>e : number
+>  : ^^^^^^
+>(i++, i++) ?? true : number
+>                   : ^^^^^^
 >(i++, i++) : number
 >           : ^^^^^^
 >i++, i++ : number
@@ -290,16 +290,16 @@ function foo(this: Object | undefined) {
 >     : ^^^^
 
   const f = (maybe, i++) ?? true; // error
->f : number | true
->  : ^^^^^^^^^^^^^
->(maybe, i++) ?? true : number | true
->                     : ^^^^^^^^^^^^^
+>f : number
+>  : ^^^^^^
+>(maybe, i++) ?? true : number
+>                     : ^^^^^^
 >(maybe, i++) : number
 >             : ^^^^^^
 >maybe, i++ : number
 >           : ^^^^^^
->maybe : true
->      : ^^^^
+>maybe : true | null
+>      : ^^^^^^^^^^^
 >i++ : number
 >    : ^^^^^^
 >i : number
@@ -315,10 +315,10 @@ class X {
 
   constructor() {
     const p = new.target ?? 32;
->p : 32 | typeof X
->  : ^^^^^^^^^^^^^
->new.target ?? 32 : 32 | typeof X
->                 : ^^^^^^^^^^^^^
+>p : typeof X
+>  : ^^^^^^^^
+>new.target ?? 32 : typeof X
+>                 : ^^^^^^^^
 >new.target : typeof X
 >           : ^^^^^^^^
 >target : typeof X
@@ -344,8 +344,8 @@ declare function tag<T>(
 ): T | null;
 
 tag`foo${1}` ?? 32; // ok
->tag`foo${1}` ?? 32 : unknown
->                   : ^^^^^^^
+>tag`foo${1}` ?? 32 : {}
+>                   : ^^
 >tag`foo${1}` : unknown
 >             : ^^^^^^^
 >tag : <T>(strings: TemplateStringsArray, ...values: number[]) => T | null
@@ -358,8 +358,8 @@ tag`foo${1}` ?? 32; // ok
 >   : ^^
 
 `foo${1}` ?? 32; // error
->`foo${1}` ?? 32 : 32 | "foo1"
->                : ^^^^^^^^^^^
+>`foo${1}` ?? 32 : "foo1"
+>                : ^^^^^^
 >`foo${1}` : "foo1"
 >          : ^^^^^^
 >1 : 1
@@ -368,8 +368,8 @@ tag`foo${1}` ?? 32; // ok
 >   : ^^
 
 `foo` ?? 32; // error
->`foo` ?? 32 : 32 | "foo"
->            : ^^^^^^^^^^
+>`foo` ?? 32 : "foo"
+>            : ^^^^^
 >`foo` : "foo"
 >      : ^^^^^
 >32 : 32

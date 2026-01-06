@@ -7,7 +7,9 @@ class C {
 
    var
 >var : any
+>    : ^^^
 
    public
 >public : any
+>       : ^^^
 }

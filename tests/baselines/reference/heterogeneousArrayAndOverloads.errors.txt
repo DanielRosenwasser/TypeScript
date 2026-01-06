@@ -1,12 +1,18 @@
+heterogeneousArrayAndOverloads.ts(2,5): error TS7010: 'test', which lacks return-type annotation, implicitly has an 'any' return type.
+heterogeneousArrayAndOverloads.ts(3,5): error TS7010: 'test', which lacks return-type annotation, implicitly has an 'any' return type.
 heterogeneousArrayAndOverloads.ts(9,26): error TS2769: No overload matches this call.
   Overload 1 of 2, '(arg1: number[]): any', gave the following error.
     Type 'string' is not assignable to type 'number'.
 
 
-==== heterogeneousArrayAndOverloads.ts (1 errors) ====
+==== heterogeneousArrayAndOverloads.ts (3 errors) ====
     class arrTest {
         test(arg1: number[]);
+        ~~~~
+!!! error TS7010: 'test', which lacks return-type annotation, implicitly has an 'any' return type.
         test(arg1: string[]);
+        ~~~~
+!!! error TS7010: 'test', which lacks return-type annotation, implicitly has an 'any' return type.
         test(arg1: any[]) { }
         callTest() {
             this.test([1, 2, 3, 5]);

@@ -11,6 +11,7 @@ var func: {
 
     (s: any): string;
 >s : any
+>  : ^^^
 
 };
 
@@ -32,6 +33,7 @@ func(3); // string
 
 var x: any;
 >x : any
+>  : ^^^
 
 func(x); // string
 >func(x) : string
@@ -39,6 +41,7 @@ func(x); // string
 >func : { (s: string): number; (s: any): string; }
 >     : ^^^ ^^      ^^^      ^^^ ^^   ^^^      ^^^
 >x : any
+>  : ^^^
 
 var func2: {
 >func2 : { (s: string, t: string): number; (s: any, t: string): boolean; (s: string, t: any): RegExp; (s: any, t: any): string; }
@@ -52,6 +55,7 @@ var func2: {
 
     (s: any, t: string): boolean;
 >s : any
+>  : ^^^
 >t : string
 >  : ^^^^^^
 
@@ -59,10 +63,13 @@ var func2: {
 >s : string
 >  : ^^^^^^
 >t : any
+>  : ^^^
 
     (s: any, t: any): string;
 >s : any
+>  : ^^^
 >t : any
+>  : ^^^
 }
 
 func2(x, x); // string
@@ -71,7 +78,9 @@ func2(x, x); // string
 >func2 : { (s: string, t: string): number; (s: any, t: string): boolean; (s: string, t: any): RegExp; (s: any, t: any): string; }
 >      : ^^^ ^^      ^^ ^^      ^^^      ^^^ ^^   ^^ ^^      ^^^       ^^^ ^^      ^^ ^^   ^^^      ^^^ ^^   ^^ ^^   ^^^      ^^^
 >x : any
+>  : ^^^
 >x : any
+>  : ^^^
 
 func2("", ""); // number
 >func2("", "") : number
@@ -89,6 +98,7 @@ func2(x, ""); // boolean
 >func2 : { (s: string, t: string): number; (s: any, t: string): boolean; (s: string, t: any): RegExp; (s: any, t: any): string; }
 >      : ^^^ ^^      ^^ ^^      ^^^      ^^^ ^^   ^^ ^^      ^^^       ^^^ ^^      ^^ ^^   ^^^      ^^^ ^^   ^^ ^^   ^^^      ^^^
 >x : any
+>  : ^^^
 >"" : ""
 >   : ^^
 
@@ -100,4 +110,5 @@ func2("", x); // RegExp
 >"" : ""
 >   : ^^
 >x : any
+>  : ^^^
 

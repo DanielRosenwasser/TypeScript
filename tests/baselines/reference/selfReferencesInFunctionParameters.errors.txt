@@ -1,10 +1,11 @@
 selfReferencesInFunctionParameters.ts(1,26): error TS2372: Parameter 'x' cannot reference itself.
 selfReferencesInFunctionParameters.ts(4,35): error TS2372: Parameter 'x' cannot reference itself.
+selfReferencesInFunctionParameters.ts(8,24): error TS7022: 'y' implicitly has type 'any' because it does not have a type annotation and is referenced directly or indirectly in its own initializer.
 selfReferencesInFunctionParameters.ts(8,28): error TS2372: Parameter 'y' cannot reference itself.
 selfReferencesInFunctionParameters.ts(11,29): error TS2372: Parameter 'b' cannot reference itself.
 
 
-==== selfReferencesInFunctionParameters.ts (4 errors) ====
+==== selfReferencesInFunctionParameters.ts (5 errors) ====
     function foo(x: number = x) {
                              ~
 !!! error TS2372: Parameter 'x' cannot reference itself.
@@ -17,6 +18,8 @@ selfReferencesInFunctionParameters.ts(11,29): error TS2372: Parameter 'b' cannot
     
     class C {
         constructor(x = 1, y = y) {
+                           ~~~~~
+!!! error TS7022: 'y' implicitly has type 'any' because it does not have a type annotation and is referenced directly or indirectly in its own initializer.
                                ~
 !!! error TS2372: Parameter 'y' cannot reference itself.
         }

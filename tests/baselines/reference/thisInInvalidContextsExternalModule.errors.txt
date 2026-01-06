@@ -1,19 +1,25 @@
+thisInInvalidContextsExternalModule.ts(6,5): error TS7008: Member 't' implicitly has an 'any' type.
 thisInInvalidContextsExternalModule.ts(9,15): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
 thisInInvalidContextsExternalModule.ts(17,15): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
 thisInInvalidContextsExternalModule.ts(23,13): error TS2331: 'this' cannot be referenced in a module or namespace body.
+thisInInvalidContextsExternalModule.ts(23,13): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
 thisInInvalidContextsExternalModule.ts(31,13): error TS2526: A 'this' type is available only in a non-static member of a class or interface.
 thisInInvalidContextsExternalModule.ts(33,25): error TS2507: Type 'undefined' is not a constructor function type.
 thisInInvalidContextsExternalModule.ts(39,9): error TS2332: 'this' cannot be referenced in current location.
+thisInInvalidContextsExternalModule.ts(39,9): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
 thisInInvalidContextsExternalModule.ts(40,9): error TS2332: 'this' cannot be referenced in current location.
+thisInInvalidContextsExternalModule.ts(40,9): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
 
 
-==== thisInInvalidContextsExternalModule.ts (7 errors) ====
+==== thisInInvalidContextsExternalModule.ts (11 errors) ====
     class BaseErrClass {
         constructor(t: any) { }
     }
     
     class ClassWithNoInitializer extends BaseErrClass {
         t;
+        ~
+!!! error TS7008: Member 't' implicitly has an 'any' type.
         //'this' in optional super call
         constructor() {
             super(this); // error: "super" has to be called before "this" accessing
@@ -37,6 +43,9 @@ thisInInvalidContextsExternalModule.ts(40,9): error TS2332: 'this' cannot be ref
         var x = this; // Error
                 ~~~~
 !!! error TS2331: 'this' cannot be referenced in a module or namespace body.
+                ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+!!! related TS2738 thisInInvalidContextsExternalModule.ts:21:8: An outer value of 'this' is shadowed by this container.
     }
     
     //'this' as type parameter constraint
@@ -59,9 +68,15 @@ thisInInvalidContextsExternalModule.ts(40,9): error TS2332: 'this' cannot be ref
         A = this, // Should not be allowed
             ~~~~
 !!! error TS2332: 'this' cannot be referenced in current location.
+            ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+!!! related TS2738 thisInInvalidContextsExternalModule.ts:38:6: An outer value of 'this' is shadowed by this container.
         B = this.spaaaace // Also should not be allowed
             ~~~~
 !!! error TS2332: 'this' cannot be referenced in current location.
+            ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+!!! related TS2738 thisInInvalidContextsExternalModule.ts:38:6: An outer value of 'this' is shadowed by this container.
     }
     
     export = this; // Should be an error

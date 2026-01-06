@@ -48,11 +48,13 @@ class A { a }
 >A : A
 >  : ^
 >a : any
+>  : ^^^
 
 class B { b }
 >B : B
 >  : ^
 >b : any
+>  : ^^^
 
 function bar<T extends A | B>(x: T) {
 >bar : <T extends A | B>(x: T) => void

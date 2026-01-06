@@ -152,6 +152,7 @@ Output::
 
 
 //// [/home/src/projects/project/a.js]
+"use strict";
 var a = "hello";
 
 
@@ -304,6 +305,7 @@ Output::
 
 
 //// [/home/src/projects/project/a.js]
+"use strict";
 var a = "hello;
 
 

@@ -29,10 +29,10 @@ var r = foo(1); // ok
 >  : ^
 
 var r2 = foo(null); // {}
->r2 : any
->   : ^^^
->foo(null) : any
->          : ^^^
+>r2 : null
+>   : ^^^^
+>foo(null) : null
+>          : ^^^^
 >foo : <T, U extends T>(t: T) => U
 >    : ^ ^^ ^^^^^^^^^ ^^ ^^ ^^^^^^
 

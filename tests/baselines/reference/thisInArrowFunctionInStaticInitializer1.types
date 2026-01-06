@@ -5,6 +5,7 @@ function log(a) { }
 >log : (a: any) => void
 >    : ^ ^^^^^^^^^^^^^^
 >a : any
+>  : ^^^
 
 class Vector {
 >Vector : Vector

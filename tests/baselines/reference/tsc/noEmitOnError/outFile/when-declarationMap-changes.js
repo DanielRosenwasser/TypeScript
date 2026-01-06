@@ -37,6 +37,7 @@ Output::
 
 
 //// [/home/src/workspaces/outFile.js]
+"use strict";
 var x = 10;
 var y = 10;
 

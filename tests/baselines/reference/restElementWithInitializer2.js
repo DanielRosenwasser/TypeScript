@@ -7,6 +7,7 @@ var x: number[];
 
 
 //// [restElementWithInitializer2.js]
+"use strict";
 var _a;
 var a;
 var x;

@@ -1,10 +1,18 @@
+capturedLetConstInLoop6_ES6.ts(85,26): error TS18048: 'x' is possibly 'undefined'.
+capturedLetConstInLoop6_ES6.ts(85,30): error TS18048: 'y' is possibly 'undefined'.
+capturedLetConstInLoop6_ES6.ts(86,12): error TS18048: 'x' is possibly 'undefined'.
+capturedLetConstInLoop6_ES6.ts(86,16): error TS18048: 'y' is possibly 'undefined'.
+capturedLetConstInLoop6_ES6.ts(97,26): error TS18048: 'x' is possibly 'undefined'.
+capturedLetConstInLoop6_ES6.ts(97,30): error TS18048: 'y' is possibly 'undefined'.
+capturedLetConstInLoop6_ES6.ts(98,12): error TS18048: 'x' is possibly 'undefined'.
+capturedLetConstInLoop6_ES6.ts(98,16): error TS18048: 'y' is possibly 'undefined'.
 capturedLetConstInLoop6_ES6.ts(147,9): error TS2367: This comparison appears to be unintentional because the types '0' and '1' have no overlap.
 capturedLetConstInLoop6_ES6.ts(150,9): error TS2367: This comparison appears to be unintentional because the types '0' and '2' have no overlap.
 capturedLetConstInLoop6_ES6.ts(194,9): error TS2367: This comparison appears to be unintentional because the types '0' and '1' have no overlap.
 capturedLetConstInLoop6_ES6.ts(197,9): error TS2367: This comparison appears to be unintentional because the types '0' and '2' have no overlap.
 
 
-==== capturedLetConstInLoop6_ES6.ts (4 errors) ====
+==== capturedLetConstInLoop6_ES6.ts (12 errors) ====
     // ====let
     for (let x of []) {
         (function() { return x});
@@ -90,7 +98,15 @@ capturedLetConstInLoop6_ES6.ts(197,9): error TS2367: This comparison appears to 
     while (1 === 1) {
         let x, y;
         (function() { return x + y});
+                             ~
+!!! error TS18048: 'x' is possibly 'undefined'.
+                                 ~
+!!! error TS18048: 'y' is possibly 'undefined'.
         (() => x + y);
+               ~
+!!! error TS18048: 'x' is possibly 'undefined'.
+                   ~
+!!! error TS18048: 'y' is possibly 'undefined'.
         if (x == 1) {
             break;
         }
@@ -102,7 +118,15 @@ capturedLetConstInLoop6_ES6.ts(197,9): error TS2367: This comparison appears to 
     do {
         let x, y;
         (function() { return x + y});
+                             ~
+!!! error TS18048: 'x' is possibly 'undefined'.
+                                 ~
+!!! error TS18048: 'y' is possibly 'undefined'.
         (() => x + y);
+               ~
+!!! error TS18048: 'x' is possibly 'undefined'.
+                   ~
+!!! error TS18048: 'y' is possibly 'undefined'.
         if (x == 1) {
             break;
         }

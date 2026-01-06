@@ -3,12 +3,15 @@
 === functionOverloads44.ts ===
 interface Animal { animal }
 >animal : any
+>       : ^^^
 
 interface Dog extends Animal { dog }
 >dog : any
+>    : ^^^
 
 interface Cat extends Animal { cat }
 >cat : any
+>    : ^^^
 
 function foo1(bar: { a:number }[]): Dog;
 >foo1 : { (bar: { a: number; }[]): Dog; (bar: { a: string; }[]): Animal; }

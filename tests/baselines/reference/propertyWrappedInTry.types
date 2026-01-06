@@ -18,8 +18,8 @@ class Foo {
 >                      : ^^^
 
     } catch(e) {}
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
 
 

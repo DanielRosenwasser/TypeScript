@@ -33,7 +33,8 @@ class BugExhibition2<T> {
 >               : ^^^^^^^^^^^^^^^^^
 
     private static get exhibitBug() {
->exhibitBug : any
+>exhibitBug : null
+>           : ^^^^
 
         function localFunction() { }
 >localFunction : () => void
@@ -66,8 +67,8 @@ class BugExhibition3<T> {
         function localGenericFunction<U>(u?: U) { }
 >localGenericFunction : <U>(u?: U) => void
 >                     : ^ ^^ ^^^ ^^^^^^^^^
->u : U
->  : ^
+>u : U | undefined
+>  : ^^^^^^^^^^^^^
 
         var x: { (): void; };
 >x : () => void
@@ -96,8 +97,8 @@ class C {
 >         : ^ ^^ ^^^ ^^^^^^^^^
 ><U>(u?: U) => { } : <U>(u?: U) => void
 >                  : ^ ^^ ^^^ ^^^^^^^^^
->u : U
->  : ^
+>u : U | undefined
+>  : ^^^^^^^^^^^^^
 
         var x: { (): void; };
 >x : () => void

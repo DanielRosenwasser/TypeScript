@@ -23,6 +23,7 @@ var v1 = stringMapToArray(stringMap);  // Ok
 
 
 //// [indexSignatureTypeInference.js]
+"use strict";
 var numberMap;
 var stringMap;
 var v1;

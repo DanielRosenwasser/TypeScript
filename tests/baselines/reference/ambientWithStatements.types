@@ -54,8 +54,8 @@ declare module M {
     try {
     }
     catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
     }
     finally {
     }

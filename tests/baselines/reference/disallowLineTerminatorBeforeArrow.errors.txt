@@ -1,8 +1,12 @@
 disallowLineTerminatorBeforeArrow.ts(2,5): error TS1200: Line terminator not permitted before arrow.
 disallowLineTerminatorBeforeArrow.ts(4,7): error TS1200: Line terminator not permitted before arrow.
+disallowLineTerminatorBeforeArrow.ts(5,33): error TS7019: Rest parameter 'rest' implicitly has an 'any[]' type.
 disallowLineTerminatorBeforeArrow.ts(6,5): error TS1200: Line terminator not permitted before arrow.
+disallowLineTerminatorBeforeArrow.ts(7,33): error TS7019: Rest parameter 'rest' implicitly has an 'any[]' type.
 disallowLineTerminatorBeforeArrow.ts(8,7): error TS1200: Line terminator not permitted before arrow.
+disallowLineTerminatorBeforeArrow.ts(9,11): error TS7019: Rest parameter 'rest' implicitly has an 'any[]' type.
 disallowLineTerminatorBeforeArrow.ts(10,5): error TS1200: Line terminator not permitted before arrow.
+disallowLineTerminatorBeforeArrow.ts(11,11): error TS7019: Rest parameter 'rest' implicitly has an 'any[]' type.
 disallowLineTerminatorBeforeArrow.ts(12,7): error TS1200: Line terminator not permitted before arrow.
 disallowLineTerminatorBeforeArrow.ts(14,5): error TS1200: Line terminator not permitted before arrow.
 disallowLineTerminatorBeforeArrow.ts(16,7): error TS1200: Line terminator not permitted before arrow.
@@ -15,10 +19,11 @@ disallowLineTerminatorBeforeArrow.ts(54,5): error TS1200: Line terminator not pe
 disallowLineTerminatorBeforeArrow.ts(59,13): error TS1200: Line terminator not permitted before arrow.
 disallowLineTerminatorBeforeArrow.ts(63,13): error TS1200: Line terminator not permitted before arrow.
 disallowLineTerminatorBeforeArrow.ts(68,13): error TS1200: Line terminator not permitted before arrow.
+disallowLineTerminatorBeforeArrow.ts(71,20): error TS7006: Parameter 'x' implicitly has an 'any' type.
 disallowLineTerminatorBeforeArrow.ts(72,9): error TS1200: Line terminator not permitted before arrow.
 
 
-==== disallowLineTerminatorBeforeArrow.ts (18 errors) ====
+==== disallowLineTerminatorBeforeArrow.ts (23 errors) ====
     var f1 = ()
         => { }
         ~~
@@ -28,18 +33,26 @@ disallowLineTerminatorBeforeArrow.ts(72,9): error TS1200: Line terminator not pe
           ~~
 !!! error TS1200: Line terminator not permitted before arrow.
     var f3 = (x: string, y: number, ...rest)
+                                    ~~~~~~~
+!!! error TS7019: Rest parameter 'rest' implicitly has an 'any[]' type.
         => { }
         ~~
 !!! error TS1200: Line terminator not permitted before arrow.
     var f4 = (x: string, y: number, ...rest) /*
+                                    ~~~~~~~
+!!! error TS7019: Rest parameter 'rest' implicitly has an 'any[]' type.
       */  => { }
           ~~
 !!! error TS1200: Line terminator not permitted before arrow.
     var f5 = (...rest)
+              ~~~~~~~
+!!! error TS7019: Rest parameter 'rest' implicitly has an 'any[]' type.
         => { }
         ~~
 !!! error TS1200: Line terminator not permitted before arrow.
     var f6 = (...rest) /*
+              ~~~~~~~
+!!! error TS7019: Rest parameter 'rest' implicitly has an 'any[]' type.
       */  => { }
           ~~
 !!! error TS1200: Line terminator not permitted before arrow.
@@ -124,6 +137,8 @@ disallowLineTerminatorBeforeArrow.ts(72,9): error TS1200: Line terminator not pe
         }
     
         export var v = x
+                       ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
             => new City(Enum.claw);
             ~~
 !!! error TS1200: Line terminator not permitted before arrow.

@@ -30,5 +30,6 @@ var area: D3SvgArea;
 area.interpolate('two')('one');
 
 //// [derivedInterfaceCallSignature.js]
+"use strict";
 var area;
 area.interpolate('two')('one');

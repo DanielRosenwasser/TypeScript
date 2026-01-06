@@ -7,6 +7,7 @@ var n: number[];
 s = n;
 
 //// [genericArrayAssignment1.js]
+"use strict";
 var s;
 var n;
 s = n;

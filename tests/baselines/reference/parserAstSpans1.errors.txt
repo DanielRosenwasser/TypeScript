@@ -1,8 +1,46 @@
+parserAstSpans1.ts(20,12): error TS2564: Property 'i1_p1' has no initializer and is not definitely assigned in the constructor.
+parserAstSpans1.ts(23,12): error TS2564: Property 'i1_l1' has no initializer and is not definitely assigned in the constructor.
+parserAstSpans1.ts(24,12): error TS2564: Property 'i1_nc_p1' has no initializer and is not definitely assigned in the constructor.
+parserAstSpans1.ts(27,12): error TS2564: Property 'i1_nc_l1' has no initializer and is not definitely assigned in the constructor.
+parserAstSpans1.ts(29,12): error TS2564: Property 'p1' has no initializer and is not definitely assigned in the constructor.
+parserAstSpans1.ts(34,12): error TS2564: Property 'l1' has no initializer and is not definitely assigned in the constructor.
+parserAstSpans1.ts(36,12): error TS2564: Property 'nc_p1' has no initializer and is not definitely assigned in the constructor.
+parserAstSpans1.ts(41,12): error TS2564: Property 'nc_l1' has no initializer and is not definitely assigned in the constructor.
+parserAstSpans1.ts(44,1): error TS2454: Variable 'i1_i' is used before being assigned.
+parserAstSpans1.ts(45,1): error TS2454: Variable 'i1_i' is used before being assigned.
+parserAstSpans1.ts(46,1): error TS2454: Variable 'i1_i' is used before being assigned.
+parserAstSpans1.ts(47,1): error TS2454: Variable 'i1_i' is used before being assigned.
+parserAstSpans1.ts(48,1): error TS2454: Variable 'i1_i' is used before being assigned.
+parserAstSpans1.ts(49,1): error TS2454: Variable 'i1_i' is used before being assigned.
+parserAstSpans1.ts(50,1): error TS2454: Variable 'i1_i' is used before being assigned.
+parserAstSpans1.ts(51,1): error TS2454: Variable 'i1_i' is used before being assigned.
+parserAstSpans1.ts(82,12): error TS2564: Property 'c2_nc_p1' has no initializer and is not definitely assigned in the constructor.
+parserAstSpans1.ts(89,12): error TS2564: Property 'p1' has no initializer and is not definitely assigned in the constructor.
+parserAstSpans1.ts(97,12): error TS2564: Property 'nc_p1' has no initializer and is not definitely assigned in the constructor.
 parserAstSpans1.ts(111,25): error TS2340: Only public and protected methods of the base class are accessible via the 'super' keyword.
+parserAstSpans1.ts(122,12): error TS2564: Property 'nc_p1' has no initializer and is not definitely assigned in the constructor.
+parserAstSpans1.ts(182,1): error TS2454: Variable 'i2_i' is used before being assigned.
+parserAstSpans1.ts(183,1): error TS2454: Variable 'i2_i' is used before being assigned.
+parserAstSpans1.ts(184,1): error TS2454: Variable 'i2_i' is used before being assigned.
+parserAstSpans1.ts(185,1): error TS2454: Variable 'i2_i' is used before being assigned.
+parserAstSpans1.ts(186,1): error TS2454: Variable 'i2_i' is used before being assigned.
+parserAstSpans1.ts(187,1): error TS2454: Variable 'i2_i' is used before being assigned.
+parserAstSpans1.ts(188,1): error TS2454: Variable 'i2_i' is used before being assigned.
+parserAstSpans1.ts(189,1): error TS2454: Variable 'i2_i' is used before being assigned.
+parserAstSpans1.ts(190,1): error TS2454: Variable 'i3_i' is used before being assigned.
+parserAstSpans1.ts(191,1): error TS2454: Variable 'i3_i' is used before being assigned.
+parserAstSpans1.ts(192,1): error TS2454: Variable 'i3_i' is used before being assigned.
+parserAstSpans1.ts(193,1): error TS2454: Variable 'i3_i' is used before being assigned.
+parserAstSpans1.ts(194,1): error TS2454: Variable 'i3_i' is used before being assigned.
+parserAstSpans1.ts(195,1): error TS2454: Variable 'i3_i' is used before being assigned.
+parserAstSpans1.ts(196,1): error TS2454: Variable 'i3_i' is used before being assigned.
+parserAstSpans1.ts(197,1): error TS2454: Variable 'i3_i' is used before being assigned.
+parserAstSpans1.ts(199,8): error TS2454: Variable 'i3_i' is used before being assigned.
+parserAstSpans1.ts(211,12): error TS2564: Property 'b' has no initializer and is not definitely assigned in the constructor.
 parserAstSpans1.ts(217,24): error TS2340: Only public and protected methods of the base class are accessible via the 'super' keyword.
 
 
-==== parserAstSpans1.ts (2 errors) ====
+==== parserAstSpans1.ts (40 errors) ====
     /** i1 is interface with properties*/
     interface i1 {
         /** i1_p1*/
@@ -23,37 +61,69 @@ parserAstSpans1.ts(217,24): error TS2340: Only public and protected methods of t
     }
     class c1 implements i1 {
         public i1_p1: number;
+               ~~~~~
+!!! error TS2564: Property 'i1_p1' has no initializer and is not definitely assigned in the constructor.
         public i1_f1() {
         }
         public i1_l1: () => void;
+               ~~~~~
+!!! error TS2564: Property 'i1_l1' has no initializer and is not definitely assigned in the constructor.
         public i1_nc_p1: number;
+               ~~~~~~~~
+!!! error TS2564: Property 'i1_nc_p1' has no initializer and is not definitely assigned in the constructor.
         public i1_nc_f1() {
         }
         public i1_nc_l1: () => void;
+               ~~~~~~~~
+!!! error TS2564: Property 'i1_nc_l1' has no initializer and is not definitely assigned in the constructor.
         /** c1_p1*/
         public p1: number;
+               ~~
+!!! error TS2564: Property 'p1' has no initializer and is not definitely assigned in the constructor.
         /** c1_f1*/
         public f1() {
         }
         /** c1_l1*/
         public l1: () => void;
+               ~~
+!!! error TS2564: Property 'l1' has no initializer and is not definitely assigned in the constructor.
         /** c1_nc_p1*/
         public nc_p1: number;
+               ~~~~~
+!!! error TS2564: Property 'nc_p1' has no initializer and is not definitely assigned in the constructor.
         /** c1_nc_f1*/
         public nc_f1() {
         }
         /** c1_nc_l1*/
         public nc_l1: () => void;
+               ~~~~~
+!!! error TS2564: Property 'nc_l1' has no initializer and is not definitely assigned in the constructor.
     }
     var i1_i: i1;
     i1_i.i1_f1();
+    ~~~~
+!!! error TS2454: Variable 'i1_i' is used before being assigned.
     i1_i.i1_nc_f1();
+    ~~~~
+!!! error TS2454: Variable 'i1_i' is used before being assigned.
     i1_i.f1();
+    ~~~~
+!!! error TS2454: Variable 'i1_i' is used before being assigned.
     i1_i.nc_f1();
+    ~~~~
+!!! error TS2454: Variable 'i1_i' is used before being assigned.
     i1_i.i1_l1();
+    ~~~~
+!!! error TS2454: Variable 'i1_i' is used before being assigned.
     i1_i.i1_nc_l1();
+    ~~~~
+!!! error TS2454: Variable 'i1_i' is used before being assigned.
     i1_i.l1();
+    ~~~~
+!!! error TS2454: Variable 'i1_i' is used before being assigned.
     i1_i.nc_l1();
+    ~~~~
+!!! error TS2454: Variable 'i1_i' is used before being assigned.
     var c1_i = new c1();
     c1_i.i1_f1();
     c1_i.i1_nc_f1();
@@ -85,6 +155,8 @@ parserAstSpans1.ts(217,24): error TS2340: Only public and protected methods of t
             return 10;
         }
         public c2_nc_p1: number;
+               ~~~~~~~~
+!!! error TS2564: Property 'c2_nc_p1' has no initializer and is not definitely assigned in the constructor.
         public c2_nc_f1() {
         }
         public get c2_nc_prop() {
@@ -92,6 +164,8 @@ parserAstSpans1.ts(217,24): error TS2340: Only public and protected methods of t
         }
         /** c2 p1*/
         public p1: number;
+               ~~
+!!! error TS2564: Property 'p1' has no initializer and is not definitely assigned in the constructor.
         /** c2 f1*/
         public f1() {
         }
@@ -100,6 +174,8 @@ parserAstSpans1.ts(217,24): error TS2340: Only public and protected methods of t
             return 10;
         }
         public nc_p1: number;
+               ~~~~~
+!!! error TS2564: Property 'nc_p1' has no initializer and is not definitely assigned in the constructor.
         public nc_f1() {
         }
         public get nc_prop() {
@@ -127,6 +203,8 @@ parserAstSpans1.ts(217,24): error TS2340: Only public and protected methods of t
             return 10;
         }
         public nc_p1: number;
+               ~~~~~
+!!! error TS2564: Property 'nc_p1' has no initializer and is not definitely assigned in the constructor.
         public nc_f1() {
         }
         public get nc_prop() {
@@ -187,23 +265,57 @@ parserAstSpans1.ts(217,24): error TS2340: Only public and protected methods of t
     var i2_i: i2;
     var i3_i: i3;
     i2_i.i2_f1();
+    ~~~~
+!!! error TS2454: Variable 'i2_i' is used before being assigned.
     i2_i.i2_nc_f1();
+    ~~~~
+!!! error TS2454: Variable 'i2_i' is used before being assigned.
     i2_i.f1();
+    ~~~~
+!!! error TS2454: Variable 'i2_i' is used before being assigned.
     i2_i.nc_f1();
+    ~~~~
+!!! error TS2454: Variable 'i2_i' is used before being assigned.
     i2_i.i2_l1();
+    ~~~~
+!!! error TS2454: Variable 'i2_i' is used before being assigned.
     i2_i.i2_nc_l1();
+    ~~~~
+!!! error TS2454: Variable 'i2_i' is used before being assigned.
     i2_i.l1();
+    ~~~~
+!!! error TS2454: Variable 'i2_i' is used before being assigned.
     i2_i.nc_l1();
+    ~~~~
+!!! error TS2454: Variable 'i2_i' is used before being assigned.
     i3_i.i2_f1();
+    ~~~~
+!!! error TS2454: Variable 'i3_i' is used before being assigned.
     i3_i.i2_nc_f1();
+    ~~~~
+!!! error TS2454: Variable 'i3_i' is used before being assigned.
     i3_i.f1();
+    ~~~~
+!!! error TS2454: Variable 'i3_i' is used before being assigned.
     i3_i.nc_f1();
+    ~~~~
+!!! error TS2454: Variable 'i3_i' is used before being assigned.
     i3_i.i2_l1();
+    ~~~~
+!!! error TS2454: Variable 'i3_i' is used before being assigned.
     i3_i.i2_nc_l1();
+    ~~~~
+!!! error TS2454: Variable 'i3_i' is used before being assigned.
     i3_i.l1();
+    ~~~~
+!!! error TS2454: Variable 'i3_i' is used before being assigned.
     i3_i.nc_l1();
+    ~~~~
+!!! error TS2454: Variable 'i3_i' is used before being assigned.
     // assign to interface
     i2_i = i3_i;
+           ~~~~
+!!! error TS2454: Variable 'i3_i' is used before being assigned.
     i2_i.i2_f1();
     i2_i.i2_nc_f1();
     i2_i.f1();
@@ -216,6 +328,8 @@ parserAstSpans1.ts(217,24): error TS2340: Only public and protected methods of t
     /**c5 class*/
     class c5 {
         public b: number;
+               ~
+!!! error TS2564: Property 'b' has no initializer and is not definitely assigned in the constructor.
     }
     class c6 extends c5 {
         public d;

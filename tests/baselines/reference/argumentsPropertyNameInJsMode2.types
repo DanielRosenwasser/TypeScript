@@ -5,6 +5,7 @@ function f(x) {
 >f : (x: any, ...args: any[]) => void
 >  : ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
   arguments;
 >arguments : IArguments

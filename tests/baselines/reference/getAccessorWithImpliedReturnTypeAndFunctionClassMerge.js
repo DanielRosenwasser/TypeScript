@@ -30,6 +30,7 @@ module MyModule {
 }
 
 //// [getAccessorWithImpliedReturnTypeAndFunctionClassMerge.js]
+"use strict";
 var MyModule;
 (function (MyModule) {
     var MyClass = /** @class */ (function () {

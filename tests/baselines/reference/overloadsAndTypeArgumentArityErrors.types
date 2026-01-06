@@ -4,20 +4,20 @@
 declare function Callbacks(flags?: string): void;
 >Callbacks : { (flags?: string): void; <T>(flags?: string): void; <T1, T2>(flags?: string): void; }
 >          : ^^^     ^^^      ^^^    ^^^ ^^     ^^^      ^^^    ^^^  ^^  ^^     ^^^      ^^^    ^^^
->flags : string
->      : ^^^^^^
+>flags : string | undefined
+>      : ^^^^^^^^^^^^^^^^^^
 
 declare function Callbacks<T>(flags?: string): void;
 >Callbacks : { (flags?: string): void; <T>(flags?: string): void; <T1, T2>(flags?: string): void; }
 >          : ^^^     ^^^      ^^^    ^^^ ^^     ^^^      ^^^    ^^^  ^^  ^^     ^^^      ^^^    ^^^
->flags : string
->      : ^^^^^^
+>flags : string | undefined
+>      : ^^^^^^^^^^^^^^^^^^
 
 declare function Callbacks<T1, T2>(flags?: string): void;
 >Callbacks : { (flags?: string): void; <T>(flags?: string): void; <T1, T2>(flags?: string): void; }
 >          : ^^^     ^^^      ^^^    ^^^ ^^     ^^^      ^^^    ^^^  ^^  ^^     ^^^      ^^^    ^^^
->flags : string
->      : ^^^^^^
+>flags : string | undefined
+>      : ^^^^^^^^^^^^^^^^^^
 
 Callbacks<number, string, boolean>('s'); // wrong number of type arguments
 >Callbacks<number, string, boolean>('s') : void

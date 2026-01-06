@@ -8,8 +8,8 @@ interface a0 {
 >  : ^^^
 >b : any
 >  : ^^^
->c : string
->  : ^^^^^^
+>c : string | undefined
+>  : ^^^^^^^^^^^^^^^^^^
     
     new (): string;
     new (s: string);
@@ -37,8 +37,8 @@ interface a0 {
 >   : ^^^
 
     p4?: number;
->p4 : number
->   : ^^^^^^
+>p4 : number | undefined
+>   : ^^^^^^^^^^^^^^^^^^
 
     p5: (s: number) =>string;
 >p5 : (s: number) => string
@@ -51,8 +51,8 @@ interface a0 {
 >   : ^^^^^^^^^
 
     f2? ();
->f2 : () => any
->   : ^^^^^^^^^
+>f2 : (() => any) | undefined
+>   : ^^^^^^^^^^^^^^^^^^^^^^^
 
     f3(a: string): number;
 >f3 : (a: string) => number
@@ -61,8 +61,8 @@ interface a0 {
 >  : ^^^^^^
 
     f4? (s: number): string;
->f4 : (s: number) => string
->   : ^ ^^      ^^^^^      
+>f4 : ((s: number) => string) | undefined
+>   : ^^ ^^      ^^^^^      ^^^^^^^^^^^^^
 >s : number
 >  : ^^^^^^
 }

@@ -19,42 +19,50 @@ for (let x = 0; x < 1; ++x) {
 
     let x;
 >x : any
+>  : ^^^
 
     (function() { return x });
->(function() { return x }) : () => any
->                          : ^^^^^^^^^
->function() { return x } : () => any
->                        : ^^^^^^^^^
->x : any
+>(function() { return x }) : () => undefined
+>                          : ^^^^^^^^^^^^^^^
+>function() { return x } : () => undefined
+>                        : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
     {
         let x;
 >x : any
+>  : ^^^
 
         (function() { return x });
->(function() { return x }) : () => any
->                          : ^^^^^^^^^
->function() { return x } : () => any
->                        : ^^^^^^^^^
->x : any
+>(function() { return x }) : () => undefined
+>                          : ^^^^^^^^^^^^^^^
+>function() { return x } : () => undefined
+>                        : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
     }
 
     try { }
     catch (e) {
->e : any
+>e : unknown
+>  : ^^^^^^^
 
         let x;
 >x : any
+>  : ^^^
 
         (function() { return x });
->(function() { return x }) : () => any
->                          : ^^^^^^^^^
->function() { return x } : () => any
->                        : ^^^^^^^^^
->x : any
+>(function() { return x }) : () => undefined
+>                          : ^^^^^^^^^^^^^^^
+>function() { return x } : () => undefined
+>                        : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
     }
 
     switch (x) {
->x : any
+>x : undefined
+>  : ^^^^^^^^^
 
         case 1:
 >1 : 1
@@ -62,13 +70,15 @@ for (let x = 0; x < 1; ++x) {
 
             let x;
 >x : any
+>  : ^^^
 
             (function() { return x });
->(function() { return x }) : () => any
->                          : ^^^^^^^^^
->function() { return x } : () => any
->                        : ^^^^^^^^^
->x : any
+>(function() { return x }) : () => undefined
+>                          : ^^^^^^^^^^^^^^^
+>function() { return x } : () => undefined
+>                        : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
 
            break;
     }
@@ -83,13 +93,15 @@ for (let x = 0; x < 1; ++x) {
 
         let x;
 >x : any
+>  : ^^^
 
         (function() { return x });
->(function() { return x }) : () => any
->                          : ^^^^^^^^^
->function() { return x } : () => any
->                        : ^^^^^^^^^
->x : any
+>(function() { return x }) : () => undefined
+>                          : ^^^^^^^^^^^^^^^
+>function() { return x } : () => undefined
+>                        : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
     }
     
     class A {
@@ -102,7 +114,9 @@ for (let x = 0; x < 1; ++x) {
 
             return x + 1;
 >x + 1 : any
->x : any
+>      : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >1 : 1
 >  : ^
         }
@@ -113,24 +127,27 @@ declare function use(a: any);
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >a : any
+>  : ^^^
 
 function foo() {
->foo : () => 50 | 100
->    : ^^^^^^^^^^^^^^
+>foo : () => 50 | 100 | undefined
+>    : ^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     l0:
 >l0 : any
 >   : ^^^
 
     for (let a of []) {
->a : any
->[] : undefined[]
->   : ^^^^^^^^^^^
+>a : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
         
         if (a === 1) {
 >a === 1 : boolean
 >        : ^^^^^^^
->a : any
+>a : never
+>  : ^^^^^
 >1 : 1
 >  : ^
 
@@ -140,7 +157,8 @@ function foo() {
         if (a === 2) {
 >a === 2 : boolean
 >        : ^^^^^^^
->a : any
+>a : never
+>  : ^^^^^
 >2 : 2
 >  : ^
 
@@ -150,9 +168,10 @@ function foo() {
         }
         
         for (let b of []) {
->b : any
->[] : undefined[]
->   : ^^^^^^^^^^^
+>b : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
             var [{x, y:z}] = [{x:1, y:2}];
 >x : number
@@ -177,7 +196,8 @@ function foo() {
             if (b === 1) {
 >b === 1 : boolean
 >        : ^^^^^^^
->b : any
+>b : never
+>  : ^^^^^
 >1 : 1
 >  : ^
 
@@ -188,7 +208,8 @@ function foo() {
             if (b === 2) {
 >b === 2 : boolean
 >        : ^^^^^^^
->b : any
+>b : never
+>  : ^^^^^
 >2 : 2
 >  : ^
 
@@ -204,7 +225,8 @@ function foo() {
             if (b === 3) {
 >b === 3 : boolean
 >        : ^^^^^^^
->b : any
+>b : never
+>  : ^^^^^
 >3 : 3
 >  : ^
 
@@ -219,9 +241,10 @@ function foo() {
         }
 
         for (let b of []) {
->b : any
->[] : undefined[]
->   : ^^^^^^^^^^^
+>b : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
             var [{x1, y:z1}] = [{x1:1, y:arguments.length}];
 >x1 : number
@@ -250,7 +273,8 @@ function foo() {
             if (b === 1) {
 >b === 1 : boolean
 >        : ^^^^^^^
->b : any
+>b : never
+>  : ^^^^^
 >1 : 1
 >  : ^
 
@@ -260,7 +284,8 @@ function foo() {
             if (b === 2) {
 >b === 2 : boolean
 >        : ^^^^^^^
->b : any
+>b : never
+>  : ^^^^^
 >2 : 2
 >  : ^
 
@@ -270,9 +295,10 @@ function foo() {
             }
             
             () => b
->() => b : () => any
->        : ^^^^^^^^^
->b : any
+>() => b : () => never
+>        : ^^^^^^^^^^^
+>b : never
+>  : ^^^^^
 
             return 100;
 >100 : 100
@@ -281,13 +307,15 @@ function foo() {
 
         
         () => a;
->() => a : () => any
->        : ^^^^^^^^^
->a : any
+>() => a : () => never
+>        : ^^^^^^^^^^^
+>a : never
+>  : ^^^^^
     }
     
     use(x);
 >use(x) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x : number
@@ -295,6 +323,7 @@ function foo() {
 
     use(z);
 >use(z) : any
+>       : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >z : number
@@ -302,6 +331,7 @@ function foo() {
 
     use(x1);
 >use(x1) : any
+>        : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x1 : number
@@ -309,6 +339,7 @@ function foo() {
 
     use(z1);
 >use(z1) : any
+>        : ^^^
 >use : (a: any) => any
 >    : ^ ^^   ^^^^^^^^
 >z1 : number
@@ -320,14 +351,16 @@ function foo2() {
 >     : ^^^^^^^^^^
 
     for (let x of []) {
->x : any
->[] : undefined[]
->   : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         if (x === 1) {
 >x === 1 : boolean
 >        : ^^^^^^^
->x : any
+>x : never
+>  : ^^^^^
 >1 : 1
 >  : ^
 
@@ -336,7 +369,8 @@ function foo2() {
         else if (x === 2) {
 >x === 2 : boolean
 >        : ^^^^^^^
->x : any
+>x : never
+>  : ^^^^^
 >2 : 2
 >  : ^
 
@@ -352,7 +386,8 @@ function foo2() {
 >  : ^
 
             if (x) {
->x : any
+>x : never
+>  : ^^^^^
 
                 break;
             }
@@ -362,7 +397,8 @@ function foo2() {
         }
         
         switch(x) {
->x : any
+>x : never
+>  : ^^^^^
 
             case 1: break;
 >1 : 1
@@ -374,12 +410,14 @@ function foo2() {
         }
         
         for (let y of []) {
->y : any
->[] : undefined[]
->   : ^^^^^^^^^^^
+>y : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
             switch(y) {
->y : any
+>y : never
+>  : ^^^^^
 
                 case 1: break;
 >1 : 1
@@ -455,9 +493,10 @@ function foo3 () {
 >       : ^^^^^^
 
     for (let y of []) {
->y : any
->[] : undefined[]
->   : ^^^^^^^^^^^
+>y : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         let z = arguments.length;
 >z : number
@@ -470,13 +509,16 @@ function foo3 () {
 >       : ^^^^^^
 
         (function() { return y + z + arguments.length; });
->(function() { return y + z + arguments.length; }) : () => any
->                                                  : ^^^^^^^^^
->function() { return y + z + arguments.length; } : () => any
->                                                : ^^^^^^^^^
->y + z + arguments.length : any
->y + z : any
->y : any
+>(function() { return y + z + arguments.length; }) : () => number
+>                                                  : ^^^^^^^^^^^^
+>function() { return y + z + arguments.length; } : () => number
+>                                                : ^^^^^^^^^^^^
+>y + z + arguments.length : number
+>                         : ^^^^^^
+>y + z : number
+>      : ^^^^^^
+>y : never
+>  : ^^^^^
 >z : number
 >  : ^^^^^^
 >arguments.length : number

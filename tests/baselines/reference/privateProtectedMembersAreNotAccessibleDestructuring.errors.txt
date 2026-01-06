@@ -1,3 +1,5 @@
+privateProtectedMembersAreNotAccessibleDestructuring.ts(2,13): error TS7008: Member 'priv' implicitly has an 'any' type.
+privateProtectedMembersAreNotAccessibleDestructuring.ts(3,15): error TS7008: Member 'prot' implicitly has an 'any' type.
 privateProtectedMembersAreNotAccessibleDestructuring.ts(12,15): error TS2341: Property 'priv' is private and only accessible within class 'K'.
 privateProtectedMembersAreNotAccessibleDestructuring.ts(17,7): error TS2341: Property 'priv' is private and only accessible within class 'K'.
 privateProtectedMembersAreNotAccessibleDestructuring.ts(18,7): error TS2445: Property 'prot' is protected and only accessible within class 'K' and its subclasses.
@@ -10,10 +12,14 @@ privateProtectedMembersAreNotAccessibleDestructuring.ts(21,20): error TS2445: Pr
 privateProtectedMembersAreNotAccessibleDestructuring.ts(21,26): error TS2341: Property 'privateMethod' is private and only accessible within class 'K'.
 
 
-==== privateProtectedMembersAreNotAccessibleDestructuring.ts (10 errors) ====
+==== privateProtectedMembersAreNotAccessibleDestructuring.ts (12 errors) ====
     class K {
         private priv;
+                ~~~~
+!!! error TS7008: Member 'priv' implicitly has an 'any' type.
         protected prot;
+                  ~~~~
+!!! error TS7008: Member 'prot' implicitly has an 'any' type.
         private privateMethod() { }
         m() {
             let { priv: a, prot: b } = this; // ok

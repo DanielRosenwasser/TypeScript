@@ -15,6 +15,7 @@ class C<T> {
 
     constructor(public x) { }
 >x : any
+>  : ^^^
 
     static foo(x: number);
 >foo : { (x: number): any; (x: {}): any; }
@@ -32,11 +33,13 @@ class C<T> {
 >foo : { (x: number): any; (x: {}): any; }
 >    : ^^^ ^^      ^^^^^^^^^ ^^  ^^^^^^^^^
 >x : any
+>  : ^^^
 
     static bar(x) { }
 >bar : (x: any) => void
 >    : ^ ^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 
     static sa = 1;
 >sa : number
@@ -80,6 +83,7 @@ class C<T> {
 >baz : (x: any) => string
 >    : ^ ^^^^^^^^^^      
 >x : any
+>  : ^^^
 >'' : ""
 >   : ^^
 
@@ -150,6 +154,7 @@ class D<T> {
 
     constructor(public y?) { }
 >y : any
+>  : ^^^
 
     x: T;
 >x : T

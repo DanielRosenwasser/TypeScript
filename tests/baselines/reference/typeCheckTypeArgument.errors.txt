@@ -4,9 +4,10 @@ typeCheckTypeArgument.ts(5,21): error TS2304: Cannot find name 'UNKNOWN'.
 typeCheckTypeArgument.ts(7,24): error TS2304: Cannot find name 'UNKNOWN'.
 typeCheckTypeArgument.ts(10,22): error TS2304: Cannot find name 'UNKNOWN'.
 typeCheckTypeArgument.ts(13,13): error TS2304: Cannot find name 'UNKNOWN'.
+typeCheckTypeArgument.ts(13,22): error TS7006: Parameter 'a' implicitly has an 'any' type.
 
 
-==== typeCheckTypeArgument.ts (6 errors) ====
+==== typeCheckTypeArgument.ts (7 errors) ====
     var f: <T extends UNKNOWN>() => void;
                       ~~~~~~~
 !!! error TS2304: Cannot find name 'UNKNOWN'.
@@ -32,3 +33,5 @@ typeCheckTypeArgument.ts(13,13): error TS2304: Cannot find name 'UNKNOWN'.
     (<T extends UNKNOWN>(a) => { });
                 ~~~~~~~
 !!! error TS2304: Cannot find name 'UNKNOWN'.
+                         ~
+!!! error TS7006: Parameter 'a' implicitly has an 'any' type.

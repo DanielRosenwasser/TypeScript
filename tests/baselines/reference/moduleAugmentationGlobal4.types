@@ -7,6 +7,7 @@ declare global {
 
     interface Something {x}
 >x : any
+>  : ^^^
 }
 export {};
 === f2.ts ===
@@ -16,6 +17,7 @@ declare global {
 
     interface Something {y}
 >y : any
+>  : ^^^
 }
 export {};
 === f3.ts ===

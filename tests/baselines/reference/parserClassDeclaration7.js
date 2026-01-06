@@ -7,3 +7,4 @@ declare module M {
 }
 
 //// [parserClassDeclaration7.js]
+"use strict";

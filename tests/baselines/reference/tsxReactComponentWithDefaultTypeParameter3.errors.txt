@@ -1,7 +1,11 @@
+error TS2318: Cannot find global type 'CallableFunction'.
+error TS2318: Cannot find global type 'NewableFunction'.
 file.tsx(13,11): error TS2739: Type '{}' is missing the following properties from type 'Prop': a, b
 file.tsx(19,18): error TS2322: Type 'string' is not assignable to type 'number'.
 
 
+!!! error TS2318: Cannot find global type 'CallableFunction'.
+!!! error TS2318: Cannot find global type 'NewableFunction'.
 ==== file.tsx (2 errors) ====
     import React = require('react');
     
@@ -26,4 +30,4 @@ file.tsx(19,18): error TS2322: Type 'string' is not assignable to type 'number'.
     let x2 = <MyComp a="hi"/>
                      ~
 !!! error TS2322: Type 'string' is not assignable to type 'number'.
-!!! related TS6500 file.tsx:4:5: The expected type comes from property 'a' which is declared here on type 'IntrinsicAttributes & IntrinsicClassAttributes<MyComp<Prop>> & Prop & { children?: ReactNode; }'
+!!! related TS6500 file.tsx:4:5: The expected type comes from property 'a' which is declared here on type 'IntrinsicAttributes & IntrinsicClassAttributes<MyComp<Prop>> & Prop & { children?: ReactNode | undefined; }'

@@ -5,8 +5,8 @@ declare function setTimeout(expression: any, msec?: number, language?: any): num
 >setTimeout : { (handler: TimerHandler, timeout?: number, ...arguments: any[]): number; (expression: any, msec?: number, language?: any): number; }
 >           : ^^^       ^^            ^^       ^^^      ^^^^^         ^^     ^^^      ^^^          ^^   ^^    ^^^      ^^        ^^^   ^^^      ^^^
 >expression : any
->msec : number
->     : ^^^^^^
+>msec : number | undefined
+>     : ^^^^^^^^^^^^^^^^^^
 >language : any
 
 var messenger = {
@@ -28,8 +28,10 @@ var messenger = {
 >                                                                                                                                  : ^^^^^^^^^^
 
         var _self = this;
->_self : any
->this : any
+>_self : { message: string; start: () => void; }
+>      : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>this : { message: string; start: () => void; }
+>     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
         setTimeout(function() {
 >setTimeout(function() {            _self.message.toString();         }, 3000) : number
@@ -40,16 +42,18 @@ var messenger = {
 >                                                            : ^^^^^^^^^^
 
             _self.message.toString(); 
->_self.message.toString() : any
->_self.message.toString : any
->_self.message : any
->              : ^^^
->_self : any
->      : ^^^
->message : any
->        : ^^^
->toString : any
->         : ^^^
+>_self.message.toString() : string
+>                         : ^^^^^^
+>_self.message.toString : () => string
+>                       : ^^^^^^      
+>_self.message : string
+>              : ^^^^^^
+>_self : { message: string; start: () => void; }
+>      : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>message : string
+>        : ^^^^^^
+>toString : () => string
+>         : ^^^^^^      
 
         }, 3000); 
 >3000 : 3000

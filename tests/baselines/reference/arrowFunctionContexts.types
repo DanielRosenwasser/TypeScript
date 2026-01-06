@@ -1,5 +1,8 @@
 //// [tests/cases/conformance/expressions/functions/arrowFunctionContexts.ts] ////
 
+=== Performance Stats ===
+Type Count: 1,000
+
 === arrowFunctionContexts.ts ===
 // Arrow function used in with statement
 with (window) {
@@ -54,8 +57,8 @@ window.setTimeout(() => null, 100);
 >       : ^^^^^^^^^^^^^^^^^^^^^^^^^^
 >setTimeout : ((handler: TimerHandler, timeout?: number, ...arguments: any[]) => number) & ((handler: TimerHandler, timeout?: number, ...arguments: any[]) => number)
 >           : ^^       ^^            ^^       ^^^      ^^^^^         ^^     ^^^^^      ^^^^^^       ^^            ^^       ^^^      ^^^^^         ^^     ^^^^^      ^
->() => null : () => any
->           : ^^^^^^^^^
+>() => null : () => null
+>           : ^^^^^^^^^^
 >100 : 100
 >    : ^^^
 
@@ -207,8 +210,8 @@ module M2 {
 >       : ^^^^^^^^^^^^^^^^^^^^^^^^^^
 >setTimeout : ((handler: TimerHandler, timeout?: number, ...arguments: any[]) => number) & ((handler: TimerHandler, timeout?: number, ...arguments: any[]) => number)
 >           : ^^       ^^            ^^       ^^^      ^^^^^         ^^     ^^^^^      ^^^^^^       ^^            ^^       ^^^      ^^^^^         ^^     ^^^^^      ^
->() => null : () => any
->           : ^^^^^^^^^
+>() => null : () => null
+>           : ^^^^^^^^^^
 >100 : 100
 >    : ^^^
 

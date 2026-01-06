@@ -27,6 +27,7 @@ function f(a) { }
 >f : { <T>(a: T): any; <T>(a: T): any; }
 >  : ^^^ ^^ ^^ ^^^^^^^^^ ^^ ^^ ^^^^^^^^^
 >a : any
+>  : ^^^
 
 interface I2 {
     f<T>(x: T): number;

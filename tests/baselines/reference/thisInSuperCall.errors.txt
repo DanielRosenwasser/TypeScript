@@ -1,9 +1,10 @@
 thisInSuperCall.ts(7,15): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
 thisInSuperCall.ts(14,15): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
+thisInSuperCall.ts(19,17): error TS7006: Parameter 'p' implicitly has an 'any' type.
 thisInSuperCall.ts(20,15): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
 
 
-==== thisInSuperCall.ts (3 errors) ====
+==== thisInSuperCall.ts (4 errors) ====
     class Base { 
         constructor(x: any) {}
     }
@@ -27,6 +28,8 @@ thisInSuperCall.ts(20,15): error TS17009: 'super' must be called before accessin
     
     class Foo3 extends Base {
         constructor(public p) {
+                    ~~~~~~~~
+!!! error TS7006: Parameter 'p' implicitly has an 'any' type.
             super(this); // error
                   ~~~~
 !!! error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.

@@ -19,6 +19,7 @@ module One {
 
 
 //// [nonExportedElementsOfMergedModules.js]
+"use strict";
 var One;
 (function (One) {
     var A;

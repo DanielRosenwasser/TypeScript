@@ -75,12 +75,12 @@ function right2(a = b, b = c, c = a) {
 }
 
 function inside(a = b) {
->inside : (a?: any) => void
->       : ^ ^^^^^^^^^^^^^^^
->a : any
->  : ^^^
->b : any
->  : ^^^
+>inside : (a?: undefined) => void
+>       : ^ ^^^^^^^^^^^^^^^^^^^^^
+>a : undefined
+>  : ^^^^^^^^^
+>b : undefined
+>  : ^^^^^^^^^
 
     var b;
 >b : any
@@ -96,12 +96,12 @@ function outside() {
 >  : ^^^
 
     function inside(a = b) { // Still an error because b is declared inside the function
->inside : (a?: any) => void
->       : ^ ^^^^^^^^^^^^^^^
->a : any
->  : ^^^
->b : any
->  : ^^^
+>inside : (a?: undefined) => void
+>       : ^ ^^^^^^^^^^^^^^^^^^^^^
+>a : undefined
+>  : ^^^^^^^^^
+>b : undefined
+>  : ^^^^^^^^^
 
         var b;
 >b : any
@@ -168,22 +168,22 @@ class C {
 
 // Function expressions
 var x = (a = b, b = c, c = d) => { var d; };
->x : (a?: any, b?: any, c?: any) => void
->  : ^ ^^^^^^^^ ^^^^^^^^ ^^^^^^^^^^^^^^^
->(a = b, b = c, c = d) => { var d; } : (a?: any, b?: any, c?: any) => void
->                                    : ^ ^^^^^^^^ ^^^^^^^^ ^^^^^^^^^^^^^^^
->a : any
->  : ^^^
->b : any
->  : ^^^
->b : any
->  : ^^^
->c : any
->  : ^^^
->c : any
->  : ^^^
->d : any
->  : ^^^
+>x : (a?: undefined, b?: undefined, c?: undefined) => void
+>  : ^ ^^^^^^^^^^^^^^ ^^^^^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^^
+>(a = b, b = c, c = d) => { var d; } : (a?: undefined, b?: undefined, c?: undefined) => void
+>                                    : ^ ^^^^^^^^^^^^^^ ^^^^^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^^
+>a : undefined
+>  : ^^^^^^^^^
+>b : undefined
+>  : ^^^^^^^^^
+>b : undefined
+>  : ^^^^^^^^^
+>c : undefined
+>  : ^^^^^^^^^
+>c : undefined
+>  : ^^^^^^^^^
+>d : undefined
+>  : ^^^^^^^^^
 >d : any
 >  : ^^^
 

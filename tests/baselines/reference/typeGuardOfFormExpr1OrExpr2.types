@@ -29,6 +29,7 @@ class C { private p; }
 >C : C
 >  : ^
 >p : any
+>  : ^^^
 
 var c: C;
 >c : C
@@ -63,8 +64,8 @@ if (typeof strOrNumOrBool === "string" || typeof strOrNumOrBool === "number") {
 >                                   : ^^^^^^^
 >typeof strOrNumOrBool : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
 >                      : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->strOrNumOrBool : number | boolean
->               : ^^^^^^^^^^^^^^^^
+>strOrNumOrBool : string | number | boolean
+>               : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >"number" : "number"
 >         : ^^^^^^^^
 
@@ -78,12 +79,12 @@ if (typeof strOrNumOrBool === "string" || typeof strOrNumOrBool === "number") {
 }
 else {
     bool = strOrNumOrBool; // boolean
->bool = strOrNumOrBool : boolean
->                      : ^^^^^^^
+>bool = strOrNumOrBool : string | number | boolean
+>                      : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >bool : boolean
 >     : ^^^^^^^
->strOrNumOrBool : boolean
->               : ^^^^^^^
+>strOrNumOrBool : string | number | boolean
+>               : ^^^^^^^^^^^^^^^^^^^^^^^^^
 }
 // (typeguard1 || typeguard2 || typeguard3)
 if (typeof strOrNumOrBoolOrC === "string" || typeof strOrNumOrBoolOrC === "number" || typeof strOrNumOrBoolOrC === "boolean") {
@@ -103,16 +104,16 @@ if (typeof strOrNumOrBoolOrC === "string" || typeof strOrNumOrBoolOrC === "numbe
 >                                      : ^^^^^^^
 >typeof strOrNumOrBoolOrC : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
 >                         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->strOrNumOrBoolOrC : number | boolean | C
->                  : ^^^^^^^^^^^^^^^^^^^^
+>strOrNumOrBoolOrC : string | number | boolean | C
+>                  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >"number" : "number"
 >         : ^^^^^^^^
 >typeof strOrNumOrBoolOrC === "boolean" : boolean
 >                                       : ^^^^^^^
 >typeof strOrNumOrBoolOrC : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
 >                         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->strOrNumOrBoolOrC : boolean | C
->                  : ^^^^^^^^^^^
+>strOrNumOrBoolOrC : string | number | boolean | C
+>                  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >"boolean" : "boolean"
 >          : ^^^^^^^^^
 
@@ -126,12 +127,12 @@ if (typeof strOrNumOrBoolOrC === "string" || typeof strOrNumOrBoolOrC === "numbe
 }
 else {
     c = strOrNumOrBoolOrC; // C
->c = strOrNumOrBoolOrC : C
->                      : ^
+>c = strOrNumOrBoolOrC : string | number | boolean | C
+>                      : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >c : C
 >  : ^
->strOrNumOrBoolOrC : C
->                  : ^
+>strOrNumOrBoolOrC : string | number | boolean | C
+>                  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 }
 // (typeguard1 || typeguard2 || typeguard11(onAnotherType))
 if (typeof strOrNumOrBoolOrC === "string" || typeof strOrNumOrBoolOrC === "number" || typeof strOrNumOrBool !== "boolean") {
@@ -151,8 +152,8 @@ if (typeof strOrNumOrBoolOrC === "string" || typeof strOrNumOrBoolOrC === "numbe
 >                                      : ^^^^^^^
 >typeof strOrNumOrBoolOrC : "string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"
 >                         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->strOrNumOrBoolOrC : number | boolean | C
->                  : ^^^^^^^^^^^^^^^^^^^^
+>strOrNumOrBoolOrC : string | number | boolean | C
+>                  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >"number" : "number"
 >         : ^^^^^^^^
 >typeof strOrNumOrBool !== "boolean" : boolean
@@ -178,12 +179,12 @@ if (typeof strOrNumOrBoolOrC === "string" || typeof strOrNumOrBoolOrC === "numbe
 }
 else {
     cOrBool = strOrNumOrBoolOrC; // C | boolean
->cOrBool = strOrNumOrBoolOrC : boolean | C
->                            : ^^^^^^^^^^^
+>cOrBool = strOrNumOrBoolOrC : string | number | boolean | C
+>                            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >cOrBool : boolean | C
 >        : ^^^^^^^^^^^
->strOrNumOrBoolOrC : boolean | C
->                  : ^^^^^^^^^^^
+>strOrNumOrBoolOrC : string | number | boolean | C
+>                  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     bool = strOrNumOrBool; // boolean
 >bool = strOrNumOrBool : boolean
@@ -209,8 +210,8 @@ if (typeof strOrNumOrBool === "string" || numOrBool !== strOrNumOrBool) {
 >                             : ^^^^^^^
 >numOrBool : number | boolean
 >          : ^^^^^^^^^^^^^^^^
->strOrNumOrBool : number | boolean
->               : ^^^^^^^^^^^^^^^^
+>strOrNumOrBool : string | number | boolean
+>               : ^^^^^^^^^^^^^^^^^^^^^^^^^
 
     var r3: string | number | boolean = strOrNumOrBool; // string | number | boolean
 >r3 : string | number | boolean

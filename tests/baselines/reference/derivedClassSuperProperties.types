@@ -1017,8 +1017,8 @@ class DerivedWithObjectAccessors extends Base {
 >                   : ^^^^^^^
 >this._prop : any
 >           : ^^^
->this : any
->     : ^^^
+>this : { prop: boolean; }
+>     : ^^^^^^^^^^^^^^^^^^
 >_prop : any
 >      : ^^^
 >param : boolean
@@ -1088,12 +1088,12 @@ class DerivedWithObjectAccessorsUsingThisInKeys extends Base {
                 this._prop = param;
 >this._prop = param : any
 >                   : ^^^
->this._prop : any
->           : ^^^
->this : any
->     : ^^^
->_prop : any
->      : ^^^
+>this._prop : string
+>           : ^^^^^^
+>this : { [x: string]: any; _prop: string; }
+>     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>_prop : string
+>      : ^^^^^^
 >param : any
 >      : ^^^
             }
@@ -1120,10 +1120,10 @@ class DerivedWithObjectAccessorsUsingThisInBodies extends Base {
 
     constructor() {
         const obj = {
->obj : { _prop: string; prop: any; }
->    : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->{            _prop: "prop",            get prop() {                return this._prop;            },            set prop(param) {                this._prop = param;            }        } : { _prop: string; prop: any; }
->                                                                                                                                                                                          : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>obj : { _prop: string; prop: string; }
+>    : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>{            _prop: "prop",            get prop() {                return this._prop;            },            set prop(param) {                this._prop = param;            }        } : { _prop: string; prop: string; }
+>                                                                                                                                                                                          : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
             _prop: "prop",
 >_prop : string
@@ -1132,35 +1132,35 @@ class DerivedWithObjectAccessorsUsingThisInBodies extends Base {
 >       : ^^^^^^
 
             get prop() {
->prop : any
->     : ^^^
+>prop : string
+>     : ^^^^^^
 
                 return this._prop;
->this._prop : any
->           : ^^^
->this : any
->     : ^^^
->_prop : any
->      : ^^^
+>this._prop : string
+>           : ^^^^^^
+>this : { _prop: string; prop: string; }
+>     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>_prop : string
+>      : ^^^^^^
 
             },
             set prop(param) {
->prop : any
->     : ^^^
->param : any
->      : ^^^
+>prop : string
+>     : ^^^^^^
+>param : string
+>      : ^^^^^^
 
                 this._prop = param;
->this._prop = param : any
->                   : ^^^
->this._prop : any
->           : ^^^
->this : any
->     : ^^^
->_prop : any
->      : ^^^
->param : any
->      : ^^^
+>this._prop = param : string
+>                   : ^^^^^^
+>this._prop : string
+>           : ^^^^^^
+>this : { _prop: string; prop: string; }
+>     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>_prop : string
+>      : ^^^^^^
+>param : string
+>      : ^^^^^^
             }
         };
         super();
@@ -1265,16 +1265,16 @@ class DerivedWithObjectMethod extends Base {
         const obj = {
 >obj : { getProp(): any; }
 >    : ^^^^^^^^^^^^^^^^^^^
->{            getProp() {                return this;            },        } : { getProp(): any; }
->                                                                            : ^^^^^^^^^^^^^^^^^^^
+>{            getProp() {                return this;            },        } : { getProp(): { getProp(): any; }; }
+>                                                                            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
             getProp() {
->getProp : () => any
->        : ^^^^^^^^^
+>getProp : () => { getProp(): any; }
+>        : ^^^^^^^^^^^^^^^^^^^^^^^^^
 
                 return this;
->this : any
->     : ^^^
+>this : { getProp(): any; }
+>     : ^^^^^^^^^^^^^^^^^^^
 
             },
         };

@@ -15,6 +15,7 @@ function Outer() {
 >self.y = 2 : 2
 >           : ^
 >self.y : any
+>       : ^^^
 >self : this
 >     : ^^^^
 >y : any

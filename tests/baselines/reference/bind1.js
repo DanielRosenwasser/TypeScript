@@ -8,6 +8,7 @@ module M {
 
 
 //// [bind1.js]
+"use strict";
 var M;
 (function (M) {
     var C = /** @class */ (function () {

@@ -35,6 +35,7 @@ function f(tagName: any): Base {
 >f : { (tagName: "span", ...args: any[]): Derived1; (tagName: number, ...args: any[]): Base; }
 >  : ^^^       ^^      ^^^^^    ^^^^^^^^^^        ^^^       ^^      ^^^^^    ^^^^^^^^^^    ^^^
 >tagName : any
+>        : ^^^
 
     return null;
 }
@@ -44,6 +45,7 @@ function g(tagName: 'span', arg): Derived1;    // error
 >tagName : "span"
 >        : ^^^^^^
 >arg : any
+>    : ^^^
 
 function g(tagName: number, arg): Base;
 >g : { (tagName: "span", arg: any): Derived1; (tagName: number, arg: any): Base; }
@@ -51,11 +53,13 @@ function g(tagName: number, arg): Base;
 >tagName : number
 >        : ^^^^^^
 >arg : any
+>    : ^^^
 
 function g(tagName: any): Base {
 >g : { (tagName: "span", arg: any): Derived1; (tagName: number, arg: any): Base; }
 >  : ^^^       ^^      ^^   ^^^^^^^^        ^^^       ^^      ^^   ^^^^^^^^    ^^^
 >tagName : any
+>        : ^^^
 
     return null;
 }

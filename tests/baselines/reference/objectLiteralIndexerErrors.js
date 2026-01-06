@@ -17,6 +17,7 @@ var o1: { [s: string]: A;[n: number]: B; } = { x: b, 0: a }; // both indexers ar
 o1 = { x: c, 0: a }; // string indexer is any, number indexer is A
 
 //// [objectLiteralIndexerErrors.js]
+"use strict";
 var a;
 var b;
 var c;

@@ -26,6 +26,7 @@ f(x);
 
 
 //// [thisInTupleTypeParameterConstraints.js]
+"use strict";
 /// <reference no-default-lib="true"/>
 var x;
 f(x);

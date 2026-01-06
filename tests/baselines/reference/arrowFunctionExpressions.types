@@ -37,6 +37,7 @@ var b = j => { return 0; }
 >j => { return 0; } : (j: any) => number
 >                   : ^ ^^^^^^^^^^^^^^^^
 >j : any
+>  : ^^^
 >0 : 0
 >  : ^
 
@@ -46,6 +47,7 @@ var b = (j) => { return 0; }
 >(j) => { return 0; } : (j: any) => number
 >                     : ^ ^^^^^^^^^^^^^^^^
 >j : any
+>  : ^^^
 >0 : 0
 >  : ^
 
@@ -60,10 +62,13 @@ var d = n => c = n;
 >n => c = n : (n: any) => any
 >           : ^ ^^^^^^^^^^^^^
 >n : any
+>  : ^^^
 >c = n : any
+>      : ^^^
 >c : number
 >  : ^^^^^^
 >n : any
+>  : ^^^
 
 var d = (n) => c = n;
 >d : (n: any) => any
@@ -71,15 +76,19 @@ var d = (n) => c = n;
 >(n) => c = n : (n: any) => any
 >             : ^ ^^^^^^^^^^^^^
 >n : any
+>  : ^^^
 >c = n : any
+>      : ^^^
 >c : number
 >  : ^^^^^^
 >n : any
+>  : ^^^
 
 var d: (n: any) => any;
 >d : (n: any) => any
 >  : ^ ^^^^^^^^^^^^^
 >n : any
+>  : ^^^
 
 // Binding patterns in arrow functions
 var p1 = ([a]) => { };
@@ -119,10 +128,10 @@ var p4 = ([, ...a]) => { };
 >  : ^^^^^
 
 var p5 = ([a = 1]) => { };
->p5 : ([a]: [number?]) => void
->   : ^   ^^^^^^^^^^^^^^^^^^^^
->([a = 1]) => { } : ([a]: [number?]) => void
->                 : ^   ^^^^^^^^^^^^^^^^^^^^
+>p5 : ([a]: [(number | undefined)?]) => void
+>   : ^   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>([a = 1]) => { } : ([a]: [(number | undefined)?]) => void
+>                 : ^   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >a : number
 >  : ^^^^^^
 >1 : 1
@@ -147,20 +156,20 @@ var p7 = ({ a: { b } }) => { };
 >  : ^^^
 
 var p8 = ({ a = 1 }) => { };
->p8 : ({ a }: { a?: number; }) => void
->   : ^     ^^^^^^^^^^^^^^^^^^^^^^^^^^
->({ a = 1 }) => { } : ({ a }: { a?: number; }) => void
->                   : ^     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>p8 : ({ a }: { a?: number | undefined; }) => void
+>   : ^     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>({ a = 1 }) => { } : ({ a }: { a?: number | undefined; }) => void
+>                   : ^     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >a : number
 >  : ^^^^^^
 >1 : 1
 >  : ^
 
 var p9 = ({ a: { b = 1 } = { b: 1 } }) => { };
->p9 : ({ a: { b } }: { a?: { b?: number; }; }) => void
->   : ^            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->({ a: { b = 1 } = { b: 1 } }) => { } : ({ a: { b } }: { a?: { b?: number; }; }) => void
->                                     : ^            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>p9 : ({ a: { b } }: { a?: { b?: number; } | undefined; }) => void
+>   : ^            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>({ a: { b = 1 } = { b: 1 } }) => { } : ({ a: { b } }: { a?: { b?: number; } | undefined; }) => void
+>                                     : ^            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >a : any
 >  : ^^^
 >b : number
@@ -196,20 +205,25 @@ class MyClass {
 >(n) => n + 1 : (n: any) => any
 >             : ^ ^^^^^^^^^^^^^
 >n : any
+>  : ^^^
 >n + 1 : any
+>      : ^^^
 >n : any
+>  : ^^^
 >1 : 1
 >  : ^
 
     p = (n) => n && this;
->p : (n: any) => this
->  : ^ ^^^^^^^^^^^^^^
->(n) => n && this : (n: any) => this
->                 : ^ ^^^^^^^^^^^^^^
+>p : (n: any) => any
+>  : ^ ^^^^^^^^^^^^^
+>(n) => n && this : (n: any) => any
+>                 : ^ ^^^^^^^^^^^^^
 >n : any
->n && this : this
->          : ^^^^
+>  : ^^^
+>n && this : any
+>          : ^^^
 >n : any
+>  : ^^^
 >this : this
 >     : ^^^^
 
@@ -223,20 +237,25 @@ class MyClass {
 >(n) => n + 1 : (n: any) => any
 >             : ^ ^^^^^^^^^^^^^
 >n : any
+>  : ^^^
 >n + 1 : any
+>      : ^^^
 >n : any
+>  : ^^^
 >1 : 1
 >  : ^
 
         var p = (n) => n && this;
->p : (n: any) => this
->  : ^ ^^^^^^^^^^^^^^
->(n) => n && this : (n: any) => this
->                 : ^ ^^^^^^^^^^^^^^
+>p : (n: any) => any
+>  : ^ ^^^^^^^^^^^^^
+>(n) => n && this : (n: any) => any
+>                 : ^ ^^^^^^^^^^^^^
 >n : any
->n && this : this
->          : ^^^^
+>  : ^^^
+>n && this : any
+>          : ^^^
 >n : any
+>  : ^^^
 >this : this
 >     : ^^^^
     }
@@ -517,9 +536,11 @@ function tryCatchFn() {
 >() => this : () => any
 >           : ^^^^^^^^^
 >this : any
+>     : ^^^
 
     } catch (e) {
->e : any
+>e : unknown
+>  : ^^^^^^^
 
         var t = () => e + this;
 >t : () => any
@@ -527,8 +548,11 @@ function tryCatchFn() {
 >() => e + this : () => any
 >               : ^^^^^^^^^
 >e + this : any
->e : any
+>         : ^^^
+>e : unknown
+>  : ^^^^^^^
 >this : any
+>     : ^^^
 
     } finally {
         var m = () => this + '';
@@ -539,6 +563,7 @@ function tryCatchFn() {
 >this + '' : string
 >          : ^^^^^^
 >this : any
+>     : ^^^
 >'' : ""
 >   : ^^
     }

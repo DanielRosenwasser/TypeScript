@@ -35,6 +35,7 @@ declare module "deps/BaseClass" {
 === ExtendedClass.js ===
 define("lib/ExtendedClass", ["deps/BaseClass"], 
 >define("lib/ExtendedClass", ["deps/BaseClass"], /** * {typeof import("deps/BaseClass")} * @param  {typeof import("deps/BaseClass")} BaseClass  * @returns  */(BaseClass) => {            const ExtendedClass = BaseClass.extends({        f: function() {            return "something";        }    });    // Exports the module in a way tsc recognize class export     const module = {};    module.exports = ExtendedClass    return module.exports;}) : any
+>                                                                                                                                                                                                                                                                                                                                                                                                                                                           : ^^^
 >define : <T = unknown>(name: string, modules: string[], ready: (...modules: unknown[]) => T) => any
 >       : ^ ^^^^^^^^^^^^    ^^      ^^       ^^        ^^     ^^                            ^^^^^^^^
 >"lib/ExtendedClass" : "lib/ExtendedClass"
@@ -90,7 +91,9 @@ define("lib/ExtendedClass", ["deps/BaseClass"],
 
     module.exports = ExtendedClass
 >module.exports = ExtendedClass : any
+>                               : ^^^
 >module.exports : any
+>               : ^^^
 >module : {}
 >       : ^^
 >exports : any
@@ -100,6 +103,7 @@ define("lib/ExtendedClass", ["deps/BaseClass"],
 
     return module.exports;
 >module.exports : any
+>               : ^^^
 >module : {}
 >       : ^^
 >exports : any

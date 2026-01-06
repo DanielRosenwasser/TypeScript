@@ -3,9 +3,10 @@ bug25104.js(3,19): error TS1005: '}' expected.
 bug25104.js(4,26): error TS2300: Duplicate identifier 'C'.
 bug25104.js(6,18): error TS8024: JSDoc '@param' tag has name '', but there is no parameter with that name.
 bug25104.js(6,18): error TS1005: '}' expected.
+bug25104.js(7,17): error TS7006: Parameter 'o' implicitly has an 'any' type.
 
 
-==== bug25104.js (5 errors) ====
+==== bug25104.js (6 errors) ====
     class C {
           ~
 !!! error TS2300: Duplicate identifier 'C'.
@@ -23,6 +24,8 @@ bug25104.js(6,18): error TS1005: '}' expected.
                      ~
 !!! error TS1005: '}' expected.
         constructor(o) {
+                    ~
+!!! error TS7006: Parameter 'o' implicitly has an 'any' type.
         }
     }
     

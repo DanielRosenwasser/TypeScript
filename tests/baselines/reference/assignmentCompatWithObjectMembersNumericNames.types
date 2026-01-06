@@ -27,14 +27,14 @@ var t: T;
 interface S2 { 1: string; bar?: string }
 >1 : string
 >  : ^^^^^^
->bar : string
->    : ^^^^^^
+>bar : string | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 
 interface T2 { 1.0: string; baz?: string }
 >1.0 : string
 >    : ^^^^^^
->baz : string
->    : ^^^^^^
+>baz : string | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 
 var s2: S2;
 >s2 : S2
@@ -49,16 +49,16 @@ var a: { 1.: string; bar?: string }
 >  : ^^^^^      ^^^^^^^^      ^^^
 >1. : string
 >   : ^^^^^^
->bar : string
->    : ^^^^^^
+>bar : string | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 
 var b: { 1.0: string; baz?: string }
 >b : { 1: string; baz?: string; }
 >  : ^^^^^      ^^^^^^^^      ^^^
 >1.0 : string
 >    : ^^^^^^
->baz : string
->    : ^^^^^^
+>baz : string | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 
 var a2 = { 1.0: '' };
 >a2 : { 1: string; }

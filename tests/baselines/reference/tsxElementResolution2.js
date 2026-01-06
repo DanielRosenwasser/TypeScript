@@ -15,6 +15,7 @@ declare module JSX {
 <span />;
 
 //// [file.jsx]
+"use strict";
 // OK
 <div />;
 // OK

@@ -1,12 +1,16 @@
+destructuringArrayBindingPatternAndAssignment3.ts(2,18): error TS7022: 'e' implicitly has type 'any' because it does not have a type annotation and is referenced directly or indirectly in its own initializer.
 destructuringArrayBindingPatternAndAssignment3.ts(2,22): error TS2448: Block-scoped variable 'e' used before its declaration.
 destructuringArrayBindingPatternAndAssignment3.ts(3,22): error TS2448: Block-scoped variable 'i' used before its declaration.
+destructuringArrayBindingPatternAndAssignment3.ts(7,23): error TS7022: 'e' implicitly has type 'any' because it does not have a type annotation and is referenced directly or indirectly in its own initializer.
 destructuringArrayBindingPatternAndAssignment3.ts(7,27): error TS2372: Parameter 'e' cannot reference itself.
 destructuringArrayBindingPatternAndAssignment3.ts(9,27): error TS2373: Parameter 'h' cannot reference identifier 'i' declared after it.
 
 
-==== destructuringArrayBindingPatternAndAssignment3.ts (4 errors) ====
+==== destructuringArrayBindingPatternAndAssignment3.ts (6 errors) ====
     const [a, b = a] = [1]; // ok
     const [c, d = c, e = e] = [1]; // error for e = e
+                     ~
+!!! error TS7022: 'e' implicitly has type 'any' because it does not have a type annotation and is referenced directly or indirectly in its own initializer.
                          ~
 !!! error TS2448: Block-scoped variable 'e' used before its declaration.
 !!! related TS2728 destructuringArrayBindingPatternAndAssignment3.ts:2:18: 'e' is declared here.
@@ -18,6 +22,8 @@ destructuringArrayBindingPatternAndAssignment3.ts(9,27): error TS2373: Parameter
     (function ([a, b = a]) { // ok
     })([1]);
     (function ([c, d = c, e = e]) { // error for e = e
+                          ~
+!!! error TS7022: 'e' implicitly has type 'any' because it does not have a type annotation and is referenced directly or indirectly in its own initializer.
                               ~
 !!! error TS2372: Parameter 'e' cannot reference itself.
     })([1]);

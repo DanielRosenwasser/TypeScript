@@ -42,6 +42,7 @@ export const bar = Cls.bar();
 === /types/lib/index.d.ts ===
 interface Lib { x }
 >x : any
+>  : ^^^
 
 === /main.ts ===
 export class Cls {
@@ -50,6 +51,7 @@ export class Cls {
 
     x
 >x : any
+>  : ^^^
 }
 
 === /mod1.ts ===
@@ -60,8 +62,8 @@ import {Cls} from "./main";
 >    : ^^^^^^^^^^
 
 Cls.prototype.foo = function() { return undefined; }
->Cls.prototype.foo = function() { return undefined; } : () => any
->                                                     : ^^^^^^^^^
+>Cls.prototype.foo = function() { return undefined; } : () => undefined
+>                                                     : ^^^^^^^^^^^^^^^
 >Cls.prototype.foo : () => Lib
 >                  : ^^^^^^   
 >Cls.prototype : Cls
@@ -72,8 +74,8 @@ Cls.prototype.foo = function() { return undefined; }
 >          : ^^^
 >foo : () => Lib
 >    : ^^^^^^   
->function() { return undefined; } : () => any
->                                 : ^^^^^^^^^
+>function() { return undefined; } : () => undefined
+>                                 : ^^^^^^^^^^^^^^^
 >undefined : undefined
 >          : ^^^^^^^^^
 

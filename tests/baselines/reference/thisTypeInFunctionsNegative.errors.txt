@@ -1,5 +1,10 @@
+error TS-1: Pre-emit (88) and post-emit (89) diagnostic counts do not match! This can indicate that a semantic _error_ was added by the emit resolver - such an error may not be reflected on the command line or in the editor, but may be captured in a baseline here!
+thisTypeInFunctionsNegative.ts(2,5): error TS2564: Property 'n' has no initializer and is not definitely assigned in the constructor.
 thisTypeInFunctionsNegative.ts(16,15): error TS2339: Property 'n' does not exist on type 'void'.
+thisTypeInFunctionsNegative.ts(20,2): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
 thisTypeInFunctionsNegative.ts(39,21): error TS2339: Property 'a' does not exist on type 'void'.
+thisTypeInFunctionsNegative.ts(41,26): error TS7041: The containing arrow function captures the global value of 'this'.
+thisTypeInFunctionsNegative.ts(41,31): error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
 thisTypeInFunctionsNegative.ts(49,1): error TS2684: The 'this' context of type 'void' is not assignable to method's 'this' of type '{ a: number; }'.
 thisTypeInFunctionsNegative.ts(51,1): error TS2684: The 'this' context of type 'void' is not assignable to method's 'this' of type 'I'.
 thisTypeInFunctionsNegative.ts(56,21): error TS2339: Property 'notFound' does not exist on type '{ y: number; }'.
@@ -36,6 +41,7 @@ thisTypeInFunctionsNegative.ts(107,1): error TS2322: Type '(this: D, m: number) 
 thisTypeInFunctionsNegative.ts(108,1): error TS2322: Type '(this: { x: number; }, m: number) => number' is not assignable to type '(this: { n: number; }, m: number) => number'.
   The 'this' types of each signature are incompatible.
     Property 'x' is missing in type '{ n: number; }' but required in type '{ x: number; }'.
+thisTypeInFunctionsNegative.ts(108,22): error TS2454: Variable 'explicitXProperty' is used before being assigned.
 thisTypeInFunctionsNegative.ts(110,1): error TS2322: Type '(this: D, m: number) => number' is not assignable to type '(this: C, m: number) => number'.
   The 'this' types of each signature are incompatible.
     Type 'C' is missing the following properties from type 'D': x, explicitD
@@ -60,7 +66,11 @@ thisTypeInFunctionsNegative.ts(116,1): error TS2322: Type '(this: D, m: number) 
 thisTypeInFunctionsNegative.ts(117,1): error TS2322: Type '(this: D, m: number) => number' is not assignable to type '(this: void, m: number) => number'.
   The 'this' types of each signature are incompatible.
     Type 'void' is not assignable to type 'D'.
+thisTypeInFunctionsNegative.ts(122,5): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
 thisTypeInFunctionsNegative.ts(125,69): error TS2339: Property 'x' does not exist on type 'typeof Base1'.
+thisTypeInFunctionsNegative.ts(128,5): error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
+thisTypeInFunctionsNegative.ts(131,5): error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
+thisTypeInFunctionsNegative.ts(136,5): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
 thisTypeInFunctionsNegative.ts(145,1): error TS2322: Type '(this: Base2) => number' is not assignable to type '(this: Base1) => number'.
   The 'this' types of each signature are incompatible.
     Property 'y' is missing in type 'Base1' but required in type 'Base2'.
@@ -70,18 +80,26 @@ thisTypeInFunctionsNegative.ts(146,1): error TS2322: Type '(this: Base2) => numb
 thisTypeInFunctionsNegative.ts(148,1): error TS2322: Type '(this: Base2) => number' is not assignable to type '(this: Base1) => number'.
   The 'this' types of each signature are incompatible.
     Property 'y' is missing in type 'Base1' but required in type 'Base2'.
-thisTypeInFunctionsNegative.ts(154,16): error TS2679: A function that is called with the 'new' keyword cannot have a 'this' type that is 'void'.
+thisTypeInFunctionsNegative.ts(154,16): error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
 thisTypeInFunctionsNegative.ts(158,17): error TS2681: A constructor cannot have a 'this' parameter.
+thisTypeInFunctionsNegative.ts(162,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
 thisTypeInFunctionsNegative.ts(162,9): error TS2681: A constructor cannot have a 'this' parameter.
 thisTypeInFunctionsNegative.ts(164,31): error TS2681: A constructor cannot have a 'this' parameter.
 thisTypeInFunctionsNegative.ts(165,30): error TS2680: A 'this' parameter must be the first parameter.
+thisTypeInFunctionsNegative.ts(165,56): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
 thisTypeInFunctionsNegative.ts(168,20): error TS1433: Neither decorators nor modifiers may be applied to 'this' parameters.
+thisTypeInFunctionsNegative.ts(169,20): error TS7019: Rest parameter '(Missing)' implicitly has an 'any[]' type.
 thisTypeInFunctionsNegative.ts(169,23): error TS1359: Identifier expected. 'this' is a reserved word that cannot be used here.
 thisTypeInFunctionsNegative.ts(169,23): error TS2680: A 'this' parameter must be the first parameter.
+thisTypeInFunctionsNegative.ts(169,49): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+thisTypeInFunctionsNegative.ts(170,19): error TS7006: Parameter 'this' implicitly has an 'any' type.
 thisTypeInFunctionsNegative.ts(170,23): error TS1005: ',' expected.
 thisTypeInFunctionsNegative.ts(171,20): error TS1433: Neither decorators nor modifiers may be applied to 'this' parameters.
+thisTypeInFunctionsNegative.ts(172,10): error TS7010: 'initializer', which lacks return-type annotation, implicitly has an 'any' return type.
 thisTypeInFunctionsNegative.ts(172,30): error TS1005: ',' expected.
+thisTypeInFunctionsNegative.ts(172,31): error TS7006: Parameter '(Missing)' implicitly has an 'any' type.
 thisTypeInFunctionsNegative.ts(172,32): error TS1359: Identifier expected. 'new' is a reserved word that cannot be used here.
+thisTypeInFunctionsNegative.ts(172,36): error TS7006: Parameter 'C' implicitly has an 'any' type.
 thisTypeInFunctionsNegative.ts(172,37): error TS1005: ',' expected.
 thisTypeInFunctionsNegative.ts(172,38): error TS1109: Expression expected.
 thisTypeInFunctionsNegative.ts(172,39): error TS1005: ';' expected.
@@ -89,14 +107,27 @@ thisTypeInFunctionsNegative.ts(172,40): error TS1128: Declaration or statement e
 thisTypeInFunctionsNegative.ts(172,42): error TS1434: Unexpected keyword or identifier.
 thisTypeInFunctionsNegative.ts(172,42): error TS2693: 'number' only refers to a type, but is being used as a value here.
 thisTypeInFunctionsNegative.ts(175,23): error TS2730: An arrow function cannot have a 'this' parameter.
+thisTypeInFunctionsNegative.ts(175,39): error TS7041: The containing arrow function captures the global value of 'this'.
+thisTypeInFunctionsNegative.ts(175,44): error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
 thisTypeInFunctionsNegative.ts(176,16): error TS2730: An arrow function cannot have a 'this' parameter.
+thisTypeInFunctionsNegative.ts(176,53): error TS7041: The containing arrow function captures the global value of 'this'.
+thisTypeInFunctionsNegative.ts(176,58): error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
 thisTypeInFunctionsNegative.ts(177,19): error TS2730: An arrow function cannot have a 'this' parameter.
+thisTypeInFunctionsNegative.ts(177,56): error TS7041: The containing arrow function captures the global value of 'this'.
+thisTypeInFunctionsNegative.ts(177,61): error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
 thisTypeInFunctionsNegative.ts(178,22): error TS2730: An arrow function cannot have a 'this' parameter.
+thisTypeInFunctionsNegative.ts(178,59): error TS7041: The containing arrow function captures the global value of 'this'.
+thisTypeInFunctionsNegative.ts(178,64): error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
 
 
-==== thisTypeInFunctionsNegative.ts (63 errors) ====
+!!! error TS-1: Pre-emit (88) and post-emit (89) diagnostic counts do not match! This can indicate that a semantic _error_ was added by the emit resolver - such an error may not be reflected on the command line or in the editor, but may be captured in a baseline here!
+!!! related TS-1: The excess diagnostics are:
+!!! related TS7017 thisTypeInFunctionsNegative.ts:172:63: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
+==== thisTypeInFunctionsNegative.ts (88 errors) ====
     class C {
         n: number;
+        ~
+!!! error TS2564: Property 'n' has no initializer and is not definitely assigned in the constructor.
         explicitThis(this: this, m: number): number {
             return this.n + m;
         }
@@ -117,6 +148,8 @@ thisTypeInFunctionsNegative.ts(178,22): error TS2730: An arrow function cannot h
     }
     class D {
     	x: number;
+    	~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
     	explicitThis(this: this, m: number): number {
     		return this.x + m;
     	}
@@ -140,6 +173,10 @@ thisTypeInFunctionsNegative.ts(178,22): error TS2730: An arrow function cannot h
 !!! error TS2339: Property 'a' does not exist on type 'void'.
         },
         explicitVoid2: () => this.a, // ok, `this:any` because it refers to an outer object
+                             ~~~~
+!!! error TS7041: The containing arrow function captures the global value of 'this'.
+                                  ~
+!!! error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
         explicitStructural: () => 12,
         explicitInterface: () => 12,
         explicitThis() {
@@ -277,6 +314,8 @@ thisTypeInFunctionsNegative.ts(178,22): error TS2730: An arrow function cannot h
 !!! error TS2322:   The 'this' types of each signature are incompatible.
 !!! error TS2322:     Property 'x' is missing in type '{ n: number; }' but required in type '{ x: number; }'.
 !!! related TS2728 thisTypeInFunctionsNegative.ts:104:33: 'x' is declared here.
+                         ~~~~~~~~~~~~~~~~~
+!!! error TS2454: Variable 'explicitXProperty' is used before being assigned.
     
     c.explicitC = d.explicitD;
     ~~~~~~~~~~~
@@ -323,6 +362,8 @@ thisTypeInFunctionsNegative.ts(178,22): error TS2730: An arrow function cannot h
     
     class Base1 {
         x: number
+        ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
         public polymorphic(this: this): number { return this.x; }
         explicit(this: Base1): number { return this.x; }
         static explicitStatic(this: typeof Base1): number { return this.x; }
@@ -331,14 +372,20 @@ thisTypeInFunctionsNegative.ts(178,22): error TS2730: An arrow function cannot h
     }
     class Derived1 extends Base1 {
         y: number
+        ~
+!!! error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
     }
     class Base2 {
         y: number
+        ~
+!!! error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
         polymorphic(this: this): number { return this.y; }
         explicit(this: Base1): number { return this.x; }
     }
     class Derived2 extends Base2 {
         x: number
+        ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
     }
     
     
@@ -373,7 +420,7 @@ thisTypeInFunctionsNegative.ts(178,22): error TS2730: An arrow function cannot h
     }
     let voidThis = new VoidThis();
                    ~~~~~~~~~~~~~~
-!!! error TS2679: A function that is called with the 'new' keyword cannot have a 'this' type that is 'void'.
+!!! error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
     
     ///// syntax-ish errors /////
     class ThisConstructor {
@@ -384,6 +431,8 @@ thisTypeInFunctionsNegative.ts(178,22): error TS2730: An arrow function cannot h
     }
     interface ThisConstructorInterface {
         new(this: ThisConstructor, n: number);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             ~~~~~~~~~~~~~~~~~~~~~
 !!! error TS2681: A constructor cannot have a 'this' parameter.
     }
@@ -393,27 +442,41 @@ thisTypeInFunctionsNegative.ts(178,22): error TS2730: An arrow function cannot h
     function notFirst(a: number, this: C): number { return this.n; }
                                  ~~~~~~~
 !!! error TS2680: A 'this' parameter must be the first parameter.
+                                                           ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
     
     ///// parse errors /////
     function modifiers(async this: C): number { return this.n; }
                        ~~~~~
 !!! error TS1433: Neither decorators nor modifiers may be applied to 'this' parameters.
     function restParam(...this: C): number { return this.n; }
+                       ~~~
+!!! error TS7019: Rest parameter '(Missing)' implicitly has an 'any[]' type.
                           ~~~~
 !!! error TS1359: Identifier expected. 'this' is a reserved word that cannot be used here.
                           ~~~~~~~
 !!! error TS2680: A 'this' parameter must be the first parameter.
+                                                    ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
     function optional(this?: C): number { return this.n; }
+                      ~~~~
+!!! error TS7006: Parameter 'this' implicitly has an 'any' type.
                           ~
 !!! error TS1005: ',' expected.
     function decorated(@deco() this: C): number { return this.n; }
                        ~~~~~~~
 !!! error TS1433: Neither decorators nor modifiers may be applied to 'this' parameters.
     function initializer(this: C = new C()): number { return this.n; }
+             ~~~~~~~~~~~
+!!! error TS7010: 'initializer', which lacks return-type annotation, implicitly has an 'any' return type.
                                  ~
 !!! error TS1005: ',' expected.
+                                  
+!!! error TS7006: Parameter '(Missing)' implicitly has an 'any' type.
                                    ~~~
 !!! error TS1359: Identifier expected. 'new' is a reserved word that cannot be used here.
+                                       ~
+!!! error TS7006: Parameter 'C' implicitly has an 'any' type.
                                         ~
 !!! error TS1005: ',' expected.
                                          ~
@@ -431,15 +494,31 @@ thisTypeInFunctionsNegative.ts(178,22): error TS2730: An arrow function cannot h
     c.explicitProperty = (this, m) => m + this.n;
                           ~~~~
 !!! error TS2730: An arrow function cannot have a 'this' parameter.
+                                          ~~~~
+!!! error TS7041: The containing arrow function captures the global value of 'this'.
+                                               ~
+!!! error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
     const f2 = <T>(this: {n: number}, m: number) => m + this.n;
                    ~~~~~~~~~~~~~~~~~
 !!! error TS2730: An arrow function cannot have a 'this' parameter.
+                                                        ~~~~
+!!! error TS7041: The containing arrow function captures the global value of 'this'.
+                                                             ~
+!!! error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
     const f3 = async (this: {n: number}, m: number) => m + this.n;
                       ~~~~~~~~~~~~~~~~~
 !!! error TS2730: An arrow function cannot have a 'this' parameter.
+                                                           ~~~~
+!!! error TS7041: The containing arrow function captures the global value of 'this'.
+                                                                ~
+!!! error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
     const f4 = async <T>(this: {n: number}, m: number) => m + this.n;
                          ~~~~~~~~~~~~~~~~~
 !!! error TS2730: An arrow function cannot have a 'this' parameter.
+                                                              ~~~~
+!!! error TS7041: The containing arrow function captures the global value of 'this'.
+                                                                   ~
+!!! error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
     
     class Derived3 extends Base2 {
         f(this: this) {

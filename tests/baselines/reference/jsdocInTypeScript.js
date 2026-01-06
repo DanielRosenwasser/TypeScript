@@ -60,6 +60,7 @@ var v = import(String());
 
 
 //// [jsdocInTypeScript.js]
+"use strict";
 var T = /** @class */ (function () {
     function T() {
     }

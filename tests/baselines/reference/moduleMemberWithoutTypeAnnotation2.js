@@ -20,6 +20,7 @@ module TypeScript {
 
 
 //// [moduleMemberWithoutTypeAnnotation2.js]
+"use strict";
 var TypeScript;
 (function (TypeScript) {
     var CompilerDiagnostics;

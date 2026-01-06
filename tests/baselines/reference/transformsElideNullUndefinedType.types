@@ -158,6 +158,7 @@ class C4 {
 
     f1;
 >f1 : any
+>   : ^^^
 
     constructor(p12: null) { }
 >p12 : null
@@ -170,6 +171,7 @@ class C5 {
 
     f2;
 >f2 : any
+>   : ^^^
 
     constructor(p13: undefined) { }
 >p13 : undefined
@@ -198,11 +200,13 @@ declare function fn<T>();
 
 fn<null>();
 >fn<null>() : any
+>           : ^^^
 >fn : <T>() => any
 >   : ^ ^^^^^^^^^^
 
 fn<undefined>();
 >fn<undefined>() : any
+>                : ^^^
 >fn : <T>() => any
 >   : ^ ^^^^^^^^^^
 

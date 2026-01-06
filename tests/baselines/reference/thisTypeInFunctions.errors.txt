@@ -1,15 +1,40 @@
+thisTypeInFunctions.ts(3,5): error TS2564: Property 'n' has no initializer and is not definitely assigned in the constructor.
+thisTypeInFunctions.ts(6,5): error TS2564: Property 'n' has no initializer and is not definitely assigned in the constructor.
+thisTypeInFunctions.ts(36,12): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+thisTypeInFunctions.ts(40,26): error TS7041: The containing arrow function captures the global value of 'this'.
+thisTypeInFunctions.ts(40,31): error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
+thisTypeInFunctions.ts(93,79): error TS7041: The containing arrow function captures the global value of 'this'.
+thisTypeInFunctions.ts(93,84): error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
+thisTypeInFunctions.ts(105,15): error TS2454: Variable 'explicitCFunction' is used before being assigned.
+thisTypeInFunctions.ts(107,22): error TS2454: Variable 'explicitPropertyFunction' is used before being assigned.
+thisTypeInFunctions.ts(118,24): error TS7041: The containing arrow function captures the global value of 'this'.
 thisTypeInFunctions.ts(118,29): error TS2339: Property 'n' does not exist on type 'typeof globalThis'.
+thisTypeInFunctions.ts(119,27): error TS7041: The containing arrow function captures the global value of 'this'.
 thisTypeInFunctions.ts(119,32): error TS2339: Property 'n' does not exist on type 'typeof globalThis'.
+thisTypeInFunctions.ts(120,31): error TS7041: The containing arrow function captures the global value of 'this'.
 thisTypeInFunctions.ts(120,36): error TS2339: Property 'n' does not exist on type 'typeof globalThis'.
+thisTypeInFunctions.ts(123,18): error TS2454: Variable 'explicitCFunction' is used before being assigned.
+thisTypeInFunctions.ts(142,5): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
+thisTypeInFunctions.ts(149,5): error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
+thisTypeInFunctions.ts(152,5): error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
+thisTypeInFunctions.ts(157,5): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
+thisTypeInFunctions.ts(182,21): error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
+thisTypeInFunctions.ts(183,23): error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
+thisTypeInFunctions.ts(184,15): error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
+thisTypeInFunctions.ts(193,35): error TS7006: Parameter 'this' implicitly has an 'any' type.
 
 
-==== thisTypeInFunctions.ts (3 errors) ====
+==== thisTypeInFunctions.ts (24 errors) ====
     // body checking
     class B {
         n: number;
+        ~
+!!! error TS2564: Property 'n' has no initializer and is not definitely assigned in the constructor.
     }
     class C {
         n: number;
+        ~
+!!! error TS2564: Property 'n' has no initializer and is not definitely assigned in the constructor.
         explicitThis(this: this, m: number): number {
             return this.n + m;
         }
@@ -40,10 +65,16 @@ thisTypeInFunctions.ts(120,36): error TS2339: Property 'n' does not exist on typ
     }
     function implicitThis(n: number): number {
         return this.m + n + 12;
+               ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
     }
     let impl: I = {
         a: 12,
         explicitVoid2: () => this.a, // ok, this: any because it refers to some outer object (window?)
+                             ~~~~
+!!! error TS7041: The containing arrow function captures the global value of 'this'.
+                                  ~
+!!! error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
         explicitVoid1() { return 12; },
         explicitStructural() {
             return this.a;
@@ -97,6 +128,10 @@ thisTypeInFunctions.ts(120,36): error TS2339: Property 'n' does not exist on typ
     explicitVoid(12);
     // assignment checking
     let unboundToSpecified: (this: { y: number }, x: number) => number = x => x + this.y; // ok, this:any
+                                                                                  ~~~~
+!!! error TS7041: The containing arrow function captures the global value of 'this'.
+                                                                                       ~
+!!! error TS7017: Element implicitly has an 'any' type because type 'typeof globalThis' has no index signature.
     let specifiedToSpecified: (this: {y: number}, x: number) => number = explicitStructural;
     let anyToSpecified: (this: { y: number }, x: number) => number = function(x: number): number { return x + 12; };
     
@@ -109,8 +144,12 @@ thisTypeInFunctions.ts(120,36): error TS2339: Property 'n' does not exist on typ
     let explicitCFunction: (this: C, m: number) => number;
     let explicitPropertyFunction: (this: {n: number}, m: number) => number;
     c.explicitC = explicitCFunction;
+                  ~~~~~~~~~~~~~~~~~
+!!! error TS2454: Variable 'explicitCFunction' is used before being assigned.
     c.explicitC = function(this: C, m: number) { return this.n + m };
     c.explicitProperty = explicitPropertyFunction;
+                         ~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS2454: Variable 'explicitPropertyFunction' is used before being assigned.
     c.explicitProperty = function(this: {n: number}, m: number) { return this.n + m };
     c.explicitProperty = reconstructed.explicitProperty;
     
@@ -122,17 +161,25 @@ thisTypeInFunctions.ts(120,36): error TS2339: Property 'n' does not exist on typ
     // this inside lambdas refer to outer scope
     // the outer-scoped lambda at top-level is still just `any`
     c.explicitC = m => m + this.n;
+                           ~~~~
+!!! error TS7041: The containing arrow function captures the global value of 'this'.
                                 ~
 !!! error TS2339: Property 'n' does not exist on type 'typeof globalThis'.
     c.explicitThis = m => m + this.n;
+                              ~~~~
+!!! error TS7041: The containing arrow function captures the global value of 'this'.
                                    ~
 !!! error TS2339: Property 'n' does not exist on type 'typeof globalThis'.
     c.explicitProperty = m => m + this.n;
+                                  ~~~~
+!!! error TS7041: The containing arrow function captures the global value of 'this'.
                                        ~
 !!! error TS2339: Property 'n' does not exist on type 'typeof globalThis'.
     
     //NOTE: this=C here, I guess?
     c.explicitThis = explicitCFunction;
+                     ~~~~~~~~~~~~~~~~~
+!!! error TS2454: Variable 'explicitCFunction' is used before being assigned.
     c.explicitThis = function(this: C, m: number) { return this.n + m };
     
     // this:any compatibility
@@ -152,6 +199,8 @@ thisTypeInFunctions.ts(120,36): error TS2339: Property 'n' does not exist on typ
     // class-based assignability
     class Base1 {
         x: number;
+        ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
         public polymorphic(this: this): number { return this.x; }
         explicit(this: Base1): number { return this.x; }
         static explicitStatic(this: typeof Base1): number { return this.y; }
@@ -159,14 +208,20 @@ thisTypeInFunctions.ts(120,36): error TS2339: Property 'n' does not exist on typ
     }
     class Derived1 extends Base1 {
         y: number
+        ~
+!!! error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
     }
     class Base2 {
         y: number
+        ~
+!!! error TS2564: Property 'y' has no initializer and is not definitely assigned in the constructor.
         polymorphic(this: this): number { return this.y; }
         explicit(this: Base1): number { return this.x; }
     }
     class Derived2 extends Base2 {
         x: number
+        ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
     }
     let b1 = new Base1();
     let b2 = new Base2();
@@ -192,8 +247,14 @@ thisTypeInFunctions.ts(120,36): error TS2339: Property 'n' does not exist on typ
         this.x = "ok";
     }
     let interfaceThis = new InterfaceThis();
+                        ~~~~~~~~~~~~~~~~~~~
+!!! error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
     let literalTypeThis = new LiteralTypeThis();
+                          ~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
     let anyThis = new AnyThis();
+                  ~~~~~~~~~~~~~
+!!! error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
     
     //// type parameter inference ////
     declare var f: { 
@@ -203,4 +264,6 @@ thisTypeInFunctions.ts(120,36): error TS2339: Property 'n' does not exist on typ
     let n: number = f.call(12);
     
     function missingTypeIsImplicitAny(this, a: number) { return this.anything + a; } 
+                                      ~~~~
+!!! error TS7006: Parameter 'this' implicitly has an 'any' type.
     

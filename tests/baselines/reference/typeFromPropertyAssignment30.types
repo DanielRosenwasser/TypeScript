@@ -4,8 +4,8 @@
 interface Combo {
     (): number;
     p?: { [s: string]: number };
->p : { [s: string]: number; }
->  : ^^^^^^^^^^^^^^^^^^^^^^^^
+>p : { [s: string]: number; } | undefined
+>  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >s : string
 >  : ^^^^^^
 }
@@ -21,12 +21,12 @@ const c: Combo = () => 1
 c.p = {}
 >c.p = {} : {}
 >         : ^^
->c.p : { [s: string]: number; }
->    : ^^^^^^^^^^^^^^^^^^^^^^^^
+>c.p : { [s: string]: number; } | undefined
+>    : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >c : Combo
 >  : ^^^^^
->p : { [s: string]: number; }
->  : ^^^^^^^^^^^^^^^^^^^^^^^^
+>p : { [s: string]: number; } | undefined
+>  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >{} : {}
 >   : ^^
 

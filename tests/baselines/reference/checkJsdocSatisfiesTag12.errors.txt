@@ -1,9 +1,10 @@
 /a.js(24,20): error TS2353: Object literal may only specify known properties, and 'b' does not exist in type 'T1'.
+/a.js(32,16): error TS2314: Generic type 'Array<T>' requires 1 type argument(s).
 /a.js(44,25): error TS2353: Object literal may only specify known properties, and 'b' does not exist in type 'T2'.
 /a.js(51,6): error TS1360: Type 'number' does not satisfy the expected type 'string'.
 
 
-==== /a.js (3 errors) ====
+==== /a.js (4 errors) ====
     /**
      * @typedef {Object} T1
      * @property {number} a
@@ -38,6 +39,8 @@
     
     /**
      * @satisfies {Array.<number, number>}
+                   ~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS2314: Generic type 'Array<T>' requires 1 type argument(s).
      */
     const t4 = [1, 2];
     

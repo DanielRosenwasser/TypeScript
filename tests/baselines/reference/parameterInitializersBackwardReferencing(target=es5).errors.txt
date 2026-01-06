@@ -1,0 +1,18 @@
+parameterInitializersBackwardReferencing.ts(3,18): error TS7022: 'a' implicitly has type 'any' because it does not have a type annotation and is referenced directly or indirectly in its own initializer.
+parameterInitializersBackwardReferencing.ts(7,23): error TS7022: 'a' implicitly has type 'any' because it does not have a type annotation and is referenced directly or indirectly in its own initializer.
+
+
+==== parameterInitializersBackwardReferencing.ts (2 errors) ====
+    // https://github.com/microsoft/TypeScript/issues/38243
+    
+    function test0({ a = 0, b = a } = {}) {
+                     ~
+!!! error TS7022: 'a' implicitly has type 'any' because it does not have a type annotation and is referenced directly or indirectly in its own initializer.
+        return { a, b };
+    }
+    
+    function test1({ c: { a = 0, b = a } = {} } = {}) {
+                          ~
+!!! error TS7022: 'a' implicitly has type 'any' because it does not have a type annotation and is referenced directly or indirectly in its own initializer.
+        return { a, b };
+    }

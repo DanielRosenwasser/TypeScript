@@ -21,7 +21,9 @@ function foo(bar:any):(a)=>void { return function(){} }
 >foo : { (bar: number): (b: string) => void; (bar: string): (a: number) => void; }
 >    : ^^^   ^^      ^^^                   ^^^   ^^      ^^^                   ^^^
 >bar : any
+>    : ^^^
 >a : any
+>  : ^^^
 >function(){} : () => void
 >             : ^^^^^^^^^^
 

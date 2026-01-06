@@ -14,7 +14,9 @@ const C = require("./semver")
 
 var two = C.f(1)
 >two : any
+>    : ^^^
 >C.f(1) : any
+>       : ^^^
 >C.f : (n: any) => any
 >    : ^ ^^^^^^^^^^^^^
 >C : typeof C
@@ -41,11 +43,13 @@ declare function require(name: string): any;
 
 declare var exports: any;
 >exports : any
+>        : ^^^
 
 declare var module: { exports: any };
 >module : { exports: any; }
 >       : ^^^^^^^^^^^   ^^^
 >exports : any
+>        : ^^^
 
 === semver.js ===
 /// <reference path='node.d.ts' />
@@ -77,8 +81,11 @@ exports.f = n => n + 1
 >n => n + 1 : (n: any) => any
 >           : ^ ^^^^^^^^^^^^^
 >n : any
+>  : ^^^
 >n + 1 : any
+>      : ^^^
 >n : any
+>  : ^^^
 >1 : 1
 >  : ^
 
@@ -90,6 +97,7 @@ function C() {
 >this.p = 1 : 1
 >           : ^
 >this.p : any
+>       : ^^^
 >this : this
 >     : ^^^^
 >p : any

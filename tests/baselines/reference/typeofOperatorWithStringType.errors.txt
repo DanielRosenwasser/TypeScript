@@ -1,7 +1,17 @@
+typeofOperatorWithStringType.ts(8,12): error TS2564: Property 'a' has no initializer and is not definitely assigned in the constructor.
+typeofOperatorWithStringType.ts(18,30): error TS2454: Variable 'STRING' is used before being assigned.
+typeofOperatorWithStringType.ts(32,32): error TS2454: Variable 'STRING' is used before being assigned.
+typeofOperatorWithStringType.ts(32,41): error TS2454: Variable 'STRING' is used before being assigned.
+typeofOperatorWithStringType.ts(33,31): error TS2454: Variable 'STRING' is used before being assigned.
+typeofOperatorWithStringType.ts(36,38): error TS2454: Variable 'STRING' is used before being assigned.
+typeofOperatorWithStringType.ts(37,46): error TS2454: Variable 'STRING' is used before being assigned.
+typeofOperatorWithStringType.ts(37,55): error TS2454: Variable 'STRING' is used before being assigned.
+typeofOperatorWithStringType.ts(41,8): error TS2454: Variable 'STRING' is used before being assigned.
 typeofOperatorWithStringType.ts(44,1): error TS2695: Left side of comma operator is unused and has no side effects.
+typeofOperatorWithStringType.ts(50,11): error TS2454: Variable 'STRING' is used before being assigned.
 
 
-==== typeofOperatorWithStringType.ts (1 errors) ====
+==== typeofOperatorWithStringType.ts (11 errors) ====
     // typeof  operator on string type
     var STRING: string;
     var STRING1: string[] = ["", "abc"];
@@ -10,6 +20,8 @@ typeofOperatorWithStringType.ts(44,1): error TS2695: Left side of comma operator
     
     class A {
         public a: string;
+               ~
+!!! error TS2564: Property 'a' has no initializer and is not definitely assigned in the constructor.
         static foo() { return ""; }
     }
     module M {
@@ -20,6 +32,8 @@ typeofOperatorWithStringType.ts(44,1): error TS2695: Left side of comma operator
     
     // string type var
     var ResultIsString1 = typeof STRING;
+                                 ~~~~~~
+!!! error TS2454: Variable 'STRING' is used before being assigned.
     var ResultIsString2 = typeof STRING1;
     
     // string type literal
@@ -34,15 +48,29 @@ typeofOperatorWithStringType.ts(44,1): error TS2695: Left side of comma operator
     var ResultIsString9 = typeof foo();
     var ResultIsString10 = typeof A.foo();
     var ResultIsString11 = typeof (STRING + STRING);
+                                   ~~~~~~
+!!! error TS2454: Variable 'STRING' is used before being assigned.
+                                            ~~~~~~
+!!! error TS2454: Variable 'STRING' is used before being assigned.
     var ResultIsString12 = typeof STRING.charAt(0);
+                                  ~~~~~~
+!!! error TS2454: Variable 'STRING' is used before being assigned.
     
     // multiple typeof  operators
     var ResultIsString13 = typeof typeof STRING;
+                                         ~~~~~~
+!!! error TS2454: Variable 'STRING' is used before being assigned.
     var ResultIsString14 = typeof typeof typeof (STRING + STRING);
+                                                 ~~~~~~
+!!! error TS2454: Variable 'STRING' is used before being assigned.
+                                                          ~~~~~~
+!!! error TS2454: Variable 'STRING' is used before being assigned.
     
     // miss assignment operators
     typeof "";
     typeof STRING;
+           ~~~~~~
+!!! error TS2454: Variable 'STRING' is used before being assigned.
     typeof STRING1;
     typeof foo();
     typeof objA.a, M.n;
@@ -54,6 +82,8 @@ typeofOperatorWithStringType.ts(44,1): error TS2695: Left side of comma operator
     var x: string[];
     var r: () => string;
     z: typeof STRING;
+              ~~~~~~
+!!! error TS2454: Variable 'STRING' is used before being assigned.
     x: typeof STRING1;
     r: typeof foo;
     var y = { a: "", b: "" };

@@ -1,32 +1,42 @@
+typeGuardsWithInstanceOfBySymbolHasInstance.ts(11,5): error TS2454: Variable 'obj1' is used before being assigned.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(13,10): error TS2339: Property 'bar' does not exist on type 'A'.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(19,10): error TS2339: Property 'bar' does not exist on type 'A'.
+typeGuardsWithInstanceOfBySymbolHasInstance.ts(33,5): error TS2454: Variable 'obj3' is used before being assigned.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(35,5): error TS2322: Type 'string' is not assignable to type 'number'.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(36,10): error TS2339: Property 'bar' does not exist on type 'B<number>'.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(43,10): error TS2339: Property 'bar' does not exist on type 'B<any>'.
+typeGuardsWithInstanceOfBySymbolHasInstance.ts(65,5): error TS2454: Variable 'obj5' is used before being assigned.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(69,10): error TS2339: Property 'bar2' does not exist on type 'C1'.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(75,10): error TS2339: Property 'bar1' does not exist on type 'C1 | C2'.
   Property 'bar1' does not exist on type 'C2'.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(76,10): error TS2339: Property 'bar2' does not exist on type 'C1 | C2'.
   Property 'bar2' does not exist on type 'C1'.
+typeGuardsWithInstanceOfBySymbolHasInstance.ts(89,5): error TS2454: Variable 'obj7' is used before being assigned.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(91,10): error TS2339: Property 'bar' does not exist on type 'D'.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(97,10): error TS2339: Property 'bar' does not exist on type 'D'.
+typeGuardsWithInstanceOfBySymbolHasInstance.ts(116,5): error TS2454: Variable 'obj9' is used before being assigned.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(119,10): error TS2339: Property 'bar2' does not exist on type 'E1'.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(125,11): error TS2339: Property 'bar1' does not exist on type 'E1 | E2'.
   Property 'bar1' does not exist on type 'E2'.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(126,11): error TS2339: Property 'bar2' does not exist on type 'E1 | E2'.
   Property 'bar2' does not exist on type 'E1'.
+typeGuardsWithInstanceOfBySymbolHasInstance.ts(141,5): error TS2454: Variable 'obj11' is used before being assigned.
+typeGuardsWithInstanceOfBySymbolHasInstance.ts(142,5): error TS2454: Variable 'obj11' is used before being assigned.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(142,11): error TS2339: Property 'foo' does not exist on type 'string | F'.
   Property 'foo' does not exist on type 'string'.
+typeGuardsWithInstanceOfBySymbolHasInstance.ts(143,5): error TS2454: Variable 'obj11' is used before being assigned.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(143,11): error TS2339: Property 'bar' does not exist on type 'string | F'.
   Property 'bar' does not exist on type 'string'.
+typeGuardsWithInstanceOfBySymbolHasInstance.ts(167,5): error TS2454: Variable 'obj13' is used before being assigned.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(169,11): error TS2339: Property 'foo2' does not exist on type 'G1'.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(175,11): error TS2339: Property 'foo2' does not exist on type 'G1'.
+typeGuardsWithInstanceOfBySymbolHasInstance.ts(190,5): error TS2454: Variable 'obj15' is used before being assigned.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(192,11): error TS2339: Property 'bar' does not exist on type 'H'.
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(197,11): error TS2551: Property 'foo1' does not exist on type 'H'. Did you mean 'foo'?
 typeGuardsWithInstanceOfBySymbolHasInstance.ts(198,11): error TS2551: Property 'foo2' does not exist on type 'H'. Did you mean 'foo'?
 
 
-==== typeGuardsWithInstanceOfBySymbolHasInstance.ts (20 errors) ====
+==== typeGuardsWithInstanceOfBySymbolHasInstance.ts (30 errors) ====
     interface AConstructor {
         new (): A;
         [Symbol.hasInstance](value: unknown): value is A;
@@ -38,6 +48,8 @@ typeGuardsWithInstanceOfBySymbolHasInstance.ts(198,11): error TS2551: Property '
     
     var obj1: A | string;
     if (obj1 instanceof A) { // narrowed to A.
+        ~~~~
+!!! error TS2454: Variable 'obj1' is used before being assigned.
         obj1.foo;
         obj1.bar;
              ~~~
@@ -64,6 +76,8 @@ typeGuardsWithInstanceOfBySymbolHasInstance.ts(198,11): error TS2551: Property '
     
     var obj3: B<number> | string;
     if (obj3 instanceof B) { // narrowed to B<number>.
+        ~~~~
+!!! error TS2454: Variable 'obj3' is used before being assigned.
         obj3.foo = 1;
         obj3.foo = "str";
         ~~~~~~~~
@@ -102,6 +116,8 @@ typeGuardsWithInstanceOfBySymbolHasInstance.ts(198,11): error TS2551: Property '
     
     var obj5: C1 | A;
     if (obj5 instanceof C) { // narrowed to C1.
+        ~~~~
+!!! error TS2454: Variable 'obj5' is used before being assigned.
         obj5.foo;
         obj5.c;
         obj5.bar1;
@@ -134,6 +150,8 @@ typeGuardsWithInstanceOfBySymbolHasInstance.ts(198,11): error TS2551: Property '
     
     var obj7: D | string;
     if (obj7 instanceof D) { // narrowed to D.
+        ~~~~
+!!! error TS2454: Variable 'obj7' is used before being assigned.
         obj7.foo;
         obj7.bar;
              ~~~
@@ -165,6 +183,8 @@ typeGuardsWithInstanceOfBySymbolHasInstance.ts(198,11): error TS2551: Property '
     
     var obj9: E1 | A;
     if (obj9 instanceof E) { // narrowed to E1
+        ~~~~
+!!! error TS2454: Variable 'obj9' is used before being assigned.
         obj9.foo;
         obj9.bar1;
         obj9.bar2;
@@ -198,11 +218,17 @@ typeGuardsWithInstanceOfBySymbolHasInstance.ts(198,11): error TS2551: Property '
     
     var obj11: F | string;
     if (obj11 instanceof F) { // can't type narrowing, construct signature returns any.
+        ~~~~~
+!!! error TS2454: Variable 'obj11' is used before being assigned.
         obj11.foo;
+        ~~~~~
+!!! error TS2454: Variable 'obj11' is used before being assigned.
               ~~~
 !!! error TS2339: Property 'foo' does not exist on type 'string | F'.
 !!! error TS2339:   Property 'foo' does not exist on type 'string'.
         obj11.bar;
+        ~~~~~
+!!! error TS2454: Variable 'obj11' is used before being assigned.
               ~~~
 !!! error TS2339: Property 'bar' does not exist on type 'string | F'.
 !!! error TS2339:   Property 'bar' does not exist on type 'string'.
@@ -230,6 +256,8 @@ typeGuardsWithInstanceOfBySymbolHasInstance.ts(198,11): error TS2551: Property '
     
     var obj13: G1 | G2;
     if (obj13 instanceof G) { // narrowed to G1. G1 is return type of prototype property.
+        ~~~~~
+!!! error TS2454: Variable 'obj13' is used before being assigned.
         obj13.foo1;
         obj13.foo2;
               ~~~~
@@ -257,6 +285,8 @@ typeGuardsWithInstanceOfBySymbolHasInstance.ts(198,11): error TS2551: Property '
     
     var obj15: H | string;
     if (obj15 instanceof H) { // narrowed to H.
+        ~~~~~
+!!! error TS2454: Variable 'obj15' is used before being assigned.
         obj15.foo;
         obj15.bar;
               ~~~

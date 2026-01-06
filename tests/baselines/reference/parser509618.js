@@ -7,3 +7,4 @@ declare module ambiModule {
 
 
 //// [parser509618.js]
+"use strict";

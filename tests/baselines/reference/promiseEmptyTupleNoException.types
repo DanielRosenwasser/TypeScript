@@ -8,8 +8,8 @@ export async function get(): Promise<[]> {
   let emails = [];
 >emails : any[]
 >       : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
   return emails;
 >emails : any[]

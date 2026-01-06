@@ -1,6 +1,8 @@
 functionConstraintSatisfaction2.ts(5,5): error TS2345: Argument of type 'number' is not assignable to parameter of type 'Function'.
 functionConstraintSatisfaction2.ts(6,16): error TS2554: Expected 1 arguments, but got 2.
 functionConstraintSatisfaction2.ts(7,8): error TS2554: Expected 1 arguments, but got 2.
+functionConstraintSatisfaction2.ts(12,5): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
+functionConstraintSatisfaction2.ts(18,5): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
 functionConstraintSatisfaction2.ts(23,14): error TS2345: Argument of type 'Function' is not assignable to parameter of type '(x: string) => string'.
   Type 'Function' provides no match for the signature '(x: string): string'.
 functionConstraintSatisfaction2.ts(24,15): error TS2345: Argument of type '(x: string[]) => string[]' is not assignable to parameter of type '(x: string) => string'.
@@ -10,14 +12,17 @@ functionConstraintSatisfaction2.ts(25,15): error TS2345: Argument of type 'typeo
   Type 'typeof C' provides no match for the signature '(x: string): string'.
 functionConstraintSatisfaction2.ts(26,15): error TS2345: Argument of type 'new (x: string) => string' is not assignable to parameter of type '(x: string) => string'.
   Type 'new (x: string) => string' provides no match for the signature '(x: string): string'.
+functionConstraintSatisfaction2.ts(26,15): error TS2454: Variable 'b' is used before being assigned.
 functionConstraintSatisfaction2.ts(28,16): error TS2345: Argument of type '<U, V>(x: U, y: V) => U' is not assignable to parameter of type '(x: string) => string'.
   Target signature provides too few arguments. Expected 2 or more, but got 1.
 functionConstraintSatisfaction2.ts(29,16): error TS2345: Argument of type 'typeof C2' is not assignable to parameter of type '(x: string) => string'.
   Type 'typeof C2' provides no match for the signature '(x: string): string'.
 functionConstraintSatisfaction2.ts(30,16): error TS2345: Argument of type 'new <T>(x: T) => T' is not assignable to parameter of type '(x: string) => string'.
   Type 'new <T>(x: T) => T' provides no match for the signature '(x: string): string'.
+functionConstraintSatisfaction2.ts(30,16): error TS2454: Variable 'b2' is used before being assigned.
 functionConstraintSatisfaction2.ts(34,16): error TS2345: Argument of type 'F2' is not assignable to parameter of type '(x: string) => string'.
   Type 'F2' provides no match for the signature '(x: string): string'.
+functionConstraintSatisfaction2.ts(34,16): error TS2454: Variable 'f2' is used before being assigned.
 functionConstraintSatisfaction2.ts(37,10): error TS2345: Argument of type 'T' is not assignable to parameter of type '(x: string) => string'.
   Type '() => void' is not assignable to type '(x: string) => string'.
     Type 'void' is not assignable to type 'string'.
@@ -27,7 +32,7 @@ functionConstraintSatisfaction2.ts(38,10): error TS2345: Argument of type 'U' is
       Type 'void' is not assignable to type 'string'.
 
 
-==== functionConstraintSatisfaction2.ts (13 errors) ====
+==== functionConstraintSatisfaction2.ts (18 errors) ====
     // satisfaction of a constraint to Function, all of these invocations are errors unless otherwise noted
     
     function foo<T extends Function>(x: T): T { return x; }
@@ -46,12 +51,16 @@ functionConstraintSatisfaction2.ts(38,10): error TS2345: Argument of type 'U' is
     
     class C {
         foo: string;
+        ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
     }
     
     var b: { new (x: string): string };
     
     class C2<T> {
         foo: T;
+        ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
     }
     
     var b2: { new <T>(x: T): T };
@@ -73,6 +82,8 @@ functionConstraintSatisfaction2.ts(38,10): error TS2345: Argument of type 'U' is
                   ~
 !!! error TS2345: Argument of type 'new (x: string) => string' is not assignable to parameter of type '(x: string) => string'.
 !!! error TS2345:   Type 'new (x: string) => string' provides no match for the signature '(x: string): string'.
+                  ~
+!!! error TS2454: Variable 'b' is used before being assigned.
     var r8 = foo2(<U>(x: U) => x); // no error expected
     var r11 = foo2(<U, V>(x: U, y: V) => x);
                    ~~~~~~~~~~~~~~~~~~~~~~~
@@ -86,6 +97,8 @@ functionConstraintSatisfaction2.ts(38,10): error TS2345: Argument of type 'U' is
                    ~~
 !!! error TS2345: Argument of type 'new <T>(x: T) => T' is not assignable to parameter of type '(x: string) => string'.
 !!! error TS2345:   Type 'new <T>(x: T) => T' provides no match for the signature '(x: string): string'.
+                   ~~
+!!! error TS2454: Variable 'b2' is used before being assigned.
     
     interface F2 extends Function { foo: string; }
     var f2: F2;
@@ -93,6 +106,8 @@ functionConstraintSatisfaction2.ts(38,10): error TS2345: Argument of type 'U' is
                    ~~
 !!! error TS2345: Argument of type 'F2' is not assignable to parameter of type '(x: string) => string'.
 !!! error TS2345:   Type 'F2' provides no match for the signature '(x: string): string'.
+                   ~~
+!!! error TS2454: Variable 'f2' is used before being assigned.
     
     function fff<T extends { (): void }, U extends T>(x: T, y: U) {
         foo2(x);

@@ -7,4 +7,5 @@ class C {
 
    constructor(protected p) { }
 >p : any
+>  : ^^^
 }

@@ -11,12 +11,15 @@ var app = function() {
 
     var _this = this;
 >_this : any
+>      : ^^^
 >this : any
+>     : ^^^
 
     _this.swap = function() { }
 >_this.swap = function() { } : () => void
 >                            : ^^^^^^^^^^
 >_this.swap : any
+>           : ^^^
 >_this : any
 >      : ^^^
 >swap : any
@@ -26,10 +29,13 @@ var app = function() {
 }
 var a = new app()
 >a : any
+>  : ^^^
 >new app() : any
+>          : ^^^
 >app : () => void
 >    : ^^^^^^^^^^
 
 a
 >a : any
+>  : ^^^
 

@@ -3,12 +3,15 @@
 === asiPreventsParsingAsTypeAlias02.ts ===
 var type;
 >type : any
+>     : ^^^
 
 var string;
 >string : any
+>       : ^^^
 
 var Foo;
 >Foo : any
+>    : ^^^
 
 namespace container {
 >container : typeof container
@@ -16,9 +19,13 @@ namespace container {
 
     type
 >type : any
+>     : ^^^
 
     Foo = string;
 >Foo = string : any
+>             : ^^^
 >Foo : any
+>    : ^^^
 >string : any
+>       : ^^^
 }

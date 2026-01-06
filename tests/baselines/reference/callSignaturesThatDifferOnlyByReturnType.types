@@ -6,9 +6,11 @@
 interface I {
     (x): number;
 >x : any
+>  : ^^^
 
     (x): void; // error
 >x : any
+>  : ^^^
 
     <T>(x: T): number;
 >x : T
@@ -45,11 +47,15 @@ var a: {
 
     (x, y): Object;
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 
     (x, y): any; // error
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 }
 
 var a2: {

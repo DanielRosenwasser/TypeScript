@@ -22,6 +22,7 @@ emptyObjTuple = emptyObjArray;
 
 
 //// [assignmentCompatBetweenTupleAndArray.js]
+"use strict";
 var numStrTuple;
 var numNumTuple;
 var numEmptyObjTuple;

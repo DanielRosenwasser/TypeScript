@@ -30,3 +30,4 @@ declare module M {
 }
 
 //// [ambientWithStatements.js]
+"use strict";

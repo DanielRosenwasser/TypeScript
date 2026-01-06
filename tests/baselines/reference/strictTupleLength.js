@@ -23,6 +23,7 @@ arr = t1; // ok with or without strict
 
 
 //// [strictTupleLength.js]
+"use strict";
 var t0;
 var t1;
 var t2;

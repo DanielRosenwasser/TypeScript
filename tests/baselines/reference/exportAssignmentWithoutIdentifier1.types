@@ -11,6 +11,7 @@ Greeter.prototype.greet = function () {
 >Greeter.prototype.greet = function () {    //...} : () => void
 >                                                  : ^^^^^^^^^^
 >Greeter.prototype.greet : any
+>                        : ^^^
 >Greeter.prototype : any
 >                  : ^^^
 >Greeter : () => void

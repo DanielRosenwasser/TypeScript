@@ -35,6 +35,7 @@ function foo1(x: any) { }
 >foo1 : { (x: C<string>): any; (x: C<number>): any; }
 >     : ^^^ ^^         ^^^^^^^^^ ^^         ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo2(x: D<string>);
 >foo2 : { (x: D<string>): any; (x: D<number>): any; }
@@ -52,6 +53,7 @@ function foo2(x: any) { }
 >foo2 : { (x: D<string>): any; (x: D<number>): any; }
 >     : ^^^ ^^         ^^^^^^^^^ ^^         ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo3(x: C<string>);
 >foo3 : { (x: C<string>): any; (x: D<number>): any; }
@@ -69,6 +71,7 @@ function foo3(x: any) { }
 >foo3 : { (x: C<string>): any; (x: D<number>): any; }
 >     : ^^^ ^^         ^^^^^^^^^ ^^         ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo4(x: C<number>): number; 
 >foo4 : { (x: C<number>): number; (x: D<number>): string; }
@@ -86,6 +89,7 @@ function foo4(x: any): any { }
 >foo4 : { (x: C<number>): number; (x: D<number>): string; }
 >     : ^^^ ^^         ^^^      ^^^ ^^         ^^^      ^^^
 >x : any
+>  : ^^^
 
 var r = foo4(new C<number>());
 >r : number
@@ -127,6 +131,7 @@ function foo5(x: any): any { }
 >foo5 : { (x: C<number>): number; (x: C<number>): string; }
 >     : ^^^ ^^         ^^^      ^^^ ^^         ^^^      ^^^
 >x : any
+>  : ^^^
 
 function foo6(x: D<number>): number;
 >foo6 : { (x: D<number>): number; (x: D<number>): string; }
@@ -144,6 +149,7 @@ function foo6(x: any): any { }
 >foo6 : { (x: D<number>): number; (x: D<number>): string; }
 >     : ^^^ ^^         ^^^      ^^^ ^^         ^^^      ^^^
 >x : any
+>  : ^^^
 
 
 

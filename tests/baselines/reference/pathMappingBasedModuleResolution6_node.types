@@ -13,6 +13,7 @@ declare function use(x: string);
 
 use(x.toFixed());
 >use(x.toFixed()) : any
+>                 : ^^^
 >use : (x: string) => any
 >    : ^ ^^      ^^^^^^^^
 >x.toFixed() : string

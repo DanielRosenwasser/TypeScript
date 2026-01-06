@@ -29,6 +29,7 @@ var Obj3: Obj3;
 
 
 //// [file.jsx]
+"use strict";
 var Obj1;
 <Obj1 />; // Error, return type is not an object type
 var Obj2;

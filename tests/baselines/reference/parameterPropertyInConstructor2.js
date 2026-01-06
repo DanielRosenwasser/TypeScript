@@ -11,6 +11,7 @@ module mod {
 
 
 //// [parameterPropertyInConstructor2.js]
+"use strict";
 var mod;
 (function (mod) {
     var Customers = /** @class */ (function () {

@@ -2,12 +2,12 @@
 
 === fileJs.js ===
 true ? false ? (param): string => param : null : null // Not legal JS; "Unexpected token ':'" at last colon
->true ? false ? (param): string => param : null : null : (param: any) => string
->                                                      : ^     ^^^^^^^^^^      
+>true ? false ? (param): string => param : null : null : ((param: any) => string) | null
+>                                                      : ^^     ^^^^^^^^^^      ^^^^^^^^
 >true : true
 >     : ^^^^
->false ? (param): string => param : null : (param: any) => string
->                                        : ^     ^^^^^^^^^^      
+>false ? (param): string => param : null : ((param: any) => string) | null
+>                                        : ^^     ^^^^^^^^^^      ^^^^^^^^
 >false : false
 >      : ^^^^^
 >(param): string => param : (param: any) => string
@@ -19,12 +19,12 @@ true ? false ? (param): string => param : null : null // Not legal JS; "Unexpect
 
 === fileTs.ts ===
 true ? false ? (param): string => param : null : null
->true ? false ? (param): string => param : null : null : (param: any) => string
->                                                      : ^     ^^^^^^^^^^      
+>true ? false ? (param): string => param : null : null : ((param: any) => string) | null
+>                                                      : ^^     ^^^^^^^^^^      ^^^^^^^^
 >true : true
 >     : ^^^^
->false ? (param): string => param : null : (param: any) => string
->                                        : ^     ^^^^^^^^^^      
+>false ? (param): string => param : null : ((param: any) => string) | null
+>                                        : ^^     ^^^^^^^^^^      ^^^^^^^^
 >false : false
 >      : ^^^^^
 >(param): string => param : (param: any) => string

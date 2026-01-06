@@ -1,7 +1,9 @@
 expandoFunctionNestedAssigments.ts(7,23): error TS2339: Property 'inNestedFunction' does not exist on type 'typeof Foo'.
+expandoFunctionNestedAssigments.ts(38,15): error TS7008: Member 'forOf' implicitly has an 'any[]' type.
+expandoFunctionNestedAssigments.ts(46,15): error TS7008: Member 'forIn' implicitly has an 'any[]' type.
 
 
-==== expandoFunctionNestedAssigments.ts (1 errors) ====
+==== expandoFunctionNestedAssigments.ts (3 errors) ====
     function Foo(): void {
     
     }
@@ -42,6 +44,8 @@ expandoFunctionNestedAssigments.ts(7,23): error TS2339: Property 'inNestedFuncti
     }
     
     for(let f of (Foo.forOf = []) ){
+                  ~~~~~~~~~~~~~~
+!!! error TS7008: Member 'forOf' implicitly has an 'any[]' type.
         Foo.fromForOfBody = 1;
         {
             Foo.fromForOfBodyNested = 1;
@@ -50,6 +54,8 @@ expandoFunctionNestedAssigments.ts(7,23): error TS2339: Property 'inNestedFuncti
     
     
     for(let f in (Foo.forIn = []) ){
+                  ~~~~~~~~~~~~~~
+!!! error TS7008: Member 'forIn' implicitly has an 'any[]' type.
         Foo.fromForInBody = 1;
         {
             Foo.fromForInBodyNested = 1;

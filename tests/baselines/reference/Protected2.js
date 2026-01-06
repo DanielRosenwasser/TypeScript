@@ -5,3 +5,4 @@ protected module M {
 }
 
 //// [Protected2.js]
+"use strict";

@@ -96,8 +96,8 @@ numberSet.union([]);
 >          : ^^^^^^^^^^^
 >union : <U>(other: ReadonlySetLike<U>) => Set<number | U>
 >      : ^ ^^     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 numberSet.union(new Set);
 >numberSet.union(new Set) : Set<unknown>
@@ -158,8 +158,8 @@ numberSet.intersection([]);
 >          : ^^^^^^^^^^^
 >intersection : <U>(other: ReadonlySetLike<U>) => Set<number & U>
 >             : ^ ^^     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 numberSet.intersection(new Set);
 >numberSet.intersection(new Set) : Set<number>
@@ -220,8 +220,8 @@ numberSet.difference([]);
 >          : ^^^^^^^^^^^
 >difference : <U>(other: ReadonlySetLike<U>) => Set<number>
 >           : ^ ^^     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 numberSet.difference(new Set);
 >numberSet.difference(new Set) : Set<number>
@@ -282,8 +282,8 @@ numberSet.symmetricDifference([]);
 >          : ^^^^^^^^^^^
 >symmetricDifference : <U>(other: ReadonlySetLike<U>) => Set<number | U>
 >                    : ^ ^^     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 numberSet.symmetricDifference(new Set);
 >numberSet.symmetricDifference(new Set) : Set<unknown>
@@ -344,8 +344,8 @@ numberSet.isSubsetOf([]);
 >          : ^^^^^^^^^^^
 >isSubsetOf : (other: ReadonlySetLike<unknown>) => boolean
 >           : ^     ^^                        ^^^^^       
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 numberSet.isSubsetOf(new Set);
 >numberSet.isSubsetOf(new Set) : boolean
@@ -406,8 +406,8 @@ numberSet.isSupersetOf([]);
 >          : ^^^^^^^^^^^
 >isSupersetOf : (other: ReadonlySetLike<unknown>) => boolean
 >             : ^     ^^                        ^^^^^       
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 numberSet.isSupersetOf(new Set);
 >numberSet.isSupersetOf(new Set) : boolean
@@ -468,8 +468,8 @@ numberSet.isDisjointFrom([]);
 >          : ^^^^^^^^^^^
 >isDisjointFrom : (other: ReadonlySetLike<unknown>) => boolean
 >               : ^     ^^                        ^^^^^       
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 numberSet.isDisjointFrom(new Set);
 >numberSet.isDisjointFrom(new Set) : boolean

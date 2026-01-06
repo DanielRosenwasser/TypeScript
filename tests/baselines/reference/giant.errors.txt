@@ -1,75 +1,173 @@
+giant.ts(19,12): error TS7008: Member 'pV' implicitly has an 'any' type.
+giant.ts(20,13): error TS7008: Member 'rV' implicitly has an 'any' type.
 giant.ts(23,12): error TS2300: Duplicate identifier 'pgF'.
 giant.ts(24,16): error TS2300: Duplicate identifier 'pgF'.
+giant.ts(24,16): error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(24,20): error TS1005: '{' expected.
 giant.ts(25,12): error TS2300: Duplicate identifier 'psF'.
 giant.ts(26,16): error TS2300: Duplicate identifier 'psF'.
 giant.ts(26,29): error TS1005: '{' expected.
 giant.ts(27,13): error TS2300: Duplicate identifier 'rgF'.
 giant.ts(28,17): error TS2300: Duplicate identifier 'rgF'.
+giant.ts(28,17): error TS7033: Property 'rgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(28,21): error TS1005: '{' expected.
 giant.ts(29,13): error TS2300: Duplicate identifier 'rsF'.
 giant.ts(30,17): error TS2300: Duplicate identifier 'rsF'.
 giant.ts(30,30): error TS1005: '{' expected.
+giant.ts(31,12): error TS7008: Member 'tV' implicitly has an 'any' type.
 giant.ts(33,12): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(34,16): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(34,29): error TS1005: '{' expected.
 giant.ts(35,12): error TS2300: Duplicate identifier 'tgF'.
 giant.ts(36,16): error TS2300: Duplicate identifier 'tgF'.
+giant.ts(36,16): error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(36,20): error TS1005: '{' expected.
+giant.ts(40,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(42,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(42,6): error TS7006: Parameter 'p' implicitly has an 'any' type.
+giant.ts(43,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(44,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(45,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(46,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(47,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(52,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(54,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(55,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(56,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(57,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(58,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(61,5): error TS7008: Member '[p]' implicitly has an 'any' type.
 giant.ts(62,5): error TS1021: An index signature must have a type annotation.
 giant.ts(63,6): error TS1096: An index signature must have exactly one parameter.
+giant.ts(66,5): error TS7008: Member 'p' implicitly has an 'any' type.
+giant.ts(67,5): error TS7008: Member 'p1' implicitly has an 'any' type.
+giant.ts(71,5): error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(72,5): error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(74,8): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(75,8): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(75,13): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
 giant.ts(76,5): error TS2386: Overload signatures must all be optional or required.
+giant.ts(76,10): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(76,15): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
+giant.ts(83,16): error TS7008: Member 'pV' implicitly has an 'any' type.
+giant.ts(84,17): error TS7008: Member 'rV' implicitly has an 'any' type.
 giant.ts(87,16): error TS2300: Duplicate identifier 'pgF'.
 giant.ts(88,20): error TS2300: Duplicate identifier 'pgF'.
+giant.ts(88,20): error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(88,24): error TS1005: '{' expected.
 giant.ts(89,16): error TS2300: Duplicate identifier 'psF'.
 giant.ts(90,20): error TS2300: Duplicate identifier 'psF'.
 giant.ts(90,33): error TS1005: '{' expected.
 giant.ts(91,17): error TS2300: Duplicate identifier 'rgF'.
 giant.ts(92,21): error TS2300: Duplicate identifier 'rgF'.
+giant.ts(92,21): error TS7033: Property 'rgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(92,25): error TS1005: '{' expected.
 giant.ts(93,17): error TS2300: Duplicate identifier 'rsF'.
 giant.ts(94,21): error TS2300: Duplicate identifier 'rsF'.
 giant.ts(94,34): error TS1005: '{' expected.
+giant.ts(95,16): error TS7008: Member 'tV' implicitly has an 'any' type.
 giant.ts(97,16): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(98,20): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(98,33): error TS1005: '{' expected.
 giant.ts(99,16): error TS2300: Duplicate identifier 'tgF'.
 giant.ts(100,20): error TS2300: Duplicate identifier 'tgF'.
+giant.ts(100,20): error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(100,24): error TS1005: '{' expected.
+giant.ts(104,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(106,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(106,10): error TS7006: Parameter 'p' implicitly has an 'any' type.
+giant.ts(107,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(108,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(109,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(110,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(111,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(116,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(118,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(119,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(120,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(121,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(122,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(125,9): error TS7008: Member '[p]' implicitly has an 'any' type.
 giant.ts(126,9): error TS1021: An index signature must have a type annotation.
 giant.ts(127,10): error TS1096: An index signature must have exactly one parameter.
+giant.ts(130,9): error TS7008: Member 'p' implicitly has an 'any' type.
+giant.ts(131,9): error TS7008: Member 'p1' implicitly has an 'any' type.
+giant.ts(135,9): error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(136,9): error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(138,12): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(139,12): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(139,17): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
 giant.ts(140,9): error TS2386: Overload signatures must all be optional or required.
+giant.ts(140,14): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(140,19): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
+giant.ts(148,20): error TS7005: Variable 'eV' implicitly has an 'any' type.
+giant.ts(153,28): error TS7005: Variable 'eaV' implicitly has an 'any' type.
 giant.ts(154,39): error TS1183: An implementation cannot be declared in ambient contexts.
+giant.ts(158,16): error TS7005: Variable 'eV' implicitly has an 'any' type.
+giant.ts(162,16): error TS7008: Member 'pV' implicitly has an 'any' type.
+giant.ts(163,17): error TS7008: Member 'rV' implicitly has an 'any' type.
 giant.ts(166,16): error TS2300: Duplicate identifier 'pgF'.
 giant.ts(167,20): error TS2300: Duplicate identifier 'pgF'.
+giant.ts(167,20): error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(167,24): error TS1005: '{' expected.
 giant.ts(168,16): error TS2300: Duplicate identifier 'psF'.
 giant.ts(169,20): error TS2300: Duplicate identifier 'psF'.
 giant.ts(169,33): error TS1005: '{' expected.
 giant.ts(170,17): error TS2300: Duplicate identifier 'rgF'.
 giant.ts(171,21): error TS2300: Duplicate identifier 'rgF'.
+giant.ts(171,21): error TS7033: Property 'rgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(171,25): error TS1005: '{' expected.
 giant.ts(172,17): error TS2300: Duplicate identifier 'rsF'.
 giant.ts(173,21): error TS2300: Duplicate identifier 'rsF'.
 giant.ts(173,34): error TS1005: '{' expected.
+giant.ts(174,16): error TS7008: Member 'tV' implicitly has an 'any' type.
 giant.ts(176,16): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(177,20): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(177,33): error TS1005: '{' expected.
 giant.ts(178,16): error TS2300: Duplicate identifier 'tgF'.
 giant.ts(179,20): error TS2300: Duplicate identifier 'tgF'.
+giant.ts(179,20): error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(179,24): error TS1005: '{' expected.
+giant.ts(183,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(185,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(185,10): error TS7006: Parameter 'p' implicitly has an 'any' type.
+giant.ts(186,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(187,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(188,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(189,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(190,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(195,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(197,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(198,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(199,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(200,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(201,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(204,9): error TS7008: Member '[p]' implicitly has an 'any' type.
 giant.ts(205,9): error TS1021: An index signature must have a type annotation.
 giant.ts(206,10): error TS1096: An index signature must have exactly one parameter.
+giant.ts(209,9): error TS7008: Member 'p' implicitly has an 'any' type.
+giant.ts(210,9): error TS7008: Member 'p1' implicitly has an 'any' type.
+giant.ts(214,9): error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(215,9): error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(217,12): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(218,12): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(218,17): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
 giant.ts(219,9): error TS2386: Overload signatures must all be optional or required.
+giant.ts(219,14): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(219,19): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
+giant.ts(227,20): error TS7005: Variable 'eV' implicitly has an 'any' type.
+giant.ts(232,28): error TS7005: Variable 'eaV' implicitly has an 'any' type.
 giant.ts(233,39): error TS1183: An implementation cannot be declared in ambient contexts.
+giant.ts(237,24): error TS7005: Variable 'eaV' implicitly has an 'any' type.
 giant.ts(238,35): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(240,24): error TS1183: An implementation cannot be declared in ambient contexts.
+giant.ts(241,16): error TS7008: Member 'pV' implicitly has an 'any' type.
 giant.ts(243,21): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(244,22): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(245,16): error TS2300: Duplicate identifier 'pgF'.
 giant.ts(245,22): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(246,20): error TS2300: Duplicate identifier 'pgF'.
+giant.ts(246,20): error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(247,16): error TS2300: Duplicate identifier 'psF'.
 giant.ts(247,31): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(248,20): error TS2300: Duplicate identifier 'psF'.
@@ -79,6 +177,7 @@ giant.ts(250,21): error TS2300: Duplicate identifier 'rgF'.
 giant.ts(251,17): error TS2300: Duplicate identifier 'rsF'.
 giant.ts(251,32): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(252,21): error TS2300: Duplicate identifier 'rsF'.
+giant.ts(253,16): error TS7008: Member 'tV' implicitly has an 'any' type.
 giant.ts(254,21): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(255,16): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(255,31): error TS1183: An implementation cannot be declared in ambient contexts.
@@ -86,81 +185,183 @@ giant.ts(256,20): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(257,16): error TS2300: Duplicate identifier 'tgF'.
 giant.ts(257,22): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(258,20): error TS2300: Duplicate identifier 'tgF'.
+giant.ts(258,20): error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
+giant.ts(261,13): error TS7005: Variable 'V' implicitly has an 'any' type.
 giant.ts(262,22): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(262,25): error TS1036: Statements are not allowed in ambient contexts.
+giant.ts(266,20): error TS7005: Variable 'eV' implicitly has an 'any' type.
 giant.ts(267,30): error TS1183: An implementation cannot be declared in ambient contexts.
+giant.ts(273,12): error TS7005: Variable 'eV' implicitly has an 'any' type.
+giant.ts(277,12): error TS7008: Member 'pV' implicitly has an 'any' type.
+giant.ts(278,13): error TS7008: Member 'rV' implicitly has an 'any' type.
 giant.ts(281,12): error TS2300: Duplicate identifier 'pgF'.
 giant.ts(282,16): error TS2300: Duplicate identifier 'pgF'.
+giant.ts(282,16): error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(282,20): error TS1005: '{' expected.
 giant.ts(283,12): error TS2300: Duplicate identifier 'psF'.
 giant.ts(284,16): error TS2300: Duplicate identifier 'psF'.
 giant.ts(284,29): error TS1005: '{' expected.
 giant.ts(285,13): error TS2300: Duplicate identifier 'rgF'.
 giant.ts(286,17): error TS2300: Duplicate identifier 'rgF'.
+giant.ts(286,17): error TS7033: Property 'rgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(286,21): error TS1005: '{' expected.
 giant.ts(287,13): error TS2300: Duplicate identifier 'rsF'.
 giant.ts(288,17): error TS2300: Duplicate identifier 'rsF'.
 giant.ts(288,30): error TS1005: '{' expected.
+giant.ts(289,12): error TS7008: Member 'tV' implicitly has an 'any' type.
 giant.ts(291,12): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(292,16): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(292,29): error TS1005: '{' expected.
 giant.ts(293,12): error TS2300: Duplicate identifier 'tgF'.
 giant.ts(294,16): error TS2300: Duplicate identifier 'tgF'.
+giant.ts(294,16): error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(294,20): error TS1005: '{' expected.
+giant.ts(298,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(300,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(300,6): error TS7006: Parameter 'p' implicitly has an 'any' type.
+giant.ts(301,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(302,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(303,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(304,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(305,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(310,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(312,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(313,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(314,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(315,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(316,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(319,5): error TS7008: Member '[p]' implicitly has an 'any' type.
 giant.ts(320,5): error TS1021: An index signature must have a type annotation.
 giant.ts(321,6): error TS1096: An index signature must have exactly one parameter.
+giant.ts(324,5): error TS7008: Member 'p' implicitly has an 'any' type.
+giant.ts(325,5): error TS7008: Member 'p1' implicitly has an 'any' type.
+giant.ts(329,5): error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(330,5): error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(332,8): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(333,8): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(333,13): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
 giant.ts(334,5): error TS2386: Overload signatures must all be optional or required.
+giant.ts(334,10): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(334,15): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
+giant.ts(341,16): error TS7008: Member 'pV' implicitly has an 'any' type.
+giant.ts(342,17): error TS7008: Member 'rV' implicitly has an 'any' type.
 giant.ts(345,16): error TS2300: Duplicate identifier 'pgF'.
 giant.ts(346,20): error TS2300: Duplicate identifier 'pgF'.
+giant.ts(346,20): error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(346,24): error TS1005: '{' expected.
 giant.ts(347,16): error TS2300: Duplicate identifier 'psF'.
 giant.ts(348,20): error TS2300: Duplicate identifier 'psF'.
 giant.ts(348,33): error TS1005: '{' expected.
 giant.ts(349,17): error TS2300: Duplicate identifier 'rgF'.
 giant.ts(350,21): error TS2300: Duplicate identifier 'rgF'.
+giant.ts(350,21): error TS7033: Property 'rgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(350,25): error TS1005: '{' expected.
 giant.ts(351,17): error TS2300: Duplicate identifier 'rsF'.
 giant.ts(352,21): error TS2300: Duplicate identifier 'rsF'.
 giant.ts(352,34): error TS1005: '{' expected.
+giant.ts(353,16): error TS7008: Member 'tV' implicitly has an 'any' type.
 giant.ts(355,16): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(356,20): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(356,33): error TS1005: '{' expected.
 giant.ts(357,16): error TS2300: Duplicate identifier 'tgF'.
 giant.ts(358,20): error TS2300: Duplicate identifier 'tgF'.
+giant.ts(358,20): error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(358,24): error TS1005: '{' expected.
+giant.ts(362,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(364,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(364,10): error TS7006: Parameter 'p' implicitly has an 'any' type.
+giant.ts(365,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(366,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(367,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(368,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(369,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(374,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(376,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(377,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(378,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(379,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(380,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(383,9): error TS7008: Member '[p]' implicitly has an 'any' type.
 giant.ts(384,9): error TS1021: An index signature must have a type annotation.
 giant.ts(385,10): error TS1096: An index signature must have exactly one parameter.
+giant.ts(388,9): error TS7008: Member 'p' implicitly has an 'any' type.
+giant.ts(389,9): error TS7008: Member 'p1' implicitly has an 'any' type.
+giant.ts(393,9): error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(394,9): error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(396,12): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(397,12): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(397,17): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
 giant.ts(398,9): error TS2386: Overload signatures must all be optional or required.
+giant.ts(398,14): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(398,19): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
+giant.ts(406,20): error TS7005: Variable 'eV' implicitly has an 'any' type.
+giant.ts(411,28): error TS7005: Variable 'eaV' implicitly has an 'any' type.
 giant.ts(412,39): error TS1183: An implementation cannot be declared in ambient contexts.
+giant.ts(416,16): error TS7005: Variable 'eV' implicitly has an 'any' type.
+giant.ts(420,16): error TS7008: Member 'pV' implicitly has an 'any' type.
+giant.ts(421,17): error TS7008: Member 'rV' implicitly has an 'any' type.
 giant.ts(424,16): error TS2300: Duplicate identifier 'pgF'.
 giant.ts(425,20): error TS2300: Duplicate identifier 'pgF'.
+giant.ts(425,20): error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(425,24): error TS1005: '{' expected.
 giant.ts(426,16): error TS2300: Duplicate identifier 'psF'.
 giant.ts(427,20): error TS2300: Duplicate identifier 'psF'.
 giant.ts(427,33): error TS1005: '{' expected.
 giant.ts(428,17): error TS2300: Duplicate identifier 'rgF'.
 giant.ts(429,21): error TS2300: Duplicate identifier 'rgF'.
+giant.ts(429,21): error TS7033: Property 'rgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(429,25): error TS1005: '{' expected.
 giant.ts(430,17): error TS2300: Duplicate identifier 'rsF'.
 giant.ts(431,21): error TS2300: Duplicate identifier 'rsF'.
 giant.ts(431,34): error TS1005: '{' expected.
+giant.ts(432,16): error TS7008: Member 'tV' implicitly has an 'any' type.
 giant.ts(434,16): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(435,20): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(435,33): error TS1005: '{' expected.
 giant.ts(436,16): error TS2300: Duplicate identifier 'tgF'.
 giant.ts(437,20): error TS2300: Duplicate identifier 'tgF'.
+giant.ts(437,20): error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(437,24): error TS1005: '{' expected.
+giant.ts(441,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(443,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(443,10): error TS7006: Parameter 'p' implicitly has an 'any' type.
+giant.ts(444,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(445,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(446,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(447,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(448,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(453,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(455,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(456,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(457,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(458,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(459,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(462,9): error TS7008: Member '[p]' implicitly has an 'any' type.
 giant.ts(463,9): error TS1021: An index signature must have a type annotation.
 giant.ts(464,10): error TS1096: An index signature must have exactly one parameter.
+giant.ts(467,9): error TS7008: Member 'p' implicitly has an 'any' type.
+giant.ts(468,9): error TS7008: Member 'p1' implicitly has an 'any' type.
+giant.ts(472,9): error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(473,9): error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(475,12): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(476,12): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(476,17): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
 giant.ts(477,9): error TS2386: Overload signatures must all be optional or required.
+giant.ts(477,14): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(477,19): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
+giant.ts(485,20): error TS7005: Variable 'eV' implicitly has an 'any' type.
+giant.ts(490,28): error TS7005: Variable 'eaV' implicitly has an 'any' type.
 giant.ts(491,39): error TS1183: An implementation cannot be declared in ambient contexts.
+giant.ts(495,24): error TS7005: Variable 'eaV' implicitly has an 'any' type.
 giant.ts(496,35): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(498,24): error TS1183: An implementation cannot be declared in ambient contexts.
+giant.ts(499,16): error TS7008: Member 'pV' implicitly has an 'any' type.
 giant.ts(501,21): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(502,22): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(503,16): error TS2300: Duplicate identifier 'pgF'.
 giant.ts(503,22): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(504,20): error TS2300: Duplicate identifier 'pgF'.
+giant.ts(504,20): error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(505,16): error TS2300: Duplicate identifier 'psF'.
 giant.ts(505,31): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(506,20): error TS2300: Duplicate identifier 'psF'.
@@ -170,6 +371,7 @@ giant.ts(508,21): error TS2300: Duplicate identifier 'rgF'.
 giant.ts(509,17): error TS2300: Duplicate identifier 'rsF'.
 giant.ts(509,32): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(510,21): error TS2300: Duplicate identifier 'rsF'.
+giant.ts(511,16): error TS7008: Member 'tV' implicitly has an 'any' type.
 giant.ts(512,21): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(513,16): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(513,31): error TS1183: An implementation cannot be declared in ambient contexts.
@@ -177,16 +379,22 @@ giant.ts(514,20): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(515,16): error TS2300: Duplicate identifier 'tgF'.
 giant.ts(515,22): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(516,20): error TS2300: Duplicate identifier 'tgF'.
+giant.ts(516,20): error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
+giant.ts(519,13): error TS7005: Variable 'V' implicitly has an 'any' type.
 giant.ts(520,22): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(520,25): error TS1036: Statements are not allowed in ambient contexts.
+giant.ts(524,20): error TS7005: Variable 'eV' implicitly has an 'any' type.
 giant.ts(525,30): error TS1183: An implementation cannot be declared in ambient contexts.
+giant.ts(531,20): error TS7005: Variable 'eaV' implicitly has an 'any' type.
 giant.ts(532,31): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(534,20): error TS1183: An implementation cannot be declared in ambient contexts.
+giant.ts(535,12): error TS7008: Member 'pV' implicitly has an 'any' type.
 giant.ts(537,17): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(538,18): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(539,12): error TS2300: Duplicate identifier 'pgF'.
 giant.ts(539,18): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(540,16): error TS2300: Duplicate identifier 'pgF'.
+giant.ts(540,16): error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
 giant.ts(541,12): error TS2300: Duplicate identifier 'psF'.
 giant.ts(541,27): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(542,16): error TS2300: Duplicate identifier 'psF'.
@@ -196,6 +404,7 @@ giant.ts(544,17): error TS2300: Duplicate identifier 'rgF'.
 giant.ts(545,13): error TS2300: Duplicate identifier 'rsF'.
 giant.ts(545,28): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(546,17): error TS2300: Duplicate identifier 'rsF'.
+giant.ts(547,12): error TS7008: Member 'tV' implicitly has an 'any' type.
 giant.ts(548,17): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(549,12): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(549,27): error TS1183: An implementation cannot be declared in ambient contexts.
@@ -203,35 +412,93 @@ giant.ts(550,16): error TS2300: Duplicate identifier 'tsF'.
 giant.ts(551,12): error TS2300: Duplicate identifier 'tgF'.
 giant.ts(551,18): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(552,16): error TS2300: Duplicate identifier 'tgF'.
+giant.ts(552,16): error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
+giant.ts(555,9): error TS7005: Variable 'V' implicitly has an 'any' type.
 giant.ts(556,18): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(556,21): error TS1036: Statements are not allowed in ambient contexts.
 giant.ts(558,24): error TS1183: An implementation cannot be declared in ambient contexts.
+giant.ts(559,16): error TS7008: Member 'pV' implicitly has an 'any' type.
 giant.ts(561,21): error TS1183: An implementation cannot be declared in ambient contexts.
+giant.ts(562,16): error TS7008: Member 'tV' implicitly has an 'any' type.
 giant.ts(563,21): error TS1183: An implementation cannot be declared in ambient contexts.
+giant.ts(567,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(569,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(570,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(571,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(572,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(573,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(578,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(580,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(581,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(582,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(583,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(584,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(587,9): error TS7008: Member '[p]' implicitly has an 'any' type.
 giant.ts(588,9): error TS1021: An index signature must have a type annotation.
 giant.ts(589,10): error TS1096: An index signature must have exactly one parameter.
+giant.ts(592,9): error TS7008: Member 'p' implicitly has an 'any' type.
+giant.ts(593,9): error TS7008: Member 'p1' implicitly has an 'any' type.
+giant.ts(597,9): error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(598,9): error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(600,12): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(601,12): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(601,17): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
 giant.ts(602,9): error TS2386: Overload signatures must all be optional or required.
+giant.ts(602,14): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(602,19): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
+giant.ts(605,13): error TS7005: Variable 'V' implicitly has an 'any' type.
 giant.ts(606,22): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(606,25): error TS1036: Statements are not allowed in ambient contexts.
+giant.ts(610,20): error TS7005: Variable 'eV' implicitly has an 'any' type.
 giant.ts(611,30): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(615,16): error TS1038: A 'declare' modifier cannot be used in an already ambient context.
+giant.ts(615,28): error TS7005: Variable 'eaV' implicitly has an 'any' type.
 giant.ts(616,16): error TS1038: A 'declare' modifier cannot be used in an already ambient context.
 giant.ts(616,39): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(617,16): error TS1038: A 'declare' modifier cannot be used in an already ambient context.
 giant.ts(618,16): error TS1038: A 'declare' modifier cannot be used in an already ambient context.
+giant.ts(620,16): error TS7005: Variable 'eV' implicitly has an 'any' type.
 giant.ts(621,26): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(623,24): error TS1183: An implementation cannot be declared in ambient contexts.
+giant.ts(624,16): error TS7008: Member 'pV' implicitly has an 'any' type.
 giant.ts(626,21): error TS1183: An implementation cannot be declared in ambient contexts.
+giant.ts(627,16): error TS7008: Member 'tV' implicitly has an 'any' type.
 giant.ts(628,21): error TS1183: An implementation cannot be declared in ambient contexts.
+giant.ts(632,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(634,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(634,10): error TS7006: Parameter 'p' implicitly has an 'any' type.
+giant.ts(635,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(636,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(637,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(638,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(639,9): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(644,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(646,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(647,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(648,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(649,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(650,9): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(653,9): error TS7008: Member '[p]' implicitly has an 'any' type.
 giant.ts(654,9): error TS1021: An index signature must have a type annotation.
 giant.ts(655,10): error TS1096: An index signature must have exactly one parameter.
+giant.ts(658,9): error TS7008: Member 'p' implicitly has an 'any' type.
+giant.ts(659,9): error TS7008: Member 'p1' implicitly has an 'any' type.
+giant.ts(663,9): error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(664,9): error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
+giant.ts(666,12): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(667,12): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(667,17): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
 giant.ts(668,9): error TS2386: Overload signatures must all be optional or required.
+giant.ts(668,14): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+giant.ts(668,19): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
+giant.ts(671,13): error TS7005: Variable 'V' implicitly has an 'any' type.
 giant.ts(672,22): error TS1183: An implementation cannot be declared in ambient contexts.
 giant.ts(672,25): error TS1036: Statements are not allowed in ambient contexts.
+giant.ts(675,20): error TS7005: Variable 'eV' implicitly has an 'any' type.
 giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient contexts.
 
 
-==== giant.ts (231 errors) ====
+==== giant.ts (498 errors) ====
     /*
         Prefixes
         p -> public
@@ -251,7 +518,11 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
     class C {
         constructor () { }
         public pV;
+               ~~
+!!! error TS7008: Member 'pV' implicitly has an 'any' type.
         private rV;
+                ~~
+!!! error TS7008: Member 'rV' implicitly has an 'any' type.
         public pF() { }
         private rF() { }
         public pgF() { }
@@ -260,6 +531,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
         public get pgF()
                    ~~~
 !!! error TS2300: Duplicate identifier 'pgF'.
+                   ~~~
+!!! error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                        ~
 !!! error TS1005: '{' expected.
         public psF(param:any) { }
@@ -276,6 +549,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
         private get rgF()
                     ~~~
 !!! error TS2300: Duplicate identifier 'rgF'.
+                    ~~~
+!!! error TS7033: Property 'rgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                         ~
 !!! error TS1005: '{' expected.
         private rsF(param:any) { }
@@ -287,6 +562,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
                                  ~
 !!! error TS1005: '{' expected.
         static tV;
+               ~~
+!!! error TS7008: Member 'tV' implicitly has an 'any' type.
         static tF() { }
         static tsF(param:any) { }
                ~~~
@@ -302,33 +579,65 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
         static get tgF()
                    ~~~
 !!! error TS2300: Duplicate identifier 'tgF'.
+                   ~~~
+!!! error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                        ~
 !!! error TS1005: '{' expected.
     }
     interface I {
         //Call Signature
         ();
+        ~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (): number;
         (p);
+        ~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+         ~
+!!! error TS7006: Parameter 'p' implicitly has an 'any' type.
         (p1: string);
+        ~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (p2?: string);
+        ~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (...p3: any[]);
+        ~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (p4: string, p5?: string);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (p6: string, ...p7: any[]);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         //(p8?: string, ...p9: any[]);
         //(p10:string, p8?: string, ...p9: any[]);
         
         //Construct Signature
         new ();
+        ~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (): number;
         new (p: string);
+        ~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (p2?: string);
+        ~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (...p3: any[]);
+        ~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (p4: string, p5?: string);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (p6: string, ...p7: any[]);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
     
         //Index Signature
         [p];
+        ~~~
+!!! error TS7008: Member '[p]' implicitly has an 'any' type.
         [p1: string];
         ~~~~~~~~~~~~~
 !!! error TS1021: An index signature must have a type annotation.
@@ -338,18 +647,36 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
     
         //Property Signature
         p;
+        ~
+!!! error TS7008: Member 'p' implicitly has an 'any' type.
         p1?;
+        ~~
+!!! error TS7008: Member 'p1' implicitly has an 'any' type.
         p2?: string;
         
         //Function Signature
         p3();
+        ~~~~~
+!!! error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
         p4? ();
+        ~~~~~~~
+!!! error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
         p5? (): void;
         p6(pa1): void;
+           ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
         p7(pa1, pa2): void;
+           ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
         p7? (pa1, pa2): void;
         ~~
 !!! error TS2386: Overload signatures must all be optional or required.
+             ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                  ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
     }
     module M {
         var V;
@@ -357,7 +684,11 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
         class C {
             constructor () { }
             public pV;
+                   ~~
+!!! error TS7008: Member 'pV' implicitly has an 'any' type.
             private rV;
+                    ~~
+!!! error TS7008: Member 'rV' implicitly has an 'any' type.
             public pF() { }
             private rF() { }
             public pgF() { }
@@ -366,6 +697,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             public get pgF()
                        ~~~
 !!! error TS2300: Duplicate identifier 'pgF'.
+                       ~~~
+!!! error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                            ~
 !!! error TS1005: '{' expected.
             public psF(param:any) { }
@@ -382,6 +715,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             private get rgF()
                         ~~~
 !!! error TS2300: Duplicate identifier 'rgF'.
+                        ~~~
+!!! error TS7033: Property 'rgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                             ~
 !!! error TS1005: '{' expected.
             private rsF(param:any) { }
@@ -393,6 +728,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
                                      ~
 !!! error TS1005: '{' expected.
             static tV;
+                   ~~
+!!! error TS7008: Member 'tV' implicitly has an 'any' type.
             static tF() { }
             static tsF(param:any) { }
                    ~~~
@@ -408,33 +745,65 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             static get tgF()
                        ~~~
 !!! error TS2300: Duplicate identifier 'tgF'.
+                       ~~~
+!!! error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                            ~
 !!! error TS1005: '{' expected.
         }
         interface I {
             //Call Signature
             ();
+            ~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (): number;
             (p);
+            ~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+             ~
+!!! error TS7006: Parameter 'p' implicitly has an 'any' type.
             (p1: string);
+            ~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p2?: string);
+            ~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (...p3: any[]);
+            ~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p4: string, p5?: string);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p6: string, ...p7: any[]);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             //(p8?: string, ...p9: any[]);
             //(p10:string, p8?: string, ...p9: any[]);
         
             //Construct Signature
             new ();
+            ~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (): number;
             new (p: string);
+            ~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p2?: string);
+            ~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (...p3: any[]);
+            ~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p4: string, p5?: string);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p6: string, ...p7: any[]);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
     
             //Index Signature
             [p];
+            ~~~
+!!! error TS7008: Member '[p]' implicitly has an 'any' type.
             [p1: string];
             ~~~~~~~~~~~~~
 !!! error TS1021: An index signature must have a type annotation.
@@ -444,18 +813,36 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
     
             //Property Signature
             p;
+            ~
+!!! error TS7008: Member 'p' implicitly has an 'any' type.
             p1?;
+            ~~
+!!! error TS7008: Member 'p1' implicitly has an 'any' type.
             p2?: string;
         
             //Function Signature
             p3();
+            ~~~~~
+!!! error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
             p4? ();
+            ~~~~~~~
+!!! error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
             p5? (): void;
             p6(pa1): void;
+               ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
             p7(pa1, pa2): void;
+               ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                    ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
             p7? (pa1, pa2): void;
             ~~
 !!! error TS2386: Overload signatures must all be optional or required.
+                 ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                      ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
         }
         module M {
             var V;
@@ -464,11 +851,15 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             interface I { };
             module M { };
             export var eV;
+                       ~~
+!!! error TS7005: Variable 'eV' implicitly has an 'any' type.
             export function eF() { };
             export class eC { };
             export interface eI { };
             export module eM { };
             export declare var eaV;
+                               ~~~
+!!! error TS7005: Variable 'eaV' implicitly has an 'any' type.
             export declare function eaF() { };
                                           ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -476,11 +867,17 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             export declare module eaM { };
         }
         export var eV;
+                   ~~
+!!! error TS7005: Variable 'eV' implicitly has an 'any' type.
         export function eF() { };
         export class eC {
             constructor () { }
             public pV;
+                   ~~
+!!! error TS7008: Member 'pV' implicitly has an 'any' type.
             private rV;
+                    ~~
+!!! error TS7008: Member 'rV' implicitly has an 'any' type.
             public pF() { }
             private rF() { }
             public pgF() { }
@@ -489,6 +886,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             public get pgF()
                        ~~~
 !!! error TS2300: Duplicate identifier 'pgF'.
+                       ~~~
+!!! error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                            ~
 !!! error TS1005: '{' expected.
             public psF(param:any) { }
@@ -505,6 +904,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             private get rgF()
                         ~~~
 !!! error TS2300: Duplicate identifier 'rgF'.
+                        ~~~
+!!! error TS7033: Property 'rgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                             ~
 !!! error TS1005: '{' expected.
             private rsF(param:any) { }
@@ -516,6 +917,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
                                      ~
 !!! error TS1005: '{' expected.
             static tV;
+                   ~~
+!!! error TS7008: Member 'tV' implicitly has an 'any' type.
             static tF() { }
             static tsF(param:any) { }
                    ~~~
@@ -531,33 +934,65 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             static get tgF()
                        ~~~
 !!! error TS2300: Duplicate identifier 'tgF'.
+                       ~~~
+!!! error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                            ~
 !!! error TS1005: '{' expected.
         }
         export interface eI {
             //Call Signature
             ();
+            ~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (): number;
             (p);
+            ~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+             ~
+!!! error TS7006: Parameter 'p' implicitly has an 'any' type.
             (p1: string);
+            ~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p2?: string);
+            ~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (...p3: any[]);
+            ~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p4: string, p5?: string);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p6: string, ...p7: any[]);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             //(p8?: string, ...p9: any[]);
             //(p10:string, p8?: string, ...p9: any[]);
         
             //Construct Signature
             new ();
+            ~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (): number;
             new (p: string);
+            ~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p2?: string);
+            ~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (...p3: any[]);
+            ~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p4: string, p5?: string);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p6: string, ...p7: any[]);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
     
             //Index Signature
             [p];
+            ~~~
+!!! error TS7008: Member '[p]' implicitly has an 'any' type.
             [p1: string];
             ~~~~~~~~~~~~~
 !!! error TS1021: An index signature must have a type annotation.
@@ -567,18 +1002,36 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
     
             //Property Signature
             p;
+            ~
+!!! error TS7008: Member 'p' implicitly has an 'any' type.
             p1?;
+            ~~
+!!! error TS7008: Member 'p1' implicitly has an 'any' type.
             p2?: string;
         
             //Function Signature
             p3();
+            ~~~~~
+!!! error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
             p4? ();
+            ~~~~~~~
+!!! error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
             p5? (): void;
             p6(pa1): void;
+               ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
             p7(pa1, pa2): void;
+               ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                    ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
             p7? (pa1, pa2): void;
             ~~
 !!! error TS2386: Overload signatures must all be optional or required.
+                 ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                      ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
         }
         export module eM {
             var V;
@@ -587,11 +1040,15 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             interface I { };
             module M { };
             export var eV;
+                       ~~
+!!! error TS7005: Variable 'eV' implicitly has an 'any' type.
             export function eF() { };
             export class eC { };
             export interface eI { };
             export module eM { };
             export declare var eaV;
+                               ~~~
+!!! error TS7005: Variable 'eaV' implicitly has an 'any' type.
             export declare function eaF() { };
                                           ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -599,6 +1056,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             export declare module eaM { };
         }
         export declare var eaV;
+                           ~~~
+!!! error TS7005: Variable 'eaV' implicitly has an 'any' type.
         export declare function eaF() { };
                                       ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -607,6 +1066,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
                            ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
             public pV;
+                   ~~
+!!! error TS7008: Member 'pV' implicitly has an 'any' type.
             private rV;
             public pF() { }
                         ~
@@ -622,6 +1083,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             public get pgF()
                        ~~~
 !!! error TS2300: Duplicate identifier 'pgF'.
+                       ~~~
+!!! error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
             public psF(param:any) { }
                    ~~~
 !!! error TS2300: Duplicate identifier 'psF'.
@@ -647,6 +1110,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
                         ~~~
 !!! error TS2300: Duplicate identifier 'rsF'.
             static tV;
+                   ~~
+!!! error TS7008: Member 'tV' implicitly has an 'any' type.
             static tF() { }
                         ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -666,9 +1131,13 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             static get tgF()
                        ~~~
 !!! error TS2300: Duplicate identifier 'tgF'.
+                       ~~~
+!!! error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
         }
         export declare module eaM {
             var V;
+                ~
+!!! error TS7005: Variable 'V' implicitly has an 'any' type.
             function F() { };
                          ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -678,6 +1147,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             interface I { }
             module M { }
             export var eV;
+                       ~~
+!!! error TS7005: Variable 'eV' implicitly has an 'any' type.
             export function eF() { };
                                  ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -687,11 +1158,17 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
         }
     }
     export var eV;
+               ~~
+!!! error TS7005: Variable 'eV' implicitly has an 'any' type.
     export function eF() { };
     export class eC {
         constructor () { }
         public pV;
+               ~~
+!!! error TS7008: Member 'pV' implicitly has an 'any' type.
         private rV;
+                ~~
+!!! error TS7008: Member 'rV' implicitly has an 'any' type.
         public pF() { }
         private rF() { }
         public pgF() { }
@@ -700,6 +1177,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
         public get pgF()
                    ~~~
 !!! error TS2300: Duplicate identifier 'pgF'.
+                   ~~~
+!!! error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                        ~
 !!! error TS1005: '{' expected.
         public psF(param:any) { }
@@ -716,6 +1195,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
         private get rgF()
                     ~~~
 !!! error TS2300: Duplicate identifier 'rgF'.
+                    ~~~
+!!! error TS7033: Property 'rgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                         ~
 !!! error TS1005: '{' expected.
         private rsF(param:any) { }
@@ -727,6 +1208,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
                                  ~
 !!! error TS1005: '{' expected.
         static tV;
+               ~~
+!!! error TS7008: Member 'tV' implicitly has an 'any' type.
         static tF() { }
         static tsF(param:any) { }
                ~~~
@@ -742,33 +1225,65 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
         static get tgF()
                    ~~~
 !!! error TS2300: Duplicate identifier 'tgF'.
+                   ~~~
+!!! error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                        ~
 !!! error TS1005: '{' expected.
     }
     export interface eI {
         //Call Signature
         ();
+        ~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (): number;
         (p);
+        ~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+         ~
+!!! error TS7006: Parameter 'p' implicitly has an 'any' type.
         (p1: string);
+        ~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (p2?: string);
+        ~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (...p3: any[]);
+        ~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (p4: string, p5?: string);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (p6: string, ...p7: any[]);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         //(p8?: string, ...p9: any[]);
         //(p10:string, p8?: string, ...p9: any[]);
         
         //Construct Signature
         new ();
+        ~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (): number;
         new (p: string);
+        ~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (p2?: string);
+        ~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (...p3: any[]);
+        ~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (p4: string, p5?: string);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (p6: string, ...p7: any[]);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
     
         //Index Signature
         [p];
+        ~~~
+!!! error TS7008: Member '[p]' implicitly has an 'any' type.
         [p1: string];
         ~~~~~~~~~~~~~
 !!! error TS1021: An index signature must have a type annotation.
@@ -778,18 +1293,36 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
     
         //Property Signature
         p;
+        ~
+!!! error TS7008: Member 'p' implicitly has an 'any' type.
         p1?;
+        ~~
+!!! error TS7008: Member 'p1' implicitly has an 'any' type.
         p2?: string;
         
         //Function Signature
         p3();
+        ~~~~~
+!!! error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
         p4? ();
+        ~~~~~~~
+!!! error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
         p5? (): void;
         p6(pa1): void;
+           ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
         p7(pa1, pa2): void;
+           ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
         p7? (pa1, pa2): void;
         ~~
 !!! error TS2386: Overload signatures must all be optional or required.
+             ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                  ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
     }
     export module eM {
         var V;
@@ -797,7 +1330,11 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
         class C {
             constructor () { }
             public pV;
+                   ~~
+!!! error TS7008: Member 'pV' implicitly has an 'any' type.
             private rV;
+                    ~~
+!!! error TS7008: Member 'rV' implicitly has an 'any' type.
             public pF() { }
             private rF() { }
             public pgF() { }
@@ -806,6 +1343,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             public get pgF()
                        ~~~
 !!! error TS2300: Duplicate identifier 'pgF'.
+                       ~~~
+!!! error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                            ~
 !!! error TS1005: '{' expected.
             public psF(param:any) { }
@@ -822,6 +1361,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             private get rgF()
                         ~~~
 !!! error TS2300: Duplicate identifier 'rgF'.
+                        ~~~
+!!! error TS7033: Property 'rgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                             ~
 !!! error TS1005: '{' expected.
             private rsF(param:any) { }
@@ -833,6 +1374,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
                                      ~
 !!! error TS1005: '{' expected.
             static tV;
+                   ~~
+!!! error TS7008: Member 'tV' implicitly has an 'any' type.
             static tF() { }
             static tsF(param:any) { }
                    ~~~
@@ -848,33 +1391,65 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             static get tgF()
                        ~~~
 !!! error TS2300: Duplicate identifier 'tgF'.
+                       ~~~
+!!! error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                            ~
 !!! error TS1005: '{' expected.
         }
         interface I {
             //Call Signature
             ();
+            ~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (): number;
             (p);
+            ~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+             ~
+!!! error TS7006: Parameter 'p' implicitly has an 'any' type.
             (p1: string);
+            ~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p2?: string);
+            ~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (...p3: any[]);
+            ~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p4: string, p5?: string);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p6: string, ...p7: any[]);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             //(p8?: string, ...p9: any[]);
             //(p10:string, p8?: string, ...p9: any[]);
         
             //Construct Signature
             new ();
+            ~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (): number;
             new (p: string);
+            ~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p2?: string);
+            ~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (...p3: any[]);
+            ~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p4: string, p5?: string);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p6: string, ...p7: any[]);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
     
             //Index Signature
             [p];
+            ~~~
+!!! error TS7008: Member '[p]' implicitly has an 'any' type.
             [p1: string];
             ~~~~~~~~~~~~~
 !!! error TS1021: An index signature must have a type annotation.
@@ -884,18 +1459,36 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
     
             //Property Signature
             p;
+            ~
+!!! error TS7008: Member 'p' implicitly has an 'any' type.
             p1?;
+            ~~
+!!! error TS7008: Member 'p1' implicitly has an 'any' type.
             p2?: string;
         
             //Function Signature
             p3();
+            ~~~~~
+!!! error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
             p4? ();
+            ~~~~~~~
+!!! error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
             p5? (): void;
             p6(pa1): void;
+               ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
             p7(pa1, pa2): void;
+               ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                    ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
             p7? (pa1, pa2): void;
             ~~
 !!! error TS2386: Overload signatures must all be optional or required.
+                 ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                      ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
         }
         module M {
             var V;
@@ -904,11 +1497,15 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             interface I { };
             module M { };
             export var eV;
+                       ~~
+!!! error TS7005: Variable 'eV' implicitly has an 'any' type.
             export function eF() { };
             export class eC { };
             export interface eI { };
             export module eM { };
             export declare var eaV;
+                               ~~~
+!!! error TS7005: Variable 'eaV' implicitly has an 'any' type.
             export declare function eaF() { };
                                           ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -916,11 +1513,17 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             export declare module eaM { };
         }
         export var eV;
+                   ~~
+!!! error TS7005: Variable 'eV' implicitly has an 'any' type.
         export function eF() { };
         export class eC {
             constructor () { }
             public pV;
+                   ~~
+!!! error TS7008: Member 'pV' implicitly has an 'any' type.
             private rV;
+                    ~~
+!!! error TS7008: Member 'rV' implicitly has an 'any' type.
             public pF() { }
             private rF() { }
             public pgF() { }
@@ -929,6 +1532,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             public get pgF()
                        ~~~
 !!! error TS2300: Duplicate identifier 'pgF'.
+                       ~~~
+!!! error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                            ~
 !!! error TS1005: '{' expected.
             public psF(param:any) { }
@@ -945,6 +1550,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             private get rgF()
                         ~~~
 !!! error TS2300: Duplicate identifier 'rgF'.
+                        ~~~
+!!! error TS7033: Property 'rgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                             ~
 !!! error TS1005: '{' expected.
             private rsF(param:any) { }
@@ -956,6 +1563,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
                                      ~
 !!! error TS1005: '{' expected.
             static tV;
+                   ~~
+!!! error TS7008: Member 'tV' implicitly has an 'any' type.
             static tF() { }
             static tsF(param:any) { }
                    ~~~
@@ -971,33 +1580,65 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             static get tgF()
                        ~~~
 !!! error TS2300: Duplicate identifier 'tgF'.
+                       ~~~
+!!! error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
                            ~
 !!! error TS1005: '{' expected.
         }
         export interface eI {
             //Call Signature
             ();
+            ~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (): number;
             (p);
+            ~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+             ~
+!!! error TS7006: Parameter 'p' implicitly has an 'any' type.
             (p1: string);
+            ~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p2?: string);
+            ~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (...p3: any[]);
+            ~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p4: string, p5?: string);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p6: string, ...p7: any[]);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             //(p8?: string, ...p9: any[]);
             //(p10:string, p8?: string, ...p9: any[]);
         
             //Construct Signature
             new ();
+            ~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (): number;
             new (p: string);
+            ~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p2?: string);
+            ~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (...p3: any[]);
+            ~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p4: string, p5?: string);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p6: string, ...p7: any[]);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
     
             //Index Signature
             [p];
+            ~~~
+!!! error TS7008: Member '[p]' implicitly has an 'any' type.
             [p1: string];
             ~~~~~~~~~~~~~
 !!! error TS1021: An index signature must have a type annotation.
@@ -1007,18 +1648,36 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
     
             //Property Signature
             p;
+            ~
+!!! error TS7008: Member 'p' implicitly has an 'any' type.
             p1?;
+            ~~
+!!! error TS7008: Member 'p1' implicitly has an 'any' type.
             p2?: string;
         
             //Function Signature
             p3();
+            ~~~~~
+!!! error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
             p4? ();
+            ~~~~~~~
+!!! error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
             p5? (): void;
             p6(pa1): void;
+               ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
             p7(pa1, pa2): void;
+               ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                    ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
             p7? (pa1, pa2): void;
             ~~
 !!! error TS2386: Overload signatures must all be optional or required.
+                 ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                      ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
         }
         export module eM {
             var V;
@@ -1027,11 +1686,15 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             interface I { };
             module M { };
             export var eV;
+                       ~~
+!!! error TS7005: Variable 'eV' implicitly has an 'any' type.
             export function eF() { };
             export class eC { };
             export interface eI { };
             export module eM { };
             export declare var eaV;
+                               ~~~
+!!! error TS7005: Variable 'eaV' implicitly has an 'any' type.
             export declare function eaF() { };
                                           ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -1039,6 +1702,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             export declare module eaM { };
         }
         export declare var eaV;
+                           ~~~
+!!! error TS7005: Variable 'eaV' implicitly has an 'any' type.
         export declare function eaF() { };
                                       ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -1047,6 +1712,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
                            ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
             public pV;
+                   ~~
+!!! error TS7008: Member 'pV' implicitly has an 'any' type.
             private rV;
             public pF() { }
                         ~
@@ -1062,6 +1729,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             public get pgF()
                        ~~~
 !!! error TS2300: Duplicate identifier 'pgF'.
+                       ~~~
+!!! error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
             public psF(param:any) { }
                    ~~~
 !!! error TS2300: Duplicate identifier 'psF'.
@@ -1087,6 +1756,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
                         ~~~
 !!! error TS2300: Duplicate identifier 'rsF'.
             static tV;
+                   ~~
+!!! error TS7008: Member 'tV' implicitly has an 'any' type.
             static tF() { }
                         ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -1106,9 +1777,13 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             static get tgF()
                        ~~~
 !!! error TS2300: Duplicate identifier 'tgF'.
+                       ~~~
+!!! error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
         }
         export declare module eaM {
             var V;
+                ~
+!!! error TS7005: Variable 'V' implicitly has an 'any' type.
             function F() { };
                          ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -1118,6 +1793,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             interface I { }
             module M { }
             export var eV;
+                       ~~
+!!! error TS7005: Variable 'eV' implicitly has an 'any' type.
             export function eF() { };
                                  ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -1127,6 +1804,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
         }
     }
     export declare var eaV;
+                       ~~~
+!!! error TS7005: Variable 'eaV' implicitly has an 'any' type.
     export declare function eaF() { };
                                   ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -1135,6 +1814,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
                        ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
         public pV;
+               ~~
+!!! error TS7008: Member 'pV' implicitly has an 'any' type.
         private rV;
         public pF() { }
                     ~
@@ -1150,6 +1831,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
         public get pgF()
                    ~~~
 !!! error TS2300: Duplicate identifier 'pgF'.
+                   ~~~
+!!! error TS7033: Property 'pgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
         public psF(param:any) { }
                ~~~
 !!! error TS2300: Duplicate identifier 'psF'.
@@ -1175,6 +1858,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
                     ~~~
 !!! error TS2300: Duplicate identifier 'rsF'.
         static tV;
+               ~~
+!!! error TS7008: Member 'tV' implicitly has an 'any' type.
         static tF() { }
                     ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -1194,9 +1879,13 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
         static get tgF()
                    ~~~
 !!! error TS2300: Duplicate identifier 'tgF'.
+                   ~~~
+!!! error TS7033: Property 'tgF' implicitly has type 'any', because its get accessor lacks a return type annotation.
     }
     export declare module eaM {
         var V;
+            ~
+!!! error TS7005: Variable 'V' implicitly has an 'any' type.
         function F() { };
                      ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -1207,11 +1896,15 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
                            ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
             public pV;
+                   ~~
+!!! error TS7008: Member 'pV' implicitly has an 'any' type.
             private rV;
             public pF() { }
                         ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
             static tV;
+                   ~~
+!!! error TS7008: Member 'tV' implicitly has an 'any' type.
             static tF() { }
                         ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -1219,26 +1912,52 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
         interface I {
             //Call Signature
             ();
+            ~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (): number;
             (p: string);
+            ~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p2?: string);
+            ~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (...p3: any[]);
+            ~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p4: string, p5?: string);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p6: string, ...p7: any[]);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             //(p8?: string, ...p9: any[]);
             //(p10:string, p8?: string, ...p9: any[]);
         
             //Construct Signature
             new ();
+            ~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (): number;
             new (p: string);
+            ~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p2?: string);
+            ~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (...p3: any[]);
+            ~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p4: string, p5?: string);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p6: string, ...p7: any[]);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
     
             //Index Signature
             [p];
+            ~~~
+!!! error TS7008: Member '[p]' implicitly has an 'any' type.
             [p1: string];
             ~~~~~~~~~~~~~
 !!! error TS1021: An index signature must have a type annotation.
@@ -1248,21 +1967,41 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
     
             //Property Signature
             p;
+            ~
+!!! error TS7008: Member 'p' implicitly has an 'any' type.
             p1?;
+            ~~
+!!! error TS7008: Member 'p1' implicitly has an 'any' type.
             p2?: string;
         
             //Function Signature
             p3();
+            ~~~~~
+!!! error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
             p4? ();
+            ~~~~~~~
+!!! error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
             p5? (): void;
             p6(pa1): void;
+               ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
             p7(pa1, pa2): void;
+               ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                    ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
             p7? (pa1, pa2): void;
             ~~
 !!! error TS2386: Overload signatures must all be optional or required.
+                 ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                      ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
         }
         module M {
             var V;
+                ~
+!!! error TS7005: Variable 'V' implicitly has an 'any' type.
             function F() { };
                          ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -1272,6 +2011,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             interface I { }
             module M { }
             export var eV;
+                       ~~
+!!! error TS7005: Variable 'eV' implicitly has an 'any' type.
             export function eF() { };
                                  ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -1281,6 +2022,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             export declare var eaV
                    ~~~~~~~
 !!! error TS1038: A 'declare' modifier cannot be used in an already ambient context.
+                               ~~~
+!!! error TS7005: Variable 'eaV' implicitly has an 'any' type.
             export declare function eaF() { };
                    ~~~~~~~
 !!! error TS1038: A 'declare' modifier cannot be used in an already ambient context.
@@ -1294,6 +2037,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
 !!! error TS1038: A 'declare' modifier cannot be used in an already ambient context.
         }
         export var eV;
+                   ~~
+!!! error TS7005: Variable 'eV' implicitly has an 'any' type.
         export function eF() { };
                              ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -1302,11 +2047,15 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
                            ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
             public pV;
+                   ~~
+!!! error TS7008: Member 'pV' implicitly has an 'any' type.
             private rV;
             public pF() { }
                         ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
             static tV
+                   ~~
+!!! error TS7008: Member 'tV' implicitly has an 'any' type.
             static tF() { }
                         ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -1314,27 +2063,57 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
         export interface eI {
             //Call Signature
             ();
+            ~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (): number;
             (p);
+            ~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+             ~
+!!! error TS7006: Parameter 'p' implicitly has an 'any' type.
             (p1: string);
+            ~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p2?: string);
+            ~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (...p3: any[]);
+            ~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p4: string, p5?: string);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             (p6: string, ...p7: any[]);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
             //(p8?: string, ...p9: any[]);
             //(p10:string, p8?: string, ...p9: any[]);
         
             //Construct Signature
             new ();
+            ~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (): number;
             new (p: string);
+            ~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p2?: string);
+            ~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (...p3: any[]);
+            ~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p4: string, p5?: string);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
             new (p6: string, ...p7: any[]);
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
     
             //Index Signature
             [p];
+            ~~~
+!!! error TS7008: Member '[p]' implicitly has an 'any' type.
             [p1: string];
             ~~~~~~~~~~~~~
 !!! error TS1021: An index signature must have a type annotation.
@@ -1344,21 +2123,41 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
     
             //Property Signature
             p;
+            ~
+!!! error TS7008: Member 'p' implicitly has an 'any' type.
             p1?;
+            ~~
+!!! error TS7008: Member 'p1' implicitly has an 'any' type.
             p2?: string;
         
             //Function Signature
             p3();
+            ~~~~~
+!!! error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
             p4? ();
+            ~~~~~~~
+!!! error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
             p5? (): void;
             p6(pa1): void;
+               ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
             p7(pa1, pa2): void;
+               ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                    ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
             p7? (pa1, pa2): void;
             ~~
 !!! error TS2386: Overload signatures must all be optional or required.
+                 ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                      ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
         }
         export module eM {
             var V;
+                ~
+!!! error TS7005: Variable 'V' implicitly has an 'any' type.
             function F() { };
                          ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.
@@ -1367,6 +2166,8 @@ giant.ts(676,30): error TS1183: An implementation cannot be declared in ambient 
             class C { }
             module M { }
             export var eV;
+                       ~~
+!!! error TS7005: Variable 'eV' implicitly has an 'any' type.
             export function eF() { };
                                  ~
 !!! error TS1183: An implementation cannot be declared in ambient contexts.

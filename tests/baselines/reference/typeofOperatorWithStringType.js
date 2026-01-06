@@ -60,6 +60,7 @@ z: typeof A.foo;
 z: typeof M.n;
 
 //// [typeofOperatorWithStringType.js]
+"use strict";
 // typeof  operator on string type
 var STRING;
 var STRING1 = ["", "abc"];

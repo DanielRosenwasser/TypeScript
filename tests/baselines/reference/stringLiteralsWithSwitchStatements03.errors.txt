@@ -1,22 +1,26 @@
+stringLiteralsWithSwitchStatements03.ts(7,9): error TS2454: Variable 'x' is used before being assigned.
 stringLiteralsWithSwitchStatements03.ts(10,10): error TS2678: Type '"bar" | "baz"' is not comparable to type '"foo"'.
   Type '"baz"' is not comparable to type '"foo"'.
 stringLiteralsWithSwitchStatements03.ts(10,34): error TS2872: This kind of expression is always truthy.
 stringLiteralsWithSwitchStatements03.ts(12,10): error TS2678: Type '"bar"' is not comparable to type '"foo"'.
 stringLiteralsWithSwitchStatements03.ts(14,10): error TS2678: Type '"baz"' is not comparable to type '"foo"'.
+stringLiteralsWithSwitchStatements03.ts(14,11): error TS2454: Variable 'x' is used before being assigned.
 stringLiteralsWithSwitchStatements03.ts(14,11): error TS2695: Left side of comma operator is unused and has no side effects.
 stringLiteralsWithSwitchStatements03.ts(14,11): error TS2695: Left side of comma operator is unused and has no side effects.
+stringLiteralsWithSwitchStatements03.ts(14,14): error TS2454: Variable 'y' is used before being assigned.
+stringLiteralsWithSwitchStatements03.ts(16,9): error TS2454: Variable 'y' is used before being assigned.
 stringLiteralsWithSwitchStatements03.ts(18,12): error TS2872: This kind of expression is always truthy.
-stringLiteralsWithSwitchStatements03.ts(20,10): error TS2678: Type '"bar" | "baz"' is not comparable to type '"foo"'.
-  Type '"baz"' is not comparable to type '"foo"'.
+stringLiteralsWithSwitchStatements03.ts(20,10): error TS2678: Type '"bar"' is not comparable to type '"foo"'.
 stringLiteralsWithSwitchStatements03.ts(20,12): error TS2872: This kind of expression is always truthy.
-stringLiteralsWithSwitchStatements03.ts(22,10): error TS2678: Type '"bar" | "baz"' is not comparable to type '"foo"'.
-  Type '"baz"' is not comparable to type '"foo"'.
+stringLiteralsWithSwitchStatements03.ts(22,10): error TS2454: Variable 'z' is used before being assigned.
+stringLiteralsWithSwitchStatements03.ts(22,10): error TS2678: Type '"bar"' is not comparable to type '"foo"'.
 stringLiteralsWithSwitchStatements03.ts(23,10): error TS2872: This kind of expression is always truthy.
-stringLiteralsWithSwitchStatements03.ts(23,10): error TS2678: Type '"bar" | "baz"' is not comparable to type '"foo"'.
-  Type '"baz"' is not comparable to type '"foo"'.
+stringLiteralsWithSwitchStatements03.ts(23,10): error TS2678: Type '"baz"' is not comparable to type '"foo"'.
+stringLiteralsWithSwitchStatements03.ts(23,19): error TS2454: Variable 'z' is used before being assigned.
+stringLiteralsWithSwitchStatements03.ts(24,9): error TS2454: Variable 'z' is used before being assigned.
 
 
-==== stringLiteralsWithSwitchStatements03.ts (12 errors) ====
+==== stringLiteralsWithSwitchStatements03.ts (19 errors) ====
     let x: "foo";
     let y: "foo" | "bar"; 
     let z: "bar";
@@ -24,6 +28,8 @@ stringLiteralsWithSwitchStatements03.ts(23,10): error TS2678: Type '"bar" | "baz
     declare function randBool(): boolean;
     
     switch (x) {
+            ~
+!!! error TS2454: Variable 'x' is used before being assigned.
         case randBool() ? "foo" : "baz":
             break;
         case (randBool() ? ("bar") : "baz" ? "bar" : "baz"):
@@ -41,11 +47,17 @@ stringLiteralsWithSwitchStatements03.ts(23,10): error TS2678: Type '"bar" | "baz
              ~~~~~~~~~~~~~~~
 !!! error TS2678: Type '"baz"' is not comparable to type '"foo"'.
               ~
+!!! error TS2454: Variable 'x' is used before being assigned.
+              ~
 !!! error TS2695: Left side of comma operator is unused and has no side effects.
               ~~~~
 !!! error TS2695: Left side of comma operator is unused and has no side effects.
+                 ~
+!!! error TS2454: Variable 'y' is used before being assigned.
             x;
             y;
+            ~
+!!! error TS2454: Variable 'y' is used before being assigned.
             break;
         case (("foo" || ("bar"))):
                ~~~~~
@@ -53,22 +65,25 @@ stringLiteralsWithSwitchStatements03.ts(23,10): error TS2678: Type '"bar" | "baz
             break;
         case (("bar" || ("baz"))):
              ~~~~~~~~~~~~~~~~~~~~
-!!! error TS2678: Type '"bar" | "baz"' is not comparable to type '"foo"'.
-!!! error TS2678:   Type '"baz"' is not comparable to type '"foo"'.
+!!! error TS2678: Type '"bar"' is not comparable to type '"foo"'.
                ~~~~~
 !!! error TS2872: This kind of expression is always truthy.
             break;
         case z || "baz":
+             ~
+!!! error TS2454: Variable 'z' is used before being assigned.
              ~~~~~~~~~~
-!!! error TS2678: Type '"bar" | "baz"' is not comparable to type '"foo"'.
-!!! error TS2678:   Type '"baz"' is not comparable to type '"foo"'.
+!!! error TS2678: Type '"bar"' is not comparable to type '"foo"'.
         case "baz" || z:
              ~~~~~
 !!! error TS2872: This kind of expression is always truthy.
              ~~~~~~~~~~
-!!! error TS2678: Type '"bar" | "baz"' is not comparable to type '"foo"'.
-!!! error TS2678:   Type '"baz"' is not comparable to type '"foo"'.
+!!! error TS2678: Type '"baz"' is not comparable to type '"foo"'.
+                      ~
+!!! error TS2454: Variable 'z' is used before being assigned.
             z;
+            ~
+!!! error TS2454: Variable 'z' is used before being assigned.
             break;
     }
     

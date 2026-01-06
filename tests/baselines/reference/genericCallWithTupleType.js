@@ -28,6 +28,7 @@ i2.tuple1 = [{}];
 
 
 //// [genericCallWithTupleType.js]
+"use strict";
 var i1;
 var i2;
 // no error

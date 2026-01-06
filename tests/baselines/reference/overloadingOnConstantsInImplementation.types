@@ -23,4 +23,5 @@ function foo(a: 'hi', x: any) {
 >a : "hi"
 >  : ^^^^
 >x : any
+>  : ^^^
 }

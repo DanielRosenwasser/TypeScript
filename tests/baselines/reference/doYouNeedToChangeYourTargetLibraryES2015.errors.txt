@@ -11,7 +11,13 @@ doYouNeedToChangeYourTargetLibraryES2015.ts(12,38): error TS2583: Cannot find na
 doYouNeedToChangeYourTargetLibraryES2015.ts(13,24): error TS2583: Cannot find name 'Reflect'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
 doYouNeedToChangeYourTargetLibraryES2015.ts(14,35): error TS2583: Cannot find name 'Reflect'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
 doYouNeedToChangeYourTargetLibraryES2015.ts(15,28): error TS2550: Property 'find' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+doYouNeedToChangeYourTargetLibraryES2015.ts(15,34): error TS7006: Parameter 'val' implicitly has an 'any' type.
+doYouNeedToChangeYourTargetLibraryES2015.ts(15,39): error TS7006: Parameter 'idx' implicitly has an 'any' type.
+doYouNeedToChangeYourTargetLibraryES2015.ts(15,44): error TS7006: Parameter 'obj' implicitly has an 'any' type.
 doYouNeedToChangeYourTargetLibraryES2015.ts(18,33): error TS2550: Property 'findIndex' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+doYouNeedToChangeYourTargetLibraryES2015.ts(18,44): error TS7006: Parameter 'val' implicitly has an 'any' type.
+doYouNeedToChangeYourTargetLibraryES2015.ts(18,49): error TS7006: Parameter 'idx' implicitly has an 'any' type.
+doYouNeedToChangeYourTargetLibraryES2015.ts(18,54): error TS7006: Parameter 'obj' implicitly has an 'any' type.
 doYouNeedToChangeYourTargetLibraryES2015.ts(21,28): error TS2550: Property 'fill' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
 doYouNeedToChangeYourTargetLibraryES2015.ts(22,34): error TS2550: Property 'copyWithin' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
 doYouNeedToChangeYourTargetLibraryES2015.ts(23,31): error TS2550: Property 'entries' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
@@ -84,7 +90,7 @@ doYouNeedToChangeYourTargetLibraryES2015.ts(90,33): error TS2550: Property 'stic
 doYouNeedToChangeYourTargetLibraryES2015.ts(91,34): error TS2550: Property 'unicode' does not exist on type 'RegExp'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
 
 
-==== doYouNeedToChangeYourTargetLibraryES2015.ts (84 errors) ====
+==== doYouNeedToChangeYourTargetLibraryES2015.ts (90 errors) ====
     // es2015
     const noOp = () => {};
     const testReflectApply = Reflect.apply(noOp, this, []);
@@ -126,11 +132,23 @@ doYouNeedToChangeYourTargetLibraryES2015.ts(91,34): error TS2550: Property 'unic
     const testArrayFind = [""].find((val, idx, obj) => {
                                ~~~~
 !!! error TS2550: Property 'find' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+                                     ~~~
+!!! error TS7006: Parameter 'val' implicitly has an 'any' type.
+                                          ~~~
+!!! error TS7006: Parameter 'idx' implicitly has an 'any' type.
+                                               ~~~
+!!! error TS7006: Parameter 'obj' implicitly has an 'any' type.
         return true;
     });
     const testArrayFindIndex = [""].findIndex((val, idx, obj) => {
                                     ~~~~~~~~~
 !!! error TS2550: Property 'findIndex' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+                                               ~~~
+!!! error TS7006: Parameter 'val' implicitly has an 'any' type.
+                                                    ~~~
+!!! error TS7006: Parameter 'idx' implicitly has an 'any' type.
+                                                         ~~~
+!!! error TS7006: Parameter 'obj' implicitly has an 'any' type.
         return true;
     });
     const testArrayFill = [""].fill("fill");

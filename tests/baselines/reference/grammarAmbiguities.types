@@ -2,14 +2,14 @@
 
 === grammarAmbiguities.ts ===
 function f(n: any) { return null; }
->f : (n: any) => any
->  : ^ ^^   ^^^^^^^^
+>f : (n: any) => null
+>  : ^ ^^   ^^^^^^^^^
 >n : any
 >  : ^^^
 
 function g<A, B>(x: any) { return null; }
->g : <A, B>(x: any) => any
->  : ^ ^^ ^^ ^^   ^^^^^^^^
+>g : <A, B>(x: any) => null
+>  : ^ ^^ ^^ ^^   ^^^^^^^^^
 >x : any
 >  : ^^^
 
@@ -22,50 +22,50 @@ var A, B;
 >  : ^^^
 
 f(g<A, B>(7));
->f(g<A, B>(7)) : any
->              : ^^^
->f : (n: any) => any
->  : ^ ^^   ^^^^^^^^
->g<A, B>(7) : any
->           : ^^^
->g : <A, B>(x: any) => any
->  : ^ ^^ ^^ ^^   ^^^^^^^^
+>f(g<A, B>(7)) : null
+>              : ^^^^
+>f : (n: any) => null
+>  : ^ ^^   ^^^^^^^^^
+>g<A, B>(7) : null
+>           : ^^^^
+>g : <A, B>(x: any) => null
+>  : ^ ^^ ^^ ^^   ^^^^^^^^^
 >7 : 7
 >  : ^
 
 f(g < A, B > 7); // Should error
->f(g < A, B > 7) : any
->                : ^^^
->f : (n: any) => any
->  : ^ ^^   ^^^^^^^^
+>f(g < A, B > 7) : null
+>                : ^^^^
+>f : (n: any) => null
+>  : ^ ^^   ^^^^^^^^^
 >g < A : boolean
 >      : ^^^^^^^
->g : <A, B>(x: any) => any
->  : ^ ^^ ^^ ^^   ^^^^^^^^
->A : any
->  : ^^^
+>g : <A, B>(x: any) => null
+>  : ^ ^^ ^^ ^^   ^^^^^^^^^
+>A : undefined
+>  : ^^^^^^^^^
 >B > 7 : boolean
 >      : ^^^^^^^
->B : any
->  : ^^^
+>B : undefined
+>  : ^^^^^^^^^
 >7 : 7
 >  : ^
 
 f(g < A, B > +(7)); // Should error
->f(g < A, B > +(7)) : any
->                   : ^^^
->f : (n: any) => any
->  : ^ ^^   ^^^^^^^^
+>f(g < A, B > +(7)) : null
+>                   : ^^^^
+>f : (n: any) => null
+>  : ^ ^^   ^^^^^^^^^
 >g < A : boolean
 >      : ^^^^^^^
->g : <A, B>(x: any) => any
->  : ^ ^^ ^^ ^^   ^^^^^^^^
->A : any
->  : ^^^
+>g : <A, B>(x: any) => null
+>  : ^ ^^ ^^ ^^   ^^^^^^^^^
+>A : undefined
+>  : ^^^^^^^^^
 >B > +(7) : boolean
 >         : ^^^^^^^
->B : any
->  : ^^^
+>B : undefined
+>  : ^^^^^^^^^
 >+(7) : number
 >     : ^^^^^^
 >(7) : 7

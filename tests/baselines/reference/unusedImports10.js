@@ -13,6 +13,7 @@ module B {
 }
 
 //// [unusedImports10.js]
+"use strict";
 var A;
 (function (A) {
     var Calculator = /** @class */ (function () {

@@ -29,6 +29,7 @@ f12345("a", "b", "c");  // error
 
 
 //// [unionTypeCallSignatures4.js]
+"use strict";
 var f12;
 f12("a");
 f12("a", "b");

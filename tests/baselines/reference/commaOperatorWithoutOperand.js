@@ -26,6 +26,7 @@ var OBJECT: Object;
 ( , );
 
 //// [commaOperatorWithoutOperand.js]
+"use strict";
 var ANY;
 var BOOLEAN;
 var NUMBER;

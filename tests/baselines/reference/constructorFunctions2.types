@@ -65,12 +65,12 @@ B.prototype.m = function() { this.x = 2; }
 >                           : ^^^^^^^^^^
 >this.x = 2 : 2
 >           : ^
->this.x : number
->       : ^^^^^^
+>this.x : number | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 >this : this
 >     : ^^^^
->x : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >2 : 2
 >  : ^
 
@@ -91,12 +91,12 @@ b.id;
 >   : ^^^^^^
 
 b.x;
->b.x : number
->    : ^^^^^^
+>b.x : number | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 >b : B
 >  : ^
->x : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 
 === other.js ===
 function A() { this.id = 1; }

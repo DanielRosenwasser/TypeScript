@@ -3,22 +3,43 @@ fixSignatureCaching.ts(284,10): error TS2339: Property 'detectMobileBrowsers' do
 fixSignatureCaching.ts(293,10): error TS2339: Property 'FALLBACK_PHONE' does not exist on type '{}'.
 fixSignatureCaching.ts(294,10): error TS2339: Property 'FALLBACK_TABLET' does not exist on type '{}'.
 fixSignatureCaching.ts(295,10): error TS2339: Property 'FALLBACK_MOBILE' does not exist on type '{}'.
+fixSignatureCaching.ts(298,35): error TS7006: Parameter 'value' implicitly has an 'any' type.
+fixSignatureCaching.ts(300,21): error TS7006: Parameter 'value' implicitly has an 'any' type.
 fixSignatureCaching.ts(301,17): error TS2339: Property 'isArray' does not exist on type 'never'.
+fixSignatureCaching.ts(303,22): error TS7006: Parameter 'a' implicitly has an 'any' type.
+fixSignatureCaching.ts(303,25): error TS7006: Parameter 'b' implicitly has an 'any' type.
+fixSignatureCaching.ts(307,25): error TS7006: Parameter 'array' implicitly has an 'any' type.
+fixSignatureCaching.ts(307,32): error TS7006: Parameter 'value' implicitly has an 'any' type.
+fixSignatureCaching.ts(321,35): error TS7006: Parameter 'object' implicitly has an 'any' type.
 fixSignatureCaching.ts(330,74): error TS2339: Property 'mobileDetectRules' does not exist on type '{}'.
 fixSignatureCaching.ts(369,10): error TS2339: Property 'findMatch' does not exist on type '{}'.
+fixSignatureCaching.ts(369,31): error TS7006: Parameter 'rules' implicitly has an 'any' type.
+fixSignatureCaching.ts(369,38): error TS7006: Parameter 'userAgent' implicitly has an 'any' type.
 fixSignatureCaching.ts(387,10): error TS2339: Property 'findMatches' does not exist on type '{}'.
+fixSignatureCaching.ts(387,33): error TS7006: Parameter 'rules' implicitly has an 'any' type.
+fixSignatureCaching.ts(387,40): error TS7006: Parameter 'userAgent' implicitly has an 'any' type.
 fixSignatureCaching.ts(407,10): error TS2339: Property 'getVersionStr' does not exist on type '{}'.
+fixSignatureCaching.ts(407,36): error TS7006: Parameter 'propertyName' implicitly has an 'any' type.
+fixSignatureCaching.ts(407,50): error TS7006: Parameter 'userAgent' implicitly has an 'any' type.
 fixSignatureCaching.ts(408,26): error TS2339: Property 'mobileDetectRules' does not exist on type '{}'.
 fixSignatureCaching.ts(431,10): error TS2339: Property 'getVersion' does not exist on type '{}'.
+fixSignatureCaching.ts(431,33): error TS7006: Parameter 'propertyName' implicitly has an 'any' type.
+fixSignatureCaching.ts(431,47): error TS7006: Parameter 'userAgent' implicitly has an 'any' type.
 fixSignatureCaching.ts(432,28): error TS2339: Property 'getVersionStr' does not exist on type '{}'.
 fixSignatureCaching.ts(433,31): error TS2339: Property 'prepareVersionNo' does not exist on type '{}'.
 fixSignatureCaching.ts(443,10): error TS2339: Property 'prepareVersionNo' does not exist on type '{}'.
+fixSignatureCaching.ts(443,39): error TS7006: Parameter 'version' implicitly has an 'any' type.
 fixSignatureCaching.ts(458,10): error TS2339: Property 'isMobileFallback' does not exist on type '{}'.
+fixSignatureCaching.ts(458,39): error TS7006: Parameter 'userAgent' implicitly has an 'any' type.
 fixSignatureCaching.ts(459,21): error TS2339: Property 'detectMobileBrowsers' does not exist on type '{}'.
 fixSignatureCaching.ts(460,18): error TS2339: Property 'detectMobileBrowsers' does not exist on type '{}'.
 fixSignatureCaching.ts(463,10): error TS2339: Property 'isTabletFallback' does not exist on type '{}'.
+fixSignatureCaching.ts(463,39): error TS7006: Parameter 'userAgent' implicitly has an 'any' type.
 fixSignatureCaching.ts(464,21): error TS2339: Property 'detectMobileBrowsers' does not exist on type '{}'.
 fixSignatureCaching.ts(467,10): error TS2339: Property 'prepareDetectionCache' does not exist on type '{}'.
+fixSignatureCaching.ts(467,44): error TS7006: Parameter 'cache' implicitly has an 'any' type.
+fixSignatureCaching.ts(467,51): error TS7006: Parameter 'userAgent' implicitly has an 'any' type.
+fixSignatureCaching.ts(467,62): error TS7006: Parameter 'maxPhoneWidth' implicitly has an 'any' type.
 fixSignatureCaching.ts(474,23): error TS2339: Property 'findMatch' does not exist on type '{}'.
 fixSignatureCaching.ts(474,38): error TS2339: Property 'mobileDetectRules' does not exist on type '{}'.
 fixSignatureCaching.ts(481,22): error TS2339: Property 'findMatch' does not exist on type '{}'.
@@ -30,12 +51,19 @@ fixSignatureCaching.ts(498,52): error TS2339: Property 'FALLBACK_TABLET' does no
 fixSignatureCaching.ts(501,25): error TS2339: Property 'isTabletFallback' does not exist on type '{}'.
 fixSignatureCaching.ts(502,48): error TS2339: Property 'FALLBACK_TABLET' does not exist on type '{}'.
 fixSignatureCaching.ts(511,10): error TS2339: Property 'mobileGrade' does not exist on type '{}'.
+fixSignatureCaching.ts(511,34): error TS7006: Parameter 't' implicitly has an 'any' type.
 fixSignatureCaching.ts(636,10): error TS2339: Property 'detectOS' does not exist on type '{}'.
+fixSignatureCaching.ts(636,31): error TS7006: Parameter 'ua' implicitly has an 'any' type.
 fixSignatureCaching.ts(637,21): error TS2339: Property 'findMatch' does not exist on type '{}'.
 fixSignatureCaching.ts(637,36): error TS2339: Property 'mobileDetectRules' does not exist on type '{}'.
 fixSignatureCaching.ts(638,18): error TS2339: Property 'findMatch' does not exist on type '{}'.
 fixSignatureCaching.ts(638,33): error TS2339: Property 'mobileDetectRules' does not exist on type '{}'.
 fixSignatureCaching.ts(641,10): error TS2339: Property 'getDeviceSmallerSide' does not exist on type '{}'.
+fixSignatureCaching.ts(674,27): error TS7006: Parameter 'userAgent' implicitly has an 'any' type.
+fixSignatureCaching.ts(674,38): error TS7006: Parameter 'maxPhoneWidth' implicitly has an 'any' type.
+fixSignatureCaching.ts(675,9): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+fixSignatureCaching.ts(676,9): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+fixSignatureCaching.ts(678,9): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
 fixSignatureCaching.ts(707,18): error TS2339: Property 'prepareDetectionCache' does not exist on type '{}'.
 fixSignatureCaching.ts(737,18): error TS2339: Property 'prepareDetectionCache' does not exist on type '{}'.
 fixSignatureCaching.ts(786,18): error TS2339: Property 'prepareDetectionCache' does not exist on type '{}'.
@@ -44,22 +72,32 @@ fixSignatureCaching.ts(808,61): error TS2339: Property 'mobileDetectRules' does 
 fixSignatureCaching.ts(831,47): error TS2339: Property 'findMatches' does not exist on type '{}'.
 fixSignatureCaching.ts(831,64): error TS2339: Property 'mobileDetectRules' does not exist on type '{}'.
 fixSignatureCaching.ts(848,39): error TS2339: Property 'detectOS' does not exist on type '{}'.
+fixSignatureCaching.ts(871,28): error TS7006: Parameter 'key' implicitly has an 'any' type.
 fixSignatureCaching.ts(872,25): error TS2339: Property 'getVersion' does not exist on type '{}'.
+fixSignatureCaching.ts(892,31): error TS7006: Parameter 'key' implicitly has an 'any' type.
 fixSignatureCaching.ts(893,25): error TS2339: Property 'getVersionStr' does not exist on type '{}'.
+fixSignatureCaching.ts(910,23): error TS7006: Parameter 'key' implicitly has an 'any' type.
 fixSignatureCaching.ts(915,36): error TS2339: Property 'findMatches' does not exist on type '{}'.
 fixSignatureCaching.ts(915,53): error TS2339: Property 'mobileDetectRules' does not exist on type '{}'.
+fixSignatureCaching.ts(926,26): error TS7006: Parameter 'pattern' implicitly has an 'any' type.
+fixSignatureCaching.ts(943,33): error TS7006: Parameter 'maxPhoneWidth' implicitly has an 'any' type.
 fixSignatureCaching.ts(955,42): error TS2339: Property 'mobileGrade' does not exist on type '{}'.
+fixSignatureCaching.ts(963,47): error TS7006: Parameter 'maxPhoneWidth' implicitly has an 'any' type.
 fixSignatureCaching.ts(964,57): error TS2339: Property 'getDeviceSmallerSide' does not exist on type '{}'.
+fixSignatureCaching.ts(967,9): error TS2322: Type '() => void' is not assignable to type '(maxPhoneWidth: any) => boolean | undefined'.
+  Type 'void' is not assignable to type 'boolean | undefined'.
 fixSignatureCaching.ts(978,16): error TS2580: Cannot find name 'module'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
 fixSignatureCaching.ts(978,42): error TS2580: Cannot find name 'module'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+fixSignatureCaching.ts(979,26): error TS7006: Parameter 'factory' implicitly has an 'any' type.
 fixSignatureCaching.ts(979,37): error TS2580: Cannot find name 'module'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
 fixSignatureCaching.ts(980,23): error TS2304: Cannot find name 'define'.
 fixSignatureCaching.ts(980,48): error TS2304: Cannot find name 'define'.
 fixSignatureCaching.ts(981,16): error TS2304: Cannot find name 'define'.
+fixSignatureCaching.ts(983,26): error TS7006: Parameter 'factory' implicitly has an 'any' type.
 fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not exist on type 'Window & typeof globalThis'.
 
 
-==== fixSignatureCaching.ts (59 errors) ====
+==== fixSignatureCaching.ts (96 errors) ====
     // Repro from #10697
     
     (function (define, undefined) {
@@ -368,17 +406,29 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
     
         isArray = ('isArray' in Array) ?
             Array.isArray : function (value) { return Object.prototype.toString.call(value) === '[object Array]'; };
+                                      ~~~~~
+!!! error TS7006: Parameter 'value' implicitly has an 'any' type.
         isArray = 'isArray' in Array
             ? function (value) { return Object.prototype.toString.call(value) === '[object Array]'; }
+                        ~~~~~
+!!! error TS7006: Parameter 'value' implicitly has an 'any' type.
             : Array.isArray;
                     ~~~~~~~
 !!! error TS2339: Property 'isArray' does not exist on type 'never'.
     
         function equalIC(a, b) {
+                         ~
+!!! error TS7006: Parameter 'a' implicitly has an 'any' type.
+                            ~
+!!! error TS7006: Parameter 'b' implicitly has an 'any' type.
             return a != null && b != null && a.toLowerCase() === b.toLowerCase();
         }
     
         function containsIC(array, value) {
+                            ~~~~~
+!!! error TS7006: Parameter 'array' implicitly has an 'any' type.
+                                   ~~~~~
+!!! error TS7006: Parameter 'value' implicitly has an 'any' type.
             var valueLC, i, len = array.length;
             if (!len || !value) {
                 return false;
@@ -393,6 +443,8 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
         }
     
         function convertPropsToRegExp(object) {
+                                      ~~~~~~
+!!! error TS7006: Parameter 'object' implicitly has an 'any' type.
             for (var key in object) {
                 if (hasOwnProp.call(object, key)) {
                     object[key] = new RegExp(object[key], 'i');
@@ -445,6 +497,10 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
         impl.findMatch = function(rules, userAgent) {
              ~~~~~~~~~
 !!! error TS2339: Property 'findMatch' does not exist on type '{}'.
+                                  ~~~~~
+!!! error TS7006: Parameter 'rules' implicitly has an 'any' type.
+                                         ~~~~~~~~~
+!!! error TS7006: Parameter 'userAgent' implicitly has an 'any' type.
             for (var key in rules) {
                 if (hasOwnProp.call(rules, key)) {
                     if (rules[key].test(userAgent)) {
@@ -465,6 +521,10 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
         impl.findMatches = function(rules, userAgent) {
              ~~~~~~~~~~~
 !!! error TS2339: Property 'findMatches' does not exist on type '{}'.
+                                    ~~~~~
+!!! error TS7006: Parameter 'rules' implicitly has an 'any' type.
+                                           ~~~~~~~~~
+!!! error TS7006: Parameter 'userAgent' implicitly has an 'any' type.
             var result = [];
             for (var key in rules) {
                 if (hasOwnProp.call(rules, key)) {
@@ -487,6 +547,10 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
         impl.getVersionStr = function (propertyName, userAgent) {
              ~~~~~~~~~~~~~
 !!! error TS2339: Property 'getVersionStr' does not exist on type '{}'.
+                                       ~~~~~~~~~~~~
+!!! error TS7006: Parameter 'propertyName' implicitly has an 'any' type.
+                                                     ~~~~~~~~~
+!!! error TS7006: Parameter 'userAgent' implicitly has an 'any' type.
             var props = impl.mobileDetectRules.props, patterns, i, len, match;
                              ~~~~~~~~~~~~~~~~~
 !!! error TS2339: Property 'mobileDetectRules' does not exist on type '{}'.
@@ -515,6 +579,10 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
         impl.getVersion = function (propertyName, userAgent) {
              ~~~~~~~~~~
 !!! error TS2339: Property 'getVersion' does not exist on type '{}'.
+                                    ~~~~~~~~~~~~
+!!! error TS7006: Parameter 'propertyName' implicitly has an 'any' type.
+                                                  ~~~~~~~~~
+!!! error TS7006: Parameter 'userAgent' implicitly has an 'any' type.
             var version = impl.getVersionStr(propertyName, userAgent);
                                ~~~~~~~~~~~~~
 !!! error TS2339: Property 'getVersionStr' does not exist on type '{}'.
@@ -533,6 +601,8 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
         impl.prepareVersionNo = function (version) {
              ~~~~~~~~~~~~~~~~
 !!! error TS2339: Property 'prepareVersionNo' does not exist on type '{}'.
+                                          ~~~~~~~
+!!! error TS7006: Parameter 'version' implicitly has an 'any' type.
             var numbers;
     
             numbers = version.split(/[a-z._ \/\-]/i);
@@ -550,6 +620,8 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
         impl.isMobileFallback = function (userAgent) {
              ~~~~~~~~~~~~~~~~
 !!! error TS2339: Property 'isMobileFallback' does not exist on type '{}'.
+                                          ~~~~~~~~~
+!!! error TS7006: Parameter 'userAgent' implicitly has an 'any' type.
             return impl.detectMobileBrowsers.fullPattern.test(userAgent) ||
                         ~~~~~~~~~~~~~~~~~~~~
 !!! error TS2339: Property 'detectMobileBrowsers' does not exist on type '{}'.
@@ -561,6 +633,8 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
         impl.isTabletFallback = function (userAgent) {
              ~~~~~~~~~~~~~~~~
 !!! error TS2339: Property 'isTabletFallback' does not exist on type '{}'.
+                                          ~~~~~~~~~
+!!! error TS7006: Parameter 'userAgent' implicitly has an 'any' type.
             return impl.detectMobileBrowsers.tabletPattern.test(userAgent);
                         ~~~~~~~~~~~~~~~~~~~~
 !!! error TS2339: Property 'detectMobileBrowsers' does not exist on type '{}'.
@@ -569,6 +643,12 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
         impl.prepareDetectionCache = function (cache, userAgent, maxPhoneWidth) {
              ~~~~~~~~~~~~~~~~~~~~~
 !!! error TS2339: Property 'prepareDetectionCache' does not exist on type '{}'.
+                                               ~~~~~
+!!! error TS7006: Parameter 'cache' implicitly has an 'any' type.
+                                                      ~~~~~~~~~
+!!! error TS7006: Parameter 'userAgent' implicitly has an 'any' type.
+                                                                 ~~~~~~~~~~~~~
+!!! error TS7006: Parameter 'maxPhoneWidth' implicitly has an 'any' type.
             if (cache.mobile !== undefined) {
                 return;
             }
@@ -635,6 +715,8 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
         impl.mobileGrade = function (t) {
              ~~~~~~~~~~~
 !!! error TS2339: Property 'mobileGrade' does not exist on type '{}'.
+                                     ~
+!!! error TS7006: Parameter 't' implicitly has an 'any' type.
             // impl note:
             // To keep in sync w/ Mobile_Detect.php easily, the following code is tightly aligned to the PHP version.
             // When changes are made in Mobile_Detect.php, copy this method and replace:
@@ -762,6 +844,8 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
         impl.detectOS = function (ua) {
              ~~~~~~~~
 !!! error TS2339: Property 'detectOS' does not exist on type '{}'.
+                                  ~~
+!!! error TS7006: Parameter 'ua' implicitly has an 'any' type.
             return impl.findMatch(impl.mobileDetectRules.oss0, ua) ||
                         ~~~~~~~~~
 !!! error TS2339: Property 'findMatch' does not exist on type '{}'.
@@ -810,10 +894,20 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
          * @global
          */
         function MobileDetect(userAgent, maxPhoneWidth) {
+                              ~~~~~~~~~
+!!! error TS7006: Parameter 'userAgent' implicitly has an 'any' type.
+                                         ~~~~~~~~~~~~~
+!!! error TS7006: Parameter 'maxPhoneWidth' implicitly has an 'any' type.
             this.ua = userAgent || '';
+            ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
             this._cache = {};
+            ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
             //600dp is typical 7" tablet minimum width
             this.maxPhoneWidth = maxPhoneWidth || 600;
+            ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
         }
     
         MobileDetect.prototype = {
@@ -1023,6 +1117,8 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
              * @function MobileDetect#version
              */
             version: function (key) {
+                               ~~~
+!!! error TS7006: Parameter 'key' implicitly has an 'any' type.
                 return impl.getVersion(key, this.ua);
                             ~~~~~~~~~~
 !!! error TS2339: Property 'getVersion' does not exist on type '{}'.
@@ -1046,6 +1142,8 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
              * @function MobileDetect#versionStr
              */
             versionStr: function (key) {
+                                  ~~~
+!!! error TS7006: Parameter 'key' implicitly has an 'any' type.
                 return impl.getVersionStr(key, this.ua);
                             ~~~~~~~~~~~~~
 !!! error TS2339: Property 'getVersionStr' does not exist on type '{}'.
@@ -1066,6 +1164,8 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
              * @function MobileDetect#is
              */
             is: function (key) {
+                          ~~~
+!!! error TS7006: Parameter 'key' implicitly has an 'any' type.
                 return containsIC(this.userAgents(), key) ||
                        equalIC(key, this.os()) ||
                        equalIC(key, this.phone()) ||
@@ -1086,6 +1186,8 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
              * @function MobileDetect#match
              */
             match: function (pattern) {
+                             ~~~~~~~
+!!! error TS7006: Parameter 'pattern' implicitly has an 'any' type.
                 if (!(pattern instanceof RegExp)) {
                     pattern = new RegExp(pattern, 'i');
                 }
@@ -1103,6 +1205,8 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
              *          Will always return <code>undefined</code> server-side.
              */
             isPhoneSized: function (maxPhoneWidth) {
+                                    ~~~~~~~~~~~~~
+!!! error TS7006: Parameter 'maxPhoneWidth' implicitly has an 'any' type.
                 return MobileDetect.isPhoneSized(maxPhoneWidth || this.maxPhoneWidth);
             },
     
@@ -1125,12 +1229,17 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
         // environment-dependent
         if (typeof window !== 'undefined' && window.screen) {
             MobileDetect.isPhoneSized = function (maxPhoneWidth) {
+                                                  ~~~~~~~~~~~~~
+!!! error TS7006: Parameter 'maxPhoneWidth' implicitly has an 'any' type.
                 return maxPhoneWidth < 0 ? undefined : impl.getDeviceSmallerSide() <= maxPhoneWidth;
                                                             ~~~~~~~~~~~~~~~~~~~~
 !!! error TS2339: Property 'getDeviceSmallerSide' does not exist on type '{}'.
             };
         } else {
             MobileDetect.isPhoneSized = function () {};
+            ~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS2322: Type '() => void' is not assignable to type '(maxPhoneWidth: any) => boolean | undefined'.
+!!! error TS2322:   Type 'void' is not assignable to type 'boolean | undefined'.
         }
     
         // should not be replaced by a completely new object - just overwrite existing methods
@@ -1147,6 +1256,8 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
                                              ~~~~~~
 !!! error TS2580: Cannot find name 'module'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
             return function (factory) { module.exports = factory(); };
+                             ~~~~~~~
+!!! error TS7006: Parameter 'factory' implicitly has an 'any' type.
                                         ~~~~~~
 !!! error TS2580: Cannot find name 'module'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
         } else if (typeof define === 'function' && define.amd) {
@@ -1159,6 +1270,8 @@ fixSignatureCaching.ts(983,44): error TS2339: Property 'MobileDetect' does not e
 !!! error TS2304: Cannot find name 'define'.
         } else if (typeof window !== 'undefined') {
             return function (factory) { window.MobileDetect = factory(); };
+                             ~~~~~~~
+!!! error TS7006: Parameter 'factory' implicitly has an 'any' type.
                                                ~~~~~~~~~~~~
 !!! error TS2339: Property 'MobileDetect' does not exist on type 'Window & typeof globalThis'.
         } else {

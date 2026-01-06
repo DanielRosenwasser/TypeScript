@@ -45,6 +45,7 @@ module M2 {
 
 
 //// [enumMergingErrors.js]
+"use strict";
 // Enum with constant, computed, constant members split across 3 declarations with the same root module
 var M;
 (function (M) {

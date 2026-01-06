@@ -6,8 +6,10 @@ import React = require("react");
 >      : ^^^^^^^^^^^^
 
 export const FooComponent = <div></div>
->FooComponent : error
-><div></div> : error
+>FooComponent : any
+>             : ^^^
+><div></div> : any
+>            : ^^^
 >div : any
 >    : ^^^
 >div : any
@@ -30,6 +32,7 @@ declare namespace React {
 >createClass : <P, S>(spec: any) => any
 >            : ^ ^^ ^^    ^^^^^^^^^^^^^
 >spec : any
+>     : ^^^
 }
 declare global {
 >global : any

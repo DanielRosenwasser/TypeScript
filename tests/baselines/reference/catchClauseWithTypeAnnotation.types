@@ -17,8 +17,8 @@ function fn(x: boolean) {
 
     // no type annotation allowed other than `any` and `unknown`
     try { } catch (x) { } // should be OK
->x : any
->  : ^^^
+>x : unknown
+>  : ^^^^^^^
 
     try { } catch (x: any) { } // should be OK
 >x : any
@@ -37,12 +37,12 @@ function fn(x: boolean) {
 >  : ^^^^^^^
 
     try { } catch (x) { x.foo; } // should be OK
->x : any
->  : ^^^
+>x : unknown
+>  : ^^^^^^^
 >x.foo : any
 >      : ^^^
->x : any
->  : ^^^
+>x : unknown
+>  : ^^^^^^^
 >foo : any
 >    : ^^^
 
@@ -158,20 +158,20 @@ function fn(x: boolean) {
 
     // minor bug: shows that the `catch` argument is skipped when checking scope
     try { } catch (x) { let x: string; }
->x : any
->  : ^^^
+>x : unknown
+>  : ^^^^^^^
 >x : string
 >  : ^^^^^^
 
     try { } catch (x) { var x: string; }
->x : any
->  : ^^^
+>x : unknown
+>  : ^^^^^^^
 >x : boolean
 >  : ^^^^^^^
 
     try { } catch (x) { var x: boolean; }
->x : any
->  : ^^^
+>x : unknown
+>  : ^^^^^^^
 >x : boolean
 >  : ^^^^^^^
 

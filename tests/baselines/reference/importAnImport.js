@@ -10,3 +10,4 @@ module m0 {
 }
 
 //// [importAnImport.js]
+"use strict";

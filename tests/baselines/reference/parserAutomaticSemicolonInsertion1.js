@@ -18,6 +18,7 @@ a = o;
 
 
 //// [parserAutomaticSemicolonInsertion1.js]
+"use strict";
 var i;
 var o;
 o = i;

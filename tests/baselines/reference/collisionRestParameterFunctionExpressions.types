@@ -74,6 +74,7 @@ function foo() {
 >f4 : { (_i: number, ...rest: any[]): any; (_i: string, ...rest: any[]): any; }
 >   : ^^^  ^^      ^^^^^    ^^^^^^^^^^^^^^^^  ^^      ^^^^^    ^^^^^^^^^^^^^^^^
 >_i : any
+>   : ^^^
 >rest : any[]
 >     : ^^^^^
     }
@@ -94,5 +95,6 @@ function foo() {
 >f4NoError : { (_i: number): any; (_i: string): any; }
 >          : ^^^  ^^      ^^^^^^^^^  ^^      ^^^^^^^^^
 >_i : any
+>   : ^^^
     }
 }

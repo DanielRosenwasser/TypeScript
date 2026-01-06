@@ -6,8 +6,8 @@
 function foo(x?: number = 1) { }
 >foo : (x?: number) => void
 >    : ^ ^^^      ^^^^^^^^^
->x : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >1 : 1
 >  : ^
 
@@ -18,20 +18,20 @@ var f = function foo(x?: number = 1) { }
 >                                 : ^ ^^^      ^^^^^^^^^
 >foo : (x?: number) => void
 >    : ^ ^^^      ^^^^^^^^^
->x : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >1 : 1
 >  : ^
 
 var f2 = (x: number, y? = 1) => { }
->f2 : (x: number, y?: number) => void
->   : ^ ^^      ^^ ^^^^^^^^^^^^^^^^^^
->(x: number, y? = 1) => { } : (x: number, y?: number) => void
->                           : ^ ^^      ^^ ^^^^^^^^^^^^^^^^^^
+>f2 : (x: number, y?: number | undefined) => void
+>   : ^ ^^      ^^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>(x: number, y? = 1) => { } : (x: number, y?: number | undefined) => void
+>                           : ^ ^^      ^^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >x : number
 >  : ^^^^^^
->y : number
->  : ^^^^^^
+>y : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >1 : 1
 >  : ^
 
@@ -66,16 +66,16 @@ f();
 f2(1);
 >f2(1) : void
 >      : ^^^^
->f2 : (x: number, y?: number) => void
->   : ^ ^^      ^^ ^^^^^^^^^^^^^^^^^^
+>f2 : (x: number, y?: number | undefined) => void
+>   : ^ ^^      ^^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >1 : 1
 >  : ^
 
 f2(1, 2);
 >f2(1, 2) : void
 >         : ^^^^
->f2 : (x: number, y?: number) => void
->   : ^ ^^      ^^ ^^^^^^^^^^^^^^^^^^
+>f2 : (x: number, y?: number | undefined) => void
+>   : ^ ^^      ^^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >1 : 1
 >  : ^
 >2 : 2
@@ -88,8 +88,8 @@ class C {
     foo(x?: number = 1) { }
 >foo : (x?: number) => void
 >    : ^ ^^^      ^^^^^^^^^
->x : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >1 : 1
 >  : ^
 }
@@ -122,8 +122,8 @@ c.foo(1);
 
 interface I {
     (x? = 1);
->x : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >1 : 1
 >  : ^
 
@@ -132,8 +132,8 @@ interface I {
 >    : ^ ^^      ^^ ^^^      ^^^^^^^^
 >x : number
 >  : ^^^^^^
->y : number
->  : ^^^^^^
+>y : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >1 : 1
 >  : ^
 }
@@ -183,20 +183,20 @@ i.foo(1, 2);
 >  : ^
 
 var a: {
->a : { (x?: number): any; foo(x?: number): any; }
->  : ^^^ ^^^      ^^^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^
+>a : { (x?: number): any; foo(x?: number | undefined): any; }
+>  : ^^^ ^^^      ^^^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     (x?: number = 1);
->x : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >1 : 1
 >  : ^
 
     foo(x? = 1);
->foo : (x?: number) => any
->    : ^ ^^^^^^^^^^^^^^^^^
->x : number
->  : ^^^^^^
+>foo : (x?: number | undefined) => any
+>    : ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >1 : 1
 >  : ^
 }
@@ -204,36 +204,36 @@ var a: {
 a();
 >a() : any
 >    : ^^^
->a : { (x?: number): any; foo(x?: number): any; }
->  : ^^^ ^^^      ^^^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^
+>a : { (x?: number): any; foo(x?: number | undefined): any; }
+>  : ^^^ ^^^      ^^^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 a(1);
 >a(1) : any
 >     : ^^^
->a : { (x?: number): any; foo(x?: number): any; }
->  : ^^^ ^^^      ^^^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^
+>a : { (x?: number): any; foo(x?: number | undefined): any; }
+>  : ^^^ ^^^      ^^^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >1 : 1
 >  : ^
 
 a.foo();
 >a.foo() : any
 >        : ^^^
->a.foo : (x?: number) => any
->      : ^ ^^^^^^^^^^^^^^^^^
->a : { (x?: number): any; foo(x?: number): any; }
->  : ^^^ ^^^      ^^^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^
->foo : (x?: number) => any
->    : ^ ^^^^^^^^^^^^^^^^^
+>a.foo : (x?: number | undefined) => any
+>      : ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>a : { (x?: number): any; foo(x?: number | undefined): any; }
+>  : ^^^ ^^^      ^^^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>foo : (x?: number | undefined) => any
+>    : ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 a.foo(1);
 >a.foo(1) : any
 >         : ^^^
->a.foo : (x?: number) => any
->      : ^ ^^^^^^^^^^^^^^^^^
->a : { (x?: number): any; foo(x?: number): any; }
->  : ^^^ ^^^      ^^^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^
->foo : (x?: number) => any
->    : ^ ^^^^^^^^^^^^^^^^^
+>a.foo : (x?: number | undefined) => any
+>      : ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>a : { (x?: number): any; foo(x?: number | undefined): any; }
+>  : ^^^ ^^^      ^^^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>foo : (x?: number | undefined) => any
+>    : ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >1 : 1
 >  : ^
 
@@ -246,8 +246,8 @@ var b = {
     foo(x?: number = 1) { },
 >foo : (x?: number) => void
 >    : ^ ^^^      ^^^^^^^^^
->x : number
->  : ^^^^^^
+>x : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >1 : 1
 >  : ^
 
@@ -260,8 +260,8 @@ var b = {
 >    : ^ ^^      ^^ ^^^      ^^^^^^^^^
 >x : number
 >  : ^^^^^^
->y : number
->  : ^^^^^^
+>y : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >'' : ""
 >   : ^^
 

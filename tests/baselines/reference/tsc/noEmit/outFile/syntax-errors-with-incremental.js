@@ -259,6 +259,7 @@ Output::
 }
 
 //// [/home/src/projects/outFile.js]
+"use strict";
 var a = "hello";
 
 
@@ -436,6 +437,7 @@ Found 1 error in a.ts[90m:1[0m
 }
 
 //// [/home/src/projects/outFile.js]
+"use strict";
 var a = "hello;
 
 

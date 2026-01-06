@@ -26,6 +26,7 @@ var AAA: typeof I;
 AAA = A;
 
 //// [classAbstractClinterfaceAssignability.js]
+"use strict";
 var I;
 var A = /** @class */ (function () {
     function A() {

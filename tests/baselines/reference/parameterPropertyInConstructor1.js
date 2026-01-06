@@ -9,3 +9,4 @@ declare module mod {
 
 
 //// [parameterPropertyInConstructor1.js]
+"use strict";

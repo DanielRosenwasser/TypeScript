@@ -1,8 +1,9 @@
 parserClassDeclaration10.ts(2,4): error TS2390: Constructor implementation is missing.
 parserClassDeclaration10.ts(3,4): error TS2391: Function implementation is missing or not immediately following the declaration.
+parserClassDeclaration10.ts(3,4): error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
 
 
-==== parserClassDeclaration10.ts (2 errors) ====
+==== parserClassDeclaration10.ts (3 errors) ====
     class C {
        constructor();
        ~~~~~~~~~~~
@@ -10,4 +11,6 @@ parserClassDeclaration10.ts(3,4): error TS2391: Function implementation is missi
        foo();
        ~~~
 !!! error TS2391: Function implementation is missing or not immediately following the declaration.
+       ~~~
+!!! error TS7010: 'foo', which lacks return-type annotation, implicitly has an 'any' return type.
     }

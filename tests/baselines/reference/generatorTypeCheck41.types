@@ -15,6 +15,7 @@ function* g() {
 >[yield 0] : number
 >          : ^^^^^^
 >yield 0 : any
+>        : ^^^
 >0 : 0
 >  : ^
 >0 : 0

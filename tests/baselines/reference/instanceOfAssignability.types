@@ -7,8 +7,8 @@ interface Base {
 >    : ^^^^^^^^^^^^^^^
 
 	optional?: number;
->optional : number
->         : ^^^^^^
+>optional : number | undefined
+>         : ^^^^^^^^^^^^^^^^^^
 }
 
 // Derived1 is assignable to, but not a subtype of, Base
@@ -40,6 +40,7 @@ class Animal {
 
 	move;
 >move : any
+>     : ^^^
 }
 class Mammal extends Animal { milk; }
 >Mammal : Mammal
@@ -47,6 +48,7 @@ class Mammal extends Animal { milk; }
 >Animal : Animal
 >       : ^^^^^^
 >milk : any
+>     : ^^^
 
 class Giraffe extends Mammal { neck; }
 >Giraffe : Giraffe
@@ -54,6 +56,7 @@ class Giraffe extends Mammal { neck; }
 >Mammal : Mammal
 >       : ^^^^^^
 >neck : any
+>     : ^^^
 
 function fn1(x: Array<number>|Array<string>|boolean) {
 >fn1 : (x: Array<number> | Array<string> | boolean) => void
@@ -225,19 +228,25 @@ function fn7(x: Array<number>|Array<string>) {
 
 interface Alpha { a }
 >a : any
+>  : ^^^
 
 interface Beta { b }
 >b : any
+>  : ^^^
 
 interface Gamma { c }
 >c : any
+>  : ^^^
 
 class ABC { a; b; c; }
 >ABC : ABC
 >    : ^^^
 >a : any
+>  : ^^^
 >b : any
+>  : ^^^
 >c : any
+>  : ^^^
 
 function fn8(x: Alpha|Beta|Gamma) {
 >fn8 : (x: Alpha | Beta | Gamma) => void

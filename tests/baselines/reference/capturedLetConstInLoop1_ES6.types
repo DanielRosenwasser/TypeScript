@@ -26,23 +26,26 @@ for (let x in {}) {
 }
 
 for (let x of []) {
->x : any
->[] : undefined[]
->   : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     (function() { return x});
->(function() { return x}) : () => any
->                         : ^^^^^^^^^
->function() { return x} : () => any
->                       : ^^^^^^^^^
->x : any
+>(function() { return x}) : () => never
+>                         : ^^^^^^^^^^^
+>function() { return x} : () => never
+>                       : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
 
     (() => x);
->(() => x) : () => any
->          : ^^^^^^^^^
->() => x : () => any
->        : ^^^^^^^^^
->x : any
+>(() => x) : () => never
+>          : ^^^^^^^^^^^
+>() => x : () => never
+>        : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
 }
 
 for (let x = 0; x < 1; ++x) {
@@ -88,39 +91,45 @@ while (1 === 1) {
 
     let x;
 >x : any
+>  : ^^^
 
     (function() { return x});
->(function() { return x}) : () => any
->                         : ^^^^^^^^^
->function() { return x} : () => any
->                       : ^^^^^^^^^
->x : any
+>(function() { return x}) : () => undefined
+>                         : ^^^^^^^^^^^^^^^
+>function() { return x} : () => undefined
+>                       : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
 
     (() => x);
->(() => x) : () => any
->          : ^^^^^^^^^
->() => x : () => any
->        : ^^^^^^^^^
->x : any
+>(() => x) : () => undefined
+>          : ^^^^^^^^^^^^^^^
+>() => x : () => undefined
+>        : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
 }
 
 do {
     let x;
 >x : any
+>  : ^^^
 
     (function() { return x});
->(function() { return x}) : () => any
->                         : ^^^^^^^^^
->function() { return x} : () => any
->                       : ^^^^^^^^^
->x : any
+>(function() { return x}) : () => undefined
+>                         : ^^^^^^^^^^^^^^^
+>function() { return x} : () => undefined
+>                       : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
 
     (() => x);
->(() => x) : () => any
->          : ^^^^^^^^^
->() => x : () => any
->        : ^^^^^^^^^
->x : any
+>(() => x) : () => undefined
+>          : ^^^^^^^^^^^^^^^
+>() => x : () => undefined
+>        : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
 
 } while (1 === 1)
 >1 === 1 : boolean
@@ -224,7 +233,9 @@ while (1 === 1) {
 
     let x, y;
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 
     (function() { return x + y});
 >(function() { return x + y}) : () => any
@@ -232,8 +243,11 @@ while (1 === 1) {
 >function() { return x + y} : () => any
 >                           : ^^^^^^^^^
 >x + y : any
->x : any
->y : any
+>      : ^^^
+>x : undefined
+>  : ^^^^^^^^^
+>y : undefined
+>  : ^^^^^^^^^
 
     (() => x + y);
 >(() => x + y) : () => any
@@ -241,14 +255,19 @@ while (1 === 1) {
 >() => x + y : () => any
 >            : ^^^^^^^^^
 >x + y : any
->x : any
->y : any
+>      : ^^^
+>x : undefined
+>  : ^^^^^^^^^
+>y : undefined
+>  : ^^^^^^^^^
 }
 
 do {
     let x, y;
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 
     (function() { return x + y});
 >(function() { return x + y}) : () => any
@@ -256,8 +275,11 @@ do {
 >function() { return x + y} : () => any
 >                           : ^^^^^^^^^
 >x + y : any
->x : any
->y : any
+>      : ^^^
+>x : undefined
+>  : ^^^^^^^^^
+>y : undefined
+>  : ^^^^^^^^^
 
     (() => x + y);
 >(() => x + y) : () => any
@@ -265,8 +287,11 @@ do {
 >() => x + y : () => any
 >            : ^^^^^^^^^
 >x + y : any
->x : any
->y : any
+>      : ^^^
+>x : undefined
+>  : ^^^^^^^^^
+>y : undefined
+>  : ^^^^^^^^^
 
 } while (1 === 1)
 >1 === 1 : boolean
@@ -348,23 +373,26 @@ for (const x in {}) {
 }
 
 for (const x of []) {
->x : any
->[] : undefined[]
->   : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     (function() { return x});
->(function() { return x}) : () => any
->                         : ^^^^^^^^^
->function() { return x} : () => any
->                       : ^^^^^^^^^
->x : any
+>(function() { return x}) : () => never
+>                         : ^^^^^^^^^^^
+>function() { return x} : () => never
+>                       : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
 
     (() => x);
->(() => x) : () => any
->          : ^^^^^^^^^
->() => x : () => any
->        : ^^^^^^^^^
->x : any
+>(() => x) : () => never
+>          : ^^^^^^^^^^^
+>() => x : () => never
+>        : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
 }
 
 for (const x = 0; x < 1;) {

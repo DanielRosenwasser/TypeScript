@@ -10,3 +10,4 @@ declare module test {
 
 
 //// [reservedNameOnInterfaceImport.js]
+"use strict";

@@ -15,12 +15,14 @@ class C {
 >iterator : unique symbol
 >         : ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 }
 interface I {
     [Symbol.iterator]?: { x };
->[Symbol.iterator] : { x: any; }
->                  : ^^^^^^^^^^^
+>[Symbol.iterator] : { x: any; } | undefined
+>                  : ^^^^^^^^^^^^^^^^^^^^^^^
 >Symbol.iterator : unique symbol
 >                : ^^^^^^^^^^^^^
 >Symbol : SymbolConstructor
@@ -28,6 +30,7 @@ interface I {
 >iterator : unique symbol
 >         : ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 }
 
 declare function foo(i: I): I;
@@ -40,6 +43,7 @@ declare function foo(a: any): any;
 >foo : { (i: I): I; (a: any): any; }
 >    : ^^^ ^^ ^^^ ^^^ ^^   ^^^   ^^^
 >a : any
+>  : ^^^
 
 declare function bar(i: C): C;
 >bar : { (i: C): C; (a: any): any; }
@@ -51,6 +55,7 @@ declare function bar(a: any): any;
 >bar : { (i: C): C; (a: any): any; }
 >    : ^^^ ^^ ^^^ ^^^ ^^   ^^^   ^^^
 >a : any
+>  : ^^^
 
 foo(new C);
 >foo(new C) : I
@@ -68,6 +73,7 @@ var i: I;
 
 bar(i);
 >bar(i) : any
+>       : ^^^
 >bar : { (i: C): C; (a: any): any; }
 >    : ^^^ ^^ ^^^ ^^^ ^^   ^^^   ^^^
 >i : I

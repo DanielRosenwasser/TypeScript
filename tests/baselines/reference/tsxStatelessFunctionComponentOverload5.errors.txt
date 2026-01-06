@@ -1,3 +1,7 @@
+error TS2318: Cannot find global type 'CallableFunction'.
+error TS2318: Cannot find global type 'NewableFunction'.
+file.tsx(41,16): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+file.tsx(44,12): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
 file.tsx(48,13): error TS2769: No overload matches this call.
   Overload 1 of 3, '(buttonProps: ButtonProps): Element', gave the following error.
     Type '{ children: string; to: string; onClick: (e: MouseEvent<any>) => void; }' is not assignable to type 'IntrinsicAttributes & ButtonProps'.
@@ -33,7 +37,9 @@ file.tsx(56,13): error TS2769: No overload matches this call.
         Type 'boolean' is not assignable to type 'string'.
 
 
-==== file.tsx (4 errors) ====
+!!! error TS2318: Cannot find global type 'CallableFunction'.
+!!! error TS2318: Cannot find global type 'NewableFunction'.
+==== file.tsx (6 errors) ====
     import React = require('react')
     
     export interface ClickableProps {
@@ -75,9 +81,15 @@ file.tsx(56,13): error TS2769: No overload matches this call.
         const linkProps = props as LinkProps;
         if(linkProps.to) {
             return this._buildMainLink(props);
+                   ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+!!! related TS2738 file.tsx:38:17: An outer value of 'this' is shadowed by this container.
         }
     
         return this._buildMainButton(props);
+               ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+!!! related TS2738 file.tsx:38:17: An outer value of 'this' is shadowed by this container.
     }
     
     // Error

@@ -1,14 +1,26 @@
+bestCommonTypeWithContextualTyping.ts(2,5): error TS7008: Member 'dummy' implicitly has an 'any' type.
+bestCommonTypeWithContextualTyping.ts(7,5): error TS7008: Member 'dummy' implicitly has an 'any' type.
+bestCommonTypeWithContextualTyping.ts(16,26): error TS2454: Variable 'e' is used before being assigned.
+bestCommonTypeWithContextualTyping.ts(17,45): error TS2454: Variable 'e' is used before being assigned.
 bestCommonTypeWithContextualTyping.ts(19,31): error TS2873: This kind of expression is always falsy.
+bestCommonTypeWithContextualTyping.ts(19,38): error TS2454: Variable 'e' is used before being assigned.
+bestCommonTypeWithContextualTyping.ts(19,42): error TS2454: Variable 'e' is used before being assigned.
+bestCommonTypeWithContextualTyping.ts(20,32): error TS2454: Variable 'e' is used before being assigned.
+bestCommonTypeWithContextualTyping.ts(20,37): error TS2454: Variable 'e' is used before being assigned.
 
 
-==== bestCommonTypeWithContextualTyping.ts (1 errors) ====
+==== bestCommonTypeWithContextualTyping.ts (9 errors) ====
     interface Contextual {
         dummy;
+        ~~~~~
+!!! error TS7008: Member 'dummy' implicitly has an 'any' type.
         p?: number;
     }
     
     interface Ellement {
         dummy;
+        ~~~~~
+!!! error TS7008: Member 'dummy' implicitly has an 'any' type.
         p: any;
     }
     
@@ -18,9 +30,21 @@ bestCommonTypeWithContextualTyping.ts(19,31): error TS2873: This kind of express
     // always use Ellement in these examples (not Contextual). Because Ellement is assignable
     // to Contextual, no errors.
     var arr: Contextual[] = [e]; // Ellement[]
+                             ~
+!!! error TS2454: Variable 'e' is used before being assigned.
     var obj: { [s: string]: Contextual } = { s: e }; // { s: Ellement; [s: string]: Ellement }
+                                                ~
+!!! error TS2454: Variable 'e' is used before being assigned.
     
     var conditional: Contextual = null ? e : e; // Ellement
                                   ~~~~
 !!! error TS2873: This kind of expression is always falsy.
+                                         ~
+!!! error TS2454: Variable 'e' is used before being assigned.
+                                             ~
+!!! error TS2454: Variable 'e' is used before being assigned.
     var contextualOr: Contextual = e || e; // Ellement
+                                   ~
+!!! error TS2454: Variable 'e' is used before being assigned.
+                                        ~
+!!! error TS2454: Variable 'e' is used before being assigned.

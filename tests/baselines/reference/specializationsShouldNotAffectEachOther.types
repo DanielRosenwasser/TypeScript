@@ -13,31 +13,32 @@ var series: Series;
 
 
 function foo() {
->foo : () => any
->    : ^^^^^^^^^
+>foo : () => null
+>    : ^^^^^^^^^^
 
     var seriesExtent = (series) => null;
->seriesExtent : (series: any) => any
->             : ^      ^^^^^^^^^^^^^
->(series) => null : (series: any) => any
->                 : ^      ^^^^^^^^^^^^^
+>seriesExtent : (series: any) => null
+>             : ^      ^^^^^^^^^^^^^^
+>(series) => null : (series: any) => null
+>                 : ^      ^^^^^^^^^^^^^^
 >series : any
+>       : ^^^
 
     var series2: number[];
 >series2 : number[]
 >        : ^^^^^^^^
 
     series2.map(seriesExtent);
->series2.map(seriesExtent) : any[]
->                          : ^^^^^
+>series2.map(seriesExtent) : null[]
+>                          : ^^^^^^
 >series2.map : <U>(callbackfn: (value: number, index: number, array: number[]) => U, thisArg?: any) => U[]
 >            : ^ ^^          ^^^     ^^^^^^^^^^     ^^      ^^     ^^^^^^^^^^^^^^^^^^       ^^^   ^^^^^^^^
 >series2 : number[]
 >        : ^^^^^^^^
 >map : <U>(callbackfn: (value: number, index: number, array: number[]) => U, thisArg?: any) => U[]
 >    : ^ ^^          ^^^     ^^^^^^^^^^     ^^      ^^     ^^^^^^^^^^^^^^^^^^       ^^^   ^^^^^^^^
->seriesExtent : (series: any) => any
->             : ^      ^^^^^^^^^^^^^
+>seriesExtent : (series: any) => null
+>             : ^      ^^^^^^^^^^^^^^
 
     return null;
 }

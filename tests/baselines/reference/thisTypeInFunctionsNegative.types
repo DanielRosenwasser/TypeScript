@@ -1197,8 +1197,8 @@ function optional(this?: C): number { return this.n; }
 >         : ^    ^^^^^^^^^^ ^^^^^      
 >this : any
 >     : ^^^
-> : C
-> : ^
+> : C | undefined
+> : ^^^^^^^^^^^^^
 >this.n : any
 >       : ^^^
 >this : any

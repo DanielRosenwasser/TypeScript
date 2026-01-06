@@ -25,6 +25,7 @@ module m2 {
 }
 
 //// [collisionExportsRequireAndInternalModuleAliasInGlobalFile.js]
+"use strict";
 var mOfGloalFile;
 (function (mOfGloalFile) {
     var c = /** @class */ (function () {

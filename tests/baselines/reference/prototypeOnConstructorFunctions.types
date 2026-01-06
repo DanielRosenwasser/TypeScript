@@ -6,7 +6,9 @@ interface I1 {
 >const : new (options?: any, element?: any) => any
 >      : ^^^^^       ^^^^^^^^       ^^^^^^^^^^^   
 >options : any
+>        : ^^^
 >element : any
+>        : ^^^
 }
 
 
@@ -19,6 +21,7 @@ i.const.prototype.prop = "yo";
 >i.const.prototype.prop = "yo" : "yo"
 >                              : ^^^^
 >i.const.prototype.prop : any
+>                       : ^^^
 >i.const.prototype : any
 >                  : ^^^
 >i.const : new (options?: any, element?: any) => any

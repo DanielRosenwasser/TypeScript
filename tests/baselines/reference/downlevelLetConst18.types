@@ -12,8 +12,8 @@ for (let x; ;) {
     function foo() { x };
 >foo : () => void
 >    : ^^^^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 }
 
 for (let x; ;) {
@@ -23,8 +23,8 @@ for (let x; ;) {
     function foo1() { x };
 >foo1 : () => void
 >     : ^^^^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 }
 
 for (let x; ;) {

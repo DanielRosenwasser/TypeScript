@@ -5,8 +5,8 @@
 declare function Input(bindingPropertyName?: string): any;
 >Input : (bindingPropertyName?: string) => any
 >      : ^                   ^^^      ^^^^^   
->bindingPropertyName : string
->                    : ^^^^^^
+>bindingPropertyName : string | undefined
+>                    : ^^^^^^^^^^^^^^^^^^
 
 class FooComponent {
 >FooComponent : FooComponent

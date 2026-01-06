@@ -17,6 +17,7 @@ class BasicMonster {
 >attack : (target: any) => void
 >       : ^      ^^^^^^^^^^^^^^
 >target : any
+>       : ^^^
 
       // WScript.Echo("Attacks " + target);
     }
@@ -86,10 +87,13 @@ console.log((<any>m5.isAlive).toString());
 >log : (...data: any[]) => void
 >    : ^^^^    ^^     ^^^^^    
 >(<any>m5.isAlive).toString() : any
+>                             : ^^^
 >(<any>m5.isAlive).toString : any
+>                           : ^^^
 >(<any>m5.isAlive) : any
 >                  : ^^^
 ><any>m5.isAlive : any
+>                : ^^^
 >m5.isAlive : boolean
 >           : ^^^^^^^
 >m5 : OverloadedMonster
@@ -115,6 +119,7 @@ class GetSetMonster {
 >attack : (target: any) => void
 >       : ^      ^^^^^^^^^^^^^^
 >target : any
+>       : ^^^
 
       // WScript.Echo("Attacks " + target);
     }
@@ -225,11 +230,15 @@ m3.health = 0;
 
 var x = (<any>m5.isAlive).toString()
 >x : any
+>  : ^^^
 >(<any>m5.isAlive).toString() : any
+>                             : ^^^
 >(<any>m5.isAlive).toString : any
+>                           : ^^^
 >(<any>m5.isAlive) : any
 >                  : ^^^
 ><any>m5.isAlive : any
+>                : ^^^
 >m5.isAlive : boolean
 >           : ^^^^^^^
 >m5 : OverloadedMonster
@@ -250,8 +259,8 @@ class OverloadedMonster {
     constructor(public name: string, public health?: number) {
 >name : string
 >     : ^^^^^^
->health : number
->       : ^^^^^^
+>health : number | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 
     }
 
@@ -263,11 +272,13 @@ class OverloadedMonster {
 >attack : { (): any; (a: any): any; }
 >       : ^^^^^^^^^^^^ ^^   ^^^^^^^^^
 >a : any
+>  : ^^^
 
     attack(target?) {
 >attack : { (): any; (a: any): any; }
 >       : ^^^^^^^^^^^^ ^^   ^^^^^^^^^
 >target : any
+>       : ^^^
 
         //WScript.Echo("Attacks " + target);
     }
@@ -301,6 +312,7 @@ var m6 = new OverloadedMonster("2");
 
 m5.attack(m6);
 >m5.attack(m6) : any
+>              : ^^^
 >m5.attack : { (): any; (a: any): any; }
 >          : ^^^^^^^^^^^^ ^^   ^^^^^^^^^
 >m5 : OverloadedMonster
@@ -313,22 +325,26 @@ m5.attack(m6);
 m5.health = 0;
 >m5.health = 0 : 0
 >              : ^
->m5.health : number
->          : ^^^^^^
+>m5.health : number | undefined
+>          : ^^^^^^^^^^^^^^^^^^
 >m5 : OverloadedMonster
 >   : ^^^^^^^^^^^^^^^^^
->health : number
->       : ^^^^^^
+>health : number | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 >0 : 0
 >  : ^
 
 var y = (<any>m5.isAlive).toString()
 >y : any
+>  : ^^^
 >(<any>m5.isAlive).toString() : any
+>                             : ^^^
 >(<any>m5.isAlive).toString : any
+>                           : ^^^
 >(<any>m5.isAlive) : any
 >                  : ^^^
 ><any>m5.isAlive : any
+>                : ^^^
 >m5.isAlive : boolean
 >           : ^^^^^^^
 >m5 : OverloadedMonster

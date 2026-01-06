@@ -67,6 +67,7 @@ function foo1b(x: any) { }
 >foo1b : { (x: B<string, string>): any; (x: B<string, string>): any; }
 >      : ^^^ ^^                 ^^^^^^^^^ ^^                 ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo1c(x: C<string, number, boolean>);
 >foo1c : { (x: C<string, number, boolean>): any; (x: C<string, number, boolean>): any; }
@@ -84,6 +85,7 @@ function foo1c(x: any) { }
 >foo1c : { (x: C<string, number, boolean>): any; (x: C<string, number, boolean>): any; }
 >      : ^^^ ^^                          ^^^^^^^^^ ^^                          ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo2(x: I<string, boolean, number, string>);
 >foo2 : { (x: I<string, boolean, number, string>): any; (x: I<string, boolean, number, string>): any; }
@@ -101,6 +103,7 @@ function foo2(x: any) { }
 >foo2 : { (x: I<string, boolean, number, string>): any; (x: I<string, boolean, number, string>): any; }
 >     : ^^^ ^^                                  ^^^^^^^^^ ^^                                  ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo3(x: typeof a);
 >foo3 : { (x: typeof a): any; (x: typeof a): any; }
@@ -122,6 +125,7 @@ function foo3(x: any) { }
 >foo3 : { (x: typeof a): any; (x: typeof a): any; }
 >     : ^^^ ^^        ^^^^^^^^^ ^^        ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo4(x: typeof b);
 >foo4 : { (x: typeof b): any; (x: typeof b): any; }
@@ -143,6 +147,7 @@ function foo4(x: any) { }
 >foo4 : { (x: typeof b): any; (x: typeof b): any; }
 >     : ^^^ ^^        ^^^^^^^^^ ^^        ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo8(x: B<string, string>);
 >foo8 : { (x: B<string, string>): any; (x: I<string, string, boolean, Date>): any; }
@@ -160,6 +165,7 @@ function foo8(x: any) { }
 >foo8 : { (x: B<string, string>): any; (x: I<string, string, boolean, Date>): any; }
 >     : ^^^ ^^                 ^^^^^^^^^ ^^                                ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo9(x: B<string, number>);
 >foo9 : { (x: B<string, number>): any; (x: C<string, number, B<string, string>>): any; }
@@ -177,6 +183,7 @@ function foo9(x: any) { }
 >foo9 : { (x: B<string, number>): any; (x: C<string, number, B<string, string>>): any; }
 >     : ^^^ ^^                 ^^^^^^^^^ ^^                                    ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo10(x: B<string, boolean>);
 >foo10 : { (x: B<string, boolean>): any; (x: typeof a): any; }
@@ -196,6 +203,7 @@ function foo10(x: any) { }
 >foo10 : { (x: B<string, boolean>): any; (x: typeof a): any; }
 >      : ^^^ ^^                  ^^^^^^^^^ ^^        ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo11(x: B<string, boolean>);
 >foo11 : { (x: B<string, boolean>): any; (x: typeof b): any; }
@@ -215,6 +223,7 @@ function foo11(x: any) { }
 >foo11 : { (x: B<string, boolean>): any; (x: typeof b): any; }
 >      : ^^^ ^^                  ^^^^^^^^^ ^^        ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo12(x: I<B<string, number>, number, Date, string>);
 >foo12 : { (x: I<B<string, number>, number, Date, string>): any; (x: C<B<string, number>, number, Date>): any; }
@@ -232,6 +241,7 @@ function foo12(x: any) { }
 >foo12 : { (x: I<B<string, number>, number, Date, string>): any; (x: C<B<string, number>, number, Date>): any; }
 >      : ^^^ ^^                                          ^^^^^^^^^ ^^                                  ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo12b(x: I2);
 >foo12b : { (x: I2): any; (x: C<string, string, boolean>): any; }
@@ -249,6 +259,7 @@ function foo12b(x: any) { }
 >foo12b : { (x: I2): any; (x: C<string, string, boolean>): any; }
 >       : ^^^ ^^  ^^^^^^^^^ ^^                          ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo13(x: I<string, Date, RegExp, Date>);
 >foo13 : { (x: I<string, Date, RegExp, Date>): any; (x: typeof a): any; }
@@ -268,6 +279,7 @@ function foo13(x: any) { }
 >foo13 : { (x: I<string, Date, RegExp, Date>): any; (x: typeof a): any; }
 >      : ^^^ ^^                             ^^^^^^^^^ ^^        ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo14(x: I<string, Date, RegExp, boolean>);
 >foo14 : { (x: I<string, Date, RegExp, boolean>): any; (x: typeof b): any; }
@@ -287,4 +299,5 @@ function foo14(x: any) { }
 >foo14 : { (x: I<string, Date, RegExp, boolean>): any; (x: typeof b): any; }
 >      : ^^^ ^^                                ^^^^^^^^^ ^^        ^^^^^^^^^
 >x : any
+>  : ^^^
 

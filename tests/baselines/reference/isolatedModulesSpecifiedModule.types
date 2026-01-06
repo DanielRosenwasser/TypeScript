@@ -3,4 +3,5 @@
 === file1.ts ===
 export var x;
 >x : any
+>  : ^^^
 

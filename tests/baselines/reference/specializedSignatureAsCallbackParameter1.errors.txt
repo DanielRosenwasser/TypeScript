@@ -1,3 +1,5 @@
+specializedSignatureAsCallbackParameter1.ts(1,10): error TS7010: 'x3', which lacks return-type annotation, implicitly has an 'any' return type.
+specializedSignatureAsCallbackParameter1.ts(2,10): error TS7010: 'x3', which lacks return-type annotation, implicitly has an 'any' return type.
 specializedSignatureAsCallbackParameter1.ts(7,1): error TS2769: No overload matches this call.
   Overload 1 of 2, '(a: number, cb: (x: number) => number): any', gave the following error.
     Argument of type '(x: string) => number' is not assignable to parameter of type '(x: number) => number'.
@@ -14,9 +16,13 @@ specializedSignatureAsCallbackParameter1.ts(8,1): error TS2769: No overload matc
     Argument of type 'number' is not assignable to parameter of type 'string'.
 
 
-==== specializedSignatureAsCallbackParameter1.ts (2 errors) ====
+==== specializedSignatureAsCallbackParameter1.ts (4 errors) ====
     function x3(a: number, cb: (x: number) => number);
+             ~~
+!!! error TS7010: 'x3', which lacks return-type annotation, implicitly has an 'any' return type.
     function x3(a: string, cb: (x: number) => number);
+             ~~
+!!! error TS7010: 'x3', which lacks return-type annotation, implicitly has an 'any' return type.
     function x3(a: any, cb: (x: number) => number) {
        cb(a);
     }

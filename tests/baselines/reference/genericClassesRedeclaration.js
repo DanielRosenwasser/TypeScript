@@ -80,3 +80,4 @@ declare module TypeScript {
 }
 
 //// [genericClassesRedeclaration.js]
+"use strict";

@@ -19,3 +19,4 @@ module A {
 }
 
 //// [mixedExports.js]
+"use strict";

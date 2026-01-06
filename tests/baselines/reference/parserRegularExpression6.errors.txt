@@ -1,0 +1,9 @@
+parserRegularExpression6.ts(1,13): error TS7005: Variable 'a' implicitly has an 'any' type.
+
+
+==== parserRegularExpression6.ts (1 errors) ====
+    declare var a;
+                ~
+!!! error TS7005: Variable 'a' implicitly has an 'any' type.
+    a /= 1; // parse as infix
+    a = /=/; // parse as regexp

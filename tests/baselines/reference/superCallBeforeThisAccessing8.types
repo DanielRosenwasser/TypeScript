@@ -7,6 +7,7 @@ class Base {
 
     constructor(c) { }
 >c : any
+>  : ^^^
 }
 class D extends Base {
 >D : D
@@ -16,6 +17,7 @@ class D extends Base {
 
     private _t;
 >_t : any
+>   : ^^^
 
     constructor() {
         let x = {
@@ -36,7 +38,9 @@ class D extends Base {
 
             j: this._t,  // no error
 >j : any
+>  : ^^^
 >this._t : any
+>        : ^^^
 >this : this
 >     : ^^^^
 >_t : any

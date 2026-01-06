@@ -29,6 +29,7 @@ var a: A;
 var r = a.x; // error
 
 //// [mergedInterfacesWithInheritedPrivates.js]
+"use strict";
 var C = /** @class */ (function () {
     function C() {
     }

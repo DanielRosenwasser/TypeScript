@@ -7,3 +7,4 @@ declare module M {
 }
 
 //// [parserEnumDeclaration2.js]
+"use strict";

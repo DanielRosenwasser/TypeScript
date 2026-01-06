@@ -1,3 +1,4 @@
+externalModuleRefernceResolutionOrderInImportDeclaration_file2.ts(2,21): error TS7010: 'bar', which lacks return-type annotation, implicitly has an 'any' return type.
 externalModuleRefernceResolutionOrderInImportDeclaration_file3.ts(4,7): error TS2339: Property 'bar' does not exist on type 'typeof import("externalModuleRefernceResolutionOrderInImportDeclaration_file1")'.
 
 
@@ -13,9 +14,11 @@ externalModuleRefernceResolutionOrderInImportDeclaration_file3.ts(4,7): error TS
 ==== externalModuleRefernceResolutionOrderInImportDeclaration_file1.ts (0 errors) ====
     export function foo() { };
     
-==== externalModuleRefernceResolutionOrderInImportDeclaration_file2.ts (0 errors) ====
+==== externalModuleRefernceResolutionOrderInImportDeclaration_file2.ts (1 errors) ====
     declare module "externalModuleRefernceResolutionOrderInImportDeclaration_file1" {
         export function bar();
+                        ~~~
+!!! error TS7010: 'bar', which lacks return-type annotation, implicitly has an 'any' return type.
     }
     
     

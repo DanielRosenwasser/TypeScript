@@ -127,16 +127,16 @@ var ra8 = a8 && a1;
 >   : ^^^
 
 var ra9 = null && a1;
->ra9 : any
->    : ^^^
+>ra9 : null
+>    : ^^^^
 >null && a1 : null
 >           : ^^^^
 >a1 : any
 >   : ^^^
 
 var ra10 = undefined && a1;
->ra10 : any
->     : ^^^
+>ra10 : undefined
+>     : ^^^^^^^^^
 >undefined && a1 : undefined
 >                : ^^^^^^^^^
 >undefined : undefined
@@ -145,10 +145,10 @@ var ra10 = undefined && a1;
 >   : ^^^
 
 var rb1 = a1 && a2;
->rb1 : boolean
->    : ^^^^^^^
->a1 && a2 : boolean
->         : ^^^^^^^
+>rb1 : any
+>    : ^^^
+>a1 && a2 : any
+>         : ^^^
 >a1 : any
 >   : ^^^
 >a2 : boolean
@@ -165,20 +165,20 @@ var rb2 = a2 && a2;
 >   : ^^^^
 
 var rb3 = a3 && a2;
->rb3 : boolean
->    : ^^^^^^^
->a3 && a2 : boolean
->         : ^^^^^^^
+>rb3 : boolean | 0
+>    : ^^^^^^^^^^^
+>a3 && a2 : boolean | 0
+>         : ^^^^^^^^^^^
 >a3 : number
 >   : ^^^^^^
 >a2 : boolean
 >   : ^^^^^^^
 
 var rb4 = a4 && a2;
->rb4 : boolean
->    : ^^^^^^^
->a4 && a2 : boolean
->         : ^^^^^^^
+>rb4 : boolean | ""
+>    : ^^^^^^^^^^^^
+>a4 && a2 : boolean | ""
+>         : ^^^^^^^^^^^^
 >a4 : string
 >   : ^^^^^^
 >a2 : boolean
@@ -195,10 +195,10 @@ var rb5 = a5 && a2;
 >   : ^^^^^^^
 
 var rb6 = a6 && a2;
->rb6 : boolean
->    : ^^^^^^^
->a6 && a2 : boolean
->         : ^^^^^^^
+>rb6 : boolean | E.a
+>    : ^^^^^^^^^^^^^
+>a6 && a2 : boolean | E.a
+>         : ^^^^^^^^^^^^^
 >a6 : E
 >   : ^
 >a2 : boolean
@@ -225,16 +225,16 @@ var rb8 = a8 && a2;
 >   : ^^^^^^^
 
 var rb9 = null && a2;
->rb9 : any
->    : ^^^
+>rb9 : null
+>    : ^^^^
 >null && a2 : null
 >           : ^^^^
 >a2 : boolean
 >   : ^^^^^^^
 
 var rb10 = undefined && a2;
->rb10 : any
->     : ^^^
+>rb10 : undefined
+>     : ^^^^^^^^^
 >undefined && a2 : undefined
 >                : ^^^^^^^^^
 >undefined : undefined
@@ -243,20 +243,20 @@ var rb10 = undefined && a2;
 >   : ^^^^^^^
 
 var rc1 = a1 && a3;
->rc1 : number
->    : ^^^^^^
->a1 && a3 : number
->         : ^^^^^^
+>rc1 : any
+>    : ^^^
+>a1 && a3 : any
+>         : ^^^
 >a1 : any
 >   : ^^^
 >a3 : number
 >   : ^^^^^^
 
 var rc2 = a2 && a3;
->rc2 : number
->    : ^^^^^^
->a2 && a3 : number
->         : ^^^^^^
+>rc2 : number | false
+>    : ^^^^^^^^^^^^^^
+>a2 && a3 : number | false
+>         : ^^^^^^^^^^^^^^
 >a2 : boolean
 >   : ^^^^^^^
 >a3 : number
@@ -273,10 +273,10 @@ var rc3 = a3 && a3;
 >   : ^^^^^^
 
 var rc4 = a4 && a3;
->rc4 : number
->    : ^^^^^^
->a4 && a3 : number
->         : ^^^^^^
+>rc4 : number | ""
+>    : ^^^^^^^^^^^
+>a4 && a3 : number | ""
+>         : ^^^^^^^^^^^
 >a4 : string
 >   : ^^^^^^
 >a3 : number
@@ -323,16 +323,16 @@ var rc8 = a8 && a3;
 >   : ^^^^^^
 
 var rc9 = null && a3;
->rc9 : any
->    : ^^^
+>rc9 : null
+>    : ^^^^
 >null && a3 : null
 >           : ^^^^
 >a3 : number
 >   : ^^^^^^
 
 var rc10 = undefined && a3;
->rc10 : any
->     : ^^^
+>rc10 : undefined
+>     : ^^^^^^^^^
 >undefined && a3 : undefined
 >                : ^^^^^^^^^
 >undefined : undefined
@@ -341,30 +341,30 @@ var rc10 = undefined && a3;
 >   : ^^^^^^
 
 var rd1 = a1 && a4;
->rd1 : string
->    : ^^^^^^
->a1 && a4 : string
->         : ^^^^^^
+>rd1 : any
+>    : ^^^
+>a1 && a4 : any
+>         : ^^^
 >a1 : any
 >   : ^^^
 >a4 : string
 >   : ^^^^^^
 
 var rd2 = a2 && a4;
->rd2 : string
->    : ^^^^^^
->a2 && a4 : string
->         : ^^^^^^
+>rd2 : string | false
+>    : ^^^^^^^^^^^^^^
+>a2 && a4 : string | false
+>         : ^^^^^^^^^^^^^^
 >a2 : boolean
 >   : ^^^^^^^
 >a4 : string
 >   : ^^^^^^
 
 var rd3 = a3 && a4;
->rd3 : string
->    : ^^^^^^
->a3 && a4 : string
->         : ^^^^^^
+>rd3 : string | 0
+>    : ^^^^^^^^^^
+>a3 && a4 : string | 0
+>         : ^^^^^^^^^^
 >a3 : number
 >   : ^^^^^^
 >a4 : string
@@ -391,10 +391,10 @@ var rd5 = a5 && a4;
 >   : ^^^^^^
 
 var rd6 = a6 && a4;
->rd6 : string
->    : ^^^^^^
->a6 && a4 : string
->         : ^^^^^^
+>rd6 : string | E.a
+>    : ^^^^^^^^^^^^
+>a6 && a4 : string | E.a
+>         : ^^^^^^^^^^^^
 >a6 : E
 >   : ^
 >a4 : string
@@ -421,16 +421,16 @@ var rd8 = a8 && a4;
 >   : ^^^^^^
 
 var rd9 = null && a4;
->rd9 : any
->    : ^^^
+>rd9 : null
+>    : ^^^^
 >null && a4 : null
 >           : ^^^^
 >a4 : string
 >   : ^^^^^^
 
 var rd10 = undefined && a4;
->rd10 : any
->     : ^^^
+>rd10 : undefined
+>     : ^^^^^^^^^
 >undefined && a4 : undefined
 >                : ^^^^^^^^^
 >undefined : undefined
@@ -439,40 +439,40 @@ var rd10 = undefined && a4;
 >   : ^^^^^^
 
 var re1 = a1 && a5;
->re1 : void
->    : ^^^^
->a1 && a5 : void
->         : ^^^^
+>re1 : any
+>    : ^^^
+>a1 && a5 : any
+>         : ^^^
 >a1 : any
 >   : ^^^
 >a5 : void
 >   : ^^^^
 
 var re2 = a2 && a5;
->re2 : void
->    : ^^^^
->a2 && a5 : void
->         : ^^^^
+>re2 : false | void
+>    : ^^^^^^^^^^^^
+>a2 && a5 : false | void
+>         : ^^^^^^^^^^^^
 >a2 : boolean
 >   : ^^^^^^^
 >a5 : void
 >   : ^^^^
 
 var re3 = a3 && a5;
->re3 : void
->    : ^^^^
->a3 && a5 : void
->         : ^^^^
+>re3 : void | 0
+>    : ^^^^^^^^
+>a3 && a5 : void | 0
+>         : ^^^^^^^^
 >a3 : number
 >   : ^^^^^^
 >a5 : void
 >   : ^^^^
 
 var re4 = a4 && a5;
->re4 : void
->    : ^^^^
->a4 && a5 : void
->         : ^^^^
+>re4 : void | ""
+>    : ^^^^^^^^^
+>a4 && a5 : void | ""
+>         : ^^^^^^^^^
 >a4 : string
 >   : ^^^^^^
 >a5 : void
@@ -489,10 +489,10 @@ var re5 = a5 && a5;
 >   : ^^^^^
 
 var re6 = a6 && a5;
->re6 : void
->    : ^^^^
->a6 && a5 : void
->         : ^^^^
+>re6 : void | E.a
+>    : ^^^^^^^^^^
+>a6 && a5 : void | E.a
+>         : ^^^^^^^^^^
 >a6 : E
 >   : ^
 >a5 : void
@@ -519,16 +519,16 @@ var re8 = a8 && a5;
 >   : ^^^^
 
 var re9 = null && a5;
->re9 : any
->    : ^^^
+>re9 : null
+>    : ^^^^
 >null && a5 : null
 >           : ^^^^
 >a5 : void
 >   : ^^^^
 
 var re10 = undefined && a5;
->re10 : any
->     : ^^^
+>re10 : undefined
+>     : ^^^^^^^^^
 >undefined && a5 : undefined
 >                : ^^^^^^^^^
 >undefined : undefined
@@ -537,40 +537,40 @@ var re10 = undefined && a5;
 >   : ^^^^
 
 var rf1 = a1 && a6;
->rf1 : E
->    : ^
->a1 && a6 : E
->         : ^
+>rf1 : any
+>    : ^^^
+>a1 && a6 : any
+>         : ^^^
 >a1 : any
 >   : ^^^
 >a6 : E
 >   : ^
 
 var rf2 = a2 && a6;
->rf2 : E
->    : ^
->a2 && a6 : E
->         : ^
+>rf2 : false | E
+>    : ^^^^^^^^^
+>a2 && a6 : false | E
+>         : ^^^^^^^^^
 >a2 : boolean
 >   : ^^^^^^^
 >a6 : E
 >   : ^
 
 var rf3 = a3 && a6;
->rf3 : E
->    : ^
->a3 && a6 : E
->         : ^
+>rf3 : 0 | E
+>    : ^^^^^
+>a3 && a6 : 0 | E
+>         : ^^^^^
 >a3 : number
 >   : ^^^^^^
 >a6 : E
 >   : ^
 
 var rf4 = a4 && a6;
->rf4 : E
->    : ^
->a4 && a6 : E
->         : ^
+>rf4 : "" | E
+>    : ^^^^^^
+>a4 && a6 : "" | E
+>         : ^^^^^^
 >a4 : string
 >   : ^^^^^^
 >a6 : E
@@ -617,16 +617,16 @@ var rf8 = a8 && a6;
 >   : ^
 
 var rf9 = null && a6;
->rf9 : any
->    : ^^^
+>rf9 : null
+>    : ^^^^
 >null && a6 : null
 >           : ^^^^
 >a6 : E
 >   : ^
 
 var rf10 = undefined && a6;
->rf10 : any
->     : ^^^
+>rf10 : undefined
+>     : ^^^^^^^^^
 >undefined && a6 : undefined
 >                : ^^^^^^^^^
 >undefined : undefined
@@ -635,40 +635,40 @@ var rf10 = undefined && a6;
 >   : ^
 
 var rg1 = a1 && a7;
->rg1 : {}
->    : ^^
->a1 && a7 : {}
->         : ^^
+>rg1 : any
+>    : ^^^
+>a1 && a7 : any
+>         : ^^^
 >a1 : any
 >   : ^^^
 >a7 : {}
 >   : ^^
 
 var rg2 = a2 && a7;
->rg2 : {}
->    : ^^
->a2 && a7 : {}
->         : ^^
+>rg2 : false | {}
+>    : ^^^^^^^^^^
+>a2 && a7 : false | {}
+>         : ^^^^^^^^^^
 >a2 : boolean
 >   : ^^^^^^^
 >a7 : {}
 >   : ^^
 
 var rg3 = a3 && a7;
->rg3 : {}
->    : ^^
->a3 && a7 : {}
->         : ^^
+>rg3 : {} | 0
+>    : ^^^^^^
+>a3 && a7 : {} | 0
+>         : ^^^^^^
 >a3 : number
 >   : ^^^^^^
 >a7 : {}
 >   : ^^
 
 var rg4 = a4 && a7;
->rg4 : {}
->    : ^^
->a4 && a7 : {}
->         : ^^
+>rg4 : {} | ""
+>    : ^^^^^^^
+>a4 && a7 : {} | ""
+>         : ^^^^^^^
 >a4 : string
 >   : ^^^^^^
 >a7 : {}
@@ -685,10 +685,10 @@ var rg5 = a5 && a7;
 >   : ^^
 
 var rg6 = a6 && a7;
->rg6 : {}
->    : ^^
->a6 && a7 : {}
->         : ^^
+>rg6 : {} | E.a
+>    : ^^^^^^^^
+>a6 && a7 : {} | E.a
+>         : ^^^^^^^^
 >a6 : E
 >   : ^
 >a7 : {}
@@ -715,16 +715,16 @@ var rg8 = a8 && a7;
 >   : ^^
 
 var rg9 = null && a7;
->rg9 : any
->    : ^^^
+>rg9 : null
+>    : ^^^^
 >null && a7 : null
 >           : ^^^^
 >a7 : {}
 >   : ^^
 
 var rg10 = undefined && a7;
->rg10 : any
->     : ^^^
+>rg10 : undefined
+>     : ^^^^^^^^^
 >undefined && a7 : undefined
 >                : ^^^^^^^^^
 >undefined : undefined
@@ -733,40 +733,40 @@ var rg10 = undefined && a7;
 >   : ^^
 
 var rh1 = a1 && a8;
->rh1 : string[]
->    : ^^^^^^^^
->a1 && a8 : string[]
->         : ^^^^^^^^
+>rh1 : any
+>    : ^^^
+>a1 && a8 : any
+>         : ^^^
 >a1 : any
 >   : ^^^
 >a8 : string[]
 >   : ^^^^^^^^
 
 var rh2 = a2 && a8;
->rh2 : string[]
->    : ^^^^^^^^
->a2 && a8 : string[]
->         : ^^^^^^^^
+>rh2 : false | string[]
+>    : ^^^^^^^^^^^^^^^^
+>a2 && a8 : false | string[]
+>         : ^^^^^^^^^^^^^^^^
 >a2 : boolean
 >   : ^^^^^^^
 >a8 : string[]
 >   : ^^^^^^^^
 
 var rh3 = a3 && a8;
->rh3 : string[]
->    : ^^^^^^^^
->a3 && a8 : string[]
->         : ^^^^^^^^
+>rh3 : 0 | string[]
+>    : ^^^^^^^^^^^^
+>a3 && a8 : 0 | string[]
+>         : ^^^^^^^^^^^^
 >a3 : number
 >   : ^^^^^^
 >a8 : string[]
 >   : ^^^^^^^^
 
 var rh4 = a4 && a8;
->rh4 : string[]
->    : ^^^^^^^^
->a4 && a8 : string[]
->         : ^^^^^^^^
+>rh4 : "" | string[]
+>    : ^^^^^^^^^^^^^
+>a4 && a8 : "" | string[]
+>         : ^^^^^^^^^^^^^
 >a4 : string
 >   : ^^^^^^
 >a8 : string[]
@@ -783,10 +783,10 @@ var rh5 = a5 && a8;
 >   : ^^^^^^^^
 
 var rh6 = a6 && a8;
->rh6 : string[]
->    : ^^^^^^^^
->a6 && a8 : string[]
->         : ^^^^^^^^
+>rh6 : E.a | string[]
+>    : ^^^^^^^^^^^^^^
+>a6 && a8 : E.a | string[]
+>         : ^^^^^^^^^^^^^^
 >a6 : E
 >   : ^
 >a8 : string[]
@@ -813,16 +813,16 @@ var rh8 = a8 && a8;
 >   : ^^^^^^^^
 
 var rh9 = null && a8;
->rh9 : any
->    : ^^^
+>rh9 : null
+>    : ^^^^
 >null && a8 : null
 >           : ^^^^
 >a8 : string[]
 >   : ^^^^^^^^
 
 var rh10 = undefined && a8;
->rh10 : any
->     : ^^^
+>rh10 : undefined
+>     : ^^^^^^^^^
 >undefined && a8 : undefined
 >                : ^^^^^^^^^
 >undefined : undefined
@@ -833,32 +833,32 @@ var rh10 = undefined && a8;
 var ri1 = a1 && null;
 >ri1 : any
 >    : ^^^
->a1 && null : null
->           : ^^^^
+>a1 && null : any
+>           : ^^^
 >a1 : any
 >   : ^^^
 
 var ri2 = a2 && null;
->ri2 : any
->    : ^^^
->a2 && null : null
->           : ^^^^
+>ri2 : false | null
+>    : ^^^^^^^^^^^^
+>a2 && null : false | null
+>           : ^^^^^^^^^^^^
 >a2 : boolean
 >   : ^^^^^^^
 
 var ri3 = a3 && null;
->ri3 : any
->    : ^^^
->a3 && null : null
->           : ^^^^
+>ri3 : 0 | null
+>    : ^^^^^^^^
+>a3 && null : 0 | null
+>           : ^^^^^^^^
 >a3 : number
 >   : ^^^^^^
 
 var ri4 = a4 && null;
->ri4 : any
->    : ^^^
->a4 && null : null
->           : ^^^^
+>ri4 : "" | null
+>    : ^^^^^^^^^
+>a4 && null : "" | null
+>           : ^^^^^^^^^
 >a4 : string
 >   : ^^^^^^
 
@@ -871,38 +871,38 @@ var ri5 = a5 && null;
 >   : ^^^^
 
 var ri6 = a6 && null;
->ri6 : any
->    : ^^^
->a6 && null : null
->           : ^^^^
+>ri6 : E.a | null
+>    : ^^^^^^^^^^
+>a6 && null : E.a | null
+>           : ^^^^^^^^^^
 >a6 : E
 >   : ^
 
 var ri7 = a7 && null;
->ri7 : any
->    : ^^^
+>ri7 : null
+>    : ^^^^
 >a7 && null : null
 >           : ^^^^
 >a7 : {}
 >   : ^^
 
 var ri8 = a8 && null;
->ri8 : any
->    : ^^^
+>ri8 : null
+>    : ^^^^
 >a8 && null : null
 >           : ^^^^
 >a8 : string[]
 >   : ^^^^^^^^
 
 var ri9 = null && null;
->ri9 : any
->    : ^^^
+>ri9 : null
+>    : ^^^^
 >null && null : null
 >             : ^^^^
 
 var ri10 = undefined && null;
->ri10 : any
->     : ^^^
+>ri10 : undefined
+>     : ^^^^^^^^^
 >undefined && null : undefined
 >                  : ^^^^^^^^^
 >undefined : undefined
@@ -911,38 +911,38 @@ var ri10 = undefined && null;
 var rj1 = a1 && undefined;
 >rj1 : any
 >    : ^^^
->a1 && undefined : undefined
->                : ^^^^^^^^^
+>a1 && undefined : any
+>                : ^^^
 >a1 : any
 >   : ^^^
 >undefined : undefined
 >          : ^^^^^^^^^
 
 var rj2 = a2 && undefined;
->rj2 : any
->    : ^^^
->a2 && undefined : undefined
->                : ^^^^^^^^^
+>rj2 : false | undefined
+>    : ^^^^^^^^^^^^^^^^^
+>a2 && undefined : false | undefined
+>                : ^^^^^^^^^^^^^^^^^
 >a2 : boolean
 >   : ^^^^^^^
 >undefined : undefined
 >          : ^^^^^^^^^
 
 var rj3 = a3 && undefined;
->rj3 : any
->    : ^^^
->a3 && undefined : undefined
->                : ^^^^^^^^^
+>rj3 : 0 | undefined
+>    : ^^^^^^^^^^^^^
+>a3 && undefined : 0 | undefined
+>                : ^^^^^^^^^^^^^
 >a3 : number
 >   : ^^^^^^
 >undefined : undefined
 >          : ^^^^^^^^^
 
 var rj4 = a4 && undefined;
->rj4 : any
->    : ^^^
->a4 && undefined : undefined
->                : ^^^^^^^^^
+>rj4 : "" | undefined
+>    : ^^^^^^^^^^^^^^
+>a4 && undefined : "" | undefined
+>                : ^^^^^^^^^^^^^^
 >a4 : string
 >   : ^^^^^^
 >undefined : undefined
@@ -959,18 +959,18 @@ var rj5 = a5 && undefined;
 >          : ^^^^^^^^^
 
 var rj6 = a6 && undefined;
->rj6 : any
->    : ^^^
->a6 && undefined : undefined
->                : ^^^^^^^^^
+>rj6 : E.a | undefined
+>    : ^^^^^^^^^^^^^^^
+>a6 && undefined : E.a | undefined
+>                : ^^^^^^^^^^^^^^^
 >a6 : E
 >   : ^
 >undefined : undefined
 >          : ^^^^^^^^^
 
 var rj7 = a7 && undefined;
->rj7 : any
->    : ^^^
+>rj7 : undefined
+>    : ^^^^^^^^^
 >a7 && undefined : undefined
 >                : ^^^^^^^^^
 >a7 : {}
@@ -979,8 +979,8 @@ var rj7 = a7 && undefined;
 >          : ^^^^^^^^^
 
 var rj8 = a8 && undefined;
->rj8 : any
->    : ^^^
+>rj8 : undefined
+>    : ^^^^^^^^^
 >a8 && undefined : undefined
 >                : ^^^^^^^^^
 >a8 : string[]
@@ -989,16 +989,16 @@ var rj8 = a8 && undefined;
 >          : ^^^^^^^^^
 
 var rj9 = null && undefined;
->rj9 : any
->    : ^^^
+>rj9 : null
+>    : ^^^^
 >null && undefined : null
 >                  : ^^^^
 >undefined : undefined
 >          : ^^^^^^^^^
 
 var rj10 = undefined && undefined;
->rj10 : any
->     : ^^^
+>rj10 : undefined
+>     : ^^^^^^^^^
 >undefined && undefined : undefined
 >                       : ^^^^^^^^^
 >undefined : undefined

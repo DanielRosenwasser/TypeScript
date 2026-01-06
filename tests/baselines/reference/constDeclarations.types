@@ -23,7 +23,8 @@ const c3 = 0, c4 :string = "", c5 = null;
 >   : ^^^^^^
 >"" : ""
 >   : ^^
->c5 : any
+>c5 : null
+>   : ^^^^
 
 
 for(const c4 = 0; c4 < 9; ) { break; }

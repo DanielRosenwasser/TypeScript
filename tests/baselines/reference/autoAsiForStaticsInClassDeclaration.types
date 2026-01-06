@@ -7,7 +7,9 @@ class C {
 
     static x
 >x : any
+>  : ^^^
 
     static y
 >y : any
+>  : ^^^
 } 

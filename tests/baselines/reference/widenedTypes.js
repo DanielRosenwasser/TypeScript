@@ -26,6 +26,7 @@ var arr: string[] = [3, null]; // not assignable because null is not widened. BC
 var obj: { [x: string]: string; } = { x: 3, y: null }; // assignable because null is widened, and therefore BCT is any
 
 //// [widenedTypes.js]
+"use strict";
 null instanceof (function () { });
 ({}) instanceof null; // Ok because null is a subtype of function
 null in {};
@@ -45,10 +46,10 @@ var obj = { x: 3, y: null }; // assignable because null is widened, and therefor
 
 
 //// [widenedTypes.d.ts]
-declare var t: number[];
+declare var t: (number | null)[];
 declare var x: typeof undefined;
 declare var y: any;
-declare var u: number[];
+declare var u: (number | null)[];
 declare var ob: {
     x: typeof undefined;
 };

@@ -2,21 +2,25 @@
 
 === ES5For-of6.ts ===
 for (var w of []) {
->w : any
->[] : undefined[]
->   : ^^^^^^^^^^^
+>w : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     for (var v of []) {
->v : any
->[] : undefined[]
->   : ^^^^^^^^^^^
+>v : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
         var x = [w, v];
->x : any[]
+>x : never[]
+>  : ^^^^^^^
+>[w, v] : never[]
+>       : ^^^^^^^
+>w : never
 >  : ^^^^^
->[w, v] : any[]
->       : ^^^^^
->w : any
->v : any
+>v : never
+>  : ^^^^^
     }
 }

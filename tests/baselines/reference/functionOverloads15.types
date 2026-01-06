@@ -28,8 +28,8 @@ function foo(foo:{a:string; b?:number;}):any { return "" }
 >    : ^^^^^      ^^^^^^      ^^^
 >a : string
 >  : ^^^^^^
->b : number
->  : ^^^^^^
+>b : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >"" : ""
 >   : ^^
 

@@ -1,0 +1,15 @@
+emitThisInObjectLiteralGetter.ts(3,16): error TS7006: Parameter 'item' implicitly has an 'any' type.
+emitThisInObjectLiteralGetter.ts(3,29): error TS2339: Property 'bar' does not exist on type '{ readonly foo: (item: any) => any; }'.
+
+
+==== emitThisInObjectLiteralGetter.ts (2 errors) ====
+    const example = {
+        get foo() {
+            return item => this.bar(item);
+                   ~~~~
+!!! error TS7006: Parameter 'item' implicitly has an 'any' type.
+                                ~~~
+!!! error TS2339: Property 'bar' does not exist on type '{ readonly foo: (item: any) => any; }'.
+        }
+    };
+    

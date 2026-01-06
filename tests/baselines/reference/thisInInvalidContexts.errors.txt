@@ -1,19 +1,25 @@
+thisInInvalidContexts.ts(6,5): error TS7008: Member 't' implicitly has an 'any' type.
 thisInInvalidContexts.ts(9,15): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
 thisInInvalidContexts.ts(17,15): error TS17009: 'super' must be called before accessing 'this' in the constructor of a derived class.
 thisInInvalidContexts.ts(23,13): error TS2331: 'this' cannot be referenced in a module or namespace body.
+thisInInvalidContexts.ts(23,13): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
 thisInInvalidContexts.ts(31,13): error TS2526: A 'this' type is available only in a non-static member of a class or interface.
 thisInInvalidContexts.ts(33,25): error TS2507: Type 'typeof globalThis' is not a constructor function type.
 thisInInvalidContexts.ts(39,9): error TS2332: 'this' cannot be referenced in current location.
+thisInInvalidContexts.ts(39,9): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
 thisInInvalidContexts.ts(40,9): error TS2332: 'this' cannot be referenced in current location.
+thisInInvalidContexts.ts(40,9): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
 
 
-==== thisInInvalidContexts.ts (7 errors) ====
+==== thisInInvalidContexts.ts (11 errors) ====
     class BaseErrClass {
         constructor(t: any) { }
     }
     
     class ClassWithNoInitializer extends BaseErrClass {
         t;
+        ~
+!!! error TS7008: Member 't' implicitly has an 'any' type.
         //'this' in optional super call
         constructor() {
             super(this); // Error
@@ -37,6 +43,8 @@ thisInInvalidContexts.ts(40,9): error TS2332: 'this' cannot be referenced in cur
         var x = this; // Error
                 ~~~~
 !!! error TS2331: 'this' cannot be referenced in a module or namespace body.
+                ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
     }
     
     //'this' as type parameter constraint
@@ -59,9 +67,13 @@ thisInInvalidContexts.ts(40,9): error TS2332: 'this' cannot be referenced in cur
         A = this, // Should not be allowed
             ~~~~
 !!! error TS2332: 'this' cannot be referenced in current location.
+            ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
         B = this.spaaaace // Also should not be allowed
             ~~~~
 !!! error TS2332: 'this' cannot be referenced in current location.
+            ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
     }
     
     

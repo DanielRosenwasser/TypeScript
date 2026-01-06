@@ -10,8 +10,8 @@ class EventBase {
 >           : ^^^^^    ^^     ^^^^^    ^^^
 >args : any[]
 >     : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     add(listener: (...args: any[]) => void): void {
 >add : (listener: (...args: any[]) => void) => void

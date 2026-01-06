@@ -20,6 +20,7 @@ let k = abc === xyz;
 let l = abc != xyz;
 
 //// [stringLiteralTypesWithVariousOperators02.js]
+"use strict";
 var abc = "ABC";
 var xyz = "XYZ";
 var abcOrXyz = abc || xyz;
@@ -43,11 +44,11 @@ declare let abc: "ABC";
 declare let xyz: "XYZ";
 declare let abcOrXyz: "ABC" | "XYZ";
 declare let abcOrXyzOrNumber: "ABC" | "XYZ" | number;
-declare let a: any;
-declare let b: any;
-declare let c: any;
-declare let d: any;
-declare let e: any;
+declare let a: string;
+declare let b: string;
+declare let c: string;
+declare let d: string;
+declare let e: string;
 declare let f: number;
 declare let g: number;
 declare let h: number;

@@ -133,11 +133,13 @@ class c5 {
 
     constructor(_i: any, ...rest) { // error
 >_i : any
+>   : ^^^
 >rest : any[]
 >     : ^^^^^
 
         var _i: any; // no error
 >_i : any
+>   : ^^^
     }
 }
 
@@ -155,9 +157,11 @@ class c5NoError {
 
     constructor(_i: any) { // no error
 >_i : any
+>   : ^^^
 
         var _i: any; // no error
 >_i : any
+>   : ^^^
     }
 }
 

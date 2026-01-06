@@ -1,7 +1,8 @@
+parserS12.11_A3_T4.ts(12,21): error TS7006: Parameter 'value' implicitly has an 'any' type.
 parserS12.11_A3_T4.ts(16,9): error TS1109: Expression expected.
 
 
-==== parserS12.11_A3_T4.ts (1 errors) ====
+==== parserS12.11_A3_T4.ts (2 errors) ====
     // Copyright 2009 the Sputnik authors.  All rights reserved.
     // This code is governed by the BSD license found in the LICENSE file.
     
@@ -14,6 +15,8 @@ parserS12.11_A3_T4.ts(16,9): error TS1109: Expression expected.
      */
     
     function SwitchTest(value){
+                        ~~~~~
+!!! error TS7006: Parameter 'value' implicitly has an 'any' type.
       var result = 0;
       
       switch(value) {

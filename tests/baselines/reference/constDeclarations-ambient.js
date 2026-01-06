@@ -12,3 +12,4 @@ declare module M {
 }
 
 //// [constDeclarations-ambient.js]
+"use strict";

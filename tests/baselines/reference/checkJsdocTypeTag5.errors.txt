@@ -4,7 +4,7 @@ test.js(7,24): error TS2322: Type 'number' is not assignable to type 'string'.
 test.js(10,17): error TS2322: Type 'number' is not assignable to type 'string'.
 test.js(12,14): error TS2322: Type 'number' is not assignable to type 'string'.
 test.js(14,24): error TS2322: Type 'number' is not assignable to type 'string'.
-test.js(28,12): error TS8030: The type of a function declaration must match the function's signature.
+test.js(29,19): error TS7006: Parameter 'sb' implicitly has an 'any' type.
 test.js(34,5): error TS2322: Type '1 | 2' is not assignable to type '2 | 3'.
   Type '1' is not assignable to type '2 | 3'.
 
@@ -50,9 +50,9 @@ test.js(34,5): error TS2322: Type '1 | 2' is not assignable to type '2 | 3'.
     /** @typedef {{(s: string): 0 | 1; (b: boolean): 2 | 3 }} Gioconda */
     
     /** @type {Gioconda} */
-               ~~~~~~~~
-!!! error TS8030: The type of a function declaration must match the function's signature.
     function monaLisa(sb) {
+                      ~~
+!!! error TS7006: Parameter 'sb' implicitly has an 'any' type.
         return typeof sb === 'string' ? 1 : 2;
     }
     

@@ -63,10 +63,10 @@ const foo = { bar: 'a' };
 >    : ^^^
 
 const x = ({ [foo.bar]: c }) => undefined;
->x : ({ [foo.bar]: c }: {}) => any
->  : ^                ^^^^^^^^^^^^
->({ [foo.bar]: c }) => undefined : ({ [foo.bar]: c }: {}) => any
->                                : ^                ^^^^^^^^^^^^
+>x : ({ [foo.bar]: c }: {}) => undefined
+>  : ^                ^^^^^^^^^^^^^^^^^^
+>({ [foo.bar]: c }) => undefined : ({ [foo.bar]: c }: {}) => undefined
+>                                : ^                ^^^^^^^^^^^^^^^^^^
 >foo.bar : any
 >        : ^^^
 >foo : (x: () => Container<Ref<number>>) => void

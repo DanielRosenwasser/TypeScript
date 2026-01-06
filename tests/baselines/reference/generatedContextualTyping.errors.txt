@@ -1,11 +1,23 @@
+generatedContextualTyping.ts(1,22): error TS7008: Member 'p' implicitly has an 'any' type.
+generatedContextualTyping.ts(2,39): error TS7008: Member 'm' implicitly has an 'any' type.
+generatedContextualTyping.ts(3,39): error TS7008: Member 'n' implicitly has an 'any' type.
+generatedContextualTyping.ts(4,23): error TS7010: 'func', which lacks return-type annotation, implicitly has an 'any' return type.
 generatedContextualTyping.ts(219,12): error TS2873: This kind of expression is always falsy.
+generatedContextualTyping.ts(219,13): error TS2352: Conversion of type 'undefined' to type '() => Base[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
 generatedContextualTyping.ts(220,12): error TS2873: This kind of expression is always falsy.
+generatedContextualTyping.ts(220,13): error TS2352: Conversion of type 'undefined' to type '() => Base[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
 generatedContextualTyping.ts(221,12): error TS2873: This kind of expression is always falsy.
+generatedContextualTyping.ts(221,13): error TS2352: Conversion of type 'undefined' to type '() => Base[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
 generatedContextualTyping.ts(222,12): error TS2873: This kind of expression is always falsy.
+generatedContextualTyping.ts(222,13): error TS2352: Conversion of type 'undefined' to type '() => Base[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
 generatedContextualTyping.ts(223,12): error TS2873: This kind of expression is always falsy.
+generatedContextualTyping.ts(223,13): error TS2352: Conversion of type 'undefined' to type 'Base[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
 generatedContextualTyping.ts(224,12): error TS2873: This kind of expression is always falsy.
+generatedContextualTyping.ts(224,13): error TS2352: Conversion of type 'undefined' to type 'Base[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
 generatedContextualTyping.ts(225,12): error TS2873: This kind of expression is always falsy.
+generatedContextualTyping.ts(225,13): error TS2352: Conversion of type 'undefined' to type '{ [n: number]: Base; }' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
 generatedContextualTyping.ts(226,12): error TS2873: This kind of expression is always falsy.
+generatedContextualTyping.ts(226,13): error TS2352: Conversion of type 'undefined' to type '{ n: Base[]; }' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
 generatedContextualTyping.ts(259,26): error TS2872: This kind of expression is always truthy.
 generatedContextualTyping.ts(260,35): error TS2872: This kind of expression is always truthy.
 generatedContextualTyping.ts(261,29): error TS2872: This kind of expression is always truthy.
@@ -30,13 +42,69 @@ generatedContextualTyping.ts(279,20): error TS2872: This kind of expression is a
 generatedContextualTyping.ts(280,25): error TS2872: This kind of expression is always truthy.
 generatedContextualTyping.ts(281,36): error TS2872: This kind of expression is always truthy.
 generatedContextualTyping.ts(282,28): error TS2872: This kind of expression is always truthy.
+generatedContextualTyping.ts(295,5): error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+  Type 'undefined' is not assignable to type '() => Base[]'.
+generatedContextualTyping.ts(296,5): error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+  Type 'undefined' is not assignable to type '() => Base[]'.
+generatedContextualTyping.ts(297,5): error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+  Type 'undefined' is not assignable to type '() => Base[]'.
+generatedContextualTyping.ts(298,5): error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+  Type 'undefined' is not assignable to type '() => Base[]'.
+generatedContextualTyping.ts(299,5): error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+  Type 'undefined' is not assignable to type '() => Base[]'.
+generatedContextualTyping.ts(300,5): error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+  Type 'undefined' is not assignable to type '() => Base[]'.
+generatedContextualTyping.ts(301,5): error TS2322: Type '(Derived1 | Derived2)[] | undefined' is not assignable to type 'Base[]'.
+  Type 'undefined' is not assignable to type 'Base[]'.
+generatedContextualTyping.ts(302,5): error TS2322: Type '(Derived1 | Derived2)[] | undefined' is not assignable to type 'Base[]'.
+  Type 'undefined' is not assignable to type 'Base[]'.
+generatedContextualTyping.ts(303,5): error TS2322: Type '(Derived1 | Derived2)[] | undefined' is not assignable to type '{ [n: number]: Base; }'.
+  Type 'undefined' is not assignable to type '{ [n: number]: Base; }'.
+generatedContextualTyping.ts(304,5): error TS2322: Type '{ n: (Derived1 | Derived2)[]; } | undefined' is not assignable to type '{ n: Base[]; }'.
+  Type 'undefined' is not assignable to type '{ n: Base[]; }'.
+generatedContextualTyping.ts(305,5): error TS2322: Type '((n: Base[]) => null) | undefined' is not assignable to type '(s: Base[]) => any'.
+  Type 'undefined' is not assignable to type '(s: Base[]) => any'.
+generatedContextualTyping.ts(306,5): error TS2322: Type '{ func: (n: Base[]) => (Derived1 | Derived2)[]; } | undefined' is not assignable to type 'Genric<Base>'.
+  Type 'undefined' is not assignable to type 'Genric<Base>'.
+generatedContextualTyping.ts(307,5): error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+  Type 'undefined' is not assignable to type '() => Base[]'.
+generatedContextualTyping.ts(308,5): error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+  Type 'undefined' is not assignable to type '() => Base[]'.
+generatedContextualTyping.ts(309,5): error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+  Type 'undefined' is not assignable to type '() => Base[]'.
+generatedContextualTyping.ts(310,5): error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+  Type 'undefined' is not assignable to type '() => Base[]'.
+generatedContextualTyping.ts(311,5): error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+  Type 'undefined' is not assignable to type '() => Base[]'.
+generatedContextualTyping.ts(312,5): error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+  Type 'undefined' is not assignable to type '() => Base[]'.
+generatedContextualTyping.ts(313,5): error TS2322: Type '(Derived1 | Derived2)[] | undefined' is not assignable to type 'Base[]'.
+  Type 'undefined' is not assignable to type 'Base[]'.
+generatedContextualTyping.ts(314,5): error TS2322: Type '(Derived1 | Derived2)[] | undefined' is not assignable to type 'Base[]'.
+  Type 'undefined' is not assignable to type 'Base[]'.
+generatedContextualTyping.ts(315,5): error TS2322: Type '(Derived1 | Derived2)[] | undefined' is not assignable to type '{ [n: number]: Base; }'.
+  Type 'undefined' is not assignable to type '{ [n: number]: Base; }'.
+generatedContextualTyping.ts(316,5): error TS2322: Type '{ n: (Derived1 | Derived2)[]; } | undefined' is not assignable to type '{ n: Base[]; }'.
+  Type 'undefined' is not assignable to type '{ n: Base[]; }'.
+generatedContextualTyping.ts(317,5): error TS2322: Type '((n: Base[]) => null) | undefined' is not assignable to type '(s: Base[]) => any'.
+  Type 'undefined' is not assignable to type '(s: Base[]) => any'.
+generatedContextualTyping.ts(318,5): error TS2322: Type '{ func: (n: Base[]) => (Derived1 | Derived2)[]; } | undefined' is not assignable to type 'Genric<Base>'.
+  Type 'undefined' is not assignable to type 'Genric<Base>'.
 
 
-==== generatedContextualTyping.ts (32 errors) ====
+==== generatedContextualTyping.ts (68 errors) ====
     class Base { private p; }
+                         ~
+!!! error TS7008: Member 'p' implicitly has an 'any' type.
     class Derived1 extends Base { private m; }
+                                          ~
+!!! error TS7008: Member 'm' implicitly has an 'any' type.
     class Derived2 extends Base { private n; }
+                                          ~
+!!! error TS7008: Member 'n' implicitly has an 'any' type.
     interface Genric<T> { func(n: T[]); }
+                          ~~~~~~~~~~~~~
+!!! error TS7010: 'func', which lacks return-type annotation, implicitly has an 'any' return type.
     var b = new Base(), d1 = new Derived1(), d2 = new Derived2();
     var x1: () => Base[] = () => [d1, d2];
     var x2: () => Base[] = function() { return [d1, d2] };
@@ -254,27 +322,43 @@ generatedContextualTyping.ts(282,28): error TS2872: This kind of expression is a
     var x217 = (<() => Base[]>undefined) || function() { return [d1, d2] };
                ~~~~~~~~~~~~~~~~~~~~~~~~~
 !!! error TS2873: This kind of expression is always falsy.
+                ~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS2352: Conversion of type 'undefined' to type '() => Base[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
     var x218 = (<() => Base[]>undefined) || function named() { return [d1, d2] };
                ~~~~~~~~~~~~~~~~~~~~~~~~~
 !!! error TS2873: This kind of expression is always falsy.
+                ~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS2352: Conversion of type 'undefined' to type '() => Base[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
     var x219 = (<{ (): Base[]; }>undefined) || function() { return [d1, d2] };
                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 !!! error TS2873: This kind of expression is always falsy.
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS2352: Conversion of type 'undefined' to type '() => Base[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
     var x220 = (<{ (): Base[]; }>undefined) || function named() { return [d1, d2] };
                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 !!! error TS2873: This kind of expression is always falsy.
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS2352: Conversion of type 'undefined' to type '() => Base[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
     var x221 = (<Base[]>undefined) || [d1, d2];
                ~~~~~~~~~~~~~~~~~~~
 !!! error TS2873: This kind of expression is always falsy.
+                ~~~~~~~~~~~~~~~~~
+!!! error TS2352: Conversion of type 'undefined' to type 'Base[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
     var x222 = (<Array<Base>>undefined) || [d1, d2];
                ~~~~~~~~~~~~~~~~~~~~~~~~
 !!! error TS2873: This kind of expression is always falsy.
+                ~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS2352: Conversion of type 'undefined' to type 'Base[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
     var x223 = (<{ [n: number]: Base; }>undefined) || [d1, d2];
                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 !!! error TS2873: This kind of expression is always falsy.
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS2352: Conversion of type 'undefined' to type '{ [n: number]: Base; }' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
     var x224 = (<{n: Base[]; } >undefined) || { n: [d1, d2] };
                ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 !!! error TS2873: This kind of expression is always falsy.
+                ~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS2352: Conversion of type 'undefined' to type '{ n: Base[]; }' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
     var x225: () => Base[]; x225 = () => [d1, d2];
     var x226: () => Base[]; x226 = function() { return [d1, d2] };
     var x227: () => Base[]; x227 = function named() { return [d1, d2] };
@@ -392,29 +476,101 @@ generatedContextualTyping.ts(282,28): error TS2872: This kind of expression is a
     var x295: (s: Base[]) => any = true ? n => { var n: Base[]; return null; } : n => { var n: Base[]; return null; };
     var x296: Genric<Base> = true ? { func: n => { return [d1, d2]; } } : { func: n => { return [d1, d2]; } };
     var x297: () => Base[] = true ? undefined : () => [d1, d2];
+        ~~~~
+!!! error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '() => Base[]'.
     var x298: () => Base[] = true ? undefined : function() { return [d1, d2] };
+        ~~~~
+!!! error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '() => Base[]'.
     var x299: () => Base[] = true ? undefined : function named() { return [d1, d2] };
+        ~~~~
+!!! error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '() => Base[]'.
     var x300: { (): Base[]; } = true ? undefined : () => [d1, d2];
+        ~~~~
+!!! error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '() => Base[]'.
     var x301: { (): Base[]; } = true ? undefined : function() { return [d1, d2] };
+        ~~~~
+!!! error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '() => Base[]'.
     var x302: { (): Base[]; } = true ? undefined : function named() { return [d1, d2] };
+        ~~~~
+!!! error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '() => Base[]'.
     var x303: Base[] = true ? undefined : [d1, d2];
+        ~~~~
+!!! error TS2322: Type '(Derived1 | Derived2)[] | undefined' is not assignable to type 'Base[]'.
+!!! error TS2322:   Type 'undefined' is not assignable to type 'Base[]'.
     var x304: Array<Base> = true ? undefined : [d1, d2];
+        ~~~~
+!!! error TS2322: Type '(Derived1 | Derived2)[] | undefined' is not assignable to type 'Base[]'.
+!!! error TS2322:   Type 'undefined' is not assignable to type 'Base[]'.
     var x305: { [n: number]: Base; } = true ? undefined : [d1, d2];
+        ~~~~
+!!! error TS2322: Type '(Derived1 | Derived2)[] | undefined' is not assignable to type '{ [n: number]: Base; }'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '{ [n: number]: Base; }'.
     var x306: {n: Base[]; }  = true ? undefined : { n: [d1, d2] };
+        ~~~~
+!!! error TS2322: Type '{ n: (Derived1 | Derived2)[]; } | undefined' is not assignable to type '{ n: Base[]; }'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '{ n: Base[]; }'.
     var x307: (s: Base[]) => any = true ? undefined : n => { var n: Base[]; return null; };
+        ~~~~
+!!! error TS2322: Type '((n: Base[]) => null) | undefined' is not assignable to type '(s: Base[]) => any'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '(s: Base[]) => any'.
     var x308: Genric<Base> = true ? undefined : { func: n => { return [d1, d2]; } };
+        ~~~~
+!!! error TS2322: Type '{ func: (n: Base[]) => (Derived1 | Derived2)[]; } | undefined' is not assignable to type 'Genric<Base>'.
+!!! error TS2322:   Type 'undefined' is not assignable to type 'Genric<Base>'.
     var x309: () => Base[] = true ? () => [d1, d2] : undefined;
+        ~~~~
+!!! error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '() => Base[]'.
     var x310: () => Base[] = true ? function() { return [d1, d2] } : undefined;
+        ~~~~
+!!! error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '() => Base[]'.
     var x311: () => Base[] = true ? function named() { return [d1, d2] } : undefined;
+        ~~~~
+!!! error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '() => Base[]'.
     var x312: { (): Base[]; } = true ? () => [d1, d2] : undefined;
+        ~~~~
+!!! error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '() => Base[]'.
     var x313: { (): Base[]; } = true ? function() { return [d1, d2] } : undefined;
+        ~~~~
+!!! error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '() => Base[]'.
     var x314: { (): Base[]; } = true ? function named() { return [d1, d2] } : undefined;
+        ~~~~
+!!! error TS2322: Type '(() => (Derived1 | Derived2)[]) | undefined' is not assignable to type '() => Base[]'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '() => Base[]'.
     var x315: Base[] = true ? [d1, d2] : undefined;
+        ~~~~
+!!! error TS2322: Type '(Derived1 | Derived2)[] | undefined' is not assignable to type 'Base[]'.
+!!! error TS2322:   Type 'undefined' is not assignable to type 'Base[]'.
     var x316: Array<Base> = true ? [d1, d2] : undefined;
+        ~~~~
+!!! error TS2322: Type '(Derived1 | Derived2)[] | undefined' is not assignable to type 'Base[]'.
+!!! error TS2322:   Type 'undefined' is not assignable to type 'Base[]'.
     var x317: { [n: number]: Base; } = true ? [d1, d2] : undefined;
+        ~~~~
+!!! error TS2322: Type '(Derived1 | Derived2)[] | undefined' is not assignable to type '{ [n: number]: Base; }'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '{ [n: number]: Base; }'.
     var x318: {n: Base[]; }  = true ? { n: [d1, d2] } : undefined;
+        ~~~~
+!!! error TS2322: Type '{ n: (Derived1 | Derived2)[]; } | undefined' is not assignable to type '{ n: Base[]; }'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '{ n: Base[]; }'.
     var x319: (s: Base[]) => any = true ? n => { var n: Base[]; return null; } : undefined;
+        ~~~~
+!!! error TS2322: Type '((n: Base[]) => null) | undefined' is not assignable to type '(s: Base[]) => any'.
+!!! error TS2322:   Type 'undefined' is not assignable to type '(s: Base[]) => any'.
     var x320: Genric<Base> = true ? { func: n => { return [d1, d2]; } } : undefined;
+        ~~~~
+!!! error TS2322: Type '{ func: (n: Base[]) => (Derived1 | Derived2)[]; } | undefined' is not assignable to type 'Genric<Base>'.
+!!! error TS2322:   Type 'undefined' is not assignable to type 'Genric<Base>'.
     function x321(n: () => Base[]) { }; x321(() => [d1, d2]);
     function x322(n: () => Base[]) { }; x322(function() { return [d1, d2] });
     function x323(n: () => Base[]) { }; x323(function named() { return [d1, d2] });

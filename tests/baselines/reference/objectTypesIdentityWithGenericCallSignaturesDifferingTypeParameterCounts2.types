@@ -38,6 +38,7 @@ function foo1(x: any) { }
 >foo1 : { (x: I<string, boolean, number, string>): any; (x: I<string, boolean, number, string>): any; }
 >     : ^^^ ^^                                  ^^^^^^^^^ ^^                                  ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo2(x: I2);
 >foo2 : { (x: I2): any; (x: I2): any; }
@@ -55,6 +56,7 @@ function foo2(x: any) { }
 >foo2 : { (x: I2): any; (x: I2): any; }
 >     : ^^^ ^^  ^^^^^^^^^ ^^  ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo3(x: typeof a);
 >foo3 : { (x: typeof a): any; (x: typeof a): any; }
@@ -76,6 +78,7 @@ function foo3(x: any) { }
 >foo3 : { (x: typeof a): any; (x: typeof a): any; }
 >     : ^^^ ^^        ^^^^^^^^^ ^^        ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo13(x: I<boolean, string, number, Date>);
 >foo13 : { (x: I<boolean, string, number, Date>): any; (x: typeof a): any; }
@@ -95,6 +98,7 @@ function foo13(x: any) { }
 >foo13 : { (x: I<boolean, string, number, Date>): any; (x: typeof a): any; }
 >      : ^^^ ^^                                ^^^^^^^^^ ^^        ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo14(x: I<boolean, string, number, Date>);
 >foo14 : { (x: I<boolean, string, number, Date>): any; (x: I2): any; }
@@ -112,6 +116,7 @@ function foo14(x: any) { }
 >foo14 : { (x: I<boolean, string, number, Date>): any; (x: I2): any; }
 >      : ^^^ ^^                                ^^^^^^^^^ ^^  ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo14b(x: typeof a);
 >foo14b : { (x: typeof a): any; (x: I2): any; }
@@ -131,6 +136,7 @@ function foo14b(x: any) { }
 >foo14b : { (x: typeof a): any; (x: I2): any; }
 >       : ^^^ ^^        ^^^^^^^^^ ^^  ^^^^^^^^^
 >x : any
+>  : ^^^
 
 function foo15(x: I<boolean, string, number, Date>);
 >foo15 : { (x: I<boolean, string, number, Date>): any; (x: I2): any; }
@@ -148,4 +154,5 @@ function foo15(x: any) { }
 >foo15 : { (x: I<boolean, string, number, Date>): any; (x: I2): any; }
 >      : ^^^ ^^                                ^^^^^^^^^ ^^  ^^^^^^^^^
 >x : any
+>  : ^^^
 

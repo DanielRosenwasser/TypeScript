@@ -45,6 +45,7 @@ class B {
 }
 
 //// [metadataOfUnionWithNull.js]
+"use strict";
 var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
     var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
     if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -65,7 +66,7 @@ var B = /** @class */ (function () {
     }
     __decorate([
         PropDeco,
-        __metadata("design:type", String)
+        __metadata("design:type", Object)
     ], B.prototype, "x", void 0);
     __decorate([
         PropDeco,
@@ -73,7 +74,7 @@ var B = /** @class */ (function () {
     ], B.prototype, "y", void 0);
     __decorate([
         PropDeco,
-        __metadata("design:type", String)
+        __metadata("design:type", Object)
     ], B.prototype, "z", void 0);
     __decorate([
         PropDeco,
@@ -93,7 +94,7 @@ var B = /** @class */ (function () {
     ], B.prototype, "d", void 0);
     __decorate([
         PropDeco,
-        __metadata("design:type", typeof Symbol === "function" ? Symbol : Object)
+        __metadata("design:type", Object)
     ], B.prototype, "e", void 0);
     __decorate([
         PropDeco,
@@ -101,15 +102,15 @@ var B = /** @class */ (function () {
     ], B.prototype, "f", void 0);
     __decorate([
         PropDeco,
-        __metadata("design:type", A)
+        __metadata("design:type", Object)
     ], B.prototype, "g", void 0);
     __decorate([
         PropDeco,
-        __metadata("design:type", B)
+        __metadata("design:type", Object)
     ], B.prototype, "h", void 0);
     __decorate([
         PropDeco,
-        __metadata("design:type", typeof Symbol === "function" ? Symbol : Object)
+        __metadata("design:type", Object)
     ], B.prototype, "j", void 0);
     return B;
 }());

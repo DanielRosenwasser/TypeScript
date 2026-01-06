@@ -7,8 +7,8 @@ declare module linq {
         OrderByDescending(keySelector?: string): OrderedEnumerable<T>;
 >OrderByDescending : (keySelector?: string) => OrderedEnumerable<T>
 >                  : ^           ^^^      ^^^^^                    
->keySelector : string
->            : ^^^^^^
+>keySelector : string | undefined
+>            : ^^^^^^^^^^^^^^^^^^
 
         GroupBy<TKey>(keySelector: (element: T) => TKey): Enumerable<Grouping<TKey, T>>;
 >GroupBy : { <TKey>(keySelector: (element: T) => TKey): Enumerable<Grouping<TKey, T>>; <TKey_1, TElement>(keySelector: (element: T) => TKey_1, elementSelector: (element: T) => TElement): Enumerable<Grouping<TKey_1, TElement>>; }
@@ -64,11 +64,13 @@ declare module linq {
 >Get : (key: any) => Enumerable<any>
 >    : ^   ^^^^^^^^^^               
 >key : any
+>    : ^^^
 
         Contains(key): boolean;
 >Contains : (key: any) => boolean
 >         : ^   ^^^^^^^^^^       
 >key : any
+>    : ^^^
 
         ToEnumerable(): Enumerable<Grouping<TKey, any>>;
 >ToEnumerable : () => Enumerable<Grouping<TKey, any>>

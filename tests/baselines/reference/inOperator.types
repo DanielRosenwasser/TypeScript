@@ -4,8 +4,8 @@
 var a=[];
 >a : any[]
 >  : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for (var x in a) {}
 >x : string

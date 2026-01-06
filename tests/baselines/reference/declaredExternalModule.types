@@ -9,8 +9,11 @@ declare module 'connect' {
 
         (res, req, next): void;
 >res : any
+>    : ^^^
 >req : any
+>    : ^^^
 >next : any
+>     : ^^^
 
     }
 

@@ -6,6 +6,7 @@ class C1 {
 }
 
 //// [requiredInitializedParameter4.js]
+"use strict";
 var C1 = /** @class */ (function () {
     function C1() {
     }
@@ -18,5 +19,5 @@ var C1 = /** @class */ (function () {
 
 //// [requiredInitializedParameter4.d.ts]
 declare class C1 {
-    method(a: number, b: any): void;
+    method(a: number | undefined, b: any): void;
 }

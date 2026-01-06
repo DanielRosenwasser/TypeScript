@@ -62,6 +62,7 @@ function foo2<T>(x: any) {
 >foo2 : { <T_1>(x: List<T_1>): any; <U>(x: MyList<U>): any; }
 >     : ^^^^^^^^ ^^         ^^^^^^^^^ ^^ ^^         ^^^^^^^^^
 >x : any
+>  : ^^^
 }
 
 function other<T extends List<U>, U>() {
@@ -119,6 +120,7 @@ function other<T extends List<U>, U>() {
 >foo5 : { <V_1>(x: T): string; <V_1>(x: List<V_1>): number; <V_1>(x: MyList<V_1>): boolean; }
 >     : ^^^^^^^^ ^^ ^^^      ^^^^^^^^ ^^         ^^^      ^^^^^^^^ ^^           ^^^       ^^^
 >x : any
+>  : ^^^
 
     var list: List<string>;
 >list : List<string>

@@ -80,10 +80,10 @@ class Foo  extends Bar {
 	constructor(x?, private y?:string, public z?=0) {
 >x : any
 >  : ^^^
->y : string
->  : ^^^^^^
->z : number
->  : ^^^^^^
+>y : string | undefined
+>  : ^^^^^^^^^^^^^^^^^^
+>z : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >0 : 0
 >  : ^
 

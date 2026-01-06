@@ -15,6 +15,7 @@ empty["that's ok"];
 
 
 //// [propertyAccessStringIndexSignature.js]
+"use strict";
 ;
 var flags;
 flags.b;

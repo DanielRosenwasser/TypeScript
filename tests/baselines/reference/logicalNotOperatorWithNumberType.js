@@ -48,6 +48,7 @@ var ResultIsBoolean13 = !!!(NUMBER + NUMBER);
 !objA.a, M.n;
 
 //// [logicalNotOperatorWithNumberType.js]
+"use strict";
 // ! operator on number type
 var NUMBER;
 var NUMBER1 = [1, 2];

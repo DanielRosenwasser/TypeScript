@@ -1,18 +1,27 @@
+asyncGeneratorGetAccessorIsError.ts(2,13): error TS7010: 'get', which lacks return-type annotation, implicitly has an 'any' return type.
 asyncGeneratorGetAccessorIsError.ts(2,17): error TS1005: '(' expected.
+asyncGeneratorPropertyIsError.ts(2,13): error TS7010: 'x', which lacks return-type annotation, implicitly has an 'any' return type.
 asyncGeneratorPropertyIsError.ts(2,15): error TS1005: '(' expected.
+asyncGeneratorPropertyIsError.ts(2,17): error TS7008: Member '1' implicitly has an 'any' type.
+asyncGeneratorSetAccessorIsError.ts(2,13): error TS7010: 'set', which lacks return-type annotation, implicitly has an 'any' return type.
 asyncGeneratorSetAccessorIsError.ts(2,17): error TS1005: '(' expected.
 awaitInParameterInitializerIsError.ts(2,19): error TS2524: 'await' expressions cannot be used in a parameter initializer.
 awaitMissingValueIsError.ts(3,14): error TS1109: Expression expected.
 awaitParameterIsError.ts(2,15): error TS1359: Identifier expected. 'await' is a reserved word that cannot be used here.
+awaitParameterIsError.ts(2,15): error TS7006: Parameter 'await' implicitly has an 'any' type.
 nestedFunctionDeclarationNamedAwaitIsError.ts(3,18): error TS1359: Identifier expected. 'await' is a reserved word that cannot be used here.
 nestedFunctionDeclarationNamedYieldIsError.ts(3,18): error TS1213: Identifier expected. 'yield' is a reserved word in strict mode. Class definitions are automatically in strict mode.
 nestedFunctionExpressionNamedAwaitIsError.ts(3,28): error TS1359: Identifier expected. 'await' is a reserved word that cannot be used here.
 nestedFunctionExpressionNamedYieldIsError.ts(3,28): error TS1213: Identifier expected. 'yield' is a reserved word in strict mode. Class definitions are automatically in strict mode.
+yieldAsTypeIsStrictError.ts(1,11): error TS1212: Identifier expected. 'yield' is a reserved word in strict mode.
 yieldAsTypeIsStrictError.ts(4,16): error TS1213: Identifier expected. 'yield' is a reserved word in strict mode. Class definitions are automatically in strict mode.
 yieldInClassComputedPropertyIsError.ts(2,14): error TS1213: Identifier expected. 'yield' is a reserved word in strict mode. Class definitions are automatically in strict mode.
 yieldInClassComputedPropertyIsError.ts(2,14): error TS2693: 'yield' only refers to a type, but is being used as a value here.
+yieldInNestedComputedPropertyIsOk.ts(3,22): error TS7057: 'yield' expression implicitly results in an 'any' type because its containing generator lacks a return-type annotation.
 yieldInParameterInitializerIsError.ts(2,19): error TS2523: 'yield' expressions cannot be used in a parameter initializer.
+yieldInParameterInitializerIsError.ts(2,19): error TS7057: 'yield' expression implicitly results in an 'any' type because its containing generator lacks a return-type annotation.
 yieldParameterIsError.ts(2,15): error TS1213: Identifier expected. 'yield' is a reserved word in strict mode. Class definitions are automatically in strict mode.
+yieldParameterIsError.ts(2,15): error TS7006: Parameter 'yield' implicitly has an 'any' type.
 yieldStarMissingValueIsError.ts(3,16): error TS1109: Expression expected.
 
 
@@ -31,18 +40,22 @@ yieldStarMissingValueIsError.ts(3,16): error TS1109: Expression expected.
         async * yield() {
         }
     }
-==== awaitParameterIsError.ts (1 errors) ====
+==== awaitParameterIsError.ts (2 errors) ====
     class C4 {
         async * f(await) {
                   ~~~~~
 !!! error TS1359: Identifier expected. 'await' is a reserved word that cannot be used here.
+                  ~~~~~
+!!! error TS7006: Parameter 'await' implicitly has an 'any' type.
         }
     }
-==== yieldParameterIsError.ts (1 errors) ====
+==== yieldParameterIsError.ts (2 errors) ====
     class C5 {
         async * f(yield) {
                   ~~~~~
 !!! error TS1213: Identifier expected. 'yield' is a reserved word in strict mode. Class definitions are automatically in strict mode.
+                  ~~~~~
+!!! error TS7006: Parameter 'yield' implicitly has an 'any' type.
         }
     }
 ==== awaitInParameterInitializerIsError.ts (1 errors) ====
@@ -52,11 +65,13 @@ yieldStarMissingValueIsError.ts(3,16): error TS1109: Expression expected.
 !!! error TS2524: 'await' expressions cannot be used in a parameter initializer.
         }
     }
-==== yieldInParameterInitializerIsError.ts (1 errors) ====
+==== yieldInParameterInitializerIsError.ts (2 errors) ====
     class C7 {
         async * f(a = yield) {
                       ~~~~~
 !!! error TS2523: 'yield' expressions cannot be used in a parameter initializer.
+                      ~~~~~
+!!! error TS7057: 'yield' expression implicitly results in an 'any' type because its containing generator lacks a return-type annotation.
         }
     }
 ==== nestedAsyncGeneratorIsOk.ts (0 errors) ====
@@ -149,8 +164,10 @@ yieldStarMissingValueIsError.ts(3,16): error TS1109: Expression expected.
             let x: await;
         }
     }
-==== yieldAsTypeIsStrictError.ts (1 errors) ====
+==== yieldAsTypeIsStrictError.ts (2 errors) ====
     interface yield {}
+              ~~~~~
+!!! error TS1212: Identifier expected. 'yield' is a reserved word in strict mode.
     class C20 {
         async * f() {
             let x: yield;
@@ -167,31 +184,41 @@ yieldStarMissingValueIsError.ts(3,16): error TS1109: Expression expected.
 !!! error TS2693: 'yield' only refers to a type, but is being used as a value here.
         }
     }
-==== yieldInNestedComputedPropertyIsOk.ts (0 errors) ====
+==== yieldInNestedComputedPropertyIsOk.ts (1 errors) ====
     class C22 {
         async * f() {
             const x = { [yield]: 1 };
+                         ~~~~~
+!!! error TS7057: 'yield' expression implicitly results in an 'any' type because its containing generator lacks a return-type annotation.
         }
     }
-==== asyncGeneratorGetAccessorIsError.ts (1 errors) ====
+==== asyncGeneratorGetAccessorIsError.ts (2 errors) ====
     class C23 {
         async * get x() {
+                ~~~
+!!! error TS7010: 'get', which lacks return-type annotation, implicitly has an 'any' return type.
                     ~
 !!! error TS1005: '(' expected.
             return 1;
         }
     }
-==== asyncGeneratorSetAccessorIsError.ts (1 errors) ====
+==== asyncGeneratorSetAccessorIsError.ts (2 errors) ====
     class C24 {
         async * set x(value: number) {
+                ~~~
+!!! error TS7010: 'set', which lacks return-type annotation, implicitly has an 'any' return type.
                     ~
 !!! error TS1005: '(' expected.
         }
     }
-==== asyncGeneratorPropertyIsError.ts (1 errors) ====
+==== asyncGeneratorPropertyIsError.ts (3 errors) ====
     class C25 {
         async * x = 1;
+                ~
+!!! error TS7010: 'x', which lacks return-type annotation, implicitly has an 'any' return type.
                   ~
 !!! error TS1005: '(' expected.
+                    ~
+!!! error TS7008: Member '1' implicitly has an 'any' type.
     }
     

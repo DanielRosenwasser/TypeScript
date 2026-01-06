@@ -13,5 +13,6 @@ interface Function {}
 interface RegExp {}
 
 //// [noDefaultLib.js]
+"use strict";
 /// <reference no-default-lib="true"/>
 var x;

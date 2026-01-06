@@ -1,4 +1,7 @@
 potentiallyUncalledDecorators.ts(4,5): error TS1329: 'Input' accepts too few arguments to be used as a decorator here. Did you mean to call it first and write '@Input()'?
+potentiallyUncalledDecorators.ts(4,12): error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
+potentiallyUncalledDecorators.ts(11,14): error TS7008: Member 'person' implicitly has an 'any' type.
+potentiallyUncalledDecorators.ts(11,22): error TS7008: Member 'any' implicitly has an 'any' type.
 potentiallyUncalledDecorators.ts(35,1): error TS1329: 'noArgs' accepts too few arguments to be used as a decorator here. Did you mean to call it first and write '@noArgs()'?
 potentiallyUncalledDecorators.ts(37,5): error TS1329: 'noArgs' accepts too few arguments to be used as a decorator here. Did you mean to call it first and write '@noArgs()'?
 potentiallyUncalledDecorators.ts(38,5): error TS1329: 'noArgs' accepts too few arguments to be used as a decorator here. Did you mean to call it first and write '@noArgs()'?
@@ -19,13 +22,15 @@ potentiallyUncalledDecorators.ts(67,6): error TS1271: Decorator function return 
 potentiallyUncalledDecorators.ts(68,6): error TS1270: Decorator function return type 'OmniDecorator' is not assignable to type 'void | TypedPropertyDescriptor<() => void>'.
 
 
-==== potentiallyUncalledDecorators.ts (19 errors) ====
+==== potentiallyUncalledDecorators.ts (22 errors) ====
     // Angular-style Input/Output API:
     declare function Input(bindingPropertyName?: string): any;
     class FooComponent {
         @Input foo: string;
         ~~~~~~
 !!! error TS1329: 'Input' accepts too few arguments to be used as a decorator here. Did you mean to call it first and write '@Input()'?
+               ~~~
+!!! error TS2564: Property 'foo' has no initializer and is not definitely assigned in the constructor.
     }
     
     // Glimmer-style tracked API:
@@ -33,6 +38,10 @@ potentiallyUncalledDecorators.ts(68,6): error TS1270: Decorator function return 
     
     class Person {
         @tracked person; any;
+                 ~~~~~~
+!!! error TS7008: Member 'person' implicitly has an 'any' type.
+                         ~~~
+!!! error TS7008: Member 'any' implicitly has an 'any' type.
     }
     
     class MultiplyByTwo {

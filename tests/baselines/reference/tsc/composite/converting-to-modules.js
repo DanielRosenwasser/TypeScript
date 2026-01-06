@@ -32,6 +32,7 @@ Output::
 
 
 //// [/home/src/workspaces/project/src/main.js]
+"use strict";
 var x = 10;
 
 

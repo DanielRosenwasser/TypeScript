@@ -7,4 +7,5 @@ class C {
 
   declare Foo;
 >Foo : any
+>    : ^^^
 }

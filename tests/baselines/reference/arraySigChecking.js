@@ -35,6 +35,7 @@ isEmpty(['a']);
 
 
 //// [arraySigChecking.js]
+"use strict";
 var myVar;
 var strArray = [myVar.voidFn()];
 var myArray;

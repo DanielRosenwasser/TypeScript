@@ -1,3 +1,4 @@
+objectSpreadNegative.ts(8,12): error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
 objectSpreadNegative.ts(13,21): error TS2339: Property 'x' does not exist on type '{}'.
 objectSpreadNegative.ts(16,5): error TS2322: Type '{ sn?: string | number | undefined; }' is not assignable to type '{ sn: string | number; }'.
   Types of property 'sn' are incompatible.
@@ -26,7 +27,7 @@ objectSpreadNegative.ts(69,9): error TS2339: Property 'm' does not exist on type
 objectSpreadNegative.ts(74,11): error TS2339: Property 'a' does not exist on type '{}'.
 
 
-==== objectSpreadNegative.ts (22 errors) ====
+==== objectSpreadNegative.ts (23 errors) ====
     let o = { a: 1, b: 'no' }
     
     /// private propagates
@@ -35,6 +36,8 @@ objectSpreadNegative.ts(74,11): error TS2339: Property 'a' does not exist on typ
     }
     class PublicX {
         public x: number;
+               ~
+!!! error TS2564: Property 'x' has no initializer and is not definitely assigned in the constructor.
     }
     declare let publicX: PublicX;
     declare let privateOptionalX: PrivateOptionalX;

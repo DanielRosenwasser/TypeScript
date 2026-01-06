@@ -56,20 +56,20 @@ var elementCount = result.length;
 >       : ^^^
 
 function concat2<T, U>(x: T, y: U) { return null; }
->concat2 : <T, U>(x: T, y: U) => any
->        : ^ ^^ ^^ ^^ ^^ ^^ ^^^^^^^^
+>concat2 : <T, U>(x: T, y: U) => null
+>        : ^ ^^ ^^ ^^ ^^ ^^ ^^^^^^^^^
 >x : T
 >  : ^
 >y : U
 >  : ^
 
 var result2 = concat2(1, ""); // result2 will be number|string
->result2 : any
->        : ^^^
->concat2(1, "") : any
->               : ^^^
->concat2 : <T, U>(x: T, y: U) => any
->        : ^ ^^ ^^ ^^ ^^ ^^ ^^^^^^^^
+>result2 : null
+>        : ^^^^
+>concat2(1, "") : null
+>               : ^^^^
+>concat2 : <T, U>(x: T, y: U) => null
+>        : ^ ^^ ^^ ^^ ^^ ^^ ^^^^^^^^^
 >1 : 1
 >  : ^
 >"" : ""

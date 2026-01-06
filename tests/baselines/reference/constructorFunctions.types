@@ -87,10 +87,10 @@ var C2 = function () {
 };
 
 const c2_v1 = C2();
->c2_v1 : C2
->      : ^^
->C2() : C2
->     : ^^
+>c2_v1 : C2 | undefined
+>      : ^^^^^^^^^^^^^^
+>C2() : C2 | undefined
+>     : ^^^^^^^^^^^^^^
 >C2 : typeof C2
 >   : ^^^^^^^^^
 

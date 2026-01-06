@@ -6,16 +6,16 @@ import * as _ from "./a";
 >  : ^^^^^^^^
 
 for (const _ of []) { }
->_ : any
->  : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>_ : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for (const _ in []) { }
 >_ : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 namespace _ns {
 >_ns : typeof _ns
@@ -26,15 +26,15 @@ namespace _ns {
 >  : ^^^
 
     for (const _ of []) { }
->_ : any
->  : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>_ : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     for (const _ in []) { }
 >_ : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 }
 

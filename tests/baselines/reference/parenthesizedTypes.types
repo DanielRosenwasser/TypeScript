@@ -97,11 +97,13 @@ var f: (string) => string;
 >f : (string: any) => string
 >  : ^      ^^^^^^^^^^      
 >string : any
+>       : ^^^
 
 var f: (string: any) => string;
 >f : (string: any) => string
 >  : ^      ^^^^^^^^^^      
 >string : any
+>       : ^^^
 
 var g: [string, string];
 >g : [string, string]

@@ -49,8 +49,8 @@ var promise = function( obj ) {
 >       : ^^^^^^
 
 					} catch(e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
 						return setTimeout( doScrollCheck, 50 );
 >setTimeout( doScrollCheck, 50 ) : any

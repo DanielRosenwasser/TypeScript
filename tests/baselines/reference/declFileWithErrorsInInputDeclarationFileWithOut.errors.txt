@@ -1,5 +1,7 @@
 declFile.d.ts(2,5): error TS1038: A 'declare' modifier cannot be used in an already ambient context.
+declFile.d.ts(2,17): error TS7005: Variable 'x' implicitly has an 'any' type.
 declFile.d.ts(3,5): error TS1038: A 'declare' modifier cannot be used in an already ambient context.
+declFile.d.ts(3,22): error TS7010: 'f', which lacks return-type annotation, implicitly has an 'any' return type.
 declFile.d.ts(5,5): error TS1038: A 'declare' modifier cannot be used in an already ambient context.
 declFile.d.ts(7,5): error TS1038: A 'declare' modifier cannot be used in an already ambient context.
 
@@ -8,14 +10,18 @@ declFile.d.ts(7,5): error TS1038: A 'declare' modifier cannot be used in an alre
     ///<reference path="declFile.d.ts" preserve="true"/>
     var x = new M.C(); // Declaration file wont get emitted because there are errors in declaration file
     
-==== declFile.d.ts (4 errors) ====
+==== declFile.d.ts (6 errors) ====
     declare module M {
         declare var x;
         ~~~~~~~
 !!! error TS1038: A 'declare' modifier cannot be used in an already ambient context.
+                    ~
+!!! error TS7005: Variable 'x' implicitly has an 'any' type.
         declare function f();
         ~~~~~~~
 !!! error TS1038: A 'declare' modifier cannot be used in an already ambient context.
+                         ~
+!!! error TS7010: 'f', which lacks return-type annotation, implicitly has an 'any' return type.
     
         declare module N { }
         ~~~~~~~

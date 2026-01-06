@@ -8,5 +8,7 @@ const remove = (map, key) => {}
 >(map, key) => {} : (map: any, key: any) => void
 >                 : ^   ^^^^^^^   ^^^^^^^^^^^^^^
 >map : any
+>    : ^^^
 >key : any
+>    : ^^^
 

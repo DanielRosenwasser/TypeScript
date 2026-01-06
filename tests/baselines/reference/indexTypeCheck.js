@@ -66,6 +66,7 @@ class Benchmark {
 }
 
 //// [indexTypeCheck.js]
+"use strict";
 var yellow;
 var blue;
 var s = "some string";

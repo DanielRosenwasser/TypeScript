@@ -140,6 +140,7 @@ foo((x: number, y: string) => { }, (x, y: boolean) => { }, () => { });
 >(x, y: boolean) => { } : (x: any, y: boolean) => void
 >                       : ^ ^^^^^^^ ^^       ^^^^^^^^^
 >x : any
+>  : ^^^
 >y : boolean
 >  : ^^^^^^^
 >() => { } : () => void

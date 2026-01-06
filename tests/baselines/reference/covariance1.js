@@ -20,6 +20,7 @@ module M {
 
 
 //// [covariance1.js]
+"use strict";
 var M;
 (function (M) {
     var XX = /** @class */ (function () {

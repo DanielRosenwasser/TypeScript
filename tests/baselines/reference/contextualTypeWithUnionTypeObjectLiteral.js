@@ -62,6 +62,7 @@ var i11Ori21: I11 | I21 = { // Like i1 and i2 both
 };
 
 //// [contextualTypeWithUnionTypeObjectLiteral.js]
+"use strict";
 var str;
 var num;
 var strOrNumber = str || num;

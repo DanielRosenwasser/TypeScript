@@ -1,8 +1,10 @@
 reachabilityChecks7.ts(13,16): error TS7030: Not all code paths return a value.
+reachabilityChecks7.ts(13,19): error TS7006: Parameter 'x' implicitly has an 'any' type.
 reachabilityChecks7.ts(17,22): error TS2355: A function whose declared type is neither 'undefined', 'void', nor 'any' must return a value.
+reachabilityChecks7.ts(24,25): error TS7006: Parameter 'x' implicitly has an 'any' type.
 
 
-==== reachabilityChecks7.ts (2 errors) ====
+==== reachabilityChecks7.ts (4 errors) ====
     // async function without return type annotation - error
     async function f1() {    
     }
@@ -18,6 +20,8 @@ reachabilityChecks7.ts(17,22): error TS2355: A function whose declared type is n
     async function f3(x) {
                    ~~
 !!! error TS7030: Not all code paths return a value.
+                      ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         if (x) return 10;
     }
     
@@ -31,6 +35,8 @@ reachabilityChecks7.ts(17,22): error TS2355: A function whose declared type is n
     }
     
     function calltoVoidFunc(x) {
+                            ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         if (x) return voidFunc();
     }
     

@@ -9,7 +9,11 @@ function f() {
 >r => r[this] : (r: any) => any
 >             : ^ ^^^^^^^^^^^^^
 >r : any
+>  : ^^^
 >r[this] : any
+>        : ^^^
 >r : any
+>  : ^^^
 >this : any
+>     : ^^^
 }

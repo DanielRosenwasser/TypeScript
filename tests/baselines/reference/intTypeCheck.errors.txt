@@ -1,11 +1,59 @@
+intTypeCheck.ts(3,5): error TS7008: Member 'p' implicitly has an 'any' type.
+intTypeCheck.ts(4,5): error TS7008: Member 'p1' implicitly has an 'any' type.
+intTypeCheck.ts(6,5): error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(7,5): error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(9,8): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+intTypeCheck.ts(10,10): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+intTypeCheck.ts(10,15): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
+intTypeCheck.ts(14,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(16,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(16,6): error TS7006: Parameter 'p' implicitly has an 'any' type.
+intTypeCheck.ts(17,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(18,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(19,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(20,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(21,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(25,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(27,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(28,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(29,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(30,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(31,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(35,5): error TS7008: Member '[p]' implicitly has an 'any' type.
 intTypeCheck.ts(35,6): error TS2304: Cannot find name 'p'.
+intTypeCheck.ts(50,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(52,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(52,6): error TS7006: Parameter 'p' implicitly has an 'any' type.
+intTypeCheck.ts(53,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(54,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(55,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(56,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(57,5): error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(62,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(64,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(65,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(66,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(67,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(68,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(71,5): error TS7008: Member '[p]' implicitly has an 'any' type.
 intTypeCheck.ts(71,6): error TS2304: Cannot find name 'p'.
+intTypeCheck.ts(77,5): error TS7008: Member 'p' implicitly has an 'any' type.
+intTypeCheck.ts(78,5): error TS7008: Member 'p1' implicitly has an 'any' type.
+intTypeCheck.ts(80,5): error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(81,5): error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
+intTypeCheck.ts(83,8): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+intTypeCheck.ts(84,8): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+intTypeCheck.ts(84,13): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
 intTypeCheck.ts(85,5): error TS2386: Overload signatures must all be optional or required.
+intTypeCheck.ts(85,10): error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+intTypeCheck.ts(85,15): error TS7006: Parameter 'pa2' implicitly has an 'any' type.
 intTypeCheck.ts(99,5): error TS2696: The 'Object' type is assignable to very few other types. Did you mean to use the 'any' type instead?
   Type 'Object' is missing the following properties from type 'i1': p, p3, p6
 intTypeCheck.ts(100,20): error TS2351: This expression is not constructable.
   Type 'i1' has no construct signatures.
+intTypeCheck.ts(100,20): error TS2454: Variable 'obj0' is used before being assigned.
 intTypeCheck.ts(101,5): error TS2739: Type 'Base' is missing the following properties from type 'i1': p, p3, p6
+intTypeCheck.ts(102,5): error TS2322: Type 'null' is not assignable to type 'i1'.
 intTypeCheck.ts(103,5): error TS2322: Type '() => void' is not assignable to type 'i1'.
 intTypeCheck.ts(106,5): error TS2322: Type 'boolean' is not assignable to type 'i1'.
 intTypeCheck.ts(106,20): error TS1109: Expression expected.
@@ -17,9 +65,11 @@ intTypeCheck.ts(112,5): error TS2322: Type '{}' is not assignable to type 'i2'.
 intTypeCheck.ts(113,5): error TS2322: Type 'Object' is not assignable to type 'i2'.
   The 'Object' type is assignable to very few other types. Did you mean to use the 'any' type instead?
     Type 'Object' provides no match for the signature '(): any'.
-intTypeCheck.ts(114,17): error TS2350: Only a void function can be called with the 'new' keyword.
+intTypeCheck.ts(114,17): error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
+intTypeCheck.ts(114,21): error TS2454: Variable 'obj11' is used before being assigned.
 intTypeCheck.ts(115,5): error TS2322: Type 'Base' is not assignable to type 'i2'.
   Type 'Base' provides no match for the signature '(): any'.
+intTypeCheck.ts(116,5): error TS2322: Type 'null' is not assignable to type 'i2'.
 intTypeCheck.ts(120,5): error TS2322: Type 'boolean' is not assignable to type 'i2'.
 intTypeCheck.ts(120,21): error TS1109: Expression expected.
 intTypeCheck.ts(120,22): error TS2693: 'i2' only refers to a type, but is being used as a value here.
@@ -30,8 +80,10 @@ intTypeCheck.ts(126,5): error TS2322: Type '{}' is not assignable to type 'i3'.
 intTypeCheck.ts(127,5): error TS2322: Type 'Object' is not assignable to type 'i3'.
   The 'Object' type is assignable to very few other types. Did you mean to use the 'any' type instead?
     Type 'Object' provides no match for the signature 'new (): any'.
+intTypeCheck.ts(128,21): error TS2454: Variable 'obj22' is used before being assigned.
 intTypeCheck.ts(129,5): error TS2322: Type 'Base' is not assignable to type 'i3'.
   Type 'Base' provides no match for the signature 'new (): any'.
+intTypeCheck.ts(130,5): error TS2322: Type 'null' is not assignable to type 'i3'.
 intTypeCheck.ts(131,5): error TS2322: Type '() => void' is not assignable to type 'i3'.
   Type '() => void' provides no match for the signature 'new (): any'.
 intTypeCheck.ts(134,5): error TS2322: Type 'boolean' is not assignable to type 'i3'.
@@ -41,6 +93,8 @@ intTypeCheck.ts(135,21): error TS2351: This expression is not constructable.
   Type '{}' has no construct signatures.
 intTypeCheck.ts(142,21): error TS2351: This expression is not constructable.
   Type 'i4' has no construct signatures.
+intTypeCheck.ts(142,21): error TS2454: Variable 'obj33' is used before being assigned.
+intTypeCheck.ts(144,5): error TS2322: Type 'null' is not assignable to type 'i4'.
 intTypeCheck.ts(148,5): error TS2322: Type 'boolean' is not assignable to type 'i4'.
 intTypeCheck.ts(148,21): error TS1109: Expression expected.
 intTypeCheck.ts(148,22): error TS2693: 'i4' only refers to a type, but is being used as a value here.
@@ -51,7 +105,9 @@ intTypeCheck.ts(155,5): error TS2696: The 'Object' type is assignable to very fe
   Type 'Object' is missing the following properties from type 'i5': p, p3, p6
 intTypeCheck.ts(156,21): error TS2351: This expression is not constructable.
   Type 'i5' has no construct signatures.
+intTypeCheck.ts(156,21): error TS2454: Variable 'obj44' is used before being assigned.
 intTypeCheck.ts(157,5): error TS2739: Type 'Base' is missing the following properties from type 'i5': p, p3, p6
+intTypeCheck.ts(158,5): error TS2322: Type 'null' is not assignable to type 'i5'.
 intTypeCheck.ts(159,5): error TS2322: Type '() => void' is not assignable to type 'i5'.
 intTypeCheck.ts(162,5): error TS2322: Type 'boolean' is not assignable to type 'i5'.
 intTypeCheck.ts(162,21): error TS1109: Expression expected.
@@ -63,9 +119,11 @@ intTypeCheck.ts(168,5): error TS2322: Type '{}' is not assignable to type 'i6'.
 intTypeCheck.ts(169,5): error TS2322: Type 'Object' is not assignable to type 'i6'.
   The 'Object' type is assignable to very few other types. Did you mean to use the 'any' type instead?
     Type 'Object' provides no match for the signature '(): any'.
-intTypeCheck.ts(170,17): error TS2350: Only a void function can be called with the 'new' keyword.
+intTypeCheck.ts(170,17): error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
+intTypeCheck.ts(170,21): error TS2454: Variable 'obj55' is used before being assigned.
 intTypeCheck.ts(171,5): error TS2322: Type 'Base' is not assignable to type 'i6'.
   Type 'Base' provides no match for the signature '(): any'.
+intTypeCheck.ts(172,5): error TS2322: Type 'null' is not assignable to type 'i6'.
 intTypeCheck.ts(173,5): error TS2322: Type '() => void' is not assignable to type 'i6'.
   Type 'void' is not assignable to type 'number'.
 intTypeCheck.ts(176,5): error TS2322: Type 'boolean' is not assignable to type 'i6'.
@@ -78,8 +136,10 @@ intTypeCheck.ts(182,5): error TS2322: Type '{}' is not assignable to type 'i7'.
 intTypeCheck.ts(183,5): error TS2322: Type 'Object' is not assignable to type 'i7'.
   The 'Object' type is assignable to very few other types. Did you mean to use the 'any' type instead?
     Type 'Object' provides no match for the signature 'new (): any'.
+intTypeCheck.ts(184,21): error TS2454: Variable 'obj66' is used before being assigned.
 intTypeCheck.ts(185,17): error TS2352: Conversion of type 'Base' to type 'i7' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
   Type 'Base' provides no match for the signature 'new (): any'.
+intTypeCheck.ts(186,5): error TS2322: Type 'null' is not assignable to type 'i7'.
 intTypeCheck.ts(187,5): error TS2322: Type '() => void' is not assignable to type 'i7'.
   Type '() => void' provides no match for the signature 'new (): any'.
 intTypeCheck.ts(190,5): error TS2322: Type 'boolean' is not assignable to type 'i7'.
@@ -89,6 +149,8 @@ intTypeCheck.ts(191,21): error TS2351: This expression is not constructable.
   Type '{}' has no construct signatures.
 intTypeCheck.ts(198,21): error TS2351: This expression is not constructable.
   Type 'i8' has no construct signatures.
+intTypeCheck.ts(198,21): error TS2454: Variable 'obj77' is used before being assigned.
+intTypeCheck.ts(200,5): error TS2322: Type 'null' is not assignable to type 'i8'.
 intTypeCheck.ts(204,5): error TS2322: Type 'boolean' is not assignable to type 'i8'.
 intTypeCheck.ts(204,21): error TS1109: Expression expected.
 intTypeCheck.ts(204,22): error TS2693: 'i8' only refers to a type, but is being used as a value here.
@@ -96,42 +158,86 @@ intTypeCheck.ts(205,21): error TS2351: This expression is not constructable.
   Type '{}' has no construct signatures.
 
 
-==== intTypeCheck.ts (63 errors) ====
+==== intTypeCheck.ts (125 errors) ====
     interface i1 {
         //Property Signatures
         p;
+        ~
+!!! error TS7008: Member 'p' implicitly has an 'any' type.
         p1?;
+        ~~
+!!! error TS7008: Member 'p1' implicitly has an 'any' type.
         p2?: string;
         p3();
+        ~~~~~
+!!! error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
         p4? ();
+        ~~~~~~~
+!!! error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
         p5? (): void;
         p6(pa1): void;
+           ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
         p7? (pa1, pa2): void;
+             ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                  ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
     }
     interface i2 {
         //Call Signatures
         ();
+        ~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (): number;
         (p);
+        ~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+         ~
+!!! error TS7006: Parameter 'p' implicitly has an 'any' type.
         (p1: string);
+        ~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (p2?: string);
+        ~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (...p3: any[]);
+        ~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (p4: string, p5?: string);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (p6: string, ...p7: any[]);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
     }
     interface i3 {
         //Construct Signatures
         new ();
+        ~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (): number;
         new (p: string);
+        ~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (p2?: string);
+        ~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (...p3: any[]);
+        ~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (p4: string, p5?: string);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (p6: string, ...p7: any[]);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
     }
     interface i4 {
         // Used to be indexer, now it is a computed property
         [p];
+        ~~~
+!!! error TS7008: Member '[p]' implicitly has an 'any' type.
          ~
 !!! error TS2304: Cannot find name 'p'.
         //Index Signatures
@@ -149,27 +255,57 @@ intTypeCheck.ts(205,21): error TS2351: This expression is not constructable.
     interface i11 {
         //Call Signatures
         ();
+        ~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (): number;
         (p);
+        ~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
+         ~
+!!! error TS7006: Parameter 'p' implicitly has an 'any' type.
         (p1: string);
+        ~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (p2?: string);
+        ~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (...p3: any[]);
+        ~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (p4: string, p5?: string);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         (p6: string, ...p7: any[]);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7020: Call signature, which lacks return-type annotation, implicitly has an 'any' return type.
         //(p8?: string, ...p9: any[]);
         //(p10:string, p8?: string, ...p9: any[]);
     
         //Construct Signatures
         new ();
+        ~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (): number;
         new (p: string);
+        ~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (p2?: string);
+        ~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (...p3: any[]);
+        ~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (p4: string, p5?: string);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         new (p6: string, ...p7: any[]);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
         
         // Used to be indexer, now it is a computed property
         [p];
+        ~~~
+!!! error TS7008: Member '[p]' implicitly has an 'any' type.
          ~
 !!! error TS2304: Cannot find name 'p'.
         //Index Signatures
@@ -178,16 +314,34 @@ intTypeCheck.ts(205,21): error TS2351: This expression is not constructable.
     
         //Property Signatures
         p;
+        ~
+!!! error TS7008: Member 'p' implicitly has an 'any' type.
         p1?;
+        ~~
+!!! error TS7008: Member 'p1' implicitly has an 'any' type.
         p2?: string;
         p3();
+        ~~~~~
+!!! error TS7010: 'p3', which lacks return-type annotation, implicitly has an 'any' return type.
         p4? ();
+        ~~~~~~~
+!!! error TS7010: 'p4', which lacks return-type annotation, implicitly has an 'any' return type.
         p5? (): void;
         p6(pa1): void;
+           ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
         p7(pa1, pa2): void;
+           ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
         p7? (pa1, pa2): void;
         ~~
 !!! error TS2386: Overload signatures must all be optional or required.
+             ~~~
+!!! error TS7006: Parameter 'pa1' implicitly has an 'any' type.
+                  ~~~
+!!! error TS7006: Parameter 'pa2' implicitly has an 'any' type.
     }
     
     var anyVar: any;
@@ -209,10 +363,14 @@ intTypeCheck.ts(205,21): error TS2351: This expression is not constructable.
                        ~~~~
 !!! error TS2351: This expression is not constructable.
 !!! error TS2351:   Type 'i1' has no construct signatures.
+                       ~~~~
+!!! error TS2454: Variable 'obj0' is used before being assigned.
     var obj4: i1 = new Base;
         ~~~~
 !!! error TS2739: Type 'Base' is missing the following properties from type 'i1': p, p3, p6
     var obj5: i1 = null;
+        ~~~~
+!!! error TS2322: Type 'null' is not assignable to type 'i1'.
     var obj6: i1 = function () { };
         ~~~~
 !!! error TS2322: Type '() => void' is not assignable to type 'i1'.
@@ -244,12 +402,16 @@ intTypeCheck.ts(205,21): error TS2351: This expression is not constructable.
 !!! error TS2322:     Type 'Object' provides no match for the signature '(): any'.
     var obj14: i2 = new obj11;
                     ~~~~~~~~~
-!!! error TS2350: Only a void function can be called with the 'new' keyword.
+!!! error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
+                        ~~~~~
+!!! error TS2454: Variable 'obj11' is used before being assigned.
     var obj15: i2 = new Base;
         ~~~~~
 !!! error TS2322: Type 'Base' is not assignable to type 'i2'.
 !!! error TS2322:   Type 'Base' provides no match for the signature '(): any'.
     var obj16: i2 = null;
+        ~~~~~
+!!! error TS2322: Type 'null' is not assignable to type 'i2'.
     var obj17: i2 = function ():any { return 0; };
     //var obj18: i2 = function foo() { };
     var obj19: i2 = <i2> anyVar;
@@ -278,11 +440,15 @@ intTypeCheck.ts(205,21): error TS2351: This expression is not constructable.
 !!! error TS2322:   The 'Object' type is assignable to very few other types. Did you mean to use the 'any' type instead?
 !!! error TS2322:     Type 'Object' provides no match for the signature 'new (): any'.
     var obj25: i3 = new obj22;
+                        ~~~~~
+!!! error TS2454: Variable 'obj22' is used before being assigned.
     var obj26: i3 = new Base;
         ~~~~~
 !!! error TS2322: Type 'Base' is not assignable to type 'i3'.
 !!! error TS2322:   Type 'Base' provides no match for the signature 'new (): any'.
     var obj27: i3 = null;
+        ~~~~~
+!!! error TS2322: Type 'null' is not assignable to type 'i3'.
     var obj28: i3 = function () { };
         ~~~~~
 !!! error TS2322: Type '() => void' is not assignable to type 'i3'.
@@ -310,8 +476,12 @@ intTypeCheck.ts(205,21): error TS2351: This expression is not constructable.
                         ~~~~~
 !!! error TS2351: This expression is not constructable.
 !!! error TS2351:   Type 'i4' has no construct signatures.
+                        ~~~~~
+!!! error TS2454: Variable 'obj33' is used before being assigned.
     var obj37: i4 = new Base;
     var obj38: i4 = null;
+        ~~~~~
+!!! error TS2322: Type 'null' is not assignable to type 'i4'.
     var obj39: i4 = function () { };
     //var obj40: i4 = function foo() { };
     var obj41: i4 = <i4> anyVar;
@@ -341,10 +511,14 @@ intTypeCheck.ts(205,21): error TS2351: This expression is not constructable.
                         ~~~~~
 !!! error TS2351: This expression is not constructable.
 !!! error TS2351:   Type 'i5' has no construct signatures.
+                        ~~~~~
+!!! error TS2454: Variable 'obj44' is used before being assigned.
     var obj48: i5 = new Base;
         ~~~~~
 !!! error TS2739: Type 'Base' is missing the following properties from type 'i5': p, p3, p6
     var obj49: i5 = null;
+        ~~~~~
+!!! error TS2322: Type 'null' is not assignable to type 'i5'.
     var obj50: i5 = function () { };
         ~~~~~
 !!! error TS2322: Type '() => void' is not assignable to type 'i5'.
@@ -376,12 +550,16 @@ intTypeCheck.ts(205,21): error TS2351: This expression is not constructable.
 !!! error TS2322:     Type 'Object' provides no match for the signature '(): any'.
     var obj58: i6 = new obj55;
                     ~~~~~~~~~
-!!! error TS2350: Only a void function can be called with the 'new' keyword.
+!!! error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
+                        ~~~~~
+!!! error TS2454: Variable 'obj55' is used before being assigned.
     var obj59: i6 = new Base;
         ~~~~~
 !!! error TS2322: Type 'Base' is not assignable to type 'i6'.
 !!! error TS2322:   Type 'Base' provides no match for the signature '(): any'.
     var obj60: i6 = null;
+        ~~~~~
+!!! error TS2322: Type 'null' is not assignable to type 'i6'.
     var obj61: i6 = function () { };
         ~~~~~
 !!! error TS2322: Type '() => void' is not assignable to type 'i6'.
@@ -413,11 +591,15 @@ intTypeCheck.ts(205,21): error TS2351: This expression is not constructable.
 !!! error TS2322:   The 'Object' type is assignable to very few other types. Did you mean to use the 'any' type instead?
 !!! error TS2322:     Type 'Object' provides no match for the signature 'new (): any'.
     var obj69: i7 = new obj66;
+                        ~~~~~
+!!! error TS2454: Variable 'obj66' is used before being assigned.
     var obj70: i7 = <i7>new Base;
                     ~~~~~~~~~~~~
 !!! error TS2352: Conversion of type 'Base' to type 'i7' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
 !!! error TS2352:   Type 'Base' provides no match for the signature 'new (): any'.
     var obj71: i7 = null;
+        ~~~~~
+!!! error TS2322: Type 'null' is not assignable to type 'i7'.
     var obj72: i7 = function () { };
         ~~~~~
 !!! error TS2322: Type '() => void' is not assignable to type 'i7'.
@@ -445,8 +627,12 @@ intTypeCheck.ts(205,21): error TS2351: This expression is not constructable.
                         ~~~~~
 !!! error TS2351: This expression is not constructable.
 !!! error TS2351:   Type 'i8' has no construct signatures.
+                        ~~~~~
+!!! error TS2454: Variable 'obj77' is used before being assigned.
     var obj81: i8 = new Base;
     var obj82: i8 = null;
+        ~~~~~
+!!! error TS2322: Type 'null' is not assignable to type 'i8'.
     var obj83: i8 = function () { };
     //var obj84: i8 = function foo() { };
     var obj85: i8 = <i8> anyVar;

@@ -15,10 +15,10 @@ export {x};
 >  : ^
 
 for await (const y of []) {}
->y : any
->  : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>y : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 === index.ts ===
 // esm format file
@@ -35,8 +35,8 @@ export {x};
 >  : ^
 
 for await (const y of []) {}
->y : any
->  : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>y : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 

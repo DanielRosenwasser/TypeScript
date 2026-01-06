@@ -21,6 +21,7 @@ for (var j in a ) {
 
 
 //// [for-inStatementsArrayErrors.js]
+"use strict";
 var a;
 for (var x in a) {
     var a1 = a[x + 1];

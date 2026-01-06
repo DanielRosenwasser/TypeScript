@@ -2,10 +2,10 @@
 
 === wideningTuples6.ts ===
 var [a, b] = [undefined, null];
->a : any
->  : ^^^
->b : any
->  : ^^^
+>a : undefined
+>  : ^^^^^^^^^
+>b : null
+>  : ^^^^
 >[undefined, null] : [undefined, null]
 >                  : ^^^^^^^^^^^^^^^^^
 >undefined : undefined
@@ -14,14 +14,16 @@ var [a, b] = [undefined, null];
 a = "";
 >a = "" : ""
 >       : ^^
->a : any
+>a : undefined
+>  : ^^^^^^^^^
 >"" : ""
 >   : ^^
 
 b = "";
 >b = "" : ""
 >       : ^^
->b : any
+>b : null
+>  : ^^^^
 >"" : ""
 >   : ^^
 

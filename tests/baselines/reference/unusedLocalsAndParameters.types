@@ -187,8 +187,8 @@ try {
 >  : ^
 }
 catch (e) {
->e : any
->  : ^^^
+>e : unknown
+>  : ^^^^^^^
 
     const c = 1;
 >c : 1

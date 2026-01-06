@@ -21,4 +21,5 @@ function f(x: any) {
 >f : { (x: "hi"): any; (x: string): any; }
 >  : ^^^ ^^    ^^^^^^^^^ ^^      ^^^^^^^^^
 >x : any
+>  : ^^^
 }

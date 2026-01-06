@@ -2,8 +2,8 @@
 
 === bluebird.js ===
 !function outer (f) { return f }(
->!function outer (f) { return f }(    function inner () {        function Async() {            this._trampolineEnabled = true;        }        Async.prototype.disableTrampolineIfNecessary = function dtin(b) {            if (b) {                this._trampolineEnabled = false;            }        };    }) : boolean
->                                                                                                                                                                                                                                                                                                                 : ^^^^^^^
+>!function outer (f) { return f }(    function inner () {        function Async() {            this._trampolineEnabled = true;        }        Async.prototype.disableTrampolineIfNecessary = function dtin(b) {            if (b) {                this._trampolineEnabled = false;            }        };    }) : false
+>                                                                                                                                                                                                                                                                                                                 : ^^^^^
 >function outer (f) { return f }(    function inner () {        function Async() {            this._trampolineEnabled = true;        }        Async.prototype.disableTrampolineIfNecessary = function dtin(b) {            if (b) {                this._trampolineEnabled = false;            }        };    }) : () => void
 >                                                                                                                                                                                                                                                                                                                : ^^^^^^^^^^
 >function outer (f) { return f } : (f: () => void) => () => void
@@ -29,6 +29,7 @@
 >this._trampolineEnabled = true : true
 >                               : ^^^^
 >this._trampolineEnabled : any
+>                        : ^^^
 >this : this
 >     : ^^^^
 >_trampolineEnabled : any
@@ -41,6 +42,7 @@
 >Async.prototype.disableTrampolineIfNecessary = function dtin(b) {            if (b) {                this._trampolineEnabled = false;            }        } : (b: any) => void
 >                                                                                                                                                            : ^ ^^^^^^^^^^^^^^
 >Async.prototype.disableTrampolineIfNecessary : any
+>                                             : ^^^
 >Async.prototype : any
 >                : ^^^
 >Async : typeof Async
@@ -54,9 +56,11 @@
 >dtin : (b: any) => void
 >     : ^ ^^^^^^^^^^^^^^
 >b : any
+>  : ^^^
 
             if (b) {
 >b : any
+>  : ^^^
 
                 this._trampolineEnabled = false;
 >this._trampolineEnabled = false : false

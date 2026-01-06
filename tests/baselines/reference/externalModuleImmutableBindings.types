@@ -218,8 +218,8 @@ for (stuff.x in []) {}
 >      : ^^^^^^^^^^^^
 >x : any
 >  : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for (stuff.x of []) {}
 >stuff.x : any
@@ -228,8 +228,8 @@ for (stuff.x of []) {}
 >      : ^^^^^^^^^^^^
 >x : any
 >  : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for (stuff['x'] in []) {}
 >stuff['x'] : any
@@ -238,8 +238,8 @@ for (stuff['x'] in []) {}
 >      : ^^^^^^^^^^^^
 >'x' : "x"
 >    : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for (stuff['x'] of []) {}
 >stuff['x'] : any
@@ -248,8 +248,8 @@ for (stuff['x'] of []) {}
 >      : ^^^^^^^^^^^^
 >'x' : "x"
 >    : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for (stuff.blah in []) {}
 >stuff.blah : any
@@ -258,8 +258,8 @@ for (stuff.blah in []) {}
 >      : ^^^^^^^^^^^^
 >blah : any
 >     : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for (stuff.blah of []) {}
 >stuff.blah : any
@@ -268,8 +268,8 @@ for (stuff.blah of []) {}
 >      : ^^^^^^^^^^^^
 >blah : any
 >     : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for (stuff[n] in []) {}
 >stuff[n] : any
@@ -278,8 +278,8 @@ for (stuff[n] in []) {}
 >      : ^^^^^^^^^^^^
 >n : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for (stuff[n] of []) {}
 >stuff[n] : any
@@ -288,8 +288,8 @@ for (stuff[n] of []) {}
 >      : ^^^^^^^^^^^^
 >n : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for ((stuff.x) in []) {}
 >(stuff.x) : any
@@ -300,8 +300,8 @@ for ((stuff.x) in []) {}
 >      : ^^^^^^^^^^^^
 >x : any
 >  : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for ((stuff.x) of []) {}
 >(stuff.x) : any
@@ -312,8 +312,8 @@ for ((stuff.x) of []) {}
 >      : ^^^^^^^^^^^^
 >x : any
 >  : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for ((stuff['x']) in []) {}
 >(stuff['x']) : any
@@ -324,8 +324,8 @@ for ((stuff['x']) in []) {}
 >      : ^^^^^^^^^^^^
 >'x' : "x"
 >    : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for ((stuff['x']) of []) {}
 >(stuff['x']) : any
@@ -336,8 +336,8 @@ for ((stuff['x']) of []) {}
 >      : ^^^^^^^^^^^^
 >'x' : "x"
 >    : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for ((stuff.blah) in []) {}
 >(stuff.blah) : any
@@ -348,8 +348,8 @@ for ((stuff.blah) in []) {}
 >      : ^^^^^^^^^^^^
 >blah : any
 >     : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for ((stuff.blah) of []) {}
 >(stuff.blah) : any
@@ -360,8 +360,8 @@ for ((stuff.blah) of []) {}
 >      : ^^^^^^^^^^^^
 >blah : any
 >     : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for ((stuff[n]) in []) {}
 >(stuff[n]) : any
@@ -372,8 +372,8 @@ for ((stuff[n]) in []) {}
 >      : ^^^^^^^^^^^^
 >n : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for ((stuff[n]) of []) {}
 >(stuff[n]) : any
@@ -384,8 +384,8 @@ for ((stuff[n]) of []) {}
 >      : ^^^^^^^^^^^^
 >n : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 
 

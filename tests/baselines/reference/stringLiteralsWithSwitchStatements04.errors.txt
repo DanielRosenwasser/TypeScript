@@ -1,31 +1,45 @@
+stringLiteralsWithSwitchStatements04.ts(6,9): error TS2454: Variable 'y' is used before being assigned.
 stringLiteralsWithSwitchStatements04.ts(7,10): error TS2695: Left side of comma operator is unused and has no side effects.
+stringLiteralsWithSwitchStatements04.ts(7,17): error TS2454: Variable 'x' is used before being assigned.
+stringLiteralsWithSwitchStatements04.ts(9,10): error TS2454: Variable 'x' is used before being assigned.
 stringLiteralsWithSwitchStatements04.ts(9,10): error TS2695: Left side of comma operator is unused and has no side effects.
+stringLiteralsWithSwitchStatements04.ts(11,10): error TS2454: Variable 'x' is used before being assigned.
 stringLiteralsWithSwitchStatements04.ts(11,10): error TS2695: Left side of comma operator is unused and has no side effects.
 stringLiteralsWithSwitchStatements04.ts(11,10): error TS2678: Type '"baz"' is not comparable to type '"foo" | "bar"'.
 stringLiteralsWithSwitchStatements04.ts(13,10): error TS2695: Left side of comma operator is unused and has no side effects.
+stringLiteralsWithSwitchStatements04.ts(13,17): error TS2454: Variable 'x' is used before being assigned.
 stringLiteralsWithSwitchStatements04.ts(15,10): error TS2872: This kind of expression is always truthy.
 stringLiteralsWithSwitchStatements04.ts(17,10): error TS2872: This kind of expression is always truthy.
 stringLiteralsWithSwitchStatements04.ts(17,20): error TS2872: This kind of expression is always truthy.
 stringLiteralsWithSwitchStatements04.ts(19,10): error TS2872: This kind of expression is always truthy.
+stringLiteralsWithSwitchStatements04.ts(19,10): error TS2678: Type '"baz"' is not comparable to type '"foo" | "bar"'.
 stringLiteralsWithSwitchStatements04.ts(19,20): error TS2872: This kind of expression is always truthy.
 
 
-==== stringLiteralsWithSwitchStatements04.ts (10 errors) ====
+==== stringLiteralsWithSwitchStatements04.ts (16 errors) ====
     let x: "foo";
     let y: "foo" | "bar"; 
     
     declare function randBool(): boolean;
     
     switch (y) {
+            ~
+!!! error TS2454: Variable 'y' is used before being assigned.
         case "foo", x:
              ~~~~~
 !!! error TS2695: Left side of comma operator is unused and has no side effects.
+                    ~
+!!! error TS2454: Variable 'x' is used before being assigned.
             break;
         case x, "foo":
+             ~
+!!! error TS2454: Variable 'x' is used before being assigned.
              ~
 !!! error TS2695: Left side of comma operator is unused and has no side effects.
             break;
         case x, "baz":
+             ~
+!!! error TS2454: Variable 'x' is used before being assigned.
              ~
 !!! error TS2695: Left side of comma operator is unused and has no side effects.
              ~~~~~~~~
@@ -34,6 +48,8 @@ stringLiteralsWithSwitchStatements04.ts(19,20): error TS2872: This kind of expre
         case "baz", x:
              ~~~~~
 !!! error TS2695: Left side of comma operator is unused and has no side effects.
+                    ~
+!!! error TS2454: Variable 'x' is used before being assigned.
             break;
         case "baz" && "bar":
              ~~~~~
@@ -48,6 +64,8 @@ stringLiteralsWithSwitchStatements04.ts(19,20): error TS2872: This kind of expre
         case "bar" && ("baz" || "bar"):
              ~~~~~
 !!! error TS2872: This kind of expression is always truthy.
+             ~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS2678: Type '"baz"' is not comparable to type '"foo" | "bar"'.
                        ~~~~~
 !!! error TS2872: This kind of expression is always truthy.
             break;

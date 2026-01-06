@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/underscoreTest1.ts] ////
 
 === Performance Stats ===
-Type Count: 1,000
+Type Count: 1,000 -> 2,500
 
 === underscoreTest1_underscoreTests.ts ===
 /// <reference path="underscoreTest1_underscore.ts" />
@@ -77,8 +77,8 @@ _.each({ one: 1, two: 2, three: 3 }, (value: number, key?: string) => alert(valu
 >                                                         : ^     ^^      ^^   ^^^      ^^^^^^^^^
 >value : number
 >      : ^^^^^^
->key : string
->    : ^^^^^^
+>key : string | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 >alert(value.toString()) : void
 >                        : ^^^^
 >alert : { (message?: any): void; (x: string): void; }
@@ -147,8 +147,8 @@ _.map({ one: 1, two: 2, three: 3 }, (value: number, key?: string) => value * 3);
 >                                           : ^     ^^      ^^   ^^^      ^^^^^^^^^^^
 >value : number
 >      : ^^^^^^
->key : string
->    : ^^^^^^
+>key : string | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 >value * 3 : number
 >          : ^^^^^^
 >value : number
@@ -243,8 +243,8 @@ var flat = _.reduceRight(list, (a, b) => a.concat(b), []);
 >       : ^^^^^^     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >b : number[]
 >  : ^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 var even = _.find([1, 2, 3, 4, 5, 6], (num) => num % 2 == 0);
 >even : number
@@ -445,8 +445,8 @@ _.all([true, 1, null, 'yes'], _.identity);
 >  : ^^^^^^^^^^^^^^^^^
 >all : { <T>(list: T[], iterator?: Iterator_<T, boolean>, context?: any): boolean; <T>(list: Dictionary<T>, iterator?: Iterator_<T, boolean>, context?: any): boolean; }
 >    : ^^^ ^^    ^^   ^^        ^^^                     ^^       ^^^   ^^^       ^^^ ^^    ^^             ^^        ^^^                     ^^       ^^^   ^^^       ^^^
->[true, 1, null, 'yes'] : (string | number | true)[]
->                       : ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>[true, 1, null, 'yes'] : (string | number | true | null)[]
+>                       : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >true : true
 >     : ^^^^
 >1 : 1
@@ -469,8 +469,8 @@ _.any([null, 0, 'yes', false]);
 >  : ^^^^^^^^^^^^^^^^^
 >any : { <T>(list: T[], iterator?: Iterator_<T, boolean>, context?: any): boolean; <T>(list: Dictionary<T>, iterator?: Iterator_<T, boolean>, context?: any): boolean; }
 >    : ^^^ ^^    ^^   ^^        ^^^                     ^^       ^^^   ^^^       ^^^ ^^    ^^             ^^        ^^^                     ^^       ^^^   ^^^       ^^^
->[null, 0, 'yes', false] : (string | number | false)[]
->                        : ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>[null, 0, 'yes', false] : (string | number | false | null)[]
+>                        : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >0 : 0
 >  : ^
 >'yes' : "yes"
@@ -671,8 +671,8 @@ _.sortBy([1, 2, 3, 4, 5, 6], (num) => Math.sin(num));
 _([1.3, 2.1, 2.4]).groupBy((e: number, i?: number, list?: number[]) => Math.floor(e));
 >_([1.3, 2.1, 2.4]).groupBy((e: number, i?: number, list?: number[]) => Math.floor(e)) : Dictionary<number[]>
 >                                                                                      : ^^^^^^^^^^^^^^^^^^^^
->_([1.3, 2.1, 2.4]).groupBy : { (iterator?: Iterator_<number, any>, context?: any): Dictionary<number[]>; (propertyName: string): Dictionary<number[]>; }
->                           : ^^^        ^^^^^^^^^^^^^^^^^^^^^^^^^^^       ^^^   ^^^^^^^^^^^^^^^^^^^^^^^^^^            ^^      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>_([1.3, 2.1, 2.4]).groupBy : { (iterator?: Iterator_<number, any> | undefined, context?: any): Dictionary<number[]>; (propertyName: string): Dictionary<number[]>; }
+>                           : ^^^        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^       ^^^   ^^^^^^^^^^^^^^^^^^^^^^^^^^            ^^      ^^^^^^^^^^^^^^^^^^^^^^^^^^
 >_([1.3, 2.1, 2.4]) : Underscore.WrappedArray<number>
 >                   : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >_ : Underscore.Static
@@ -685,16 +685,16 @@ _([1.3, 2.1, 2.4]).groupBy((e: number, i?: number, list?: number[]) => Math.floo
 >    : ^^^
 >2.4 : 2.4
 >    : ^^^
->groupBy : { (iterator?: Iterator_<number, any>, context?: any): Dictionary<number[]>; (propertyName: string): Dictionary<number[]>; }
->        : ^^^        ^^^^^^^^^^^^^^^^^^^^^^^^^^^       ^^^   ^^^^^^^^^^^^^^^^^^^^^^^^^^            ^^      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>groupBy : { (iterator?: Iterator_<number, any> | undefined, context?: any): Dictionary<number[]>; (propertyName: string): Dictionary<number[]>; }
+>        : ^^^        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^       ^^^   ^^^^^^^^^^^^^^^^^^^^^^^^^^            ^^      ^^^^^^^^^^^^^^^^^^^^^^^^^^
 >(e: number, i?: number, list?: number[]) => Math.floor(e) : (e: number, i?: number, list?: number[]) => number
 >                                                          : ^ ^^      ^^ ^^^      ^^    ^^^        ^^^^^^^^^^^
 >e : number
 >  : ^^^^^^
->i : number
->  : ^^^^^^
->list : number[]
->     : ^^^^^^^^
+>i : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
+>list : number[] | undefined
+>     : ^^^^^^^^^^^^^^^^^^^^
 >Math.floor(e) : number
 >              : ^^^^^^
 >Math.floor : (x: number) => number
@@ -1522,12 +1522,12 @@ var buttonView = {
 >                         : ^^^^^^
 >'clicked: ' : "clicked: "
 >            : ^^^^^^^^^^^
->this.label : any
->           : ^^^
->this : any
->     : ^^^
->label : any
->      : ^^^
+>this.label : string
+>           : ^^^^^^
+>this : { label: string; onClick: () => void; onHover: () => void; }
+>     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>label : string
+>      : ^^^^^^
 
     onHover: function () { alert('hovering: ' + this.label); }
 >onHover : () => void
@@ -1542,12 +1542,12 @@ var buttonView = {
 >                          : ^^^^^^
 >'hovering: ' : "hovering: "
 >             : ^^^^^^^^^^^^
->this.label : any
->           : ^^^
->this : any
->     : ^^^
->label : any
->      : ^^^
+>this.label : string
+>           : ^^^^^^
+>this : { label: string; onClick: () => void; onHover: () => void; }
+>     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>label : string
+>      : ^^^^^^
 
 };
 _.bindAll(buttonView);
@@ -1649,8 +1649,8 @@ var log = _.bind((message?: string, ...rest: string[]) => { }, Date);
 >     : ^^^ ^^^^^^^^^        ^^    ^^ ^^      ^^   ^^^ ^^^    ^^        ^^      ^^   ^^^^^    ^^     ^^^        ^^^
 >(message?: string, ...rest: string[]) => { } : (message?: string, ...rest: string[]) => void
 >                                             : ^       ^^^      ^^^^^    ^^        ^^^^^^^^^
->message : string
->        : ^^^^^^
+>message : string | undefined
+>        : ^^^^^^^^^^^^^^^^^^
 >rest : string[]
 >     : ^^^^^^^^
 >Date : DateConstructor
@@ -3340,8 +3340,8 @@ module Underscore {
         memoize(hashFunction?: Function): T;
 >memoize : (hashFunction?: Function) => T
 >        : ^            ^^^        ^^^^^ 
->hashFunction : Function
->             : ^^^^^^^^
+>hashFunction : Function | undefined
+>             : ^^^^^^^^^^^^^^^^^^^^
 
         delay(wait: number, ...args: any[]): number;
 >delay : (wait: number, ...args: any[]) => number
@@ -3368,8 +3368,8 @@ module Underscore {
 >         : ^    ^^      ^^         ^^^       ^^^^^ 
 >wait : number
 >     : ^^^^^^
->immediate : boolean
->          : ^^^^^^^
+>immediate : boolean | undefined
+>          : ^^^^^^^^^^^^^^^^^^^
 
         once(): T;
 >once : () => T
@@ -3430,8 +3430,8 @@ module Underscore {
 >       : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^ ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^ ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -3450,8 +3450,8 @@ module Underscore {
 >      : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^ ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^ ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -3470,8 +3470,8 @@ module Underscore {
 >       : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^ ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^ ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -3490,8 +3490,8 @@ module Underscore {
 >            : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^ ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^ ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -3510,8 +3510,8 @@ module Underscore {
 >      : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^ ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^ ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -3580,32 +3580,32 @@ module Underscore {
         every(iterator?: Iterator_<T, boolean>, context?: any): boolean;
 >every : (iterator?: Iterator_<T, boolean>, context?: any) => boolean
 >      : ^        ^^^                     ^^       ^^^   ^^^^^       
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
         all(iterator?: Iterator_<T, boolean>, context?: any): boolean;
 >all : (iterator?: Iterator_<T, boolean>, context?: any) => boolean
 >    : ^        ^^^                     ^^       ^^^   ^^^^^       
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
         some(iterator?: Iterator_<T, boolean>, context?: any): boolean;
 >some : (iterator?: Iterator_<T, boolean>, context?: any) => boolean
 >     : ^        ^^^                     ^^       ^^^   ^^^^^       
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
         any(iterator?: Iterator_<T, boolean>, context?: any): boolean;
 >any : (iterator?: Iterator_<T, boolean>, context?: any) => boolean
 >    : ^        ^^^                     ^^       ^^^   ^^^^^       
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -3638,16 +3638,16 @@ module Underscore {
         max(iterator?: Iterator_<T, any>, context?: any): T;
 >max : (iterator?: Iterator_<T, any>, context?: any) => T
 >    : ^        ^^^                 ^^       ^^^   ^^^^^ 
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
         min(iterator?: Iterator_<T, any>, context?: any): T;
 >min : (iterator?: Iterator_<T, any>, context?: any) => T
 >    : ^        ^^^                 ^^       ^^^   ^^^^^ 
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -3668,8 +3668,8 @@ module Underscore {
         groupBy(iterator?: Iterator_<T, any>, context?: any): Dictionary<T[]>;
 >groupBy : { (iterator?: Iterator_<T, any>, context?: any): Dictionary<T[]>; (propertyName: string): Dictionary<T[]>; }
 >        : ^^^        ^^^                 ^^       ^^^   ^^^               ^^^            ^^      ^^^               ^^^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -3682,8 +3682,8 @@ module Underscore {
         countBy(iterator?: Iterator_<T, any>, context?: any): Dictionary<number>;
 >countBy : { (iterator?: Iterator_<T, any>, context?: any): Dictionary<number>; (propertyName: string): Dictionary<number>; }
 >        : ^^^        ^^^                 ^^       ^^^   ^^^                  ^^^            ^^      ^^^                  ^^^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -3758,8 +3758,8 @@ module Underscore {
         rest(index?: number): T[];
 >rest : (index?: number) => T[]
 >     : ^     ^^^      ^^^^^   
->index : number
->      : ^^^^^^
+>index : number | undefined
+>      : ^^^^^^^^^^^^^^^^^^
 
         compact(): T[];
 >compact : () => T[]
@@ -3768,8 +3768,8 @@ module Underscore {
         flatten<U>(shallow?: boolean): U[];
 >flatten : <U>(shallow?: boolean) => U[]
 >        : ^ ^^       ^^^       ^^^^^   
->shallow : boolean
->        : ^^^^^^^
+>shallow : boolean | undefined
+>        : ^^^^^^^^^^^^^^^^^^^
 
         without(...values: T[]): T[];
 >without : (...values: T[]) => T[]
@@ -3798,8 +3798,8 @@ module Underscore {
         uniq(isSorted?: boolean): T[];
 >uniq : { (isSorted?: boolean): T[]; <U>(isSorted: boolean, iterator: Iterator_<T, U>, context?: any): U[]; }
 >     : ^^^        ^^^       ^^^   ^^^ ^^        ^^       ^^        ^^               ^^       ^^^   ^^^   ^^^
->isSorted : boolean
->         : ^^^^^^^
+>isSorted : boolean | undefined
+>         : ^^^^^^^^^^^^^^^^^^^
 
         uniq<U>(isSorted: boolean, iterator: Iterator_<T, U>, context?: any): U[];
 >uniq : { (isSorted?: boolean): T[]; <U>(isSorted: boolean, iterator: Iterator_<T, U>, context?: any): U[]; }
@@ -3814,8 +3814,8 @@ module Underscore {
         unique(isSorted?: boolean): T[];
 >unique : { (isSorted?: boolean): T[]; <U>(isSorted: boolean, iterator: Iterator_<T, U>, context?: any): U[]; }
 >       : ^^^        ^^^       ^^^   ^^^ ^^        ^^       ^^        ^^               ^^       ^^^   ^^^   ^^^
->isSorted : boolean
->         : ^^^^^^^
+>isSorted : boolean | undefined
+>         : ^^^^^^^^^^^^^^^^^^^
 
         unique<U>(isSorted: boolean, iterator: Iterator_<T, U>, context?: any): U[];
 >unique : { (isSorted?: boolean): T[]; <U>(isSorted: boolean, iterator: Iterator_<T, U>, context?: any): U[]; }
@@ -3848,16 +3848,16 @@ module Underscore {
 >        : ^     ^^ ^^        ^^^       ^^^^^      
 >value : T
 >      : ^
->isSorted : boolean
->         : ^^^^^^^
+>isSorted : boolean | undefined
+>         : ^^^^^^^^^^^^^^^^^^^
 
         lastIndexOf(value: T, fromIndex?: number): number;
 >lastIndexOf : (value: T, fromIndex?: number) => number
 >            : ^     ^^ ^^         ^^^      ^^^^^      
 >value : T
 >      : ^
->fromIndex : number
->          : ^^^^^^
+>fromIndex : number | undefined
+>          : ^^^^^^^^^^^^^^^^^^
 
         sortedIndex(obj: T, propertyName: string): number;
 >sortedIndex : { (obj: T, propertyName: string): number; (obj: T, iterator?: Iterator_<T, any>, context?: any): number; }
@@ -3872,8 +3872,8 @@ module Underscore {
 >            : ^^^   ^^ ^^            ^^      ^^^      ^^^   ^^ ^^        ^^^                 ^^       ^^^   ^^^      ^^^
 >obj : T
 >    : ^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -3887,8 +3887,8 @@ module Underscore {
         join(separator?: string): string;
 >join : (separator?: string) => string
 >     : ^         ^^^      ^^^^^      
->separator : string
->          : ^^^^^^
+>separator : string | undefined
+>          : ^^^^^^^^^^^^^^^^^^
 
         pop(): T;
 >pop : () => T
@@ -3913,14 +3913,14 @@ module Underscore {
 >      : ^     ^^      ^^   ^^^      ^^^^^   
 >start : number
 >      : ^^^^^^
->end : number
->    : ^^^^^^
+>end : number | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 
         sort(compareFn?: (a: T, b: T) => number): T[];
 >sort : (compareFn?: (a: T, b: T) => number) => T[]
 >     : ^         ^^^                      ^^^^^   
->compareFn : (a: T, b: T) => number
->          : ^ ^^ ^^ ^^ ^^^^^      
+>compareFn : ((a: T, b: T) => number) | undefined
+>          : ^^ ^^ ^^ ^^ ^^^^^      ^^^^^^^^^^^^^
 >a : T
 >  : ^
 >b : T
@@ -3987,8 +3987,8 @@ module Underscore {
 >       : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^ ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^ ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4007,8 +4007,8 @@ module Underscore {
 >      : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^ ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^ ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4027,8 +4027,8 @@ module Underscore {
 >       : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^ ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^ ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4047,8 +4047,8 @@ module Underscore {
 >            : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^ ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^ ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4067,8 +4067,8 @@ module Underscore {
 >      : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^ ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^ ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4137,32 +4137,32 @@ module Underscore {
         every(iterator?: Iterator_<T, boolean>, context?: any): boolean;
 >every : (iterator?: Iterator_<T, boolean>, context?: any) => boolean
 >      : ^        ^^^                     ^^       ^^^   ^^^^^       
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
         all(iterator?: Iterator_<T, boolean>, context?: any): boolean;
 >all : (iterator?: Iterator_<T, boolean>, context?: any) => boolean
 >    : ^        ^^^                     ^^       ^^^   ^^^^^       
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
         some(iterator?: Iterator_<T, boolean>, context?: any): boolean;
 >some : (iterator?: Iterator_<T, boolean>, context?: any) => boolean
 >     : ^        ^^^                     ^^       ^^^   ^^^^^       
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
         any(iterator?: Iterator_<T, boolean>, context?: any): boolean;
 >any : (iterator?: Iterator_<T, boolean>, context?: any) => boolean
 >    : ^        ^^^                     ^^       ^^^   ^^^^^       
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4195,16 +4195,16 @@ module Underscore {
         max(iterator?: Iterator_<T, any>, context?: any): T;
 >max : (iterator?: Iterator_<T, any>, context?: any) => T
 >    : ^        ^^^                 ^^       ^^^   ^^^^^ 
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
         min(iterator?: Iterator_<T, any>, context?: any): T;
 >min : (iterator?: Iterator_<T, any>, context?: any) => T
 >    : ^        ^^^                 ^^       ^^^   ^^^^^ 
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4225,8 +4225,8 @@ module Underscore {
         groupBy(iterator?: Iterator_<T, any>, context?: any): Dictionary<T[]>;
 >groupBy : { (iterator?: Iterator_<T, any>, context?: any): Dictionary<T[]>; (propertyName: string): Dictionary<T[]>; }
 >        : ^^^        ^^^                 ^^       ^^^   ^^^               ^^^            ^^      ^^^               ^^^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4239,8 +4239,8 @@ module Underscore {
         countBy(iterator?: Iterator_<T, any>, context?: any): Dictionary<number>;
 >countBy : { (iterator?: Iterator_<T, any>, context?: any): Dictionary<number>; (propertyName: string): Dictionary<number>; }
 >        : ^^^        ^^^                 ^^       ^^^   ^^^                  ^^^            ^^      ^^^                  ^^^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4439,8 +4439,8 @@ module Underscore {
 >       : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^                ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^                ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4459,8 +4459,8 @@ module Underscore {
 >      : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^                ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^                ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4479,8 +4479,8 @@ module Underscore {
 >       : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^                ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^                ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4499,8 +4499,8 @@ module Underscore {
 >            : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^                ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^                ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4519,8 +4519,8 @@ module Underscore {
 >      : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^                ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^                ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4589,32 +4589,32 @@ module Underscore {
         every(iterator?: Iterator_<T, boolean>, context?: any): ChainedObject<boolean>;
 >every : (iterator?: Iterator_<T, boolean>, context?: any) => ChainedObject<boolean>
 >      : ^        ^^^                     ^^       ^^^   ^^^^^                      
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
         all(iterator?: Iterator_<T, boolean>, context?: any): ChainedObject<boolean>;
 >all : (iterator?: Iterator_<T, boolean>, context?: any) => ChainedObject<boolean>
 >    : ^        ^^^                     ^^       ^^^   ^^^^^                      
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
         some(iterator?: Iterator_<T, boolean>, context?: any): ChainedObject<boolean>;
 >some : (iterator?: Iterator_<T, boolean>, context?: any) => ChainedObject<boolean>
 >     : ^        ^^^                     ^^       ^^^   ^^^^^                      
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
         any(iterator?: Iterator_<T, boolean>, context?: any): ChainedObject<boolean>;
 >any : (iterator?: Iterator_<T, boolean>, context?: any) => ChainedObject<boolean>
 >    : ^        ^^^                     ^^       ^^^   ^^^^^                      
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4647,16 +4647,16 @@ module Underscore {
         max(iterator?: Iterator_<T, any>, context?: any): ChainedObject<T>;
 >max : (iterator?: Iterator_<T, any>, context?: any) => ChainedObject<T>
 >    : ^        ^^^                 ^^       ^^^   ^^^^^                
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
         min(iterator?: Iterator_<T, any>, context?: any): ChainedObject<T>;
 >min : (iterator?: Iterator_<T, any>, context?: any) => ChainedObject<T>
 >    : ^        ^^^                 ^^       ^^^   ^^^^^                
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4678,8 +4678,8 @@ module Underscore {
         groupBy(iterator?: Iterator_<T, any>, context?: any): ChainedDictionary<any[]>;
 >groupBy : { (iterator?: Iterator_<T, any>, context?: any): ChainedDictionary<any[]>; (propertyName: string): ChainedDictionary<any[]>; }
 >        : ^^^        ^^^                 ^^       ^^^   ^^^                        ^^^            ^^      ^^^                        ^^^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4692,8 +4692,8 @@ module Underscore {
         countBy(iterator?: Iterator_<T, any>, context?: any): ChainedDictionary<number>;
 >countBy : { (iterator?: Iterator_<T, any>, context?: any): ChainedDictionary<number>; (propertyName: string): ChainedDictionary<number>; }
 >        : ^^^        ^^^                 ^^       ^^^   ^^^                         ^^^            ^^      ^^^                         ^^^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4768,8 +4768,8 @@ module Underscore {
         rest(index?: number): ChainedArray<T>;
 >rest : (index?: number) => ChainedArray<T>
 >     : ^     ^^^      ^^^^^               
->index : number
->      : ^^^^^^
+>index : number | undefined
+>      : ^^^^^^^^^^^^^^^^^^
 
         compact(): ChainedArray<T>;
 >compact : () => ChainedArray<T>
@@ -4778,8 +4778,8 @@ module Underscore {
         flatten<U>(shallow?: boolean): ChainedArray<U>;
 >flatten : <U>(shallow?: boolean) => ChainedArray<U>
 >        : ^ ^^       ^^^       ^^^^^               
->shallow : boolean
->        : ^^^^^^^
+>shallow : boolean | undefined
+>        : ^^^^^^^^^^^^^^^^^^^
 
         without(...values: T[]): ChainedArray<T>;
 >without : (...values: T[]) => ChainedArray<T>
@@ -4808,8 +4808,8 @@ module Underscore {
         uniq(isSorted?: boolean): ChainedArray<T>;
 >uniq : { (isSorted?: boolean): ChainedArray<T>; <U>(isSorted: boolean, iterator: Iterator_<T, U>, context?: any): ChainedArray<U>; }
 >     : ^^^        ^^^       ^^^               ^^^ ^^        ^^       ^^        ^^               ^^       ^^^   ^^^               ^^^
->isSorted : boolean
->         : ^^^^^^^
+>isSorted : boolean | undefined
+>         : ^^^^^^^^^^^^^^^^^^^
 
         uniq<U>(isSorted: boolean, iterator: Iterator_<T, U>, context?: any): ChainedArray<U>;
 >uniq : { (isSorted?: boolean): ChainedArray<T>; <U>(isSorted: boolean, iterator: Iterator_<T, U>, context?: any): ChainedArray<U>; }
@@ -4824,8 +4824,8 @@ module Underscore {
         unique(isSorted?: boolean): ChainedArray<T>;
 >unique : { (isSorted?: boolean): ChainedArray<T>; <U>(isSorted: boolean, iterator: Iterator_<T, U>, context?: any): ChainedArray<U>; }
 >       : ^^^        ^^^       ^^^               ^^^ ^^        ^^       ^^        ^^               ^^       ^^^   ^^^               ^^^
->isSorted : boolean
->         : ^^^^^^^
+>isSorted : boolean | undefined
+>         : ^^^^^^^^^^^^^^^^^^^
 
         unique<U>(isSorted: boolean, iterator: Iterator_<T, U>, context?: any): ChainedArray<U>;
 >unique : { (isSorted?: boolean): ChainedArray<T>; <U>(isSorted: boolean, iterator: Iterator_<T, U>, context?: any): ChainedArray<U>; }
@@ -4858,16 +4858,16 @@ module Underscore {
 >        : ^     ^^ ^^        ^^^       ^^^^^                     
 >value : T
 >      : ^
->isSorted : boolean
->         : ^^^^^^^
+>isSorted : boolean | undefined
+>         : ^^^^^^^^^^^^^^^^^^^
 
         lastIndexOf(value: T, fromIndex?: number): ChainedObject<number>;
 >lastIndexOf : (value: T, fromIndex?: number) => ChainedObject<number>
 >            : ^     ^^ ^^         ^^^      ^^^^^                     
 >value : T
 >      : ^
->fromIndex : number
->          : ^^^^^^
+>fromIndex : number | undefined
+>          : ^^^^^^^^^^^^^^^^^^
 
         sortedIndex(obj: T, propertyName: string): ChainedObject<number>;
 >sortedIndex : { (obj: T, propertyName: string): ChainedObject<number>; (obj: T, iterator?: Iterator_<T, any>, context?: any): ChainedObject<number>; }
@@ -4882,8 +4882,8 @@ module Underscore {
 >            : ^^^   ^^ ^^            ^^      ^^^                     ^^^   ^^ ^^        ^^^                 ^^       ^^^   ^^^                     ^^^
 >obj : T
 >    : ^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -4897,8 +4897,8 @@ module Underscore {
         join(separator?: string): ChainedObject<string>;
 >join : (separator?: string) => ChainedObject<string>
 >     : ^         ^^^      ^^^^^                     
->separator : string
->          : ^^^^^^
+>separator : string | undefined
+>          : ^^^^^^^^^^^^^^^^^^
 
         pop(): ChainedObject<T>;
 >pop : () => ChainedObject<T>
@@ -4923,14 +4923,14 @@ module Underscore {
 >      : ^     ^^      ^^   ^^^      ^^^^^               
 >start : number
 >      : ^^^^^^
->end : number
->    : ^^^^^^
+>end : number | undefined
+>    : ^^^^^^^^^^^^^^^^^^
 
         sort(compareFn?: (a: T, b: T) => number): ChainedArray<T>;
 >sort : (compareFn?: (a: T, b: T) => number) => ChainedArray<T>
 >     : ^         ^^^                      ^^^^^               
->compareFn : (a: T, b: T) => number
->          : ^ ^^ ^^ ^^ ^^^^^      
+>compareFn : ((a: T, b: T) => number) | undefined
+>          : ^^ ^^ ^^ ^^ ^^^^^      ^^^^^^^^^^^^^
 >a : T
 >  : ^
 >b : T
@@ -5034,8 +5034,8 @@ module Underscore {
 >       : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^                ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^                ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5054,8 +5054,8 @@ module Underscore {
 >      : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^                ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^                ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5074,8 +5074,8 @@ module Underscore {
 >       : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^                ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^                ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5094,8 +5094,8 @@ module Underscore {
 >            : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^                ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^                ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5114,8 +5114,8 @@ module Underscore {
 >      : ^^^        ^^             ^^            ^^^ ^^       ^^^   ^^^                ^^^ ^^        ^^             ^^            ^^ ^^       ^^^   ^^^                ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5184,32 +5184,32 @@ module Underscore {
         every(iterator?: Iterator_<T, boolean>, context?: any): ChainedObject<boolean>;
 >every : (iterator?: Iterator_<T, boolean>, context?: any) => ChainedObject<boolean>
 >      : ^        ^^^                     ^^       ^^^   ^^^^^                      
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
         all(iterator?: Iterator_<T, boolean>, context?: any): ChainedObject<boolean>;
 >all : (iterator?: Iterator_<T, boolean>, context?: any) => ChainedObject<boolean>
 >    : ^        ^^^                     ^^       ^^^   ^^^^^                      
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
         some(iterator?: Iterator_<T, boolean>, context?: any): ChainedObject<boolean>;
 >some : (iterator?: Iterator_<T, boolean>, context?: any) => ChainedObject<boolean>
 >     : ^        ^^^                     ^^       ^^^   ^^^^^                      
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
         any(iterator?: Iterator_<T, boolean>, context?: any): ChainedObject<boolean>;
 >any : (iterator?: Iterator_<T, boolean>, context?: any) => ChainedObject<boolean>
 >    : ^        ^^^                     ^^       ^^^   ^^^^^                      
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5242,16 +5242,16 @@ module Underscore {
         max(iterator?: Iterator_<T, any>, context?: any): ChainedObject<T>;
 >max : (iterator?: Iterator_<T, any>, context?: any) => ChainedObject<T>
 >    : ^        ^^^                 ^^       ^^^   ^^^^^                
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
         min(iterator?: Iterator_<T, any>, context?: any): ChainedObject<T>;
 >min : (iterator?: Iterator_<T, any>, context?: any) => ChainedObject<T>
 >    : ^        ^^^                 ^^       ^^^   ^^^^^                
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5273,8 +5273,8 @@ module Underscore {
         groupBy(iterator?: Iterator_<T, any>, context?: any): ChainedDictionary<any[]>;
 >groupBy : { (iterator?: Iterator_<T, any>, context?: any): ChainedDictionary<any[]>; (propertyName: string): ChainedDictionary<any[]>; }
 >        : ^^^        ^^^                 ^^       ^^^   ^^^                        ^^^            ^^      ^^^                        ^^^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5287,8 +5287,8 @@ module Underscore {
         countBy(iterator?: Iterator_<T, any>, context?: any): ChainedDictionary<number>;
 >countBy : { (iterator?: Iterator_<T, any>, context?: any): ChainedDictionary<number>; (propertyName: string): ChainedDictionary<number>; }
 >        : ^^^        ^^^                 ^^       ^^^   ^^^                         ^^^            ^^      ^^^                         ^^^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5350,20 +5350,20 @@ module Underscore {
 
     export interface TemplateSettings {
         evaluate?: RegExp;
->evaluate : RegExp
->         : ^^^^^^
+>evaluate : RegExp | undefined
+>         : ^^^^^^^^^^^^^^^^^^
 
         interpolate?: RegExp;
->interpolate : RegExp
->            : ^^^^^^
+>interpolate : RegExp | undefined
+>            : ^^^^^^^^^^^^^^^^^^
 
         escape?: RegExp;
->escape : RegExp
->       : ^^^^^^
+>escape : RegExp | undefined
+>       : ^^^^^^^^^^^^^^^^^^
 
         variable?: string;
->variable : string
->         : ^^^^^^
+>variable : string | undefined
+>         : ^^^^^^^^^^^^^^^^^^
     }
 
     export interface Static {
@@ -5488,8 +5488,8 @@ module Underscore {
 >     : ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5512,8 +5512,8 @@ module Underscore {
 >     : ^^^^^^^^^^^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5536,8 +5536,8 @@ module Underscore {
 >     : ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5560,8 +5560,8 @@ module Underscore {
 >     : ^^^^^^^^^^^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5584,8 +5584,8 @@ module Underscore {
 >     : ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5608,8 +5608,8 @@ module Underscore {
 >     : ^^^^^^^^^^^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5632,8 +5632,8 @@ module Underscore {
 >     : ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5656,8 +5656,8 @@ module Underscore {
 >     : ^^^^^^^^^^^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5680,8 +5680,8 @@ module Underscore {
 >     : ^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5704,8 +5704,8 @@ module Underscore {
 >     : ^^^^^^^^^^^^^
 >iterator : Reducer<T, T>
 >         : ^^^^^^^^^^^^^
->initialValue : T
->             : ^
+>initialValue : T | undefined
+>             : ^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5858,8 +5858,8 @@ module Underscore {
 >      : ^^^ ^^    ^^   ^^        ^^^                     ^^       ^^^   ^^^       ^^^^^^^^    ^^               ^^        ^^^                       ^^       ^^^   ^^^       ^^^
 >list : T[]
 >     : ^^^
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5868,8 +5868,8 @@ module Underscore {
 >      : ^^^^^^^^    ^^     ^^        ^^^                       ^^       ^^^   ^^^       ^^^ ^^    ^^             ^^        ^^^                     ^^       ^^^   ^^^       ^^^
 >list : Dictionary<T>
 >     : ^^^^^^^^^^^^^
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5878,8 +5878,8 @@ module Underscore {
 >    : ^^^ ^^    ^^   ^^        ^^^                     ^^       ^^^   ^^^       ^^^^^^^^    ^^               ^^        ^^^                       ^^       ^^^   ^^^       ^^^
 >list : T[]
 >     : ^^^
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5888,8 +5888,8 @@ module Underscore {
 >    : ^^^^^^^^    ^^     ^^        ^^^                       ^^       ^^^   ^^^       ^^^ ^^    ^^             ^^        ^^^                     ^^       ^^^   ^^^       ^^^
 >list : Dictionary<T>
 >     : ^^^^^^^^^^^^^
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5898,8 +5898,8 @@ module Underscore {
 >     : ^^^ ^^    ^^   ^^        ^^^                     ^^       ^^^   ^^^       ^^^^^^^^    ^^               ^^        ^^^                       ^^       ^^^   ^^^       ^^^
 >list : T[]
 >     : ^^^
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5908,8 +5908,8 @@ module Underscore {
 >     : ^^^^^^^^    ^^     ^^        ^^^                       ^^       ^^^   ^^^       ^^^ ^^    ^^             ^^        ^^^                     ^^       ^^^   ^^^       ^^^
 >list : Dictionary<T>
 >     : ^^^^^^^^^^^^^
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5918,8 +5918,8 @@ module Underscore {
 >    : ^^^ ^^    ^^   ^^        ^^^                     ^^       ^^^   ^^^       ^^^^^^^^    ^^               ^^        ^^^                       ^^       ^^^   ^^^       ^^^
 >list : T[]
 >     : ^^^
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -5928,8 +5928,8 @@ module Underscore {
 >    : ^^^^^^^^    ^^     ^^        ^^^                       ^^       ^^^   ^^^       ^^^ ^^    ^^             ^^        ^^^                     ^^       ^^^   ^^^       ^^^
 >list : Dictionary<T>
 >     : ^^^^^^^^^^^^^
->iterator : Iterator_<T, boolean>
->         : ^^^^^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, boolean> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -6006,8 +6006,8 @@ module Underscore {
 >    : ^^^ ^^    ^^   ^^        ^^^                 ^^       ^^^   ^^^ ^^^^^^^^    ^^               ^^        ^^^                   ^^       ^^^   ^^^   ^^^
 >list : T[]
 >     : ^^^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -6016,8 +6016,8 @@ module Underscore {
 >    : ^^^^^^^^    ^^     ^^        ^^^                   ^^       ^^^   ^^^   ^^^ ^^    ^^             ^^        ^^^                 ^^       ^^^   ^^^ ^^^
 >list : Dictionary<T>
 >     : ^^^^^^^^^^^^^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -6026,8 +6026,8 @@ module Underscore {
 >    : ^^^ ^^    ^^   ^^        ^^^                 ^^       ^^^   ^^^ ^^^^^^^^    ^^               ^^        ^^^                   ^^       ^^^   ^^^   ^^^
 >list : T[]
 >     : ^^^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -6036,8 +6036,8 @@ module Underscore {
 >    : ^^^^^^^^    ^^     ^^        ^^^                   ^^       ^^^   ^^^   ^^^ ^^    ^^             ^^        ^^^                 ^^       ^^^   ^^^ ^^^
 >list : Dictionary<T>
 >     : ^^^^^^^^^^^^^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -6082,8 +6082,8 @@ module Underscore {
 >        : ^^^ ^^    ^^   ^^        ^^^                 ^^       ^^^   ^^^               ^^^^^^^^    ^^               ^^        ^^^                   ^^       ^^^   ^^^                 ^^^^^^^^    ^^     ^^            ^^      ^^^                 ^^^^^^^^    ^^               ^^            ^^      ^^^                 ^^^
 >list : T[]
 >     : ^^^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -6092,8 +6092,8 @@ module Underscore {
 >        : ^^^^^^^^    ^^     ^^        ^^^                   ^^       ^^^   ^^^                 ^^^ ^^    ^^             ^^        ^^^                 ^^       ^^^   ^^^               ^^^^^^^^    ^^     ^^            ^^      ^^^                 ^^^^^^^^    ^^               ^^            ^^      ^^^                 ^^^
 >list : Dictionary<T>
 >     : ^^^^^^^^^^^^^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -6118,8 +6118,8 @@ module Underscore {
 >        : ^^^ ^^    ^^   ^^        ^^^                 ^^       ^^^   ^^^                  ^^^^^^^^    ^^               ^^        ^^^                   ^^       ^^^   ^^^                  ^^^^^^^^    ^^     ^^            ^^      ^^^                  ^^^^^^^^    ^^               ^^            ^^      ^^^                  ^^^
 >list : T[]
 >     : ^^^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -6128,8 +6128,8 @@ module Underscore {
 >        : ^^^^^^^^    ^^     ^^        ^^^                   ^^       ^^^   ^^^                  ^^^ ^^    ^^             ^^        ^^^                 ^^       ^^^   ^^^                  ^^^^^^^^    ^^     ^^            ^^      ^^^                  ^^^^^^^^    ^^               ^^            ^^      ^^^                  ^^^
 >list : Dictionary<T>
 >     : ^^^^^^^^^^^^^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -6260,8 +6260,8 @@ module Underscore {
 >     : ^ ^^    ^^   ^^     ^^^      ^^^^^   
 >list : T[]
 >     : ^^^
->index : number
->      : ^^^^^^
+>index : number | undefined
+>      : ^^^^^^^^^^^^^^^^^^
 
         compact<T>(list: T[]): T[];
 >compact : <T>(list: T[]) => T[]
@@ -6280,8 +6280,8 @@ module Underscore {
 >        : ^^^^^^^^    ^^       ^^^     ^^^ ^^     ^^     ^^       ^^^       ^^^   ^^^
 >array : any[]
 >      : ^^^^^
->shallow : boolean
->        : ^^^^^^^
+>shallow : boolean | undefined
+>        : ^^^^^^^^^^^^^^^^^^^
 
         without<T>(list: T[], ...values: T[]): T[];
 >without : <T>(list: T[], ...values: T[]) => T[]
@@ -6316,8 +6316,8 @@ module Underscore {
 >     : ^^^ ^^    ^^   ^^        ^^^       ^^^   ^^^^^^^^ ^^    ^^     ^^        ^^       ^^        ^^                 ^^       ^^^   ^^^   ^^^
 >list : T[]
 >     : ^^^
->isSorted : boolean
->         : ^^^^^^^
+>isSorted : boolean | undefined
+>         : ^^^^^^^^^^^^^^^^^^^
 
         uniq<T, U>(list: T[], isSorted: boolean, iterator: Iterator_<T, U>, context?: any): U[];
 >uniq : { <T_1>(list: T_1[], isSorted?: boolean): T_1[]; <T, U>(list: T[], isSorted: boolean, iterator: Iterator_<T, U>, context?: any): U[]; }
@@ -6336,8 +6336,8 @@ module Underscore {
 >       : ^^^ ^^    ^^   ^^        ^^^       ^^^   ^^^^^^^^ ^^    ^^     ^^        ^^       ^^        ^^                 ^^       ^^^   ^^^   ^^^
 >list : T[]
 >     : ^^^
->isSorted : boolean
->         : ^^^^^^^
+>isSorted : boolean | undefined
+>         : ^^^^^^^^^^^^^^^^^^^
 
         unique<T, U>(list: T[], isSorted: boolean, iterator: Iterator_<T, U>, context?: any): U[];
 >unique : { <T_1>(list: T_1[], isSorted?: boolean): T_1[]; <T, U>(list: T[], isSorted: boolean, iterator: Iterator_<T, U>, context?: any): U[]; }
@@ -6408,8 +6408,8 @@ module Underscore {
 >     : ^^^
 >value : T
 >      : ^
->isSorted : boolean
->         : ^^^^^^^
+>isSorted : boolean | undefined
+>         : ^^^^^^^^^^^^^^^^^^^
 
         lastIndexOf<T>(list: T[], value: T, fromIndex?: number): number;
 >lastIndexOf : <T>(list: T[], value: T, fromIndex?: number) => number
@@ -6418,8 +6418,8 @@ module Underscore {
 >     : ^^^
 >value : T
 >      : ^
->fromIndex : number
->          : ^^^^^^
+>fromIndex : number | undefined
+>          : ^^^^^^^^^^^^^^^^^^
 
         sortedIndex<T>(list: T[], obj: T, propertyName: string): number;
 >sortedIndex : { <T>(list: T[], obj: T, propertyName: string): number; <T_1>(list: T_1[], obj: T_1, iterator?: Iterator_<T_1, any>, context?: any): number; }
@@ -6438,8 +6438,8 @@ module Underscore {
 >     : ^^^
 >obj : T
 >    : ^
->iterator : Iterator_<T, any>
->         : ^^^^^^^^^^^^^^^^^
+>iterator : Iterator_<T, any> | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >context : any
 >        : ^^^
 
@@ -6456,8 +6456,8 @@ module Underscore {
 >      : ^^^^^^
 >stop : number
 >     : ^^^^^^
->step : number
->     : ^^^^^^
+>step : number | undefined
+>     : ^^^^^^^^^^^^^^^^^^
 
         bind<T extends Function>(func: T, object: any): T;
 >bind : { <T extends Function>(func: T, object: any): T; (func: Function, object: any, ...args: any[]): Function; }
@@ -6498,8 +6498,8 @@ module Underscore {
 >        : ^ ^^^^^^^^^        ^^    ^^ ^^            ^^^        ^^^^^ 
 >func : T
 >     : ^
->hashFunction : Function
->             : ^^^^^^^^
+>hashFunction : Function | undefined
+>             : ^^^^^^^^^^^^^^^^^^^^
 
         delay(func: Function, wait: number, ...args: any[]): number;
 >delay : (func: Function, wait: number, ...args: any[]) => number
@@ -6534,8 +6534,8 @@ module Underscore {
 >     : ^
 >wait : number
 >     : ^^^^^^
->immediate : boolean
->          : ^^^^^^^
+>immediate : boolean | undefined
+>          : ^^^^^^^^^^^^^^^^^^^
 
         once<T extends Function>(func: T): T;
 >once : <T extends Function>(func: T) => T
@@ -6848,8 +6848,8 @@ module Underscore {
 >               : ^^^^^^
 >data : any
 >     : ^^^
->settings : TemplateSettings
->         : ^^^^^^^^^^^^^^^^
+>settings : TemplateSettings | undefined
+>         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     }
 }
 

@@ -16,11 +16,14 @@ topLevelAwaitErrors.1.ts(26,6): error TS1109: Expression expected.
 topLevelAwaitErrors.1.ts(30,6): error TS1109: Expression expected.
 topLevelAwaitErrors.1.ts(34,12): error TS1109: Expression expected.
 topLevelAwaitErrors.1.ts(40,14): error TS1109: Expression expected.
+topLevelAwaitErrors.1.ts(40,21): error TS7031: Binding element 'x' implicitly has an 'any' type.
 topLevelAwaitErrors.1.ts(41,14): error TS1109: Expression expected.
+topLevelAwaitErrors.1.ts(41,24): error TS7031: Binding element 'x' implicitly has an 'any' type.
 topLevelAwaitErrors.1.ts(42,20): error TS1109: Expression expected.
+topLevelAwaitErrors.1.ts(42,23): error TS7031: Binding element 'x' implicitly has an 'any' type.
 
 
-==== topLevelAwaitErrors.1.ts (20 errors) ====
+==== topLevelAwaitErrors.1.ts (23 errors) ====
     export {};
     
     // reparse call as invalid await should error
@@ -97,11 +100,17 @@ topLevelAwaitErrors.1.ts(42,20): error TS1109: Expression expected.
         method1(@await [x]) {}
                  ~~~~~
 !!! error TS1109: Expression expected.
+                        ~
+!!! error TS7031: Binding element 'x' implicitly has an 'any' type.
         method2(@await(1) [x]) {}
                  ~~~~~
 !!! error TS1109: Expression expected.
+                           ~
+!!! error TS7031: Binding element 'x' implicitly has an 'any' type.
         method3(@(await) [x]) {}
                        ~
 !!! error TS1109: Expression expected.
+                          ~
+!!! error TS7031: Binding element 'x' implicitly has an 'any' type.
     }
     

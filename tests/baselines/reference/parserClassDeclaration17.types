@@ -19,5 +19,6 @@ declare class Enumerator {
 
     constructor (o: any);
 >o : any
+>  : ^^^
 }
 

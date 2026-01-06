@@ -29,3 +29,4 @@ declare module m {
 }
 
 //// [implicitAnyAmbients.js]
+"use strict";

@@ -20,8 +20,8 @@ class MyIterator extends Iterator<string> {
 >         : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     next() { return { done: true, value: undefined }; }
->next : () => { done: boolean; value: any; }
->     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>next : () => { done: boolean; value: undefined; }
+>     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >{ done: true, value: undefined } : { done: boolean; value: undefined; }
 >                                 : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >done : boolean
@@ -74,16 +74,16 @@ function f() {
 >           : ^^^^^^^^^^^^^^^^^
 
     using it4 = [].values();
->it4 : ArrayIterator<any>
->    : ^^^^^^^^^^^^^^^^^^
->[].values() : ArrayIterator<any>
->            : ^^^^^^^^^^^^^^^^^^
->[].values : () => ArrayIterator<any>
->          : ^^^^^^^^^^^^^^^^^^^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
->values : () => ArrayIterator<any>
->       : ^^^^^^^^^^^^^^^^^^^^^^^^
+>it4 : ArrayIterator<never>
+>    : ^^^^^^^^^^^^^^^^^^^^
+>[].values() : ArrayIterator<never>
+>            : ^^^^^^^^^^^^^^^^^^^^
+>[].values : () => ArrayIterator<never>
+>          : ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
+>values : () => ArrayIterator<never>
+>       : ^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     using it5 = new Map<string, string>().entries();
 >it5 : MapIterator<[string, string]>

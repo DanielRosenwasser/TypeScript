@@ -14,6 +14,7 @@ module CallSignature {
 }
 
 //// [subtypingWithCallSignatures.js]
+"use strict";
 var CallSignature;
 (function (CallSignature) {
     var r = foo1(function (x) { return 1; }); // ok because base returns void

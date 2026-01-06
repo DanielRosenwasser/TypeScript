@@ -8,26 +8,26 @@ var arr = null;
 for (var i:number in arr) { // error
 >i : string
 >  : ^^^^^^
->arr : any
->    : ^^^
+>arr : null
+>    : ^^^^
 
     var x1 = arr[i];
->x1 : any
->   : ^^^
->arr[i] : any
->       : ^^^
->arr : any
->    : ^^^
+>x1 : never
+>   : ^^^^^
+>arr[i] : never
+>       : ^^^^^
+>arr : never
+>    : ^^^^^
 >i : string
 >  : ^^^^^^
 
     var y1 = arr[i];
->y1 : any
->   : ^^^
->arr[i] : any
->       : ^^^
->arr : any
->    : ^^^
+>y1 : never
+>   : ^^^^^
+>arr[i] : never
+>       : ^^^^^
+>arr : never
+>    : ^^^^^
 >i : string
 >  : ^^^^^^
 }
@@ -35,26 +35,26 @@ for (var i:number in arr) { // error
 for (var j in arr) { // ok
 >j : string
 >  : ^^^^^^
->arr : any
->    : ^^^
+>arr : null
+>    : ^^^^
 
     var x2 = arr[j];
->x2 : any
->   : ^^^
->arr[j] : any
->       : ^^^
->arr : any
->    : ^^^
+>x2 : never
+>   : ^^^^^
+>arr[j] : never
+>       : ^^^^^
+>arr : never
+>    : ^^^^^
 >j : string
 >  : ^^^^^^
 
     var y2 = arr[j];
->y2 : any
->   : ^^^
->arr[j] : any
->       : ^^^
->arr : any
->    : ^^^
+>y2 : never
+>   : ^^^^^
+>arr[j] : never
+>       : ^^^^^
+>arr : never
+>    : ^^^^^
 >j : string
 >  : ^^^^^^
 }
@@ -62,8 +62,8 @@ for (var j in arr) { // ok
 var arr2 = [];
 >arr2 : any[]
 >     : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
 for (j in arr2) { // ok
 >j : string
@@ -95,8 +95,8 @@ for (j in arr2) { // ok
 for (var l in arr) { 
 >l : string
 >  : ^^^^^^
->arr : any
->    : ^^^
+>arr : null
+>    : ^^^^
 
    // error in the body
    k[l] = 1;

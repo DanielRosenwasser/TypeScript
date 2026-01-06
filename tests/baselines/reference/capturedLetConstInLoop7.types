@@ -7,32 +7,32 @@ l0:
 >   : ^^^
 
 for (let x of []) {
->x : any
->  : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     (function() { return x});
->(function() { return x}) : () => any
->                         : ^^^^^^^^^
->function() { return x} : () => any
->                       : ^^^^^^^^^
->x : any
->  : ^^^
+>(function() { return x}) : () => never
+>                         : ^^^^^^^^^^^
+>function() { return x} : () => never
+>                       : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
 
     (() => x);
->(() => x) : () => any
->          : ^^^^^^^^^
->() => x : () => any
->        : ^^^^^^^^^
->x : any
->  : ^^^
+>(() => x) : () => never
+>          : ^^^^^^^^^^^
+>() => x : () => never
+>        : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
 
     if (x == 1) {
 >x == 1 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : never
+>  : ^^^^^
 >1 : 1
 >  : ^
 
@@ -41,8 +41,8 @@ for (let x of []) {
     if (x == 1) {
 >x == 1 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : never
+>  : ^^^^^
 >1 : 1
 >  : ^
 
@@ -53,8 +53,8 @@ for (let x of []) {
     if (x == 2) {
 >x == 2 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : never
+>  : ^^^^^
 >2 : 2
 >  : ^
 
@@ -63,8 +63,8 @@ for (let x of []) {
     if (x == 2) {
 >x == 2 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : never
+>  : ^^^^^
 >2 : 2
 >  : ^
 
@@ -81,8 +81,8 @@ l00:
 for (let x in []) {
 >x : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     (function() { return x});
 >(function() { return x}) : () => string
@@ -245,26 +245,26 @@ while (1 === 1) {
 >  : ^^^
 
     (function() { return x});
->(function() { return x}) : () => any
->                         : ^^^^^^^^^
->function() { return x} : () => any
->                       : ^^^^^^^^^
->x : any
->  : ^^^
+>(function() { return x}) : () => undefined
+>                         : ^^^^^^^^^^^^^^^
+>function() { return x} : () => undefined
+>                       : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
 
     (() => x);
->(() => x) : () => any
->          : ^^^^^^^^^
->() => x : () => any
->        : ^^^^^^^^^
->x : any
->  : ^^^
+>(() => x) : () => undefined
+>          : ^^^^^^^^^^^^^^^
+>() => x : () => undefined
+>        : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
 
     if (x == 1) {
 >x == 1 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >1 : 1
 >  : ^
 
@@ -273,8 +273,8 @@ while (1 === 1) {
     if (x == 1) {
 >x == 1 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >1 : 1
 >  : ^
 
@@ -285,8 +285,8 @@ while (1 === 1) {
     if (x == 2) {
 >x == 2 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >2 : 2
 >  : ^
 
@@ -295,8 +295,8 @@ while (1 === 1) {
     if (x == 2) {
 >x == 2 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >2 : 2
 >  : ^
 
@@ -316,26 +316,26 @@ do {
 >  : ^^^
 
     (function() { return x});
->(function() { return x}) : () => any
->                         : ^^^^^^^^^
->function() { return x} : () => any
->                       : ^^^^^^^^^
->x : any
->  : ^^^
+>(function() { return x}) : () => undefined
+>                         : ^^^^^^^^^^^^^^^
+>function() { return x} : () => undefined
+>                       : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
 
     (() => x);
->(() => x) : () => any
->          : ^^^^^^^^^
->() => x : () => any
->        : ^^^^^^^^^
->x : any
->  : ^^^
+>(() => x) : () => undefined
+>          : ^^^^^^^^^^^^^^^
+>() => x : () => undefined
+>        : ^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
 
     if (x == 1) {
 >x == 1 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >1 : 1
 >  : ^
 
@@ -344,8 +344,8 @@ do {
     if (x == 1) {
 >x == 1 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >1 : 1
 >  : ^
 
@@ -356,8 +356,8 @@ do {
     if (x == 2) {
 >x == 2 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >2 : 2
 >  : ^
 
@@ -366,8 +366,8 @@ do {
     if (x == 2) {
 >x == 2 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >2 : 2
 >  : ^
 
@@ -590,10 +590,10 @@ while (1 === 1) {
 >                           : ^^^^^^^^^
 >x + y : any
 >      : ^^^
->x : any
->  : ^^^
->y : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
+>y : undefined
+>  : ^^^^^^^^^
 
     (() => x + y);
 >(() => x + y) : () => any
@@ -602,16 +602,16 @@ while (1 === 1) {
 >            : ^^^^^^^^^
 >x + y : any
 >      : ^^^
->x : any
->  : ^^^
->y : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
+>y : undefined
+>  : ^^^^^^^^^
 
     if (x == 1) {
 >x == 1 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >1 : 1
 >  : ^
 
@@ -620,8 +620,8 @@ while (1 === 1) {
     if (x == 1) {
 >x == 1 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >1 : 1
 >  : ^
 
@@ -632,8 +632,8 @@ while (1 === 1) {
     if (x == 2) {
 >x == 2 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >2 : 2
 >  : ^
 
@@ -642,8 +642,8 @@ while (1 === 1) {
     if (x == 2) {
 >x == 2 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >2 : 2
 >  : ^
 
@@ -672,10 +672,10 @@ do {
 >                           : ^^^^^^^^^
 >x + y : any
 >      : ^^^
->x : any
->  : ^^^
->y : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
+>y : undefined
+>  : ^^^^^^^^^
 
     (() => x + y);
 >(() => x + y) : () => any
@@ -684,16 +684,16 @@ do {
 >            : ^^^^^^^^^
 >x + y : any
 >      : ^^^
->x : any
->  : ^^^
->y : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
+>y : undefined
+>  : ^^^^^^^^^
 
     if (x == 1) {
 >x == 1 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >1 : 1
 >  : ^
 
@@ -702,8 +702,8 @@ do {
     if (x == 1) {
 >x == 1 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >1 : 1
 >  : ^
 
@@ -714,8 +714,8 @@ do {
     if (x == 2) {
 >x == 2 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >2 : 2
 >  : ^
 
@@ -724,8 +724,8 @@ do {
     if (x == 2) {
 >x == 2 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : undefined
+>  : ^^^^^^^^^
 >2 : 2
 >  : ^
 
@@ -843,32 +843,32 @@ l0_c:
 >     : ^^^
 
 for (const x of []) {
->x : any
->  : ^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     (function() { return x});
->(function() { return x}) : () => any
->                         : ^^^^^^^^^
->function() { return x} : () => any
->                       : ^^^^^^^^^
->x : any
->  : ^^^
+>(function() { return x}) : () => never
+>                         : ^^^^^^^^^^^
+>function() { return x} : () => never
+>                       : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
 
     (() => x);
->(() => x) : () => any
->          : ^^^^^^^^^
->() => x : () => any
->        : ^^^^^^^^^
->x : any
->  : ^^^
+>(() => x) : () => never
+>          : ^^^^^^^^^^^
+>() => x : () => never
+>        : ^^^^^^^^^^^
+>x : never
+>  : ^^^^^
 
     if (x == 1) {
 >x == 1 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : never
+>  : ^^^^^
 >1 : 1
 >  : ^
 
@@ -877,8 +877,8 @@ for (const x of []) {
     if (x == 1) {
 >x == 1 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : never
+>  : ^^^^^
 >1 : 1
 >  : ^
 
@@ -889,8 +889,8 @@ for (const x of []) {
     if (x == 2) {
 >x == 2 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : never
+>  : ^^^^^
 >2 : 2
 >  : ^
 
@@ -899,8 +899,8 @@ for (const x of []) {
     if (x == 2) {
 >x == 2 : boolean
 >       : ^^^^^^^
->x : any
->  : ^^^
+>x : never
+>  : ^^^^^
 >2 : 2
 >  : ^
 
@@ -917,8 +917,8 @@ l00_c:
 for (const x in []) {
 >x : string
 >  : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     (function() { return x});
 >(function() { return x}) : () => string

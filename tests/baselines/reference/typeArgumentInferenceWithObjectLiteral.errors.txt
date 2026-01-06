@@ -1,10 +1,13 @@
+typeArgumentInferenceWithObjectLiteral.ts(3,5): error TS7010: 'write', which lacks return-type annotation, implicitly has an 'any' return type.
 typeArgumentInferenceWithObjectLiteral.ts(35,43): error TS2345: Argument of type 'E2' is not assignable to parameter of type 'E1'.
 
 
-==== typeArgumentInferenceWithObjectLiteral.ts (1 errors) ====
+==== typeArgumentInferenceWithObjectLiteral.ts (2 errors) ====
     interface Computed<T> {
         read(): T;
         write(value: T);
+        ~~~~~~~~~~~~~~~~
+!!! error TS7010: 'write', which lacks return-type annotation, implicitly has an 'any' return type.
     }
     
     function foo<T>(x: Computed<T>) { }

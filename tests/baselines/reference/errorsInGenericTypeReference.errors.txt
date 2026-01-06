@@ -1,15 +1,20 @@
 errorsInGenericTypeReference.ts(11,17): error TS2304: Cannot find name 'V'.
 errorsInGenericTypeReference.ts(17,31): error TS2304: Cannot find name 'V'.
 errorsInGenericTypeReference.ts(22,29): error TS2304: Cannot find name 'V'.
+errorsInGenericTypeReference.ts(22,36): error TS2322: Type 'null' is not assignable to type 'Foo<{ x: V; }>'.
 errorsInGenericTypeReference.ts(23,36): error TS2304: Cannot find name 'V'.
+errorsInGenericTypeReference.ts(23,43): error TS2322: Type 'null' is not assignable to type 'Foo<{ x: V; }>'.
 errorsInGenericTypeReference.ts(24,27): error TS2304: Cannot find name 'V'.
+errorsInGenericTypeReference.ts(25,5): error TS2564: Property 'property' has no initializer and is not definitely assigned in the constructor.
 errorsInGenericTypeReference.ts(25,24): error TS2304: Cannot find name 'V'.
 errorsInGenericTypeReference.ts(30,36): error TS2304: Cannot find name 'V'.
+errorsInGenericTypeReference.ts(30,43): error TS2322: Type 'null' is not assignable to type 'Foo<{ x: V; }>'.
 errorsInGenericTypeReference.ts(34,36): error TS2304: Cannot find name 'V'.
 errorsInGenericTypeReference.ts(38,17): error TS2304: Cannot find name 'V'.
 errorsInGenericTypeReference.ts(42,33): error TS2304: Cannot find name 'V'.
 errorsInGenericTypeReference.ts(44,41): error TS2304: Cannot find name 'V'.
 errorsInGenericTypeReference.ts(47,27): error TS2304: Cannot find name 'V'.
+errorsInGenericTypeReference.ts(51,5): error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
 errorsInGenericTypeReference.ts(51,25): error TS2304: Cannot find name 'V'.
 errorsInGenericTypeReference.ts(56,35): error TS2304: Cannot find name 'V'.
 errorsInGenericTypeReference.ts(60,39): error TS2304: Cannot find name 'V'.
@@ -21,7 +26,7 @@ errorsInGenericTypeReference.ts(67,40): error TS2304: Cannot find name 'V'.
 errorsInGenericTypeReference.ts(68,24): error TS2304: Cannot find name 'V'.
 
 
-==== errorsInGenericTypeReference.ts (21 errors) ====
+==== errorsInGenericTypeReference.ts (26 errors) ====
     interface IFoo<T> { }
     
     class Foo<T> { }
@@ -50,13 +55,19 @@ errorsInGenericTypeReference.ts(68,24): error TS2304: Cannot find name 'V'.
         testMethod1(): Foo<{ x: V }> { return null; } // error: could not find symbol V
                                 ~
 !!! error TS2304: Cannot find name 'V'.
+                                       ~~~~~~
+!!! error TS2322: Type 'null' is not assignable to type 'Foo<{ x: V; }>'.
         static testMethod2(): Foo<{ x: V }> { return null } // error: could not find symbol V
                                        ~
 !!! error TS2304: Cannot find name 'V'.
+                                              ~~~~~~
+!!! error TS2322: Type 'null' is not assignable to type 'Foo<{ x: V; }>'.
         set a(value: Foo<{ x: V }>) { } // error: could not find symbol V
                               ~
 !!! error TS2304: Cannot find name 'V'.
         property: Foo<{ x: V }>; // error: could not find symbol V
+        ~~~~~~~~
+!!! error TS2564: Property 'property' has no initializer and is not definitely assigned in the constructor.
                            ~
 !!! error TS2304: Cannot find name 'V'.
     }
@@ -66,6 +77,8 @@ errorsInGenericTypeReference.ts(68,24): error TS2304: Cannot find name 'V'.
     function testFunction1(): Foo<{ x: V }> { return null; } // error: could not find symbol V
                                        ~
 !!! error TS2304: Cannot find name 'V'.
+                                              ~~~~~~
+!!! error TS2322: Type 'null' is not assignable to type 'Foo<{ x: V; }>'.
     
     
     // in paramter types
@@ -97,6 +110,8 @@ errorsInGenericTypeReference.ts(68,24): error TS2304: Cannot find name 'V'.
     
     interface testInterface1 {
         new <M extends { x: V }>(a: M); // error: could not find symbol V
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+!!! error TS7013: Construct signature, which lacks return-type annotation, implicitly has an 'any' return type.
                             ~
 !!! error TS2304: Cannot find name 'V'.
     }

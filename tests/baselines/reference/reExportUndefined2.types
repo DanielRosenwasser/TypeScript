@@ -3,6 +3,7 @@
 === a.ts ===
 var undefined;
 >undefined : any
+>          : ^^^
 
 export { undefined };
 >undefined : any
@@ -21,7 +22,9 @@ declare function use(a: number);
 
 use(undefined);
 >use(undefined) : any
+>               : ^^^
 >use : (a: number) => any
 >    : ^ ^^      ^^^^^^^^
 >undefined : any
+>          : ^^^
 

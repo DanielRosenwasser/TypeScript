@@ -1,9 +1,10 @@
 libMembers.ts(4,3): error TS2339: Property 'subby' does not exist on type 'string'.
+libMembers.ts(9,15): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type 'typeof C'.
 libMembers.ts(9,17): error TS1011: An element access expression should take an argument.
 libMembers.ts(12,15): error TS2339: Property 'prototype' does not exist on type 'C'.
 
 
-==== libMembers.ts (3 errors) ====
+==== libMembers.ts (4 errors) ====
     var s="hello";
     s.substring(0);
     s.substring(3,4);
@@ -15,6 +16,8 @@ libMembers.ts(12,15): error TS2339: Property 'prototype' does not exist on type 
         export class C {
         }
         var a=new C[];
+                  ~~~
+!!! error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type 'typeof C'.
                     
 !!! error TS1011: An element access expression should take an argument.
         a.length;

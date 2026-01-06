@@ -10,13 +10,16 @@ function foo() {
     try {
     }
     catch (e) {
->e : any
+>e : unknown
+>  : ^^^^^^^
 
         let s = e.message; 
 >s : any
->e.message : any
->e : any
 >  : ^^^
+>e.message : any
+>          : ^^^
+>e : unknown
+>  : ^^^^^^^
 >message : any
 >        : ^^^
     }

@@ -17,6 +17,7 @@ f = a;
 a = f;
 
 //// [objectTypeWithCallSignatureHidingMembersOfFunctionAssignmentCompat.js]
+"use strict";
 var i;
 var f;
 f = i;

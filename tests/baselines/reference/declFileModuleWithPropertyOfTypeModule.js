@@ -9,6 +9,7 @@ module m {
 }
 
 //// [declFileModuleWithPropertyOfTypeModule.js]
+"use strict";
 var m;
 (function (m) {
     var c = /** @class */ (function () {

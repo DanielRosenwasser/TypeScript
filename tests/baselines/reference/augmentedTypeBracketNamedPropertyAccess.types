@@ -34,8 +34,10 @@ var r1 = o['data']; // Should be number
 >       : ^^^^^^
 
 var r2 = o['functionData']; // Should be any (no property found)
->r2 : error
->o['functionData'] : error
+>r2 : any
+>   : ^^^
+>o['functionData'] : any
+>                  : ^^^
 >o : {}
 >  : ^^
 >'functionData' : "functionData"

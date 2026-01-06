@@ -4,8 +4,10 @@
 interface C {
     foo;
 >foo : any
+>    : ^^^
 
     new;
 >new : any
+>    : ^^^
 }
 

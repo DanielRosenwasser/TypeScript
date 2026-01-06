@@ -12,6 +12,7 @@ class C {
 >x : string
 >  : ^^^^^^
 >y : any
+>  : ^^^
 
     public foo(x: string, y: number) { }
 >foo : (x: string, y: any) => any
@@ -31,4 +32,5 @@ var x = 10;
 /*! remove pinned comment anywhere else */
 declare var OData: any;
 >OData : any
+>      : ^^^
 

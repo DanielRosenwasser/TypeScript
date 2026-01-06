@@ -17,7 +17,9 @@ fn((a, b) => true);
 >(a, b) => true : (a: any, b: any) => boolean
 >               : ^ ^^^^^^^ ^^^^^^^^^^^^^^^^^
 >a : any
+>  : ^^^
 >b : any
+>  : ^^^
 >true : true
 >     : ^^^^
 
@@ -29,7 +31,9 @@ fn(function (a, b) { return true; })
 >function (a, b) { return true; } : (a: any, b: any) => boolean
 >                                 : ^ ^^^^^^^ ^^^^^^^^^^^^^^^^^
 >a : any
+>  : ^^^
 >b : any
+>  : ^^^
 >true : true
 >     : ^^^^
 

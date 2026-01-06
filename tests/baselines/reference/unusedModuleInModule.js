@@ -6,3 +6,4 @@ module A {
 }
 
 //// [unusedModuleInModule.js]
+"use strict";

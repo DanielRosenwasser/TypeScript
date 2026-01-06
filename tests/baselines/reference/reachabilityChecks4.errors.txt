@@ -1,9 +1,15 @@
+reachabilityChecks4.ts(1,14): error TS7006: Parameter 'x' implicitly has an 'any' type.
+reachabilityChecks4.ts(1,17): error TS7006: Parameter 'y' implicitly has an 'any' type.
 reachabilityChecks4.ts(6,9): error TS7029: Fallthrough case in switch.
 reachabilityChecks4.ts(22,9): error TS7029: Fallthrough case in switch.
 
 
-==== reachabilityChecks4.ts (2 errors) ====
+==== reachabilityChecks4.ts (4 errors) ====
     function foo(x, y) {
+                 ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
+                    ~
+!!! error TS7006: Parameter 'y' implicitly has an 'any' type.
         switch (x) {
             case 1:
             case 2:

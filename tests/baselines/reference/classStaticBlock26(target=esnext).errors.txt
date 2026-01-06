@@ -11,6 +11,7 @@ classStaticBlock26.ts(20,14): error TS1109: Expression expected.
 classStaticBlock26.ts(21,15): error TS1003: Identifier expected.
 classStaticBlock26.ts(21,15): error TS18037: 'await' expression cannot be used inside a class static block.
 classStaticBlock26.ts(21,20): error TS1109: Expression expected.
+classStaticBlock26.ts(24,20): error TS7006: Parameter 'await' implicitly has an 'any' type.
 classStaticBlock26.ts(25,21): error TS18037: 'await' expression cannot be used inside a class static block.
 classStaticBlock26.ts(25,26): error TS1109: Expression expected.
 classStaticBlock26.ts(25,28): error TS1005: ';' expected.
@@ -18,7 +19,7 @@ classStaticBlock26.ts(26,21): error TS18037: 'await' expression cannot be used i
 classStaticBlock26.ts(26,27): error TS1109: Expression expected.
 
 
-==== classStaticBlock26.ts (18 errors) ====
+==== classStaticBlock26.ts (19 errors) ====
     class C {
         static {
             await; // illegal
@@ -69,6 +70,8 @@ classStaticBlock26.ts(26,27): error TS1109: Expression expected.
         }
         static {
             function f(await) { }
+                       ~~~~~
+!!! error TS7006: Parameter 'await' implicitly has an 'any' type.
             const ff = (await) => { }
                         ~~~~~
 !!! error TS18037: 'await' expression cannot be used inside a class static block.

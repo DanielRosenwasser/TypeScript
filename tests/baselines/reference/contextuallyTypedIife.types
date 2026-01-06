@@ -122,16 +122,16 @@
 ((j?) => j + 1)(12);
 >((j?) => j + 1)(12) : number
 >                    : ^^^^^^
->((j?) => j + 1) : (j?: number) => number
->                : ^ ^^^^^^^^^^^^^^^^^^^^
->(j?) => j + 1 : (j?: number) => number
->              : ^ ^^^^^^^^^^^^^^^^^^^^
->j : number
->  : ^^^^^^
+>((j?) => j + 1) : (j?: number | undefined) => number
+>                : ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>(j?) => j + 1 : (j?: number | undefined) => number
+>              : ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>j : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >j + 1 : number
 >      : ^^^^^^
->j : number
->  : ^^^^^^
+>j : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 >1 : 1
 >  : ^
 >12 : 12
@@ -139,29 +139,37 @@
 
 ((k?) => k + 1)();
 >((k?) => k + 1)() : any
->((k?) => k + 1) : (k?: any) => any
->                : ^ ^^^^^^^^^^^^^^
->(k?) => k + 1 : (k?: any) => any
->              : ^ ^^^^^^^^^^^^^^
->k : any
+>                  : ^^^
+>((k?) => k + 1) : (k?: undefined) => any
+>                : ^ ^^^^^^^^^^^^^^^^^^^^
+>(k?) => k + 1 : (k?: undefined) => any
+>              : ^ ^^^^^^^^^^^^^^^^^^^^
+>k : undefined
+>  : ^^^^^^^^^
 >k + 1 : any
->k : any
+>      : ^^^
+>k : undefined
+>  : ^^^^^^^^^
 >1 : 1
 >  : ^
 
 ((l, o?) => l + o)(12); // o should be any
 >((l, o?) => l + o)(12) : any
->((l, o?) => l + o) : (l: number, o?: any) => any
->                   : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^
->(l, o?) => l + o : (l: number, o?: any) => any
->                 : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^
+>                       : ^^^
+>((l, o?) => l + o) : (l: number, o?: undefined) => any
+>                   : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^
+>(l, o?) => l + o : (l: number, o?: undefined) => any
+>                 : ^ ^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^
 >l : number
 >  : ^^^^^^
->o : any
+>o : undefined
+>  : ^^^^^^^^^
 >l + o : any
+>      : ^^^
 >l : number
 >  : ^^^^^^
->o : any
+>o : undefined
+>  : ^^^^^^^^^
 >12 : 12
 >   : ^^
 
@@ -277,8 +285,8 @@
 >                                  : ^^^^^^^^^
 >first : number
 >      : ^^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 >rest.map(n => n > 0) : boolean[]
 >                     : ^^^^^^^^^
 >rest.map : <U>(callbackfn: (value: number, index: number, array: number[]) => U, thisArg?: any) => U[]
@@ -392,7 +400,9 @@
 // contextually typed parameters.
 let twelve = (f => f(12))(i => i);
 >twelve : any
+>       : ^^^
 >(f => f(12))(i => i) : any
+>                     : ^^^
 >(f => f(12)) : (f: (i: any) => any) => any
 >             : ^ ^^^ ^^^^^^^^^^^^^^^^^^^^^
 >f => f(12) : (f: (i: any) => any) => any
@@ -400,6 +410,7 @@ let twelve = (f => f(12))(i => i);
 >f : (i: any) => any
 >  : ^ ^^^^^^^^^^^^^
 >f(12) : any
+>      : ^^^
 >f : (i: any) => any
 >  : ^ ^^^^^^^^^^^^^
 >12 : 12
@@ -407,11 +418,15 @@ let twelve = (f => f(12))(i => i);
 >i => i : (i: any) => any
 >       : ^ ^^^^^^^^^^^^^
 >i : any
+>  : ^^^
 >i : any
+>  : ^^^
 
 let eleven = (o => o.a(11))({ a: function(n) { return n; } });
 >eleven : any
+>       : ^^^
 >(o => o.a(11))({ a: function(n) { return n; } }) : any
+>                                                 : ^^^
 >(o => o.a(11)) : (o: { a: (n: any) => any; }) => any
 >               : ^ ^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^^^^^
 >o => o.a(11) : (o: { a: (n: any) => any; }) => any
@@ -419,6 +434,7 @@ let eleven = (o => o.a(11))({ a: function(n) { return n; } });
 >o : { a: (n: any) => any; }
 >  : ^^^^^^ ^^^^^^^^^^^^^^^^
 >o.a(11) : any
+>        : ^^^
 >o.a : (n: any) => any
 >    : ^ ^^^^^^^^^^^^^
 >o : { a: (n: any) => any; }
@@ -434,19 +450,22 @@ let eleven = (o => o.a(11))({ a: function(n) { return n; } });
 >function(n) { return n; } : (n: any) => any
 >                          : ^ ^^^^^^^^^^^^^
 >n : any
+>  : ^^^
 >n : any
+>  : ^^^
 
 // missing arguments
 (function(x, undefined) { return x; })(42);
 >(function(x, undefined) { return x; })(42) : number
 >                                           : ^^^^^^
->(function(x, undefined) { return x; }) : (x: number, undefined?: any) => number
->                                       : ^ ^^^^^^^^^^         ^^^^^^^^^^^^^^^^^
->function(x, undefined) { return x; } : (x: number, undefined?: any) => number
->                                     : ^ ^^^^^^^^^^         ^^^^^^^^^^^^^^^^^
+>(function(x, undefined) { return x; }) : (x: number, undefined?: undefined) => number
+>                                       : ^ ^^^^^^^^^^         ^^^^^^^^^^^^^^^^^^^^^^^
+>function(x, undefined) { return x; } : (x: number, undefined?: undefined) => number
+>                                     : ^ ^^^^^^^^^^         ^^^^^^^^^^^^^^^^^^^^^^^
 >x : number
 >  : ^^^^^^
->undefined : any
+>undefined : undefined
+>          : ^^^^^^^^^
 >x : number
 >  : ^^^^^^
 >42 : 42
@@ -455,13 +474,16 @@ let eleven = (o => o.a(11))({ a: function(n) { return n; } });
 ((x, y, z) => 42)();
 >((x, y, z) => 42)() : number
 >                    : ^^^^^^
->((x, y, z) => 42) : (x?: any, y?: any, z?: any) => number
->                  : ^ ^^^^^^^^ ^^^^^^^^ ^^^^^^^^^^^^^^^^^
->(x, y, z) => 42 : (x?: any, y?: any, z?: any) => number
->                : ^ ^^^^^^^^ ^^^^^^^^ ^^^^^^^^^^^^^^^^^
->x : any
->y : any
->z : any
+>((x, y, z) => 42) : (x?: undefined, y?: undefined, z?: undefined) => number
+>                  : ^ ^^^^^^^^^^^^^^ ^^^^^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^^^^
+>(x, y, z) => 42 : (x?: undefined, y?: undefined, z?: undefined) => number
+>                : ^ ^^^^^^^^^^^^^^ ^^^^^^^^^^^^^^ ^^^^^^^^^^^^^^^^^^^^^^^
+>x : undefined
+>  : ^^^^^^^^^
+>y : undefined
+>  : ^^^^^^^^^
+>z : undefined
+>  : ^^^^^^^^^
 >42 : 42
 >   : ^^
 

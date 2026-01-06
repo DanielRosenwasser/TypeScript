@@ -21,6 +21,7 @@ class class1 {
 >(callback) => () => {                var _this = 2;                return callback(_this);            } : (callback: any) => () => any
 >                                                                                                        : ^        ^^^^^^^^^^^^^^^^^^^
 >callback : any
+>         : ^^^
 >() => {                var _this = 2;                return callback(_this);            } : () => any
 >                                                                                          : ^^^^^^^^^
 
@@ -32,7 +33,9 @@ class class1 {
 
                 return callback(_this);
 >callback(_this) : any
+>                : ^^^
 >callback : any
+>         : ^^^
 >_this : number
 >      : ^^^^^^
             }
@@ -60,6 +63,7 @@ class class1 {
 >(callback) => () => {                var _this = 2;                return callback(_this);            } : (callback: any) => () => any
 >                                                                                                        : ^        ^^^^^^^^^^^^^^^^^^^
 >callback : any
+>         : ^^^
 >() => {                var _this = 2;                return callback(_this);            } : () => any
 >                                                                                          : ^^^^^^^^^
 
@@ -71,7 +75,9 @@ class class1 {
 
                 return callback(_this);
 >callback(_this) : any
+>                : ^^^
 >callback : any
+>         : ^^^
 >_this : number
 >      : ^^^^^^
             }
@@ -106,12 +112,15 @@ class class2 {
 >(callback) => () => {                return callback(_this);            } : (callback: any) => () => any
 >                                                                          : ^        ^^^^^^^^^^^^^^^^^^^
 >callback : any
+>         : ^^^
 >() => {                return callback(_this);            } : () => any
 >                                                            : ^^^^^^^^^
 
                 return callback(_this);
 >callback(_this) : any
+>                : ^^^
 >callback : any
+>         : ^^^
 >_this : number
 >      : ^^^^^^
             }
@@ -145,12 +154,15 @@ class class2 {
 >(callback) => () => {                return callback(_this);            } : (callback: any) => () => any
 >                                                                          : ^        ^^^^^^^^^^^^^^^^^^^
 >callback : any
+>         : ^^^
 >() => {                return callback(_this);            } : () => any
 >                                                            : ^^^^^^^^^
 
                 return callback(_this);
 >callback(_this) : any
+>                : ^^^
 >callback : any
+>         : ^^^
 >_this : number
 >      : ^^^^^^
             }

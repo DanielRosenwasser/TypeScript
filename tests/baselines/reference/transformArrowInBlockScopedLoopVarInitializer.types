@@ -10,9 +10,10 @@ while (true)
 >local : any
 
     var a = () => local; // <-- Lambda should be converted to function()
->a : () => any
->  : ^^^^^^^^^
->() => local : () => any
->            : ^^^^^^^^^
->local : any
+>a : () => null
+>  : ^^^^^^^^^^
+>() => local : () => null
+>            : ^^^^^^^^^^
+>local : null
+>      : ^^^^
 }

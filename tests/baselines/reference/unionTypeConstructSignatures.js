@@ -77,6 +77,7 @@ new unionWithAbstractSignature('hello');
 
 
 //// [unionTypeConstructSignatures.js]
+"use strict";
 var numOrDate;
 var strOrBoolean;
 var strOrNum;

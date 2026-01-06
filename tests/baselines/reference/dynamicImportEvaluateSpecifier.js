@@ -18,6 +18,7 @@ const someFunction = async () => {
 
 
 //// [dynamicImportEvaluateSpecifier.js]
+"use strict";
 // https://github.com/microsoft/TypeScript/issues/48285
 let i = 0;
 Promise.resolve(`${String(i++)}`).then(s => require(s));

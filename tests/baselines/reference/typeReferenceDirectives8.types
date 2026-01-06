@@ -16,6 +16,7 @@ export const bar = foo();
 === /types/lib/index.d.ts ===
 interface Lib { x }
 >x : any
+>  : ^^^
 
 === /mod1.ts ===
 export function foo(): Lib { return {x: 1} }

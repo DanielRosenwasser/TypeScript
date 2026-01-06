@@ -1,12 +1,15 @@
 parserComputedPropertyName11.ts(2,4): error TS1168: A computed property name in a method overload must refer to an expression whose type is a literal type or a 'unique symbol' type.
+parserComputedPropertyName11.ts(2,4): error TS7010: '[e]', which lacks return-type annotation, implicitly has an 'any' return type.
 parserComputedPropertyName11.ts(2,5): error TS2304: Cannot find name 'e'.
 
 
-==== parserComputedPropertyName11.ts (2 errors) ====
+==== parserComputedPropertyName11.ts (3 errors) ====
     class C {
        [e]();
        ~~~
 !!! error TS1168: A computed property name in a method overload must refer to an expression whose type is a literal type or a 'unique symbol' type.
+       ~~~
+!!! error TS7010: '[e]', which lacks return-type annotation, implicitly has an 'any' return type.
         ~
 !!! error TS2304: Cannot find name 'e'.
     }

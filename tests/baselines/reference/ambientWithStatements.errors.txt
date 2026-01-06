@@ -1,10 +1,14 @@
 ambientWithStatements.ts(2,5): error TS1036: Statements are not allowed in ambient contexts.
 ambientWithStatements.ts(3,5): error TS1104: A 'continue' statement can only be used within an enclosing iteration statement.
+ambientWithStatements.ts(6,9): error TS7005: Variable 'x' implicitly has an 'any' type.
+ambientWithStatements.ts(7,15): error TS2407: The right-hand side of a 'for...in' statement must be of type 'any', an object type or a type parameter, but here has type 'never'.
+ambientWithStatements.ts(10,12): error TS7005: Variable 'y' implicitly has an 'any' type.
 ambientWithStatements.ts(11,5): error TS1108: A 'return' statement can only be used within a function body.
+ambientWithStatements.ts(25,5): error TS1101: 'with' statements are not allowed in strict mode.
 ambientWithStatements.ts(25,5): error TS2410: The 'with' statement is not supported. All symbols in a 'with' block will have type 'any'.
 
 
-==== ambientWithStatements.ts (4 errors) ====
+==== ambientWithStatements.ts (8 errors) ====
     declare module M {
         break;
         ~~~~~
@@ -15,10 +19,16 @@ ambientWithStatements.ts(25,5): error TS2410: The 'with' statement is not suppor
         debugger;
         do { } while (true);
         var x;
+            ~
+!!! error TS7005: Variable 'x' implicitly has an 'any' type.
         for (x in null) { }
+                  ~~~~
+!!! error TS2407: The right-hand side of a 'for...in' statement must be of type 'any', an object type or a type parameter, but here has type 'never'.
         if (true) { } else { }
         1;
         L: var y;
+               ~
+!!! error TS7005: Variable 'y' implicitly has an 'any' type.
         return;
         ~~~~~~
 !!! error TS1108: A 'return' statement can only be used within a function body.
@@ -36,6 +46,8 @@ ambientWithStatements.ts(25,5): error TS2410: The 'with' statement is not suppor
         finally {
         }
         with (x) {
+        ~~~~
+!!! error TS1101: 'with' statements are not allowed in strict mode.
         ~~~~~~~~
 !!! error TS2410: The 'with' statement is not supported. All symbols in a 'with' block will have type 'any'.
         }

@@ -209,7 +209,8 @@ enum E7 {
     A = 'foo'['foo']
 >A : E7.A
 >  : ^^^^
->'foo'['foo'] : error
+>'foo'['foo'] : any
+>             : ^^^
 >'foo' : "foo"
 >      : ^^^^^
 >'foo' : "foo"
@@ -224,7 +225,8 @@ enum E8 {
     B = 'foo'['foo']
 >B : E8.B
 >  : ^^^^
->'foo'['foo'] : error
+>'foo'['foo'] : any
+>             : ^^^
 >'foo' : "foo"
 >      : ^^^^^
 >'foo' : "foo"

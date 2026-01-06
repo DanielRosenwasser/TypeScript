@@ -30,6 +30,7 @@ let u = abc === abcOrXyz;
 let v = abcOrXyz === abcOrXyzOrNumber;
 
 //// [stringLiteralTypesWithVariousOperators01.js]
+"use strict";
 var abc = "ABC";
 var xyz = "XYZ";
 var abcOrXyz = abc || xyz;

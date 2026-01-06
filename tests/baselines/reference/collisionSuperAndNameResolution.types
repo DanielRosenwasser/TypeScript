@@ -9,6 +9,7 @@ var console: {
 >log : (message: any) => any
 >    : ^       ^^   ^^^^^^^^
 >message : any
+>        : ^^^
 }
 var _super = 10; // No error
 >_super : number
@@ -32,6 +33,7 @@ class Foo extends base {
 
         console.log(_super); // Error as this doesnt not resolve to user defined _super
 >console.log(_super) : any
+>                    : ^^^
 >console.log : (message: any) => any
 >            : ^       ^^   ^^^^^^^^
 >console : { log(message: any): any; }

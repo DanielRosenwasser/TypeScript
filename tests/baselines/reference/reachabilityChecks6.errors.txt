@@ -1,29 +1,48 @@
+reachabilityChecks6.ts(1,13): error TS7006: Parameter 'x' implicitly has an 'any' type.
 reachabilityChecks6.ts(5,10): error TS7030: Not all code paths return a value.
+reachabilityChecks6.ts(5,13): error TS7006: Parameter 'x' implicitly has an 'any' type.
+reachabilityChecks6.ts(11,13): error TS7006: Parameter 'x' implicitly has an 'any' type.
+reachabilityChecks6.ts(18,13): error TS7006: Parameter 'x' implicitly has an 'any' type.
+reachabilityChecks6.ts(24,16): error TS7006: Parameter 'x' implicitly has an 'any' type.
 reachabilityChecks6.ts(30,10): error TS7030: Not all code paths return a value.
+reachabilityChecks6.ts(30,13): error TS7006: Parameter 'x' implicitly has an 'any' type.
 reachabilityChecks6.ts(40,10): error TS7030: Not all code paths return a value.
+reachabilityChecks6.ts(40,13): error TS7006: Parameter 'x' implicitly has an 'any' type.
 reachabilityChecks6.ts(51,10): error TS7030: Not all code paths return a value.
+reachabilityChecks6.ts(51,13): error TS7006: Parameter 'x' implicitly has an 'any' type.
+reachabilityChecks6.ts(65,13): error TS7006: Parameter 'x' implicitly has an 'any' type.
 reachabilityChecks6.ts(79,10): error TS7030: Not all code paths return a value.
+reachabilityChecks6.ts(79,13): error TS7006: Parameter 'x' implicitly has an 'any' type.
 reachabilityChecks6.ts(85,13): error TS7027: Unreachable code detected.
 reachabilityChecks6.ts(93,10): error TS7030: Not all code paths return a value.
+reachabilityChecks6.ts(93,13): error TS7006: Parameter 'x' implicitly has an 'any' type.
 reachabilityChecks6.ts(96,13): error TS7027: Unreachable code detected.
+reachabilityChecks6.ts(104,14): error TS7006: Parameter 'x' implicitly has an 'any' type.
 reachabilityChecks6.ts(115,10): error TS7030: Not all code paths return a value.
+reachabilityChecks6.ts(115,14): error TS7006: Parameter 'x' implicitly has an 'any' type.
 reachabilityChecks6.ts(122,13): error TS7027: Unreachable code detected.
 
 
-==== reachabilityChecks6.ts (10 errors) ====
+==== reachabilityChecks6.ts (23 errors) ====
     function f0(x) {
+                ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         while (true);
     }
     
     function f1(x) {
              ~~
 !!! error TS7030: Not all code paths return a value.
+                ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         if (x) {
             return 1
         }
     }
     
     function f2(x) {
+                ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         while (x) {
             throw new Error();
         }
@@ -31,12 +50,16 @@ reachabilityChecks6.ts(122,13): error TS7027: Unreachable code detected.
     }
     
     function f3(x) {
+                ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         while (x) {
             throw new Error();
         }
     }
     
     function f3_1 (x) {
+                   ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         while (x) {
         }
         throw new Error();
@@ -45,6 +68,8 @@ reachabilityChecks6.ts(122,13): error TS7027: Unreachable code detected.
     function f4(x) {
              ~~
 !!! error TS7030: Not all code paths return a value.
+                ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         try {
             if (x) {
                 return 1;
@@ -57,6 +82,8 @@ reachabilityChecks6.ts(122,13): error TS7027: Unreachable code detected.
     function f5(x) {
              ~~
 !!! error TS7030: Not all code paths return a value.
+                ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         try {
             if (x) {
                 return 1;
@@ -70,6 +97,8 @@ reachabilityChecks6.ts(122,13): error TS7027: Unreachable code detected.
     function f6(x) {
              ~~
 !!! error TS7030: Not all code paths return a value.
+                ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         try {
             if (x) {
                 return 1;
@@ -84,6 +113,8 @@ reachabilityChecks6.ts(122,13): error TS7027: Unreachable code detected.
     }
     
     function f7(x) {
+                ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         try {
             if (x) {
                 return 1;
@@ -100,6 +131,8 @@ reachabilityChecks6.ts(122,13): error TS7027: Unreachable code detected.
     function f8(x) {
              ~~
 !!! error TS7030: Not all code paths return a value.
+                ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         try {
             if (true) {
                 x++;
@@ -118,6 +151,8 @@ reachabilityChecks6.ts(122,13): error TS7027: Unreachable code detected.
     function f9(x) {
              ~~
 !!! error TS7030: Not all code paths return a value.
+                ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         try {
             while (false) {
                 return 1;
@@ -131,6 +166,8 @@ reachabilityChecks6.ts(122,13): error TS7027: Unreachable code detected.
     }
     
     function f10(x) {
+                 ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         try {
             do {
                 x++;
@@ -144,6 +181,8 @@ reachabilityChecks6.ts(122,13): error TS7027: Unreachable code detected.
     function f11(x) {
              ~~~
 !!! error TS7030: Not all code paths return a value.
+                 ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         test:
         try {
             do {

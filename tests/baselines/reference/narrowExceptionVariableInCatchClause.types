@@ -19,16 +19,16 @@ function tryCatch() {
         // do stuff...
     }
     catch (err) { // err is implicitly 'any' and cannot be annotated
->err : any
->    : ^^^
+>err : unknown
+>    : ^^^^^^^
 
         if (isFooError(err)) {
 >isFooError(err) : boolean
 >                : ^^^^^^^
 >isFooError : (x: any) => x is { type: "foo"; dontPanic(): any; }
 >           : ^ ^^   ^^^^^                                 ^^^   
->err : any
->    : ^^^
+>err : unknown
+>    : ^^^^^^^
 
             err.dontPanic(); // OK
 >err.dontPanic() : any
@@ -54,8 +54,8 @@ function tryCatch() {
         else if (err instanceof Error) {
 >err instanceof Error : boolean
 >                     : ^^^^^^^
->err : any
->    : ^^^
+>err : unknown
+>    : ^^^^^^^
 >Error : ErrorConstructor
 >      : ^^^^^^^^^^^^^^^^
 
@@ -78,8 +78,8 @@ function tryCatch() {
 
         else {
             throw err;
->err : any
->    : ^^^
+>err : unknown
+>    : ^^^^^^^
         }
     }
 }

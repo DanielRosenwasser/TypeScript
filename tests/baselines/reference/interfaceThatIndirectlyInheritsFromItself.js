@@ -28,3 +28,4 @@ module Generic {
 }
 
 //// [interfaceThatIndirectlyInheritsFromItself.js]
+"use strict";

@@ -1,31 +1,45 @@
 constDeclarations-errors.ts(2,7): error TS1155: 'const' declarations must be initialized.
+constDeclarations-errors.ts(2,7): error TS7005: Variable 'c1' implicitly has an 'any' type.
 constDeclarations-errors.ts(3,7): error TS1155: 'const' declarations must be initialized.
 constDeclarations-errors.ts(4,7): error TS1155: 'const' declarations must be initialized.
+constDeclarations-errors.ts(4,7): error TS7005: Variable 'c3' implicitly has an 'any' type.
 constDeclarations-errors.ts(4,11): error TS1155: 'const' declarations must be initialized.
+constDeclarations-errors.ts(4,11): error TS7005: Variable 'c4' implicitly has an 'any' type.
 constDeclarations-errors.ts(4,15): error TS1155: 'const' declarations must be initialized.
 constDeclarations-errors.ts(4,27): error TS1155: 'const' declarations must be initialized.
+constDeclarations-errors.ts(4,27): error TS7005: Variable 'c6' implicitly has an 'any' type.
 constDeclarations-errors.ts(9,27): error TS2588: Cannot assign to 'c8' because it is a constant.
 constDeclarations-errors.ts(12,11): error TS1155: 'const' declarations must be initialized.
+constDeclarations-errors.ts(12,11): error TS7005: Variable 'c9' implicitly has an 'any' type.
 constDeclarations-errors.ts(15,20): error TS1155: 'const' declarations must be initialized.
+constDeclarations-errors.ts(15,20): error TS7005: Variable 'c11' implicitly has an 'any' type.
 
 
-==== constDeclarations-errors.ts (9 errors) ====
+==== constDeclarations-errors.ts (15 errors) ====
     // error, missing intialicer
     const c1;
           ~~
 !!! error TS1155: 'const' declarations must be initialized.
+          ~~
+!!! error TS7005: Variable 'c1' implicitly has an 'any' type.
     const c2: number;
           ~~
 !!! error TS1155: 'const' declarations must be initialized.
     const c3, c4, c5 :string, c6;  // error, missing initialicer
           ~~
 !!! error TS1155: 'const' declarations must be initialized.
+          ~~
+!!! error TS7005: Variable 'c3' implicitly has an 'any' type.
               ~~
 !!! error TS1155: 'const' declarations must be initialized.
+              ~~
+!!! error TS7005: Variable 'c4' implicitly has an 'any' type.
                   ~~
 !!! error TS1155: 'const' declarations must be initialized.
                               ~~
 !!! error TS1155: 'const' declarations must be initialized.
+                              ~~
+!!! error TS7005: Variable 'c6' implicitly has an 'any' type.
     
     for(const c in {}) { }
     
@@ -38,8 +52,12 @@ constDeclarations-errors.ts(15,20): error TS1155: 'const' declarations must be i
     for(const c9; c9 < 1;) { }
               ~~
 !!! error TS1155: 'const' declarations must be initialized.
+              ~~
+!!! error TS7005: Variable 'c9' implicitly has an 'any' type.
     
     // error, can not be unintalized
     for(const c10 = 0, c11; c10 < 1;) { }
                        ~~~
 !!! error TS1155: 'const' declarations must be initialized.
+                       ~~~
+!!! error TS7005: Variable 'c11' implicitly has an 'any' type.

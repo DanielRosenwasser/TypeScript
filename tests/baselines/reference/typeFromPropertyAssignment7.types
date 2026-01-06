@@ -19,6 +19,7 @@ obj.method = function (hunch) {
 >function (hunch) {    return true;} : (hunch: any) => boolean
 >                                    : ^     ^^^^^^^^^^^^^^^^^
 >hunch : any
+>      : ^^^
 
     return true;
 >true : true

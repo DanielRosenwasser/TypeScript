@@ -78,7 +78,13 @@ Point.prototype.add = function(dx, dy) {
 
     return new Point(this.x + dx, this.y + dy);
 >Point : Symbol(Point, Decl(targetTypeTest1.ts, 8, 1), Decl(targetTypeTest1.ts, 0, 0), Decl(targetTypeTest1.ts, 22, 17))
+>this.x : Symbol(Point.x, Decl(targetTypeTest1.ts, 2, 40))
+>this : Symbol(Point, Decl(targetTypeTest1.ts, 8, 1), Decl(targetTypeTest1.ts, 0, 0), Decl(targetTypeTest1.ts, 22, 17))
+>x : Symbol(Point.x, Decl(targetTypeTest1.ts, 2, 40))
 >dx : Symbol(dx, Decl(targetTypeTest1.ts, 30, 31))
+>this.y : Symbol(Point.y, Decl(targetTypeTest1.ts, 3, 23))
+>this : Symbol(Point, Decl(targetTypeTest1.ts, 8, 1), Decl(targetTypeTest1.ts, 0, 0), Decl(targetTypeTest1.ts, 22, 17))
+>y : Symbol(Point.y, Decl(targetTypeTest1.ts, 3, 23))
 >dy : Symbol(dy, Decl(targetTypeTest1.ts, 30, 34))
 
 };
@@ -107,7 +113,13 @@ Point.prototype = {
 
         return new Point(this.x + dx, this.y + dy);
 >Point : Symbol(Point, Decl(targetTypeTest1.ts, 8, 1), Decl(targetTypeTest1.ts, 0, 0), Decl(targetTypeTest1.ts, 22, 17))
+>this.x : Symbol(Point.x, Decl(targetTypeTest1.ts, 2, 40))
+>this : Symbol(Point, Decl(targetTypeTest1.ts, 8, 1), Decl(targetTypeTest1.ts, 0, 0), Decl(targetTypeTest1.ts, 22, 17))
+>x : Symbol(Point.x, Decl(targetTypeTest1.ts, 2, 40))
 >dx : Symbol(dx, Decl(targetTypeTest1.ts, 42, 18))
+>this.y : Symbol(Point.y, Decl(targetTypeTest1.ts, 3, 23))
+>this : Symbol(Point, Decl(targetTypeTest1.ts, 8, 1), Decl(targetTypeTest1.ts, 0, 0), Decl(targetTypeTest1.ts, 22, 17))
+>y : Symbol(Point.y, Decl(targetTypeTest1.ts, 3, 23))
 >dy : Symbol(dy, Decl(targetTypeTest1.ts, 42, 21))
     }
 };
@@ -171,7 +183,13 @@ C.prototype =
 >d : Symbol(d, Decl(targetTypeTest1.ts, 67, 19))
 
 				return (this.a + c) + (this.b + d);
+>this.a : Symbol(C.a, Decl(targetTypeTest1.ts, 53, 36))
+>this : Symbol(C, Decl(targetTypeTest1.ts, 57, 1), Decl(targetTypeTest1.ts, 50, 1))
+>a : Symbol(C.a, Decl(targetTypeTest1.ts, 53, 36))
 >c : Symbol(c, Decl(targetTypeTest1.ts, 67, 17))
+>this.b : Symbol(C.b, Decl(targetTypeTest1.ts, 54, 19))
+>this : Symbol(C, Decl(targetTypeTest1.ts, 57, 1), Decl(targetTypeTest1.ts, 50, 1))
+>b : Symbol(C.b, Decl(targetTypeTest1.ts, 54, 19))
 >d : Symbol(d, Decl(targetTypeTest1.ts, 67, 19))
 			}
 	};

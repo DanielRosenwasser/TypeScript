@@ -12,8 +12,8 @@ var y=3+x;
 >    : ^^^
 >3 : 3
 >  : ^
->x : any
->  : ^^^
+>x : null
+>  : ^^^^
 
 var z=3+null; 
 >z : any
@@ -28,8 +28,8 @@ class C {
 >  : ^
 }
 function f() {
->f : () => C
->  : ^^^^^^^
+>f : () => C | null
+>  : ^^^^^^^^^^^^^^
 
     return null;
     return new C();
@@ -39,8 +39,8 @@ function f() {
 >  : ^^^^^^^^
 }
 function g() {
->g : () => number
->  : ^^^^^^^^^^^^
+>g : () => 3 | null
+>  : ^^^^^^^^^^^^^^
 
     return null;
     return 3;

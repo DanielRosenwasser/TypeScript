@@ -11,9 +11,11 @@ assignmentCompatWithDiscriminatedUnion.ts(82,5): error TS2322: Type 'S' is not a
     Types of property 'c' are incompatible.
       Type 'N' is not assignable to type '2'.
         Type '0' is not assignable to type '2'.
+assignmentCompatWithDiscriminatedUnion.ts(103,5): error TS2454: Variable 'b' is used before being assigned.
+assignmentCompatWithDiscriminatedUnion.ts(140,27): error TS2322: Type 'undefined' is not assignable to type '"linear" | "categorical"'.
 
 
-==== assignmentCompatWithDiscriminatedUnion.ts (3 errors) ====
+==== assignmentCompatWithDiscriminatedUnion.ts (5 errors) ====
     // see 'typeRelatedToDiscriminatedType' in checker.ts:
     
     // IteratorResult
@@ -134,6 +136,8 @@ assignmentCompatWithDiscriminatedUnion.ts(82,5): error TS2322: Type 'S' is not a
         let b: Style1;
         a.type; // "A" | "B"
         b.type; // "A" | "B"
+        ~
+!!! error TS2454: Variable 'b' is used before being assigned.
         b = a; // should be assignable
     }
     
@@ -171,6 +175,9 @@ assignmentCompatWithDiscriminatedUnion.ts(82,5): error TS2322: Type 'S' is not a
     
         const bad: IAxis = { type: getAxisType() };
         const good: IAxis = { type: undefined };
+                              ~~~~
+!!! error TS2322: Type 'undefined' is not assignable to type '"linear" | "categorical"'.
+!!! related TS6500 assignmentCompatWithDiscriminatedUnion.ts:124:29: The expected type comes from property 'type' which is declared here on type 'IAxis'
         good.type = getAxisType();
     }
     

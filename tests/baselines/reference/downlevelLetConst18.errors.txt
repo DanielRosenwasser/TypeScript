@@ -1,8 +1,10 @@
 downlevelLetConst18.ts(4,14): error TS1250: Function declarations are not allowed inside blocks in strict mode when targeting 'ES5'.
 downlevelLetConst18.ts(8,14): error TS1250: Function declarations are not allowed inside blocks in strict mode when targeting 'ES5'.
+downlevelLetConst18.ts(28,12): error TS7032: Property 'foo' implicitly has type 'any', because its set accessor lacks a parameter type annotation.
+downlevelLetConst18.ts(28,16): error TS7006: Parameter 'v' implicitly has an 'any' type.
 
 
-==== downlevelLetConst18.ts (2 errors) ====
+==== downlevelLetConst18.ts (4 errors) ====
     'use strict'
     
     for (let x; ;) {
@@ -35,5 +37,9 @@ downlevelLetConst18.ts(8,14): error TS1250: Function declarations are not allowe
     
     for (let x; ;) {
         ({ set foo(v) { x } })
+               ~~~
+!!! error TS7032: Property 'foo' implicitly has type 'any', because its set accessor lacks a parameter type annotation.
+                   ~
+!!! error TS7006: Parameter 'v' implicitly has an 'any' type.
     }
     

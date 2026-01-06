@@ -1,7 +1,9 @@
 cb.js(18,29): error TS2304: Cannot find name 'S'.
+cb.js(25,20): error TS7008: Member 'fantasy' implicitly has an 'any' type.
+cb.js(25,33): error TS7008: Member 'heroes' implicitly has an 'any' type.
 
 
-==== cb.js (1 errors) ====
+==== cb.js (3 errors) ====
     /** @template T
      * @callback Id
      * @param {T} t
@@ -29,6 +31,10 @@ cb.js(18,29): error TS2304: Cannot find name 'S'.
     var outside = n => n + 1;
     
     /** @type {Final<{ fantasy }, { heroes }>} */
+                       ~~~~~~~
+!!! error TS7008: Member 'fantasy' implicitly has an 'any' type.
+                                    ~~~~~~
+!!! error TS7008: Member 'heroes' implicitly has an 'any' type.
     var noreturn = (barts, tidus, noctis) => "cecil"
     
     /**

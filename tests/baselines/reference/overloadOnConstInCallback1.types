@@ -23,6 +23,7 @@ class C {
 >callback : (x: any) => number
 >         : ^ ^^   ^^^^^      
 >x : any
+>  : ^^^
 
         callback('hi');
 >callback('hi') : number

@@ -16,10 +16,12 @@ var f: {
 >  : ^^^^^^
 
 } = (x) => x;
->(x) => x : (x: any) => any
->         : ^ ^^^^^^^^^^^^^
->x : any
->x : any
+>(x) => x : (x: string | number) => string | number
+>         : ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>x : string | number
+>  : ^^^^^^^^^^^^^^^
+>x : string | number
+>  : ^^^^^^^^^^^^^^^
 
 var f2: {
 >f2 : { <T>(x: string): string; <T>(x: number): number; }
@@ -34,10 +36,12 @@ var f2: {
 >  : ^^^^^^
 
 } = (x) => x;
->(x) => x : (x: any) => any
->         : ^ ^^^^^^^^^^^^^
->x : any
->x : any
+>(x) => x : <T>(x: string | number) => string | number
+>         : ^ ^^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>x : string | number
+>  : ^^^^^^^^^^^^^^^
+>x : string | number
+>  : ^^^^^^^^^^^^^^^
 
 var f3: {
 >f3 : { <T>(x: T): string; <T>(x: T): number; }
@@ -52,10 +56,12 @@ var f3: {
 >  : ^
 
 } = (x) => x;
->(x) => x : (x: any) => any
->         : ^ ^^^^^^^^^^^^^
->x : any
->x : any
+>(x) => x : <T>(x: T) => T
+>         : ^ ^^ ^^^^^^^^^
+>x : T
+>  : ^
+>x : T
+>  : ^
 
 var f4: {
 >f4 : { <T>(x: string): T; <T>(x: number): T; }
@@ -70,8 +76,10 @@ var f4: {
 >  : ^^^^^^
 
 } = (x) => x;
->(x) => x : (x: any) => any
->         : ^ ^^^^^^^^^^^^^
->x : any
->x : any
+>(x) => x : <T>(x: string | number) => string | number
+>         : ^ ^^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>x : string | number
+>  : ^^^^^^^^^^^^^^^
+>x : string | number
+>  : ^^^^^^^^^^^^^^^
 

@@ -18,6 +18,7 @@ b = "foo" != "bar";
 
 
 //// [stringLiteralsWithSwitchStatements02.js]
+"use strict";
 var x;
 var y;
 var b;

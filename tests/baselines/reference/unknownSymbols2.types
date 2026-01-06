@@ -39,8 +39,8 @@ module M {
     try {
     }
     catch (asdf) { // no error
->asdf : any
->     : ^^^
+>asdf : unknown
+>     : ^^^^^^^
     }
 
     switch (asdf) {

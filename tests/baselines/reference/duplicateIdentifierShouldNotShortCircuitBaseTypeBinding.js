@@ -4,3 +4,4 @@
 
 
 //// [duplicateIdentifierShouldNotShortCircuitBaseTypeBinding_0.js]
+"use strict";

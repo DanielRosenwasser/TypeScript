@@ -1,20 +1,24 @@
 //// [tests/cases/compiler/typedArrays.ts] ////
 
+=== Performance Stats ===
+Type Count: 1,000
+
 === typedArrays.ts ===
 function CreateTypedArrayTypes() {
->CreateTypedArrayTypes : () => any[]
->                      : ^^^^^^^^^^^
+>CreateTypedArrayTypes : () => (Int8ArrayConstructor | Uint8ArrayConstructor | Int16ArrayConstructor | Uint16ArrayConstructor | Int32ArrayConstructor | Uint32ArrayConstructor | Float32ArrayConstructor | Float64ArrayConstructor | Uint8ClampedArrayConstructor)[]
+>                      : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     var typedArrays = [];
 >typedArrays : any[]
 >            : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     typedArrays[0] = Int8Array;
 >typedArrays[0] = Int8Array : Int8ArrayConstructor
 >                           : ^^^^^^^^^^^^^^^^^^^^
 >typedArrays[0] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >0 : 0
@@ -26,6 +30,7 @@ function CreateTypedArrayTypes() {
 >typedArrays[1] = Uint8Array : Uint8ArrayConstructor
 >                            : ^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[1] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >1 : 1
@@ -37,6 +42,7 @@ function CreateTypedArrayTypes() {
 >typedArrays[2] = Int16Array : Int16ArrayConstructor
 >                            : ^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[2] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >2 : 2
@@ -48,6 +54,7 @@ function CreateTypedArrayTypes() {
 >typedArrays[3] = Uint16Array : Uint16ArrayConstructor
 >                             : ^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[3] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >3 : 3
@@ -59,6 +66,7 @@ function CreateTypedArrayTypes() {
 >typedArrays[4] = Int32Array : Int32ArrayConstructor
 >                            : ^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[4] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >4 : 4
@@ -70,6 +78,7 @@ function CreateTypedArrayTypes() {
 >typedArrays[5] = Uint32Array : Uint32ArrayConstructor
 >                             : ^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[5] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >5 : 5
@@ -81,6 +90,7 @@ function CreateTypedArrayTypes() {
 >typedArrays[6] = Float32Array : Float32ArrayConstructor
 >                              : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[6] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >6 : 6
@@ -92,6 +102,7 @@ function CreateTypedArrayTypes() {
 >typedArrays[7] = Float64Array : Float64ArrayConstructor
 >                              : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[7] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >7 : 7
@@ -103,6 +114,7 @@ function CreateTypedArrayTypes() {
 >typedArrays[8] = Uint8ClampedArray : Uint8ClampedArrayConstructor
 >                                   : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[8] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >8 : 8
@@ -111,26 +123,27 @@ function CreateTypedArrayTypes() {
 >                  : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     return typedArrays;
->typedArrays : any[]
->            : ^^^^^
+>typedArrays : (Int8ArrayConstructor | Uint8ArrayConstructor | Int16ArrayConstructor | Uint16ArrayConstructor | Int32ArrayConstructor | Uint32ArrayConstructor | Float32ArrayConstructor | Float64ArrayConstructor | Uint8ClampedArrayConstructor)[]
+>            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 }
 
 function CreateTypedArrayInstancesFromLength(obj: number) {
->CreateTypedArrayInstancesFromLength : (obj: number) => any[]
->                                    : ^   ^^      ^^^^^^^^^^
+>CreateTypedArrayInstancesFromLength : (obj: number) => (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>                                    : ^   ^^      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >obj : number
 >    : ^^^^^^
 
     var typedArrays = [];
 >typedArrays : any[]
 >            : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     typedArrays[0] = new Int8Array(obj);
 >typedArrays[0] = new Int8Array(obj) : Int8Array<ArrayBuffer>
 >                                    : ^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[0] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >0 : 0
@@ -146,6 +159,7 @@ function CreateTypedArrayInstancesFromLength(obj: number) {
 >typedArrays[1] = new Uint8Array(obj) : Uint8Array<ArrayBuffer>
 >                                     : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[1] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >1 : 1
@@ -161,6 +175,7 @@ function CreateTypedArrayInstancesFromLength(obj: number) {
 >typedArrays[2] = new Int16Array(obj) : Int16Array<ArrayBuffer>
 >                                     : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[2] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >2 : 2
@@ -176,6 +191,7 @@ function CreateTypedArrayInstancesFromLength(obj: number) {
 >typedArrays[3] = new Uint16Array(obj) : Uint16Array<ArrayBuffer>
 >                                      : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[3] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >3 : 3
@@ -191,6 +207,7 @@ function CreateTypedArrayInstancesFromLength(obj: number) {
 >typedArrays[4] = new Int32Array(obj) : Int32Array<ArrayBuffer>
 >                                     : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[4] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >4 : 4
@@ -206,6 +223,7 @@ function CreateTypedArrayInstancesFromLength(obj: number) {
 >typedArrays[5] = new Uint32Array(obj) : Uint32Array<ArrayBuffer>
 >                                      : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[5] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >5 : 5
@@ -221,6 +239,7 @@ function CreateTypedArrayInstancesFromLength(obj: number) {
 >typedArrays[6] = new Float32Array(obj) : Float32Array<ArrayBuffer>
 >                                       : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[6] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >6 : 6
@@ -236,6 +255,7 @@ function CreateTypedArrayInstancesFromLength(obj: number) {
 >typedArrays[7] = new Float64Array(obj) : Float64Array<ArrayBuffer>
 >                                       : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[7] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >7 : 7
@@ -251,6 +271,7 @@ function CreateTypedArrayInstancesFromLength(obj: number) {
 >typedArrays[8] = new Uint8ClampedArray(obj) : Uint8ClampedArray<ArrayBuffer>
 >                                            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[8] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >8 : 8
@@ -263,26 +284,27 @@ function CreateTypedArrayInstancesFromLength(obj: number) {
 >    : ^^^^^^
 
     return typedArrays;
->typedArrays : any[]
->            : ^^^^^
+>typedArrays : (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 }
 
 function CreateTypedArrayInstancesFromArray(obj: number[]) {
->CreateTypedArrayInstancesFromArray : (obj: number[]) => any[]
->                                   : ^   ^^        ^^^^^^^^^^
+>CreateTypedArrayInstancesFromArray : (obj: number[]) => (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>                                   : ^   ^^        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >obj : number[]
 >    : ^^^^^^^^
 
     var typedArrays = [];
 >typedArrays : any[]
 >            : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     typedArrays[0] = new Int8Array(obj);
 >typedArrays[0] = new Int8Array(obj) : Int8Array<ArrayBuffer>
 >                                    : ^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[0] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >0 : 0
@@ -298,6 +320,7 @@ function CreateTypedArrayInstancesFromArray(obj: number[]) {
 >typedArrays[1] = new Uint8Array(obj) : Uint8Array<ArrayBuffer>
 >                                     : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[1] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >1 : 1
@@ -313,6 +336,7 @@ function CreateTypedArrayInstancesFromArray(obj: number[]) {
 >typedArrays[2] = new Int16Array(obj) : Int16Array<ArrayBuffer>
 >                                     : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[2] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >2 : 2
@@ -328,6 +352,7 @@ function CreateTypedArrayInstancesFromArray(obj: number[]) {
 >typedArrays[3] = new Uint16Array(obj) : Uint16Array<ArrayBuffer>
 >                                      : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[3] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >3 : 3
@@ -343,6 +368,7 @@ function CreateTypedArrayInstancesFromArray(obj: number[]) {
 >typedArrays[4] = new Int32Array(obj) : Int32Array<ArrayBuffer>
 >                                     : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[4] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >4 : 4
@@ -358,6 +384,7 @@ function CreateTypedArrayInstancesFromArray(obj: number[]) {
 >typedArrays[5] = new Uint32Array(obj) : Uint32Array<ArrayBuffer>
 >                                      : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[5] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >5 : 5
@@ -373,6 +400,7 @@ function CreateTypedArrayInstancesFromArray(obj: number[]) {
 >typedArrays[6] = new Float32Array(obj) : Float32Array<ArrayBuffer>
 >                                       : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[6] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >6 : 6
@@ -388,6 +416,7 @@ function CreateTypedArrayInstancesFromArray(obj: number[]) {
 >typedArrays[7] = new Float64Array(obj) : Float64Array<ArrayBuffer>
 >                                       : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[7] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >7 : 7
@@ -403,6 +432,7 @@ function CreateTypedArrayInstancesFromArray(obj: number[]) {
 >typedArrays[8] = new Uint8ClampedArray(obj) : Uint8ClampedArray<ArrayBuffer>
 >                                            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[8] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >8 : 8
@@ -415,26 +445,27 @@ function CreateTypedArrayInstancesFromArray(obj: number[]) {
 >    : ^^^^^^^^
 
     return typedArrays;
->typedArrays : any[]
->            : ^^^^^
+>typedArrays : (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 }
 
 function CreateIntegerTypedArraysFromArray2(obj:number[]) {
->CreateIntegerTypedArraysFromArray2 : (obj: number[]) => any[]
->                                   : ^   ^^        ^^^^^^^^^^
+>CreateIntegerTypedArraysFromArray2 : (obj: number[]) => (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>                                   : ^   ^^        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >obj : number[]
 >    : ^^^^^^^^
 
     var typedArrays = [];
 >typedArrays : any[]
 >            : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     typedArrays[0] = Int8Array.from(obj);
 >typedArrays[0] = Int8Array.from(obj) : Int8Array<ArrayBuffer>
 >                                     : ^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[0] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >0 : 0
@@ -454,6 +485,7 @@ function CreateIntegerTypedArraysFromArray2(obj:number[]) {
 >typedArrays[1] = Uint8Array.from(obj) : Uint8Array<ArrayBuffer>
 >                                      : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[1] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >1 : 1
@@ -473,6 +505,7 @@ function CreateIntegerTypedArraysFromArray2(obj:number[]) {
 >typedArrays[2] = Int16Array.from(obj) : Int16Array<ArrayBuffer>
 >                                      : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[2] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >2 : 2
@@ -492,6 +525,7 @@ function CreateIntegerTypedArraysFromArray2(obj:number[]) {
 >typedArrays[3] = Uint16Array.from(obj) : Uint16Array<ArrayBuffer>
 >                                       : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[3] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >3 : 3
@@ -511,6 +545,7 @@ function CreateIntegerTypedArraysFromArray2(obj:number[]) {
 >typedArrays[4] = Int32Array.from(obj) : Int32Array<ArrayBuffer>
 >                                      : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[4] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >4 : 4
@@ -530,6 +565,7 @@ function CreateIntegerTypedArraysFromArray2(obj:number[]) {
 >typedArrays[5] = Uint32Array.from(obj) : Uint32Array<ArrayBuffer>
 >                                       : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[5] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >5 : 5
@@ -549,6 +585,7 @@ function CreateIntegerTypedArraysFromArray2(obj:number[]) {
 >typedArrays[6] = Float32Array.from(obj) : Float32Array<ArrayBuffer>
 >                                        : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[6] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >6 : 6
@@ -568,6 +605,7 @@ function CreateIntegerTypedArraysFromArray2(obj:number[]) {
 >typedArrays[7] = Float64Array.from(obj) : Float64Array<ArrayBuffer>
 >                                        : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[7] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >7 : 7
@@ -587,6 +625,7 @@ function CreateIntegerTypedArraysFromArray2(obj:number[]) {
 >typedArrays[8] = Uint8ClampedArray.from(obj) : Uint8ClampedArray<ArrayBuffer>
 >                                             : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[8] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >8 : 8
@@ -603,26 +642,27 @@ function CreateIntegerTypedArraysFromArray2(obj:number[]) {
 >    : ^^^^^^^^
 
     return typedArrays;
->typedArrays : any[]
->            : ^^^^^
+>typedArrays : (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 }
 
 function CreateIntegerTypedArraysFromArrayLike(obj:ArrayLike<number>) {
->CreateIntegerTypedArraysFromArrayLike : (obj: ArrayLike<number>) => any[]
->                                      : ^   ^^                 ^^^^^^^^^^
+>CreateIntegerTypedArraysFromArrayLike : (obj: ArrayLike<number>) => (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>                                      : ^   ^^                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >obj : ArrayLike<number>
 >    : ^^^^^^^^^^^^^^^^^
 
     var typedArrays = [];
 >typedArrays : any[]
 >            : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     typedArrays[0] = Int8Array.from(obj);
 >typedArrays[0] = Int8Array.from(obj) : Int8Array<ArrayBuffer>
 >                                     : ^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[0] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >0 : 0
@@ -642,6 +682,7 @@ function CreateIntegerTypedArraysFromArrayLike(obj:ArrayLike<number>) {
 >typedArrays[1] = Uint8Array.from(obj) : Uint8Array<ArrayBuffer>
 >                                      : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[1] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >1 : 1
@@ -661,6 +702,7 @@ function CreateIntegerTypedArraysFromArrayLike(obj:ArrayLike<number>) {
 >typedArrays[2] = Int16Array.from(obj) : Int16Array<ArrayBuffer>
 >                                      : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[2] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >2 : 2
@@ -680,6 +722,7 @@ function CreateIntegerTypedArraysFromArrayLike(obj:ArrayLike<number>) {
 >typedArrays[3] = Uint16Array.from(obj) : Uint16Array<ArrayBuffer>
 >                                       : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[3] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >3 : 3
@@ -699,6 +742,7 @@ function CreateIntegerTypedArraysFromArrayLike(obj:ArrayLike<number>) {
 >typedArrays[4] = Int32Array.from(obj) : Int32Array<ArrayBuffer>
 >                                      : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[4] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >4 : 4
@@ -718,6 +762,7 @@ function CreateIntegerTypedArraysFromArrayLike(obj:ArrayLike<number>) {
 >typedArrays[5] = Uint32Array.from(obj) : Uint32Array<ArrayBuffer>
 >                                       : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[5] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >5 : 5
@@ -737,6 +782,7 @@ function CreateIntegerTypedArraysFromArrayLike(obj:ArrayLike<number>) {
 >typedArrays[6] = Float32Array.from(obj) : Float32Array<ArrayBuffer>
 >                                        : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[6] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >6 : 6
@@ -756,6 +802,7 @@ function CreateIntegerTypedArraysFromArrayLike(obj:ArrayLike<number>) {
 >typedArrays[7] = Float64Array.from(obj) : Float64Array<ArrayBuffer>
 >                                        : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[7] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >7 : 7
@@ -775,6 +822,7 @@ function CreateIntegerTypedArraysFromArrayLike(obj:ArrayLike<number>) {
 >typedArrays[8] = Uint8ClampedArray.from(obj) : Uint8ClampedArray<ArrayBuffer>
 >                                             : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[8] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >8 : 8
@@ -791,25 +839,27 @@ function CreateIntegerTypedArraysFromArrayLike(obj:ArrayLike<number>) {
 >    : ^^^^^^^^^^^^^^^^^
 
     return typedArrays;
->typedArrays : any[]
->            : ^^^^^
+>typedArrays : (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 }
 
 function CreateTypedArraysOf(obj) {
->CreateTypedArraysOf : (obj: any) => any[]
->                    : ^   ^^^^^^^^^^^^^^^
+>CreateTypedArraysOf : (obj: any) => (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>                    : ^   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >obj : any
+>    : ^^^
 
     var typedArrays = [];
 >typedArrays : any[]
 >            : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     typedArrays[0] = Int8Array.of(...obj);
 >typedArrays[0] = Int8Array.of(...obj) : Int8Array<ArrayBuffer>
 >                                      : ^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[0] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >0 : 0
@@ -823,12 +873,15 @@ function CreateTypedArraysOf(obj) {
 >of : (...items: number[]) => Int8Array<ArrayBuffer>
 >   : ^^^^     ^^        ^^^^^                      
 >...obj : any
+>       : ^^^
 >obj : any
+>    : ^^^
 
     typedArrays[1] = Uint8Array.of(...obj);
 >typedArrays[1] = Uint8Array.of(...obj) : Uint8Array<ArrayBuffer>
 >                                       : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[1] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >1 : 1
@@ -842,12 +895,15 @@ function CreateTypedArraysOf(obj) {
 >of : (...items: number[]) => Uint8Array<ArrayBuffer>
 >   : ^^^^     ^^        ^^^^^                       
 >...obj : any
+>       : ^^^
 >obj : any
+>    : ^^^
 
     typedArrays[2] = Int16Array.of(...obj);
 >typedArrays[2] = Int16Array.of(...obj) : Int16Array<ArrayBuffer>
 >                                       : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[2] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >2 : 2
@@ -861,12 +917,15 @@ function CreateTypedArraysOf(obj) {
 >of : (...items: number[]) => Int16Array<ArrayBuffer>
 >   : ^^^^     ^^        ^^^^^                       
 >...obj : any
+>       : ^^^
 >obj : any
+>    : ^^^
 
     typedArrays[3] = Uint16Array.of(...obj);
 >typedArrays[3] = Uint16Array.of(...obj) : Uint16Array<ArrayBuffer>
 >                                        : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[3] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >3 : 3
@@ -880,12 +939,15 @@ function CreateTypedArraysOf(obj) {
 >of : (...items: number[]) => Uint16Array<ArrayBuffer>
 >   : ^^^^     ^^        ^^^^^                        
 >...obj : any
+>       : ^^^
 >obj : any
+>    : ^^^
 
     typedArrays[4] = Int32Array.of(...obj);
 >typedArrays[4] = Int32Array.of(...obj) : Int32Array<ArrayBuffer>
 >                                       : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[4] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >4 : 4
@@ -899,12 +961,15 @@ function CreateTypedArraysOf(obj) {
 >of : (...items: number[]) => Int32Array<ArrayBuffer>
 >   : ^^^^     ^^        ^^^^^                       
 >...obj : any
+>       : ^^^
 >obj : any
+>    : ^^^
 
     typedArrays[5] = Uint32Array.of(...obj);
 >typedArrays[5] = Uint32Array.of(...obj) : Uint32Array<ArrayBuffer>
 >                                        : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[5] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >5 : 5
@@ -918,12 +983,15 @@ function CreateTypedArraysOf(obj) {
 >of : (...items: number[]) => Uint32Array<ArrayBuffer>
 >   : ^^^^     ^^        ^^^^^                        
 >...obj : any
+>       : ^^^
 >obj : any
+>    : ^^^
 
     typedArrays[6] = Float32Array.of(...obj);
 >typedArrays[6] = Float32Array.of(...obj) : Float32Array<ArrayBuffer>
 >                                         : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[6] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >6 : 6
@@ -937,12 +1005,15 @@ function CreateTypedArraysOf(obj) {
 >of : (...items: number[]) => Float32Array<ArrayBuffer>
 >   : ^^^^     ^^        ^^^^^                         
 >...obj : any
+>       : ^^^
 >obj : any
+>    : ^^^
 
     typedArrays[7] = Float64Array.of(...obj);
 >typedArrays[7] = Float64Array.of(...obj) : Float64Array<ArrayBuffer>
 >                                         : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[7] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >7 : 7
@@ -956,12 +1027,15 @@ function CreateTypedArraysOf(obj) {
 >of : (...items: number[]) => Float64Array<ArrayBuffer>
 >   : ^^^^     ^^        ^^^^^                         
 >...obj : any
+>       : ^^^
 >obj : any
+>    : ^^^
 
     typedArrays[8] = Uint8ClampedArray.of(...obj);
 >typedArrays[8] = Uint8ClampedArray.of(...obj) : Uint8ClampedArray<ArrayBuffer>
 >                                              : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[8] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >8 : 8
@@ -975,27 +1049,30 @@ function CreateTypedArraysOf(obj) {
 >of : (...items: number[]) => Uint8ClampedArray<ArrayBuffer>
 >   : ^^^^     ^^        ^^^^^                              
 >...obj : any
+>       : ^^^
 >obj : any
+>    : ^^^
 
     return typedArrays;
->typedArrays : any[]
->            : ^^^^^
+>typedArrays : (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 }
 
 function CreateTypedArraysOf2() {
->CreateTypedArraysOf2 : () => any[]
->                     : ^^^^^^^^^^^
+>CreateTypedArraysOf2 : () => (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>                     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     var typedArrays = [];
 >typedArrays : any[]
 >            : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     typedArrays[0] = Int8Array.of(1,2,3,4);
 >typedArrays[0] = Int8Array.of(1,2,3,4) : Int8Array<ArrayBuffer>
 >                                       : ^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[0] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >0 : 0
@@ -1021,6 +1098,7 @@ function CreateTypedArraysOf2() {
 >typedArrays[1] = Uint8Array.of(1,2,3,4) : Uint8Array<ArrayBuffer>
 >                                        : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[1] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >1 : 1
@@ -1046,6 +1124,7 @@ function CreateTypedArraysOf2() {
 >typedArrays[2] = Int16Array.of(1,2,3,4) : Int16Array<ArrayBuffer>
 >                                        : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[2] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >2 : 2
@@ -1071,6 +1150,7 @@ function CreateTypedArraysOf2() {
 >typedArrays[3] = Uint16Array.of(1,2,3,4) : Uint16Array<ArrayBuffer>
 >                                         : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[3] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >3 : 3
@@ -1096,6 +1176,7 @@ function CreateTypedArraysOf2() {
 >typedArrays[4] = Int32Array.of(1,2,3,4) : Int32Array<ArrayBuffer>
 >                                        : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[4] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >4 : 4
@@ -1121,6 +1202,7 @@ function CreateTypedArraysOf2() {
 >typedArrays[5] = Uint32Array.of(1,2,3,4) : Uint32Array<ArrayBuffer>
 >                                         : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[5] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >5 : 5
@@ -1146,6 +1228,7 @@ function CreateTypedArraysOf2() {
 >typedArrays[6] = Float32Array.of(1,2,3,4) : Float32Array<ArrayBuffer>
 >                                          : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[6] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >6 : 6
@@ -1171,6 +1254,7 @@ function CreateTypedArraysOf2() {
 >typedArrays[7] = Float64Array.of(1,2,3,4) : Float64Array<ArrayBuffer>
 >                                          : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[7] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >7 : 7
@@ -1196,6 +1280,7 @@ function CreateTypedArraysOf2() {
 >typedArrays[8] = Uint8ClampedArray.of(1,2,3,4) : Uint8ClampedArray<ArrayBuffer>
 >                                               : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[8] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >8 : 8
@@ -1218,13 +1303,13 @@ function CreateTypedArraysOf2() {
 >  : ^
 
     return typedArrays;
->typedArrays : any[]
->            : ^^^^^
+>typedArrays : (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 }
 
 function CreateTypedArraysFromMapFn2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:number)=> number) {
->CreateTypedArraysFromMapFn2 : <T>(obj: ArrayLike<T>, mapFn: (n: T, v: number) => number) => any[]
->                            : ^ ^^   ^^            ^^     ^^                           ^^^^^^^^^^
+>CreateTypedArraysFromMapFn2 : <T>(obj: ArrayLike<T>, mapFn: (n: T, v: number) => number) => (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>                            : ^ ^^   ^^            ^^     ^^                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >obj : ArrayLike<T>
 >    : ^^^^^^^^^^^^
 >mapFn : (n: T, v: number) => number
@@ -1237,13 +1322,14 @@ function CreateTypedArraysFromMapFn2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:number)
     var typedArrays = [];
 >typedArrays : any[]
 >            : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     typedArrays[0] = Int8Array.from(obj, mapFn);
 >typedArrays[0] = Int8Array.from(obj, mapFn) : Int8Array<ArrayBuffer>
 >                                            : ^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[0] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >0 : 0
@@ -1265,6 +1351,7 @@ function CreateTypedArraysFromMapFn2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:number)
 >typedArrays[1] = Uint8Array.from(obj, mapFn) : Uint8Array<ArrayBuffer>
 >                                             : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[1] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >1 : 1
@@ -1286,6 +1373,7 @@ function CreateTypedArraysFromMapFn2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:number)
 >typedArrays[2] = Int16Array.from(obj, mapFn) : Int16Array<ArrayBuffer>
 >                                             : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[2] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >2 : 2
@@ -1307,6 +1395,7 @@ function CreateTypedArraysFromMapFn2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:number)
 >typedArrays[3] = Uint16Array.from(obj, mapFn) : Uint16Array<ArrayBuffer>
 >                                              : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[3] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >3 : 3
@@ -1328,6 +1417,7 @@ function CreateTypedArraysFromMapFn2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:number)
 >typedArrays[4] = Int32Array.from(obj, mapFn) : Int32Array<ArrayBuffer>
 >                                             : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[4] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >4 : 4
@@ -1349,6 +1439,7 @@ function CreateTypedArraysFromMapFn2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:number)
 >typedArrays[5] = Uint32Array.from(obj, mapFn) : Uint32Array<ArrayBuffer>
 >                                              : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[5] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >5 : 5
@@ -1370,6 +1461,7 @@ function CreateTypedArraysFromMapFn2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:number)
 >typedArrays[6] = Float32Array.from(obj, mapFn) : Float32Array<ArrayBuffer>
 >                                               : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[6] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >6 : 6
@@ -1391,6 +1483,7 @@ function CreateTypedArraysFromMapFn2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:number)
 >typedArrays[7] = Float64Array.from(obj, mapFn) : Float64Array<ArrayBuffer>
 >                                               : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[7] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >7 : 7
@@ -1412,6 +1505,7 @@ function CreateTypedArraysFromMapFn2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:number)
 >typedArrays[8] = Uint8ClampedArray.from(obj, mapFn) : Uint8ClampedArray<ArrayBuffer>
 >                                                    : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[8] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >8 : 8
@@ -1430,13 +1524,13 @@ function CreateTypedArraysFromMapFn2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:number)
 >      : ^ ^^ ^^ ^^      ^^^^^      
 
     return typedArrays;
->typedArrays : any[]
->            : ^^^^^
+>typedArrays : (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 }
 
 function CreateTypedArraysFromMapFn(obj:ArrayLike<number>, mapFn: (n:number, v:number)=> number) {
->CreateTypedArraysFromMapFn : (obj: ArrayLike<number>, mapFn: (n: number, v: number) => number) => any[]
->                           : ^   ^^                 ^^     ^^                                ^^^^^^^^^^
+>CreateTypedArraysFromMapFn : (obj: ArrayLike<number>, mapFn: (n: number, v: number) => number) => (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>                           : ^   ^^                 ^^     ^^                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >obj : ArrayLike<number>
 >    : ^^^^^^^^^^^^^^^^^
 >mapFn : (n: number, v: number) => number
@@ -1449,13 +1543,14 @@ function CreateTypedArraysFromMapFn(obj:ArrayLike<number>, mapFn: (n:number, v:n
     var typedArrays = [];
 >typedArrays : any[]
 >            : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     typedArrays[0] = Int8Array.from(obj, mapFn);
 >typedArrays[0] = Int8Array.from(obj, mapFn) : Int8Array<ArrayBuffer>
 >                                            : ^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[0] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >0 : 0
@@ -1477,6 +1572,7 @@ function CreateTypedArraysFromMapFn(obj:ArrayLike<number>, mapFn: (n:number, v:n
 >typedArrays[1] = Uint8Array.from(obj, mapFn) : Uint8Array<ArrayBuffer>
 >                                             : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[1] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >1 : 1
@@ -1498,6 +1594,7 @@ function CreateTypedArraysFromMapFn(obj:ArrayLike<number>, mapFn: (n:number, v:n
 >typedArrays[2] = Int16Array.from(obj, mapFn) : Int16Array<ArrayBuffer>
 >                                             : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[2] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >2 : 2
@@ -1519,6 +1616,7 @@ function CreateTypedArraysFromMapFn(obj:ArrayLike<number>, mapFn: (n:number, v:n
 >typedArrays[3] = Uint16Array.from(obj, mapFn) : Uint16Array<ArrayBuffer>
 >                                              : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[3] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >3 : 3
@@ -1540,6 +1638,7 @@ function CreateTypedArraysFromMapFn(obj:ArrayLike<number>, mapFn: (n:number, v:n
 >typedArrays[4] = Int32Array.from(obj, mapFn) : Int32Array<ArrayBuffer>
 >                                             : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[4] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >4 : 4
@@ -1561,6 +1660,7 @@ function CreateTypedArraysFromMapFn(obj:ArrayLike<number>, mapFn: (n:number, v:n
 >typedArrays[5] = Uint32Array.from(obj, mapFn) : Uint32Array<ArrayBuffer>
 >                                              : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[5] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >5 : 5
@@ -1582,6 +1682,7 @@ function CreateTypedArraysFromMapFn(obj:ArrayLike<number>, mapFn: (n:number, v:n
 >typedArrays[6] = Float32Array.from(obj, mapFn) : Float32Array<ArrayBuffer>
 >                                               : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[6] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >6 : 6
@@ -1603,6 +1704,7 @@ function CreateTypedArraysFromMapFn(obj:ArrayLike<number>, mapFn: (n:number, v:n
 >typedArrays[7] = Float64Array.from(obj, mapFn) : Float64Array<ArrayBuffer>
 >                                               : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[7] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >7 : 7
@@ -1624,6 +1726,7 @@ function CreateTypedArraysFromMapFn(obj:ArrayLike<number>, mapFn: (n:number, v:n
 >typedArrays[8] = Uint8ClampedArray.from(obj, mapFn) : Uint8ClampedArray<ArrayBuffer>
 >                                                    : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[8] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >8 : 8
@@ -1642,13 +1745,13 @@ function CreateTypedArraysFromMapFn(obj:ArrayLike<number>, mapFn: (n:number, v:n
 >      : ^ ^^      ^^ ^^      ^^^^^      
 
     return typedArrays;
->typedArrays : any[]
->            : ^^^^^
+>typedArrays : (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 }
 
 function CreateTypedArraysFromThisObj(obj:ArrayLike<number>, mapFn: (n:number, v:number)=> number, thisArg: {}) {
->CreateTypedArraysFromThisObj : (obj: ArrayLike<number>, mapFn: (n: number, v: number) => number, thisArg: {}) => any[]
->                             : ^   ^^                 ^^     ^^                                ^^       ^^  ^^^^^^^^^^
+>CreateTypedArraysFromThisObj : (obj: ArrayLike<number>, mapFn: (n: number, v: number) => number, thisArg: {}) => (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>                             : ^   ^^                 ^^     ^^                                ^^       ^^  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >obj : ArrayLike<number>
 >    : ^^^^^^^^^^^^^^^^^
 >mapFn : (n: number, v: number) => number
@@ -1663,13 +1766,14 @@ function CreateTypedArraysFromThisObj(obj:ArrayLike<number>, mapFn: (n:number, v
     var typedArrays = [];
 >typedArrays : any[]
 >            : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     typedArrays[0] = Int8Array.from(obj, mapFn, thisArg);
 >typedArrays[0] = Int8Array.from(obj, mapFn, thisArg) : Int8Array<ArrayBuffer>
 >                                                     : ^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[0] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >0 : 0
@@ -1693,6 +1797,7 @@ function CreateTypedArraysFromThisObj(obj:ArrayLike<number>, mapFn: (n:number, v
 >typedArrays[1] = Uint8Array.from(obj, mapFn, thisArg) : Uint8Array<ArrayBuffer>
 >                                                      : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[1] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >1 : 1
@@ -1716,6 +1821,7 @@ function CreateTypedArraysFromThisObj(obj:ArrayLike<number>, mapFn: (n:number, v
 >typedArrays[2] = Int16Array.from(obj, mapFn, thisArg) : Int16Array<ArrayBuffer>
 >                                                      : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[2] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >2 : 2
@@ -1739,6 +1845,7 @@ function CreateTypedArraysFromThisObj(obj:ArrayLike<number>, mapFn: (n:number, v
 >typedArrays[3] = Uint16Array.from(obj, mapFn, thisArg) : Uint16Array<ArrayBuffer>
 >                                                       : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[3] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >3 : 3
@@ -1762,6 +1869,7 @@ function CreateTypedArraysFromThisObj(obj:ArrayLike<number>, mapFn: (n:number, v
 >typedArrays[4] = Int32Array.from(obj, mapFn, thisArg) : Int32Array<ArrayBuffer>
 >                                                      : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[4] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >4 : 4
@@ -1785,6 +1893,7 @@ function CreateTypedArraysFromThisObj(obj:ArrayLike<number>, mapFn: (n:number, v
 >typedArrays[5] = Uint32Array.from(obj, mapFn, thisArg) : Uint32Array<ArrayBuffer>
 >                                                       : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[5] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >5 : 5
@@ -1808,6 +1917,7 @@ function CreateTypedArraysFromThisObj(obj:ArrayLike<number>, mapFn: (n:number, v
 >typedArrays[6] = Float32Array.from(obj, mapFn, thisArg) : Float32Array<ArrayBuffer>
 >                                                        : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[6] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >6 : 6
@@ -1831,6 +1941,7 @@ function CreateTypedArraysFromThisObj(obj:ArrayLike<number>, mapFn: (n:number, v
 >typedArrays[7] = Float64Array.from(obj, mapFn, thisArg) : Float64Array<ArrayBuffer>
 >                                                        : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[7] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >7 : 7
@@ -1854,6 +1965,7 @@ function CreateTypedArraysFromThisObj(obj:ArrayLike<number>, mapFn: (n:number, v
 >typedArrays[8] = Uint8ClampedArray.from(obj, mapFn, thisArg) : Uint8ClampedArray<ArrayBuffer>
 >                                                             : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[8] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >8 : 8
@@ -1874,13 +1986,13 @@ function CreateTypedArraysFromThisObj(obj:ArrayLike<number>, mapFn: (n:number, v
 >        : ^^
 
     return typedArrays;
->typedArrays : any[]
->            : ^^^^^
+>typedArrays : (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 }
 
 function CreateTypedArraysFromThisObj2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:number)=> number, thisArg: {}) {
->CreateTypedArraysFromThisObj2 : <T>(obj: ArrayLike<T>, mapFn: (n: T, v: number) => number, thisArg: {}) => any[]
->                              : ^ ^^   ^^            ^^     ^^                           ^^       ^^  ^^^^^^^^^^
+>CreateTypedArraysFromThisObj2 : <T>(obj: ArrayLike<T>, mapFn: (n: T, v: number) => number, thisArg: {}) => (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>                              : ^ ^^   ^^            ^^     ^^                           ^^       ^^  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >obj : ArrayLike<T>
 >    : ^^^^^^^^^^^^
 >mapFn : (n: T, v: number) => number
@@ -1895,13 +2007,14 @@ function CreateTypedArraysFromThisObj2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:numbe
     var typedArrays = [];
 >typedArrays : any[]
 >            : ^^^^^
->[] : undefined[]
->   : ^^^^^^^^^^^
+>[] : never[]
+>   : ^^^^^^^
 
     typedArrays[0] = Int8Array.from(obj, mapFn, thisArg);
 >typedArrays[0] = Int8Array.from(obj, mapFn, thisArg) : Int8Array<ArrayBuffer>
 >                                                     : ^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[0] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >0 : 0
@@ -1925,6 +2038,7 @@ function CreateTypedArraysFromThisObj2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:numbe
 >typedArrays[1] = Uint8Array.from(obj, mapFn, thisArg) : Uint8Array<ArrayBuffer>
 >                                                      : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[1] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >1 : 1
@@ -1948,6 +2062,7 @@ function CreateTypedArraysFromThisObj2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:numbe
 >typedArrays[2] = Int16Array.from(obj, mapFn, thisArg) : Int16Array<ArrayBuffer>
 >                                                      : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[2] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >2 : 2
@@ -1971,6 +2086,7 @@ function CreateTypedArraysFromThisObj2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:numbe
 >typedArrays[3] = Uint16Array.from(obj, mapFn, thisArg) : Uint16Array<ArrayBuffer>
 >                                                       : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[3] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >3 : 3
@@ -1994,6 +2110,7 @@ function CreateTypedArraysFromThisObj2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:numbe
 >typedArrays[4] = Int32Array.from(obj, mapFn, thisArg) : Int32Array<ArrayBuffer>
 >                                                      : ^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[4] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >4 : 4
@@ -2017,6 +2134,7 @@ function CreateTypedArraysFromThisObj2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:numbe
 >typedArrays[5] = Uint32Array.from(obj, mapFn, thisArg) : Uint32Array<ArrayBuffer>
 >                                                       : ^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[5] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >5 : 5
@@ -2040,6 +2158,7 @@ function CreateTypedArraysFromThisObj2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:numbe
 >typedArrays[6] = Float32Array.from(obj, mapFn, thisArg) : Float32Array<ArrayBuffer>
 >                                                        : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[6] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >6 : 6
@@ -2063,6 +2182,7 @@ function CreateTypedArraysFromThisObj2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:numbe
 >typedArrays[7] = Float64Array.from(obj, mapFn, thisArg) : Float64Array<ArrayBuffer>
 >                                                        : ^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[7] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >7 : 7
@@ -2086,6 +2206,7 @@ function CreateTypedArraysFromThisObj2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:numbe
 >typedArrays[8] = Uint8ClampedArray.from(obj, mapFn, thisArg) : Uint8ClampedArray<ArrayBuffer>
 >                                                             : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >typedArrays[8] : any
+>               : ^^^
 >typedArrays : any[]
 >            : ^^^^^
 >8 : 8
@@ -2106,6 +2227,6 @@ function CreateTypedArraysFromThisObj2<T>(obj:ArrayLike<T>, mapFn: (n:T, v:numbe
 >        : ^^
 
     return typedArrays;
->typedArrays : any[]
->            : ^^^^^
+>typedArrays : (Uint8ClampedArray<ArrayBuffer> | Int8Array<ArrayBuffer> | Uint8Array<ArrayBuffer> | Int16Array<ArrayBuffer> | Uint16Array<ArrayBuffer> | Int32Array<ArrayBuffer> | Uint32Array<ArrayBuffer> | Float32Array<ArrayBuffer> | Float64Array<ArrayBuffer>)[]
+>            : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 }

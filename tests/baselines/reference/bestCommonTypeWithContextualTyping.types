@@ -7,8 +7,8 @@ interface Contextual {
 >      : ^^^
 
     p?: number;
->p : number
->  : ^^^^^^
+>p : number | undefined
+>  : ^^^^^^^^^^^^^^^^^^
 }
 
 interface Ellement {

@@ -2,12 +2,13 @@ reachabilityChecks1.ts(2,1): error TS7027: Unreachable code detected.
 reachabilityChecks1.ts(6,5): error TS7027: Unreachable code detected.
 reachabilityChecks1.ts(18,5): error TS7027: Unreachable code detected.
 reachabilityChecks1.ts(30,5): error TS7027: Unreachable code detected.
+reachabilityChecks1.ts(35,13): error TS7006: Parameter 'x' implicitly has an 'any' type.
 reachabilityChecks1.ts(47,5): error TS7027: Unreachable code detected.
 reachabilityChecks1.ts(60,5): error TS7027: Unreachable code detected.
 reachabilityChecks1.ts(69,5): error TS7027: Unreachable code detected.
 
 
-==== reachabilityChecks1.ts (7 errors) ====
+==== reachabilityChecks1.ts (8 errors) ====
     while (true);
     var x = 1;
     ~~~~~~~~~~
@@ -55,6 +56,8 @@ reachabilityChecks1.ts(69,5): error TS7027: Unreachable code detected.
     }
     
     function f1(x) {
+                ~
+!!! error TS7006: Parameter 'x' implicitly has an 'any' type.
         if (x) {
             return;
         }

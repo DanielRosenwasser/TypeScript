@@ -51,9 +51,11 @@ class C {
 >foo : { (x: "hi"): Derived1; (x: "bye"): Derived2; (x: string): Base; }
 >    : ^^^ ^^    ^^^        ^^^ ^^     ^^^        ^^^ ^^      ^^^    ^^^
 >x : any
+>  : ^^^
 
         return x;
 >x : any
+>  : ^^^
     }
 }
 var c = new C();

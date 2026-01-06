@@ -6,3 +6,4 @@ module m2 {
 }
 
 //// [importDeclarationInModuleDeclaration1.js]
+"use strict";

@@ -30,8 +30,8 @@ function i<T>(array: T[], opt?: any[]) { }
 >  : ^ ^^     ^^   ^^   ^^^     ^^^^^^^^^
 >array : T[]
 >      : ^^^
->opt : any[]
->    : ^^^^^
+>opt : any[] | undefined
+>    : ^^^^^^^^^^^^^^^^^
 
 var a = [1, 2, 3, 4, 5];
 >a : number[]

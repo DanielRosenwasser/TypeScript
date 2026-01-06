@@ -3,6 +3,7 @@
 === superCallBeforeThisAccessing1.ts ===
 declare var Factory: any
 >Factory : any
+>        : ^^^
 
 class Base {
 >Base : Base
@@ -10,6 +11,7 @@ class Base {
 
     constructor(c) { }
 >c : any
+>  : ^^^
 }
 class D extends Base {
 >D : D
@@ -19,6 +21,7 @@ class D extends Base {
 
     private _t;
 >_t : any
+>   : ^^^
 
     constructor() {
         super(i);
@@ -27,6 +30,7 @@ class D extends Base {
 >super : typeof Base
 >      : ^^^^^^^^^^^
 >i : any
+>  : ^^^
 
         var s = {
 >s : { t: any; }
@@ -36,7 +40,9 @@ class D extends Base {
 
             t: this._t
 >t : any
+>  : ^^^
 >this._t : any
+>        : ^^^
 >this : this
 >     : ^^^^
 >_t : any
@@ -44,8 +50,11 @@ class D extends Base {
         }
         var i = Factory.create(s);
 >i : any
+>  : ^^^
 >Factory.create(s) : any
+>                  : ^^^
 >Factory.create : any
+>               : ^^^
 >Factory : any
 >        : ^^^
 >create : any

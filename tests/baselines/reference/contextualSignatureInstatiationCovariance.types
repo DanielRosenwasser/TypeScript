@@ -3,12 +3,15 @@
 === contextualSignatureInstatiationCovariance.ts ===
 interface Animal { x }
 >x : any
+>  : ^^^
 
 interface TallThing { x2 }
 >x2 : any
+>   : ^^^
 
 interface Giraffe extends Animal, TallThing { y }
 >y : any
+>  : ^^^
 
 var f2: <T extends Giraffe>(x: T, y: T) => void;
 >f2 : <T extends Giraffe>(x: T, y: T) => void

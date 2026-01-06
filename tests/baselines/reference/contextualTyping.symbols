@@ -678,7 +678,13 @@ Point.prototype.add = function(dx, dy) {
 
     return new Point(this.x + dx, this.y + dy);
 >Point : Symbol(Point, Decl(contextualTyping.ts, 192, 19))
+>this.x : Symbol(Point.x, Decl(contextualTyping.ts, 198, 40))
+>this : Symbol(Point, Decl(contextualTyping.ts, 192, 19))
+>x : Symbol(Point.x, Decl(contextualTyping.ts, 198, 40))
 >dx : Symbol(dx, Decl(contextualTyping.ts, 208, 31))
+>this.y : Symbol(Point.y, Decl(contextualTyping.ts, 199, 16))
+>this : Symbol(Point, Decl(contextualTyping.ts, 192, 19))
+>y : Symbol(Point.y, Decl(contextualTyping.ts, 199, 16))
 >dy : Symbol(dy, Decl(contextualTyping.ts, 208, 34))
 
 };
@@ -701,7 +707,13 @@ Point.prototype = {
 
         return new Point(this.x + dx, this.y + dy);
 >Point : Symbol(Point, Decl(contextualTyping.ts, 192, 19))
+>this.x : Symbol(Point.x, Decl(contextualTyping.ts, 198, 40))
+>this : Symbol(Point, Decl(contextualTyping.ts, 192, 19))
+>x : Symbol(Point.x, Decl(contextualTyping.ts, 198, 40))
 >dx : Symbol(dx, Decl(contextualTyping.ts, 215, 18))
+>this.y : Symbol(Point.y, Decl(contextualTyping.ts, 199, 16))
+>this : Symbol(Point, Decl(contextualTyping.ts, 192, 19))
+>y : Symbol(Point.y, Decl(contextualTyping.ts, 199, 16))
 >dy : Symbol(dy, Decl(contextualTyping.ts, 215, 21))
     }
 };

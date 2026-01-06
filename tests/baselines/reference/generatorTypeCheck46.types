@@ -16,8 +16,8 @@ declare function foo<T, U>(x: T, fun: () => Iterable<(x: T) => U>, fun2: (y: U) 
 >  : ^
 
 foo("", function* () {
->foo("", function* () {    yield* {        *[Symbol.iterator]() {            yield x => x.length        }    }}, p => undefined) : string
->                                                                                                                                : ^^^^^^
+>foo("", function* () {    yield* {        *[Symbol.iterator]() {            yield x => x.length        }    }}, p => undefined) : ""
+>                                                                                                                                : ^^
 >foo : <T, U>(x: T, fun: () => Iterable<(x: T) => U>, fun2: (y: U) => T) => T
 >    : ^ ^^ ^^ ^^ ^^   ^^                           ^^    ^^           ^^^^^ 
 >"" : ""
@@ -43,6 +43,7 @@ foo("", function* () {
 
             yield x => x.length
 >yield x => x.length : any
+>                    : ^^^
 >x => x.length : (x: string) => number
 >              : ^ ^^^^^^^^^^^^^^^^^^^
 >x : string
@@ -56,8 +57,8 @@ foo("", function* () {
         }
     }
 }, p => undefined); // T is fixed, should be string
->p => undefined : (p: number) => any
->               : ^ ^^^^^^^^^^^^^^^^
+>p => undefined : (p: number) => undefined
+>               : ^ ^^^^^^^^^^^^^^^^^^^^^^
 >p : number
 >  : ^^^^^^
 >undefined : undefined

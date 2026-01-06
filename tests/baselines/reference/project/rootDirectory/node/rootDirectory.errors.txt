@@ -1,0 +1,15 @@
+FolderA/FolderB/fileB.ts(3,12): error TS2564: Property 'c' has no initializer and is not definitely assigned in the constructor.
+
+
+==== FolderA/FolderB/FolderC/fileC.ts (0 errors) ====
+    class C {
+    }
+    
+==== FolderA/FolderB/fileB.ts (1 errors) ====
+    /// <reference path='FolderC/fileC.ts'/>
+    class B {
+        public c: C;
+               ~
+!!! error TS2564: Property 'c' has no initializer and is not definitely assigned in the constructor.
+    }
+    

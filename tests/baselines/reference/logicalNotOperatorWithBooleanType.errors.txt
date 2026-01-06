@@ -1,8 +1,12 @@
+logicalNotOperatorWithBooleanType.ts(7,12): error TS2564: Property 'a' has no initializer and is not definitely assigned in the constructor.
+logicalNotOperatorWithBooleanType.ts(17,25): error TS2454: Variable 'BOOLEAN' is used before being assigned.
 logicalNotOperatorWithBooleanType.ts(21,25): error TS2872: This kind of expression is always truthy.
+logicalNotOperatorWithBooleanType.ts(30,25): error TS2454: Variable 'BOOLEAN' is used before being assigned.
+logicalNotOperatorWithBooleanType.ts(34,2): error TS2454: Variable 'BOOLEAN' is used before being assigned.
 logicalNotOperatorWithBooleanType.ts(36,1): error TS2695: Left side of comma operator is unused and has no side effects.
 
 
-==== logicalNotOperatorWithBooleanType.ts (2 errors) ====
+==== logicalNotOperatorWithBooleanType.ts (6 errors) ====
     // ! operator on boolean type
     var BOOLEAN: boolean;
     
@@ -10,6 +14,8 @@ logicalNotOperatorWithBooleanType.ts(36,1): error TS2695: Left side of comma ope
     
     class A {
         public a: boolean;
+               ~
+!!! error TS2564: Property 'a' has no initializer and is not definitely assigned in the constructor.
         static foo() { return false; }
     }
     module M {
@@ -20,6 +26,8 @@ logicalNotOperatorWithBooleanType.ts(36,1): error TS2695: Left side of comma ope
     
     // boolean type var
     var ResultIsBoolean1 = !BOOLEAN;
+                            ~~~~~~~
+!!! error TS2454: Variable 'BOOLEAN' is used before being assigned.
     
     // boolean type literal
     var ResultIsBoolean2 = !true;
@@ -35,10 +43,14 @@ logicalNotOperatorWithBooleanType.ts(36,1): error TS2695: Left side of comma ope
     
     // multiple ! operators
     var ResultIsBoolean = !!BOOLEAN;
+                            ~~~~~~~
+!!! error TS2454: Variable 'BOOLEAN' is used before being assigned.
     
     // miss assignment operators
     !true;
     !BOOLEAN;
+     ~~~~~~~
+!!! error TS2454: Variable 'BOOLEAN' is used before being assigned.
     !foo();
     !true, false;
     ~~~~~

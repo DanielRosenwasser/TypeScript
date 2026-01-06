@@ -10,6 +10,7 @@ class C {
 (new C)[Symbol.iterator](0) // Should error
 
 //// [ES5SymbolProperty5.js]
+"use strict";
 var Symbol;
 var C = /** @class */ (function () {
     function C() {

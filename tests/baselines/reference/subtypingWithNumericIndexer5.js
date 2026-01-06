@@ -46,6 +46,7 @@ module Generics {
 }
 
 //// [subtypingWithNumericIndexer5.js]
+"use strict";
 // Derived type indexer must be subtype of base type indexer
 var B = /** @class */ (function () {
     function B() {

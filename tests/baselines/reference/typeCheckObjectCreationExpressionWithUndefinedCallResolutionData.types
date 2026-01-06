@@ -7,6 +7,7 @@ import f = require('./file1');
 
 f.foo();
 >f.foo() : any
+>        : ^^^
 >f.foo : () => any
 >      : ^^^^^^^^^
 >f : typeof f
@@ -21,11 +22,14 @@ export function foo() {
 
 var classes = undefined;
 >classes : any
+>        : ^^^
 >undefined : undefined
 >          : ^^^^^^^^^
 
     return new classes(null);
 >new classes(null) : any
->classes : any
+>                  : ^^^
+>classes : undefined
+>        : ^^^^^^^^^
 }
 

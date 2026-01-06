@@ -5,15 +5,19 @@ function foo(x:any) {
 >foo : (x: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x : any
+>  : ^^^
 
 	return x();
 >x() : any
+>    : ^^^
 >x : any
+>  : ^^^
 }
 
 
 foo((x:number,y,z)=>{return x+y+z;});
 >foo((x:number,y,z)=>{return x+y+z;}) : any
+>                                     : ^^^
 >foo : (x: any) => any
 >    : ^ ^^   ^^^^^^^^
 >(x:number,y,z)=>{return x+y+z;} : (x: number, y: any, z: any) => any
@@ -21,60 +25,87 @@ foo((x:number,y,z)=>{return x+y+z;});
 >x : number
 >  : ^^^^^^
 >y : any
+>  : ^^^
 >z : any
+>  : ^^^
 >x+y+z : any
+>      : ^^^
 >x+y : any
+>    : ^^^
 >x : number
 >  : ^^^^^^
 >y : any
+>  : ^^^
 >z : any
+>  : ^^^
 
 foo((x,y,z)=>{return x+y+z;});
 >foo((x,y,z)=>{return x+y+z;}) : any
+>                              : ^^^
 >foo : (x: any) => any
 >    : ^ ^^   ^^^^^^^^
 >(x,y,z)=>{return x+y+z;} : (x: any, y: any, z: any) => any
 >                         : ^ ^^^^^^^ ^^^^^^^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 >z : any
+>  : ^^^
 >x+y+z : any
+>      : ^^^
 >x+y : any
+>    : ^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 >z : any
+>  : ^^^
 
 foo((x,y:number,z)=>{return x+y+z;});
 >foo((x,y:number,z)=>{return x+y+z;}) : any
+>                                     : ^^^
 >foo : (x: any) => any
 >    : ^ ^^   ^^^^^^^^
 >(x,y:number,z)=>{return x+y+z;} : (x: any, y: number, z: any) => any
 >                                : ^ ^^^^^^^ ^^      ^^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >y : number
 >  : ^^^^^^
 >z : any
+>  : ^^^
 >x+y+z : any
+>      : ^^^
 >x+y : any
+>    : ^^^
 >x : any
+>  : ^^^
 >y : number
 >  : ^^^^^^
 >z : any
+>  : ^^^
 
 foo((x,y:number,z:number)=>{return x+y+z;});
 >foo((x,y:number,z:number)=>{return x+y+z;}) : any
+>                                            : ^^^
 >foo : (x: any) => any
 >    : ^ ^^   ^^^^^^^^
 >(x,y:number,z:number)=>{return x+y+z;} : (x: any, y: number, z: number) => any
 >                                       : ^ ^^^^^^^ ^^      ^^ ^^      ^^^^^^^^
 >x : any
+>  : ^^^
 >y : number
 >  : ^^^^^^
 >z : number
 >  : ^^^^^^
 >x+y+z : any
+>      : ^^^
 >x+y : any
+>    : ^^^
 >x : any
+>  : ^^^
 >y : number
 >  : ^^^^^^
 >z : number
@@ -82,23 +113,31 @@ foo((x,y:number,z:number)=>{return x+y+z;});
 
 foo((x,y,z:number)=>{return x+y+z;});
 >foo((x,y,z:number)=>{return x+y+z;}) : any
+>                                     : ^^^
 >foo : (x: any) => any
 >    : ^ ^^   ^^^^^^^^
 >(x,y,z:number)=>{return x+y+z;} : (x: any, y: any, z: number) => any
 >                                : ^ ^^^^^^^ ^^^^^^^ ^^      ^^^^^^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 >z : number
 >  : ^^^^^^
 >x+y+z : any
+>      : ^^^
 >x+y : any
+>    : ^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 >z : number
 >  : ^^^^^^
 
 foo(()=>{return 0;});
 >foo(()=>{return 0;}) : any
+>                     : ^^^
 >foo : (x: any) => any
 >    : ^ ^^   ^^^^^^^^
 >()=>{return 0;} : () => number
@@ -108,6 +147,7 @@ foo(()=>{return 0;});
 
 foo((x:number,y,z)=>x+y+z);
 >foo((x:number,y,z)=>x+y+z) : any
+>                           : ^^^
 >foo : (x: any) => any
 >    : ^ ^^   ^^^^^^^^
 >(x:number,y,z)=>x+y+z : (x: number, y: any, z: any) => any
@@ -115,60 +155,87 @@ foo((x:number,y,z)=>x+y+z);
 >x : number
 >  : ^^^^^^
 >y : any
+>  : ^^^
 >z : any
+>  : ^^^
 >x+y+z : any
+>      : ^^^
 >x+y : any
+>    : ^^^
 >x : number
 >  : ^^^^^^
 >y : any
+>  : ^^^
 >z : any
+>  : ^^^
 
 foo((x,y,z)=>x+y+z);
 >foo((x,y,z)=>x+y+z) : any
+>                    : ^^^
 >foo : (x: any) => any
 >    : ^ ^^   ^^^^^^^^
 >(x,y,z)=>x+y+z : (x: any, y: any, z: any) => any
 >               : ^ ^^^^^^^ ^^^^^^^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 >z : any
+>  : ^^^
 >x+y+z : any
+>      : ^^^
 >x+y : any
+>    : ^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 >z : any
+>  : ^^^
 
 foo((x,y:number,z)=>{return x+y+z;});
 >foo((x,y:number,z)=>{return x+y+z;}) : any
+>                                     : ^^^
 >foo : (x: any) => any
 >    : ^ ^^   ^^^^^^^^
 >(x,y:number,z)=>{return x+y+z;} : (x: any, y: number, z: any) => any
 >                                : ^ ^^^^^^^ ^^      ^^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >y : number
 >  : ^^^^^^
 >z : any
+>  : ^^^
 >x+y+z : any
+>      : ^^^
 >x+y : any
+>    : ^^^
 >x : any
+>  : ^^^
 >y : number
 >  : ^^^^^^
 >z : any
+>  : ^^^
 
 foo((x,y:number,z:number)=>{return x+y+z;});
 >foo((x,y:number,z:number)=>{return x+y+z;}) : any
+>                                            : ^^^
 >foo : (x: any) => any
 >    : ^ ^^   ^^^^^^^^
 >(x,y:number,z:number)=>{return x+y+z;} : (x: any, y: number, z: number) => any
 >                                       : ^ ^^^^^^^ ^^      ^^ ^^      ^^^^^^^^
 >x : any
+>  : ^^^
 >y : number
 >  : ^^^^^^
 >z : number
 >  : ^^^^^^
 >x+y+z : any
+>      : ^^^
 >x+y : any
+>    : ^^^
 >x : any
+>  : ^^^
 >y : number
 >  : ^^^^^^
 >z : number
@@ -176,23 +243,31 @@ foo((x,y:number,z:number)=>{return x+y+z;});
 
 foo((x,y,z:number)=>{return x+y+z;});
 >foo((x,y,z:number)=>{return x+y+z;}) : any
+>                                     : ^^^
 >foo : (x: any) => any
 >    : ^ ^^   ^^^^^^^^
 >(x,y,z:number)=>{return x+y+z;} : (x: any, y: any, z: number) => any
 >                                : ^ ^^^^^^^ ^^^^^^^ ^^      ^^^^^^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 >z : number
 >  : ^^^^^^
 >x+y+z : any
+>      : ^^^
 >x+y : any
+>    : ^^^
 >x : any
+>  : ^^^
 >y : any
+>  : ^^^
 >z : number
 >  : ^^^^^^
 
 foo(()=>{return 0;});
 >foo(()=>{return 0;}) : any
+>                     : ^^^
 >foo : (x: any) => any
 >    : ^ ^^   ^^^^^^^^
 >()=>{return 0;} : () => number
@@ -203,6 +278,7 @@ foo(()=>{return 0;});
 
 foo(((x) => x));
 >foo(((x) => x)) : any
+>                : ^^^
 >foo : (x: any) => any
 >    : ^ ^^   ^^^^^^^^
 >((x) => x) : (x: any) => any
@@ -210,19 +286,25 @@ foo(((x) => x));
 >(x) => x : (x: any) => any
 >         : ^ ^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >x : any
+>  : ^^^
 
 foo(x => x*x);
 >foo(x => x*x) : any
+>              : ^^^
 >foo : (x: any) => any
 >    : ^ ^^   ^^^^^^^^
 >x => x*x : (x: any) => number
 >         : ^ ^^^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >x*x : number
 >    : ^^^^^^
 >x : any
+>  : ^^^
 >x : any
+>  : ^^^
 
 var y = x => x*x;
 >y : (x: any) => number
@@ -230,10 +312,13 @@ var y = x => x*x;
 >x => x*x : (x: any) => number
 >         : ^ ^^^^^^^^^^^^^^^^
 >x : any
+>  : ^^^
 >x*x : number
 >    : ^^^^^^
 >x : any
+>  : ^^^
 >x : any
+>  : ^^^
 
 var z = (x:number) => x*x;
 >z : (x: number) => number
@@ -273,17 +358,21 @@ function ternaryTest(isWhile:boolean) {
 >function (n) { return n > 0; } : (n: any) => boolean
 >                               : ^ ^^^^^^^^^^^^^^^^^
 >n : any
+>  : ^^^
 >n > 0 : boolean
 >      : ^^^^^^^
 >n : any
+>  : ^^^
 >0 : 0
 >  : ^
 >function (n) { return n === 0; } : (n: any) => boolean
 >                                 : ^ ^^^^^^^^^^^^^^^^^
 >n : any
+>  : ^^^
 >n === 0 : boolean
 >        : ^^^^^^^
 >n : any
+>  : ^^^
 >0 : 0
 >  : ^
 
@@ -293,9 +382,11 @@ declare function setTimeout(expression: any, msec?: number, language?: any): num
 >setTimeout : { (handler: TimerHandler, timeout?: number, ...arguments: any[]): number; (expression: any, msec?: number, language?: any): number; }
 >           : ^^^       ^^            ^^       ^^^      ^^^^^         ^^     ^^^      ^^^          ^^   ^^    ^^^      ^^        ^^^   ^^^      ^^^
 >expression : any
->msec : number
->     : ^^^^^^
+>           : ^^^
+>msec : number | undefined
+>     : ^^^^^^^^^^^^^^^^^^
 >language : any
+>         : ^^^
 
 var messenger = {
 >messenger : { message: string; start: () => void; }
@@ -322,16 +413,18 @@ var messenger = {
 >           : ^^^       ^^            ^^       ^^^      ^^^^^         ^^     ^^^      ^^^          ^^   ^^    ^^^      ^^        ^^^   ^^^      ^^^
 >() => { this.message.toString(); } : () => void
 >                                   : ^^^^^^^^^^
->this.message.toString() : any
->this.message.toString : any
->this.message : any
->             : ^^^
->this : any
->     : ^^^
->message : any
->        : ^^^
->toString : any
->         : ^^^
+>this.message.toString() : string
+>                        : ^^^^^^
+>this.message.toString : () => string
+>                      : ^^^^^^      
+>this.message : string
+>             : ^^^^^^
+>this : { message: string; start: () => void; }
+>     : ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>message : string
+>        : ^^^^^^
+>toString : () => string
+>         : ^^^^^^      
 >3000 : 3000
 >     : ^^^^
     }

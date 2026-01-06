@@ -1,7 +1,8 @@
 lambdaPropSelf.ts(21,13): error TS2331: 'this' cannot be referenced in a module or namespace body.
+lambdaPropSelf.ts(21,13): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
 
 
-==== lambdaPropSelf.ts (1 errors) ====
+==== lambdaPropSelf.ts (2 errors) ====
     declare var ko: any;
     
     class Person {
@@ -25,5 +26,7 @@ lambdaPropSelf.ts(21,13): error TS2331: 'this' cannot be referenced in a module 
         var x = this;
                 ~~~~
 !!! error TS2331: 'this' cannot be referenced in a module or namespace body.
+                ~~~~
+!!! error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
     }
     

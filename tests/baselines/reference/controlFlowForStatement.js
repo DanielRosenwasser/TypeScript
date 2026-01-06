@@ -45,6 +45,7 @@ function f() {
 
 
 //// [controlFlowForStatement.js]
+"use strict";
 var cond;
 function a() {
     var x;

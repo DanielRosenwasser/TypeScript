@@ -42,6 +42,7 @@ module Generic {
 }
 
 //// [staticPropertyNotInClassType.js]
+"use strict";
 var NonGeneric;
 (function (NonGeneric) {
     var C = /** @class */ (function () {

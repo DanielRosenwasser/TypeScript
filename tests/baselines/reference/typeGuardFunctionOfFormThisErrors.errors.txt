@@ -10,11 +10,17 @@ typeGuardFunctionOfFormThisErrors.ts(26,1): error TS2322: Type '() => this is Le
 typeGuardFunctionOfFormThisErrors.ts(27,1): error TS2322: Type '() => this is FollowerGuard' is not assignable to type '() => this is LeadGuard'.
   Type predicate 'this is FollowerGuard' is not assignable to 'this is LeadGuard'.
     Property 'lead' is missing in type 'FollowerGuard' but required in type 'LeadGuard'.
+typeGuardFunctionOfFormThisErrors.ts(34,18): error TS2454: Variable 'c' is used before being assigned.
+typeGuardFunctionOfFormThisErrors.ts(35,5): error TS2454: Variable 'c' is used before being assigned.
+typeGuardFunctionOfFormThisErrors.ts(38,5): error TS2454: Variable 'c' is used before being assigned.
+typeGuardFunctionOfFormThisErrors.ts(43,25): error TS2454: Variable 'c' is used before being assigned.
+typeGuardFunctionOfFormThisErrors.ts(44,5): error TS2454: Variable 'c' is used before being assigned.
+typeGuardFunctionOfFormThisErrors.ts(48,5): error TS2454: Variable 'c' is used before being assigned.
 typeGuardFunctionOfFormThisErrors.ts(55,7): error TS2339: Property 'follow' does not exist on type 'RoyalGuard'.
 typeGuardFunctionOfFormThisErrors.ts(58,7): error TS2339: Property 'lead' does not exist on type 'RoyalGuard'.
 
 
-==== typeGuardFunctionOfFormThisErrors.ts (6 errors) ====
+==== typeGuardFunctionOfFormThisErrors.ts (12 errors) ====
     class RoyalGuard {
         isLeader(): this is LeadGuard {
             return this instanceof LeadGuard;
@@ -69,20 +75,32 @@ typeGuardFunctionOfFormThisErrors.ts(58,7): error TS2339: Property 'lead' does n
     
     let c: number | number[];
     if (invalidGuard(c)) {
+                     ~
+!!! error TS2454: Variable 'c' is used before being assigned.
         c;
+        ~
+!!! error TS2454: Variable 'c' is used before being assigned.
     }
     else {
         c;
+        ~
+!!! error TS2454: Variable 'c' is used before being assigned.
     }
     
     let holder = {invalidGuard};
     
     if (holder.invalidGuard(c)) {
+                            ~
+!!! error TS2454: Variable 'c' is used before being assigned.
         c;
+        ~
+!!! error TS2454: Variable 'c' is used before being assigned.
         holder;
     }
     else {
         c;
+        ~
+!!! error TS2454: Variable 'c' is used before being assigned.
         holder;
     }
     

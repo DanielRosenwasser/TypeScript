@@ -1,8 +1,11 @@
+innerTypeCheckOfLambdaArgument.ts(1,35): error TS7006: Parameter 'n' implicitly has an 'any' type.
 innerTypeCheckOfLambdaArgument.ts(10,7): error TS2322: Type 'number' is not assignable to type 'string'.
 
 
-==== innerTypeCheckOfLambdaArgument.ts (1 errors) ====
+==== innerTypeCheckOfLambdaArgument.ts (2 errors) ====
     function takesCallback(callback: (n) =>any) {
+                                      ~
+!!! error TS7006: Parameter 'n' implicitly has an 'any' type.
     
     }
      
