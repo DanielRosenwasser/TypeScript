@@ -1,34 +1,34 @@
 Search string "is used before being assigned" found in diffs for 484 file(s):
 
- - [ ] tests/baselines/reference/ES5For-of7.errors.txt
- - [ ] tests/baselines/reference/ES5For-ofTypeCheck11.errors.txt
- - [ ] tests/baselines/reference/ES5For-ofTypeCheck14.errors.txt
- - [ ] tests/baselines/reference/ES5For-ofTypeCheck7.errors.txt
- - [ ] tests/baselines/reference/ES5For-ofTypeCheck8.errors.txt
- - [ ] tests/baselines/reference/ES5For-ofTypeCheck9.errors.txt
- - [ ] tests/baselines/reference/ES5SymbolProperty5.errors.txt
- - [ ] tests/baselines/reference/additionOperatorWithInvalidOperands.errors.txt
- - [ ] tests/baselines/reference/additionOperatorWithNullValueAndInvalidOperator.errors.txt
- - [ ] tests/baselines/reference/additionOperatorWithNullValueAndValidOperator.errors.txt
- - [ ] tests/baselines/reference/additionOperatorWithTypeParameter.errors.txt
- - [ ] tests/baselines/reference/additionOperatorWithUndefinedValueAndInvalidOperands.errors.txt
- - [ ] tests/baselines/reference/additionOperatorWithUndefinedValueAndValidOperator.errors.txt
- - [ ] tests/baselines/reference/aliasOnMergedModuleInterface.errors.txt
- - [ ] tests/baselines/reference/aliasUsageInOrExpression.errors.txt
- - [ ] tests/baselines/reference/arithmeticOperatorWithInvalidOperands.errors.txt
- - [ ] tests/baselines/reference/arithmeticOperatorWithNullValueAndInvalidOperands.errors.txt
- - [ ] tests/baselines/reference/arithmeticOperatorWithNullValueAndValidOperands.errors.txt
- - [ ] tests/baselines/reference/arithmeticOperatorWithTypeParameter.errors.txt
- - [ ] tests/baselines/reference/arithmeticOperatorWithUndefinedValueAndInvalidOperands.errors.txt
- - [ ] tests/baselines/reference/arithmeticOperatorWithUndefinedValueAndValidOperands.errors.txt
- - [ ] tests/baselines/reference/arityAndOrderCompatibility01.errors.txt
- - [ ] tests/baselines/reference/arrayLiteralAndArrayConstructorEquivalence1.errors.txt
- - [ ] tests/baselines/reference/arraySigChecking.errors.txt
- - [ ] tests/baselines/reference/asiPreventsParsingAsInterface05.errors.txt
- - [ ] tests/baselines/reference/assignFromBooleanInterface.errors.txt
- - [ ] tests/baselines/reference/assignFromBooleanInterface2.errors.txt
- - [ ] tests/baselines/reference/assignFromNumberInterface.errors.txt
- - [ ] tests/baselines/reference/assignFromNumberInterface2.errors.txt
+ - [x] tests/baselines/reference/ES5For-of7.errors.txt
+ - [x] tests/baselines/reference/ES5For-ofTypeCheck11.errors.txt
+ - [x] tests/baselines/reference/ES5For-ofTypeCheck14.errors.txt
+ - [x] tests/baselines/reference/ES5For-ofTypeCheck7.errors.txt
+ - [x] tests/baselines/reference/ES5For-ofTypeCheck8.errors.txt
+ - [x] tests/baselines/reference/ES5For-ofTypeCheck9.errors.txt
+ - [x] tests/baselines/reference/ES5SymbolProperty5.errors.txt
+ - [x] tests/baselines/reference/additionOperatorWithInvalidOperands.errors.txt
+ - [x] tests/baselines/reference/additionOperatorWithNullValueAndInvalidOperator.errors.txt
+ - [x] tests/baselines/reference/additionOperatorWithNullValueAndValidOperator.errors.txt
+ - [x] tests/baselines/reference/additionOperatorWithTypeParameter.errors.txt
+ - [x] tests/baselines/reference/additionOperatorWithUndefinedValueAndInvalidOperands.errors.txt
+ - [x] tests/baselines/reference/additionOperatorWithUndefinedValueAndValidOperator.errors.txt
+ - [x] tests/baselines/reference/aliasOnMergedModuleInterface.errors.txt
+ - [x] tests/baselines/reference/aliasUsageInOrExpression.errors.txt
+ - [x] tests/baselines/reference/arithmeticOperatorWithInvalidOperands.errors.txt
+ - [x] tests/baselines/reference/arithmeticOperatorWithNullValueAndInvalidOperands.errors.txt
+ - [x] tests/baselines/reference/arithmeticOperatorWithNullValueAndValidOperands.errors.txt
+ - [x] tests/baselines/reference/arithmeticOperatorWithTypeParameter.errors.txt
+ - [x] tests/baselines/reference/arithmeticOperatorWithUndefinedValueAndInvalidOperands.errors.txt
+ - [x] tests/baselines/reference/arithmeticOperatorWithUndefinedValueAndValidOperands.errors.txt
+ - [x] tests/baselines/reference/arityAndOrderCompatibility01.errors.txt
+ - [x] tests/baselines/reference/arrayLiteralAndArrayConstructorEquivalence1.errors.txt
+ - [x] tests/baselines/reference/arraySigChecking.errors.txt
+ - [x] tests/baselines/reference/asiPreventsParsingAsInterface05.errors.txt
+ - [x] tests/baselines/reference/assignFromBooleanInterface.errors.txt
+ - [x] tests/baselines/reference/assignFromBooleanInterface2.errors.txt
+ - [x] tests/baselines/reference/assignFromNumberInterface.errors.txt
+ - [x] tests/baselines/reference/assignFromNumberInterface2.errors.txt
  - [ ] tests/baselines/reference/assignFromStringInterface.errors.txt
  - [ ] tests/baselines/reference/assignFromStringInterface2.errors.txt
  - [ ] tests/baselines/reference/assigningFromObjectToAnythingElse.errors.txt
