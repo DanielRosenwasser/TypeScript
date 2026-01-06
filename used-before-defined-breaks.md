@@ -364,35 +364,35 @@ Search string "is used before being assigned" found in diffs for 484 file(s):
  - [x] tests/baselines/reference/protectedClassPropertyAccessibleWithinSubclass2.errors.txt
  - [x] tests/baselines/reference/protectedInstanceMemberAccessibility.errors.txt
  - [x] tests/baselines/reference/protectedMembers.errors.txt
- - [ ] tests/baselines/reference/prototypePropertyAssignmentMergeAcrossFiles2.errors.txt
- - [ ] tests/baselines/reference/qualify.errors.txt
- - [ ] tests/baselines/reference/readonlyMembers.errors.txt
- - [ ] tests/baselines/reference/resolvingClassDeclarationWhenInBaseTypeResolution.errors.txt
- - [ ] tests/baselines/reference/restElementWithInitializer1.errors.txt
- - [ ] tests/baselines/reference/restElementWithInitializer2.errors.txt
- - [ ] tests/baselines/reference/restInvalidArgumentType.errors.txt
- - [ ] tests/baselines/reference/scannerS7.2_A1.5_T2.errors.txt
- - [ ] tests/baselines/reference/scopeResolutionIdentifiers.errors.txt
- - [ ] tests/baselines/reference/spreadInvalidArgumentType.errors.txt
- - [ ] tests/baselines/reference/staticMemberExportAccess.errors.txt
- - [ ] tests/baselines/reference/strictTupleLength.errors.txt
- - [ ] tests/baselines/reference/stringIndexerAssignments1.errors.txt
- - [ ] tests/baselines/reference/stringIndexerAssignments2.errors.txt
- - [ ] tests/baselines/reference/stringLiteralsWithEqualityChecks01.errors.txt
- - [ ] tests/baselines/reference/stringLiteralsWithEqualityChecks02.errors.txt
- - [ ] tests/baselines/reference/stringLiteralsWithEqualityChecks03.errors.txt
- - [ ] tests/baselines/reference/stringLiteralsWithEqualityChecks04.errors.txt
- - [ ] tests/baselines/reference/stringLiteralsWithSwitchStatements01.errors.txt
- - [ ] tests/baselines/reference/stringLiteralsWithSwitchStatements02.errors.txt
- - [ ] tests/baselines/reference/stringLiteralsWithSwitchStatements03.errors.txt
- - [ ] tests/baselines/reference/stringLiteralsWithSwitchStatements04.errors.txt
- - [ ] tests/baselines/reference/subtypingWithObjectMembersOptionality2.errors.txt
- - [ ] tests/baselines/reference/symbolProperty17.errors.txt
- - [ ] tests/baselines/reference/symbolType15.errors.txt
- - [ ] tests/baselines/reference/taggedTemplateStringsWithIncompatibleTypedTags.errors.txt
- - [ ] tests/baselines/reference/taggedTemplateStringsWithIncompatibleTypedTagsES6.errors.txt
- - [ ] tests/baselines/reference/taggedTemplateWithConstructableTag02.errors.txt
- - [ ] tests/baselines/reference/thisBinding2.errors.txt
+ - [x] tests/baselines/reference/prototypePropertyAssignmentMergeAcrossFiles2.errors.txt
+ - [x] tests/baselines/reference/qualify.errors.txt
+ - [x] tests/baselines/reference/readonlyMembers.errors.txt
+ - [x] tests/baselines/reference/resolvingClassDeclarationWhenInBaseTypeResolution.errors.txt
+ - [x] tests/baselines/reference/restElementWithInitializer1.errors.txt
+ - [x] tests/baselines/reference/restElementWithInitializer2.errors.txt
+ - [x] tests/baselines/reference/restInvalidArgumentType.errors.txt
+ - [x] tests/baselines/reference/scannerS7.2_A1.5_T2.errors.txt
+ - [x] tests/baselines/reference/scopeResolutionIdentifiers.errors.txt
+ - [x] tests/baselines/reference/spreadInvalidArgumentType.errors.txt
+ - [x] tests/baselines/reference/staticMemberExportAccess.errors.txt
+ - [x] tests/baselines/reference/strictTupleLength.errors.txt
+ - [x] tests/baselines/reference/stringIndexerAssignments1.errors.txt
+ - [x] tests/baselines/reference/stringIndexerAssignments2.errors.txt
+ - [x] tests/baselines/reference/stringLiteralsWithEqualityChecks01.errors.txt
+ - [x] tests/baselines/reference/stringLiteralsWithEqualityChecks02.errors.txt
+ - [x] tests/baselines/reference/stringLiteralsWithEqualityChecks03.errors.txt
+ - [x] tests/baselines/reference/stringLiteralsWithEqualityChecks04.errors.txt
+ - [x] tests/baselines/reference/stringLiteralsWithSwitchStatements01.errors.txt
+ - [x] tests/baselines/reference/stringLiteralsWithSwitchStatements02.errors.txt
+ - [x] tests/baselines/reference/stringLiteralsWithSwitchStatements03.errors.txt
+ - [x] tests/baselines/reference/stringLiteralsWithSwitchStatements04.errors.txt
+ - [x] tests/baselines/reference/subtypingWithObjectMembersOptionality2.errors.txt
+ - [x] tests/baselines/reference/symbolProperty17.errors.txt
+ - [x] tests/baselines/reference/symbolType15.errors.txt
+ - [x] tests/baselines/reference/taggedTemplateStringsWithIncompatibleTypedTags.errors.txt
+ - [x] tests/baselines/reference/taggedTemplateStringsWithIncompatibleTypedTagsES6.errors.txt
+ - [x] tests/baselines/reference/taggedTemplateWithConstructableTag02.errors.txt
+ - [x] tests/baselines/reference/thisBinding2.errors.txt
  - [ ] tests/baselines/reference/thisTypeInFunctions.errors.txt
  - [ ] tests/baselines/reference/thisTypeInFunctionsNegative.errors.txt
  - [ ] tests/baselines/reference/tsxElementResolution10.errors.txt
