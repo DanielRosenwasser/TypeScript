@@ -96,88 +96,88 @@ Search string "is used before being assigned" found in diffs for 484 file(s):
  - [x] tests/baselines/reference/callSignaturesWithParameterInitializers2.errors.txt
  - [x] tests/baselines/reference/capturedLetConstInLoop5.errors.txt
  - [x] tests/baselines/reference/capturedLetConstInLoop5_ES6.errors.txt
- - [ ] tests/baselines/reference/classExtendingNonConstructor.errors.txt
- - [ ] tests/baselines/reference/classExtendsEveryObjectType.errors.txt
- - [ ] tests/baselines/reference/classImplementsClass2.errors.txt
- - [ ] tests/baselines/reference/classImplementsClass4.errors.txt
- - [ ] tests/baselines/reference/classImplementsClass5.errors.txt
- - [ ] tests/baselines/reference/classImplementsClass6.errors.txt
- - [ ] tests/baselines/reference/classPropertyAsPrivate.errors.txt
- - [ ] tests/baselines/reference/classPropertyAsProtected.errors.txt
- - [ ] tests/baselines/reference/classSideInheritance1.errors.txt
- - [ ] tests/baselines/reference/commaOperatorInvalidAssignmentType.errors.txt
- - [ ] tests/baselines/reference/commaOperatorOtherInvalidOperation.errors.txt
- - [ ] tests/baselines/reference/commaOperatorWithoutOperand.errors.txt
- - [ ] tests/baselines/reference/comparisonOperatorWithIdenticalPrimitiveType.errors.txt
- - [ ] tests/baselines/reference/comparisonOperatorWithNoRelationshipObjectsOnCallSignature.errors.txt
- - [ ] tests/baselines/reference/comparisonOperatorWithNoRelationshipObjectsOnConstructorSignature.errors.txt
- - [ ] tests/baselines/reference/comparisonOperatorWithNoRelationshipObjectsOnIndexSignature.errors.txt
- - [ ] tests/baselines/reference/comparisonOperatorWithNoRelationshipObjectsOnOptionalProperty.errors.txt
- - [ ] tests/baselines/reference/comparisonOperatorWithNoRelationshipObjectsOnProperty.errors.txt
- - [ ] tests/baselines/reference/comparisonOperatorWithNoRelationshipPrimitiveType.errors.txt
- - [ ] tests/baselines/reference/comparisonOperatorWithOneOperandIsNull.errors.txt
- - [ ] tests/baselines/reference/compoundAdditionAssignmentLHSCanBeAssigned.errors.txt
- - [ ] tests/baselines/reference/compoundAdditionAssignmentLHSCannotBeAssigned.errors.txt
- - [ ] tests/baselines/reference/compoundAdditionAssignmentWithInvalidOperands.errors.txt
- - [ ] tests/baselines/reference/compoundArithmeticAssignmentLHSCanBeAssigned.errors.txt
- - [ ] tests/baselines/reference/compoundArithmeticAssignmentWithInvalidOperands.errors.txt
- - [ ] tests/baselines/reference/compoundExponentiationAssignmentLHSCanBeAssigned1.errors.txt
- - [ ] tests/baselines/reference/compoundExponentiationAssignmentLHSCannotBeAssigned.errors.txt
- - [ ] tests/baselines/reference/computedPropertyNames51_ES5.errors.txt
- - [ ] tests/baselines/reference/computedPropertyNames51_ES6.errors.txt
- - [ ] tests/baselines/reference/computedPropertyNames5_ES5.errors.txt
- - [ ] tests/baselines/reference/computedPropertyNames5_ES6.errors.txt
- - [ ] tests/baselines/reference/computedPropertyNames6_ES5.errors.txt
- - [ ] tests/baselines/reference/computedPropertyNames6_ES6.errors.txt
- - [ ] tests/baselines/reference/computedPropertyNames8_ES5.errors.txt
- - [ ] tests/baselines/reference/computedPropertyNames8_ES6.errors.txt
- - [ ] tests/baselines/reference/conditionalOperatorConditionIsNumberType.errors.txt
- - [ ] tests/baselines/reference/conditionalOperatorConditionIsObjectType.errors.txt
- - [ ] tests/baselines/reference/conditionalOperatorConditoinIsAnyType.errors.txt
- - [ ] tests/baselines/reference/conditionalOperatorConditoinIsStringType.errors.txt
- - [ ] tests/baselines/reference/conditionalOperatorWithoutIdenticalBCT.errors.txt
- - [ ] tests/baselines/reference/constDeclarations-useBeforeDefinition.errors.txt
- - [ ] tests/baselines/reference/constraints0.errors.txt
- - [ ] tests/baselines/reference/constructSignatureAssignabilityInInheritance.errors.txt
- - [ ] tests/baselines/reference/constructSignaturesWithOverloads2.errors.txt
- - [ ] tests/baselines/reference/constructorAsType.errors.txt
- - [ ] tests/baselines/reference/constructorParameterProperties.errors.txt
- - [ ] tests/baselines/reference/constructorParameterProperties2.errors.txt
- - [ ] tests/baselines/reference/contextualSignatureInstatiationContravariance.errors.txt
- - [ ] tests/baselines/reference/contextualTypeWithUnionTypeObjectLiteral.errors.txt
- - [ ] tests/baselines/reference/contextualTyping.errors.txt
- - [ ] tests/baselines/reference/contextualTypingOfGenericFunctionTypedArguments1.errors.txt
- - [ ] tests/baselines/reference/contextualTypingWithFixedTypeParameters1.errors.txt
- - [ ] tests/baselines/reference/controlFlowForStatement.errors.txt
- - [ ] tests/baselines/reference/declarationMapsWithoutDeclaration.errors.txt
- - [ ] tests/baselines/reference/declarationsAndAssignments.errors.txt
- - [ ] tests/baselines/reference/decrementOperatorWithAnyOtherTypeInvalidOperations.errors.txt
- - [ ] tests/baselines/reference/decrementOperatorWithNumberTypeInvalidOperations.errors.txt
- - [ ] tests/baselines/reference/decrementOperatorWithUnsupportedBooleanType.errors.txt
- - [ ] tests/baselines/reference/decrementOperatorWithUnsupportedStringType.errors.txt
- - [ ] tests/baselines/reference/deleteOperatorWithAnyOtherType.errors.txt
- - [ ] tests/baselines/reference/deleteOperatorWithBooleanType.errors.txt
- - [ ] tests/baselines/reference/deleteOperatorWithNumberType.errors.txt
- - [ ] tests/baselines/reference/deleteOperatorWithStringType.errors.txt
- - [ ] tests/baselines/reference/derivedClassTransitivity.errors.txt
- - [ ] tests/baselines/reference/derivedClassTransitivity2.errors.txt
- - [ ] tests/baselines/reference/derivedClassTransitivity3.errors.txt
- - [ ] tests/baselines/reference/derivedClassTransitivity4.errors.txt
- - [ ] tests/baselines/reference/derivedClassWithAny.errors.txt
- - [ ] tests/baselines/reference/derivedGenericClassWithAny.errors.txt
- - [ ] tests/baselines/reference/derivedInterfaceCallSignature.errors.txt
- - [ ] tests/baselines/reference/dynamicNamesErrors.errors.txt
- - [ ] tests/baselines/reference/elaboratedErrors.errors.txt
- - [ ] tests/baselines/reference/enumAssignmentCompat3.errors.txt
- - [ ] tests/baselines/reference/enumAssignmentCompat5.errors.txt
- - [ ] tests/baselines/reference/errorElaboration.errors.txt
- - [ ] tests/baselines/reference/errorMessageOnObjectLiteralType.errors.txt
- - [ ] tests/baselines/reference/errorWithSameNameType.errors.txt
- - [ ] tests/baselines/reference/errorWithTruncatedType.errors.txt
- - [ ] tests/baselines/reference/exponentiationOperatorWithInvalidOperands.errors.txt
- - [ ] tests/baselines/reference/exponentiationOperatorWithNullValueAndInvalidOperands.errors.txt
- - [ ] tests/baselines/reference/exponentiationOperatorWithNullValueAndValidOperands.errors.txt
- - [ ] tests/baselines/reference/exponentiationOperatorWithTypeParameter.errors.txt
+ - [x] tests/baselines/reference/classExtendingNonConstructor.errors.txt
+ - [x] tests/baselines/reference/classExtendsEveryObjectType.errors.txt
+ - [x] tests/baselines/reference/classImplementsClass2.errors.txt
+ - [x] tests/baselines/reference/classImplementsClass4.errors.txt
+ - [x] tests/baselines/reference/classImplementsClass5.errors.txt
+ - [x] tests/baselines/reference/classImplementsClass6.errors.txt
+ - [x] tests/baselines/reference/classPropertyAsPrivate.errors.txt
+ - [x] tests/baselines/reference/classPropertyAsProtected.errors.txt
+ - [x] tests/baselines/reference/classSideInheritance1.errors.txt
+ - [x] tests/baselines/reference/commaOperatorInvalidAssignmentType.errors.txt
+ - [x] tests/baselines/reference/commaOperatorOtherInvalidOperation.errors.txt
+ - [x] tests/baselines/reference/commaOperatorWithoutOperand.errors.txt
+ - [x] tests/baselines/reference/comparisonOperatorWithIdenticalPrimitiveType.errors.txt
+ - [x] tests/baselines/reference/comparisonOperatorWithNoRelationshipObjectsOnCallSignature.errors.txt
+ - [x] tests/baselines/reference/comparisonOperatorWithNoRelationshipObjectsOnConstructorSignature.errors.txt
+ - [x] tests/baselines/reference/comparisonOperatorWithNoRelationshipObjectsOnIndexSignature.errors.txt
+ - [x] tests/baselines/reference/comparisonOperatorWithNoRelationshipObjectsOnOptionalProperty.errors.txt
+ - [x] tests/baselines/reference/comparisonOperatorWithNoRelationshipObjectsOnProperty.errors.txt
+ - [x] tests/baselines/reference/comparisonOperatorWithNoRelationshipPrimitiveType.errors.txt
+ - [x] tests/baselines/reference/comparisonOperatorWithOneOperandIsNull.errors.txt
+ - [x] tests/baselines/reference/compoundAdditionAssignmentLHSCanBeAssigned.errors.txt
+ - [x] tests/baselines/reference/compoundAdditionAssignmentLHSCannotBeAssigned.errors.txt
+ - [x] tests/baselines/reference/compoundAdditionAssignmentWithInvalidOperands.errors.txt
+ - [x] tests/baselines/reference/compoundArithmeticAssignmentLHSCanBeAssigned.errors.txt
+ - [x] tests/baselines/reference/compoundArithmeticAssignmentWithInvalidOperands.errors.txt
+ - [x] tests/baselines/reference/compoundExponentiationAssignmentLHSCanBeAssigned1.errors.txt
+ - [x] tests/baselines/reference/compoundExponentiationAssignmentLHSCannotBeAssigned.errors.txt
+ - [x] tests/baselines/reference/computedPropertyNames51_ES5.errors.txt
+ - [x] tests/baselines/reference/computedPropertyNames51_ES6.errors.txt
+ - [x] tests/baselines/reference/computedPropertyNames5_ES5.errors.txt
+ - [x] tests/baselines/reference/computedPropertyNames5_ES6.errors.txt
+ - [x] tests/baselines/reference/computedPropertyNames6_ES5.errors.txt
+ - [x] tests/baselines/reference/computedPropertyNames6_ES6.errors.txt
+ - [x] tests/baselines/reference/computedPropertyNames8_ES5.errors.txt
+ - [x] tests/baselines/reference/computedPropertyNames8_ES6.errors.txt
+ - [x] tests/baselines/reference/conditionalOperatorConditionIsNumberType.errors.txt
+ - [x] tests/baselines/reference/conditionalOperatorConditionIsObjectType.errors.txt
+ - [x] tests/baselines/reference/conditionalOperatorConditoinIsAnyType.errors.txt
+ - [x] tests/baselines/reference/conditionalOperatorConditoinIsStringType.errors.txt
+ - [x] tests/baselines/reference/conditionalOperatorWithoutIdenticalBCT.errors.txt
+ - [ ] tests/baselines/reference/constDeclarations-useBeforeDefinition.errors.txt !!!
+ - [x] tests/baselines/reference/constraints0.errors.txt
+ - [x] tests/baselines/reference/constructSignatureAssignabilityInInheritance.errors.txt
+ - [x] tests/baselines/reference/constructSignaturesWithOverloads2.errors.txt
+ - [x] tests/baselines/reference/constructorAsType.errors.txt
+ - [x] tests/baselines/reference/constructorParameterProperties.errors.txt
+ - [x] tests/baselines/reference/constructorParameterProperties2.errors.txt
+ - [x] tests/baselines/reference/contextualSignatureInstatiationContravariance.errors.txt
+ - [x] tests/baselines/reference/contextualTypeWithUnionTypeObjectLiteral.errors.txt
+ - [x] tests/baselines/reference/contextualTyping.errors.txt
+ - [x] tests/baselines/reference/contextualTypingOfGenericFunctionTypedArguments1.errors.txt
+ - [x] tests/baselines/reference/contextualTypingWithFixedTypeParameters1.errors.txt
+ - [x] tests/baselines/reference/controlFlowForStatement.errors.txt
+ - [x] tests/baselines/reference/declarationMapsWithoutDeclaration.errors.txt
+ - [x] tests/baselines/reference/declarationsAndAssignments.errors.txt
+ - [x] tests/baselines/reference/decrementOperatorWithAnyOtherTypeInvalidOperations.errors.txt
+ - [x] tests/baselines/reference/decrementOperatorWithNumberTypeInvalidOperations.errors.txt
+ - [x] tests/baselines/reference/decrementOperatorWithUnsupportedBooleanType.errors.txt
+ - [x] tests/baselines/reference/decrementOperatorWithUnsupportedStringType.errors.txt
+ - [x] tests/baselines/reference/deleteOperatorWithAnyOtherType.errors.txt
+ - [x] tests/baselines/reference/deleteOperatorWithBooleanType.errors.txt
+ - [x] tests/baselines/reference/deleteOperatorWithNumberType.errors.txt
+ - [x] tests/baselines/reference/deleteOperatorWithStringType.errors.txt
+ - [x] tests/baselines/reference/derivedClassTransitivity.errors.txt
+ - [x] tests/baselines/reference/derivedClassTransitivity2.errors.txt
+ - [x] tests/baselines/reference/derivedClassTransitivity3.errors.txt
+ - [x] tests/baselines/reference/derivedClassTransitivity4.errors.txt
+ - [x] tests/baselines/reference/derivedClassWithAny.errors.txt
+ - [x] tests/baselines/reference/derivedGenericClassWithAny.errors.txt
+ - [x] tests/baselines/reference/derivedInterfaceCallSignature.errors.txt
+ - [x] tests/baselines/reference/dynamicNamesErrors.errors.txt
+ - [x] tests/baselines/reference/elaboratedErrors.errors.txt
+ - [x] tests/baselines/reference/enumAssignmentCompat3.errors.txt
+ - [x] tests/baselines/reference/enumAssignmentCompat5.errors.txt
+ - [x] tests/baselines/reference/errorElaboration.errors.txt
+ - [x] tests/baselines/reference/errorMessageOnObjectLiteralType.errors.txt
+ - [x] tests/baselines/reference/errorWithSameNameType.errors.txt
+ - [x] tests/baselines/reference/errorWithTruncatedType.errors.txt
+ - [x] tests/baselines/reference/exponentiationOperatorWithInvalidOperands.errors.txt
+ - [x] tests/baselines/reference/exponentiationOperatorWithNullValueAndInvalidOperands.errors.txt
+ - [x] tests/baselines/reference/exponentiationOperatorWithNullValueAndValidOperands.errors.txt
+ - [x] tests/baselines/reference/exponentiationOperatorWithTypeParameter.errors.txt
  - [ ] tests/baselines/reference/exponentiationOperatorWithUndefinedValueAndInvalidOperands.errors.txt
  - [ ] tests/baselines/reference/exponentiationOperatorWithUndefinedValueAndValidOperands.errors.txt
  - [ ] tests/baselines/reference/exportAsNamespace3(module=amd).errors.txt
