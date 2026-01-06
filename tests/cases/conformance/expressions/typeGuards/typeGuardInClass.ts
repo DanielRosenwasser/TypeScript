@@ -1,4 +1,4 @@
-let x: string | number;
+declare let x: string | number;
 
 if (typeof x === "string") {
     let n = class {
