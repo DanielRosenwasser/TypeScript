@@ -1,4 +1,5 @@
-var declare: string = "", type: number = 0;
+declare var declare: string;
+declare var type: number;
 
 // The following is invalid but should declare a type alias named 'T1':
 declare type /*unexpected newline*/
