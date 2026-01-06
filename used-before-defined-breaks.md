@@ -287,37 +287,37 @@ Search string "is used before being assigned" found in diffs for 484 file(s):
  - [x] tests/baselines/reference/mappedTypeRecursiveInference.errors.txt
  - [x] tests/baselines/reference/memberFunctionsWithPrivateOverloads.errors.txt
  - [x] tests/baselines/reference/memberFunctionsWithPublicPrivateOverloads.errors.txt
- - [ ] tests/baselines/reference/mergedInterfacesWithInheritedPrivates.errors.txt
- - [ ] tests/baselines/reference/mergedInterfacesWithInheritedPrivates2.errors.txt
- - [ ] tests/baselines/reference/moduleAugmentationImportsAndExports2.errors.txt
- - [ ] tests/baselines/reference/moduleAugmentationImportsAndExports3.errors.txt
- - [ ] tests/baselines/reference/multiLineErrors.errors.txt
- - [ ] tests/baselines/reference/multipleExportAssignments.errors.txt
- - [ ] tests/baselines/reference/namedImportNonExistentName.errors.txt
- - [ ] tests/baselines/reference/negateOperatorWithAnyOtherType.errors.txt
- - [ ] tests/baselines/reference/negateOperatorWithBooleanType.errors.txt
- - [ ] tests/baselines/reference/negateOperatorWithNumberType.errors.txt
- - [ ] tests/baselines/reference/negateOperatorWithStringType.errors.txt
- - [ ] tests/baselines/reference/noCrashOnNoLib.errors.txt
- - [ ] tests/baselines/reference/noImplicitAnyStringIndexerOnObject.errors.txt
- - [ ] tests/baselines/reference/nonPrimitiveAccessProperty.errors.txt
- - [ ] tests/baselines/reference/nonPrimitiveAssignError.errors.txt
- - [ ] tests/baselines/reference/nonPrimitiveInFunction.errors.txt
- - [ ] tests/baselines/reference/nonPrimitiveIndexingWithForInNoImplicitAny.errors.txt
- - [ ] tests/baselines/reference/nonPrimitiveIndexingWithForInSupressError.errors.txt
- - [ ] tests/baselines/reference/nonPrimitiveNarrow.errors.txt
- - [ ] tests/baselines/reference/numberVsBigIntOperations.errors.txt
- - [ ] tests/baselines/reference/numericIndexExpressions.errors.txt
- - [ ] tests/baselines/reference/numericIndexerConstraint1.errors.txt
- - [ ] tests/baselines/reference/numericIndexerConstraint2.errors.txt
- - [ ] tests/baselines/reference/numericIndexerTyping1.errors.txt
- - [ ] tests/baselines/reference/numericIndexerTyping2.errors.txt
- - [ ] tests/baselines/reference/objectLiteralIndexerErrors.errors.txt
- - [ ] tests/baselines/reference/objectRest.errors.txt
- - [ ] tests/baselines/reference/objectRestNegative.errors.txt
- - [ ] tests/baselines/reference/objectTypeHidingMembersOfExtendedObject.errors.txt
- - [ ] tests/baselines/reference/objectTypeHidingMembersOfObjectAssignmentCompat.errors.txt
- - [ ] tests/baselines/reference/objectTypeHidingMembersOfObjectAssignmentCompat2.errors.txt
+ - [x] tests/baselines/reference/mergedInterfacesWithInheritedPrivates.errors.txt
+ - [x] tests/baselines/reference/mergedInterfacesWithInheritedPrivates2.errors.txt
+ - [x] tests/baselines/reference/moduleAugmentationImportsAndExports2.errors.txt
+ - [x] tests/baselines/reference/moduleAugmentationImportsAndExports3.errors.txt
+ - [x] tests/baselines/reference/multiLineErrors.errors.txt
+ - [x] tests/baselines/reference/multipleExportAssignments.errors.txt
+ - [x] tests/baselines/reference/namedImportNonExistentName.errors.txt
+ - [x] tests/baselines/reference/negateOperatorWithAnyOtherType.errors.txt
+ - [x] tests/baselines/reference/negateOperatorWithBooleanType.errors.txt
+ - [x] tests/baselines/reference/negateOperatorWithNumberType.errors.txt
+ - [x] tests/baselines/reference/negateOperatorWithStringType.errors.txt
+ - [x] tests/baselines/reference/noCrashOnNoLib.errors.txt
+ - [x] tests/baselines/reference/noImplicitAnyStringIndexerOnObject.errors.txt
+ - [x] tests/baselines/reference/nonPrimitiveAccessProperty.errors.txt
+ - [x] tests/baselines/reference/nonPrimitiveAssignError.errors.txt
+ - [x] tests/baselines/reference/nonPrimitiveInFunction.errors.txt
+ - [x] tests/baselines/reference/nonPrimitiveIndexingWithForInNoImplicitAny.errors.txt
+ - [x] tests/baselines/reference/nonPrimitiveIndexingWithForInSupressError.errors.txt
+ - [x] tests/baselines/reference/nonPrimitiveNarrow.errors.txt
+ - [x] tests/baselines/reference/numberVsBigIntOperations.errors.txt
+ - [x] tests/baselines/reference/numericIndexExpressions.errors.txt
+ - [x] tests/baselines/reference/numericIndexerConstraint1.errors.txt
+ - [x] tests/baselines/reference/numericIndexerConstraint2.errors.txt
+ - [x] tests/baselines/reference/numericIndexerTyping1.errors.txt
+ - [x] tests/baselines/reference/numericIndexerTyping2.errors.txt
+ - [x] tests/baselines/reference/objectLiteralIndexerErrors.errors.txt
+ - [x] tests/baselines/reference/objectRest.errors.txt
+ - [x] tests/baselines/reference/objectRestNegative.errors.txt
+ - [x] tests/baselines/reference/objectTypeHidingMembersOfExtendedObject.errors.txt
+ - [x] tests/baselines/reference/objectTypeHidingMembersOfObjectAssignmentCompat.errors.txt
+ - [x] tests/baselines/reference/objectTypeHidingMembersOfObjectAssignmentCompat2.errors.txt
  - [ ] tests/baselines/reference/objectTypeWithCallSignatureHidingMembersOfFunctionAssignmentCompat.errors.txt
  - [ ] tests/baselines/reference/objectTypeWithConstructSignatureAppearsToBeFunctionType.errors.txt
  - [ ] tests/baselines/reference/objectTypeWithConstructSignatureHidingMembersOfFunctionAssignmentCompat.errors.txt
