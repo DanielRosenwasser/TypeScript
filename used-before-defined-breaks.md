@@ -1,5 +1,7 @@
 Search string "is used before being assigned" found in diffs for 484 file(s):
 
+Search string "is used before being assigned" found in diffs for 484 file(s):
+
  - [x] tests/baselines/reference/ES5For-of7.errors.txt
  - [x] tests/baselines/reference/ES5For-ofTypeCheck11.errors.txt
  - [x] tests/baselines/reference/ES5For-ofTypeCheck14.errors.txt
@@ -29,78 +31,71 @@ Search string "is used before being assigned" found in diffs for 484 file(s):
  - [x] tests/baselines/reference/assignFromBooleanInterface2.errors.txt
  - [x] tests/baselines/reference/assignFromNumberInterface.errors.txt
  - [x] tests/baselines/reference/assignFromNumberInterface2.errors.txt
- - [ ] tests/baselines/reference/assignFromStringInterface.errors.txt
- - [ ] tests/baselines/reference/assignFromStringInterface2.errors.txt
- - [ ] tests/baselines/reference/assigningFromObjectToAnythingElse.errors.txt
- - [ ] tests/baselines/reference/assignmentCompat1.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatBetweenTupleAndArray.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithCallSignatures.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithCallSignatures2.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithCallSignatures3.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithCallSignatures4.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithCallSignatures5.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithCallSignatures6.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithCallSignaturesWithOptionalParameters.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithConstructSignatures.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithConstructSignatures2.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithConstructSignatures3.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithConstructSignatures4.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithConstructSignatures5.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithConstructSignatures6.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithConstructSignaturesWithOptionalParameters.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithDiscriminatedUnion.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithGenericCallSignatures2.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithGenericCallSignatures4.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithGenericCallSignaturesWithOptionalParameters.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithNumericIndexer.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithNumericIndexer2.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithNumericIndexer3.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithObjectMembers4.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithObjectMembers5.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithObjectMembersAccessibility.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithObjectMembersOptionality.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithObjectMembersOptionality2.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithObjectMembersStringNumericNames.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithStringIndexer.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithStringIndexer2.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatWithStringIndexer3.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatability25.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatability26.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatability27.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatability28.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatability29.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatability30.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatability31.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatability32.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatability33.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatability34.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatability35.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatability37.errors.txt
- - [ ] tests/baselines/reference/assignmentCompatability38.errors.txt
- - [ ] tests/baselines/reference/bestCommonTypeOfTuple2.errors.txt
- - [ ] tests/baselines/reference/bestCommonTypeWithContextualTyping.errors.txt
- - [ ] tests/baselines/reference/bitwiseNotOperatorWithAnyOtherType.errors.txt
- - [ ] tests/baselines/reference/blockScopedVariablesUseBeforeDef.errors.txt
- - [ ] tests/baselines/reference/bluebirdStaticThis.errors.txt
- - [ ] tests/baselines/reference/booleanAssignment.errors.txt
- - [ ] tests/baselines/reference/callConstructAssignment.errors.txt
- - [ ] tests/baselines/reference/callGenericFunctionWithIncorrectNumberOfTypeArguments.errors.txt
- - [ ] tests/baselines/reference/callNonGenericFunctionWithTypeArguments.errors.txt
- - [ ] tests/baselines/reference/callOverload.errors.txt
- - [ ] tests/baselines/reference/callSignatureWithOptionalParameterAndInitializer.errors.txt
- - [ ] tests/baselines/reference/callSignaturesShouldBeResolvedBeforeSpecialization.errors.txt
- - [ ] tests/baselines/reference/callSignaturesThatDifferOnlyByReturnType2.errors.txt
- - [ ] tests/baselines/reference/callSignaturesWithParameterInitializers.errors.txt
- - [ ] tests/baselines/reference/callSignaturesWithParameterInitializers2.errors.txt
- - [ ] tests/baselines/reference/capturedLetConstInLoop5.errors.txt
- - [ ] tests/baselines/reference/capturedLetConstInLoop5_ES6.errors.txt
- - [ ] tests/baselines/reference/chainedCallsWithTypeParameterConstrainedToOtherTypeParameter2.errors.txt
- - [ ] tests/baselines/reference/checkSuperCallBeforeThisAccessing5.errors.txt
- - [ ] tests/baselines/reference/classAbstractClinterfaceAssignability.errors.txt
- - [ ] tests/baselines/reference/classConstructorParametersAccessibility.errors.txt
- - [ ] tests/baselines/reference/classConstructorParametersAccessibility2.errors.txt
-
- 
+ - [x] tests/baselines/reference/assignFromStringInterface.errors.txt
+ - [x] tests/baselines/reference/assignFromStringInterface2.errors.txt
+ - [x] tests/baselines/reference/assigningFromObjectToAnythingElse.errors.txt
+ - [x] tests/baselines/reference/assignmentCompat1.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatBetweenTupleAndArray.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithCallSignatures.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithCallSignatures2.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithCallSignatures3.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithCallSignatures4.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithCallSignatures5.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithCallSignatures6.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithCallSignaturesWithOptionalParameters.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithConstructSignatures.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithConstructSignatures2.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithConstructSignatures3.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithConstructSignatures4.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithConstructSignatures5.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithConstructSignatures6.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithConstructSignaturesWithOptionalParameters.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithDiscriminatedUnion.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithGenericCallSignatures2.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithGenericCallSignatures4.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithGenericCallSignaturesWithOptionalParameters.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithNumericIndexer.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithNumericIndexer2.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithNumericIndexer3.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithObjectMembers4.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithObjectMembers5.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithObjectMembersAccessibility.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithObjectMembersOptionality.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithObjectMembersOptionality2.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithObjectMembersStringNumericNames.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithStringIndexer.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithStringIndexer2.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatWithStringIndexer3.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatability25.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatability26.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatability27.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatability28.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatability29.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatability30.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatability31.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatability32.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatability33.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatability34.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatability35.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatability37.errors.txt
+ - [x] tests/baselines/reference/assignmentCompatability38.errors.txt
+ - [x] tests/baselines/reference/bestCommonTypeOfTuple2.errors.txt
+ - [x] tests/baselines/reference/bestCommonTypeWithContextualTyping.errors.txt
+ - [x] tests/baselines/reference/bitwiseNotOperatorWithAnyOtherType.errors.txt
+ - [x] tests/baselines/reference/blockScopedVariablesUseBeforeDef.errors.txt
+ - [x] tests/baselines/reference/bluebirdStaticThis.errors.txt
+ - [x] tests/baselines/reference/booleanAssignment.errors.txt
+ - [x] tests/baselines/reference/callConstructAssignment.errors.txt
+ - [x] tests/baselines/reference/callGenericFunctionWithIncorrectNumberOfTypeArguments.errors.txt
+ - [x] tests/baselines/reference/callNonGenericFunctionWithTypeArguments.errors.txt
+ - [x] tests/baselines/reference/callOverload.errors.txt
+ - [x] tests/baselines/reference/callSignatureWithOptionalParameterAndInitializer.errors.txt
+ - [x] tests/baselines/reference/callSignaturesShouldBeResolvedBeforeSpecialization.errors.txt
+ - [x] tests/baselines/reference/callSignaturesThatDifferOnlyByReturnType2.errors.txt
+ - [x] tests/baselines/reference/callSignaturesWithParameterInitializers.errors.txt
+ - [x] tests/baselines/reference/callSignaturesWithParameterInitializers2.errors.txt
+ - [x] tests/baselines/reference/capturedLetConstInLoop5.errors.txt
+ - [x] tests/baselines/reference/capturedLetConstInLoop5_ES6.errors.txt
  - [ ] tests/baselines/reference/classExtendingNonConstructor.errors.txt
  - [ ] tests/baselines/reference/classExtendsEveryObjectType.errors.txt
  - [ ] tests/baselines/reference/classImplementsClass2.errors.txt
